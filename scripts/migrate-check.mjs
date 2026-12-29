@@ -13,11 +13,11 @@ const ok = (name, cond) => { console.log(`${cond ? '  ok ' : 'FAIL '} ${name}`);
 try {
   const db = openDatabase(path.join(dir, 'topicbar.db'))
   const first = migrate(db, { dbPath: path.join(dir, 'topicbar.db'), backupsDir: path.join(dir, 'backups') })
-  ok('first apply [1,2,3,4,5]', JSON.stringify(first.applied) === '[1,2,3,4,5]')
+  ok('first apply [1,2,3,4,5,6]', JSON.stringify(first.applied) === '[1,2,3,4,5,6]')
   ok('tableCount >= 17', tableCount(db) >= 17)
   const second = migrate(db, { dbPath: path.join(dir, 'topicbar.db'), backupsDir: path.join(dir, 'backups') })
-  ok('idempotent skip', second.applied.length === 0 && second.skipped.includes(1) && second.skipped.includes(2) && second.skipped.includes(3) && second.skipped.includes(4) && second.skipped.includes(5))
-  ok('status v5', migrationStatus(db).version === 5)
+  ok('idempotent skip', second.applied.length === 0 && second.skipped.includes(1) && second.skipped.includes(2) && second.skipped.includes(3) && second.skipped.includes(4) && second.skipped.includes(5) && second.skipped.includes(6))
+  ok('status v6', migrationStatus(db).version === 6)
   closeDatabase(db)
 
   // 失败回滚：造一个抛错的迁移目录

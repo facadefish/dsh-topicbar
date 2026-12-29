@@ -3,7 +3,7 @@
 - 版本：v1.0（实现基线）
 - 日期：2026-12-27（最后更新 2026-12-29）
 - 对应 PRD：[PRD.md](PRD.md)
-- 状态：v1.0.0 实现（347 项测试，`scripts/check.mjs` 退出 0）。本文只描述当前实现与约束。
+- 状态：v1.0.0 + v2.1 实现（schema v6 / 21 表 / 8 工具 / 354 项测试，`scripts/check.mjs` 退出 0）。本文只描述当前实现与约束。
 
 ---
 
@@ -138,7 +138,7 @@ lib/
 │   └── logger.js
 ├── config.js              # 运行期配置规范化与默认值再导出
 ├── api/                   # /topicbar/api 路由
-├── tools/                 # 7 个 Agent 工具
+├── tools/                 # 8 个 Agent 工具
 └── index.js               # 组合根（装配仓储/适配器/服务/路由/工具/调度）
 ```
 
@@ -581,7 +581,13 @@ CREATE VIRTUAL TABLE IF NOT EXISTS material_fts USING fts5(
 - 备份实现：`lib/infra/backup/data-manager.js`；`createBackup` 生成 `topicbar-YYYYMMDD-HHMMSS.db`（同日去重）并写 `manifest`/ZIP；`createDailyBackup` 使用 `VACUUM INTO` 当日快照，启动后 60 秒检查、之后每 24h；retention 按 mtime 保留最近 N 份（默认 7，含手动/每日）；`listBackups` 返回名称、时间、大小、kind。
 - 设置/清理实现：`lib/infra/logger.js` 以 JSONL 写 `<dataDir>/logs/topicbar-*.log`，按天切割并保留 30 天，字段级脱敏不落 token/cookie/密码；`lib/app/data-service.js` 的 `cleanupCache` 只删除过期缓存内容/关联，不删素材、选题、账号；`cleanupLogs` 清空日志文件；`retentionDays` 每日任务同时执行日志保留。
 - 全量导出 ZIP：`manifest.json`（format/version/createdAt/schemaVersion/app/tables/db/data/files/checksums）+ `db/topicbar.db` + `data/<table>.jsonl` + `files/**`；所有条目在 manifest 声明且 SHA-256 校验，导出/导入/恢复均交叉校验 `material_assets` 路径/哈希/字节数（`bytes IS NULL` 视为未知）；拒绝 `filesDir` 与 `browserProfileDir` 双向重叠；导出与导入统一受 `maxImportBytes`（默认 512 MiB）约束。ZIP 写时高压缩比自动回退 STORE，读时区分 DB/JSONL（2 GiB）与普通媒体（100 MiB）限额并对 `inflateRawSync` 施加 `maxOutputLength` 与剩余总预算保护。
-- Schema 当前为 v5：新增迁移 `0005_topic_keywords.sql` 为 `topics` 添加 `keywords_json TEXT`，`score_json` 保持固定五维结构；历史迁移只增不改。
+- Schema 当前为 v6（21 张普通表 + 2 FTS 虚表）：
+  - `0005_topic_keywords.sql` 为 `topics` 添加 `keywords_json TEXT`，`score_json` 保持固定五维结构（仅作基线参考，不代表所有创作者的客观标准）。
+  - `0006_subscriptions_and_feedback.sql` 新增 4 张 `STRICT` 表：`keyword_subscriptions`、`subscription_hits`（受 `cleanupCache` 保护，防止清掉未读与已忽略墓碑）、`creator_signals`（显式创作者行为账本，不纳入自动 `generate()` 草稿）、`preference_rules`（三态显式规则 `boost/demote/hide`，本项目扩展 `hide` 硬优先压过 `boost`）。历史迁移只增不改。
+- v2.1 信号与偏好模块：
+  - `lib/domain/signals.js`（零 I/O）：参考 Celerum/RadarRSS 的有界倒排词桶 + 代表项加权 Dice 事件聚合 `clusterEvents`、按 `sourceId` + 同口径指标/单位计算的 `computeMomentum`（旧无口径快照标 `unknown`）、借鉴 TrendRadar 词组语法并扩展 `-` 别名与双引号短语的无正则 `parseSubscriptionRule` / `matchSubscription`。
+  - `lib/domain/preferences.js`（零 I/O）：借鉴 NewsBlur Intelligence Trainer 的多维集中管理理念，仅消费 `creator_signals` 与 `preference_rules` 构建画像并输出 `visibility/affinity/reasons[]`（`hide` 硬优先，具体平台 `scope` 优先于 `*`）。
+  - `lib/app/subscription-service.js`、`lib/app/signal-service.js` 及 `lib/infra/sqlite/repositories/{subscriptions,preferences}-repository.js`；通过 `topicbar_signals`（第 8 个工具）与 `/topicbar/api/subscriptions*`、`/topicbar/api/signals*`（静态优先路由，owner 鉴权）对外提供统一能力。
 - 导入/恢复：`restoreBackup(name)` 需确认；`importArchive(buffer)` 仅允许空库（空业务表/空文件目录），先校验当前空库，再在 staging 上校验并迁移，最后原子替换；任一阶段失败保留原库，备份替换失败从 staging 前备份恢复。旧 schema 版本在 staging 升级后写入；`sourceSchemaVersion` 与最终 `schemaVersion` 分别返回。
 - 去重展示：`normalizer` 将 `dedupe_group` 设为 `content_hash`；迁移 `0004_backfill_dedupe.sql` 回填历史 `content_hash`；`items-repository` 热榜列表按组折叠、组内取最早主条目并返回 `duplicate_count`；`SearchService` 合并跨源同组结果；`ReadService.getItem` 返回 `mergedItems`/`duplicateCount`；`LibraryService.list/favoriteItem` 折叠处理并返回 `mergedMaterials`/`duplicateCount`。
 - 离线：客户端 `App` 监听 `online/offline` 显示全局离线条；Discover/Search 离线时禁用联网操作并提示；素材库、选题、导出与本地搜索不依赖网络。`OFFLINE` 为统一错误码，服务端不产生该错误。

@@ -90,7 +90,7 @@ test('M3 read-service：URL 读取入库、详情、收藏与 getItem', async ()
 test('M3 API 与工具：search/read/item detail 路由和 topicbar_search/topicbar_read', async () => {
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
-  assert.deepEqual(rt.tools.map((t) => t.name), ['topicbar_settings', 'topicbar_hot', 'topicbar_search', 'topicbar_read', 'topicbar_library', 'topicbar_topics', 'topicbar_accounts'])
+  assert.deepEqual(rt.tools.map((t) => t.name), ['topicbar_settings', 'topicbar_hot', 'topicbar_search', 'topicbar_read', 'topicbar_library', 'topicbar_topics', 'topicbar_accounts', 'topicbar_signals'])
   let res = resObj()
   await rt.handle({ method: 'GET', url: '/topicbar/api/search' }, res, OWNER)
   assert.equal(res.statusCode, 400)

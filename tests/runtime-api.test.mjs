@@ -16,10 +16,10 @@ const OWNER = { principal: { kind: 'owner' } }
 test('createRuntime: 完整装配 + 幂等迁移', async () => {
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
-  assert.deepEqual(rt.migration.applied, [1, 2, 3, 4, 5])
+  assert.deepEqual(rt.migration.applied, [1, 2, 3, 4, 5, 6])
   assert.equal(rt.services.settings.get().dataDir, dir)
   assert.equal(rt.services.settings.health().ok, true)
-  assert.equal(rt.services.settings.health().db.migrations, 5)
+  assert.equal(rt.services.settings.health().db.migrations, 6)
   assert.equal(rt.registry.size, 57)
   assert.equal(rt.searchRegistry.size, 17)
   assert.equal(rt.readRegistry.size, 21)
@@ -27,7 +27,7 @@ test('createRuntime: 完整装配 + 幂等迁移', async () => {
   await rt.dispose()
   const rt2 = createRuntime({ dataDir: dir })
   assert.deepEqual(rt2.migration.applied, [])
-  assert.deepEqual(rt2.migration.skipped, [1, 2, 3, 4, 5])
+  assert.deepEqual(rt2.migration.skipped, [1, 2, 3, 4, 5, 6])
   await rt2.dispose()
   fs.rmSync(dir, { recursive: true, force: true })
 })
@@ -65,7 +65,7 @@ test('apply: headless（无 webServer）注册工具后仍会启动调度器', a
     inject() { /* headless: 没有 webServer */ },
   }
   const rt = apply(ctx, { dataDir: dir })
-  assert.equal(registered, 7)
+  assert.equal(registered, 8)
   assert.equal(rt.scheduler.getStatus().running, true)
   for (const dispose of effects) await dispose()
   fs.rmSync(dir, { recursive: true, force: true })
@@ -237,7 +237,7 @@ test('tools: topicbar_settings 的 get/set/health 与 topicbar_hot 缓存空列�
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
   const [settingsTool, hotTool] = rt.tools
-  assert.deepEqual(rt.tools.map((t) => t.name), ['topicbar_settings', 'topicbar_hot', 'topicbar_search', 'topicbar_read', 'topicbar_library', 'topicbar_topics', 'topicbar_accounts'])
+  assert.deepEqual(rt.tools.map((t) => t.name), ['topicbar_settings', 'topicbar_hot', 'topicbar_search', 'topicbar_read', 'topicbar_library', 'topicbar_topics', 'topicbar_accounts', 'topicbar_signals'])
   let r = await settingsTool.execute({ action: 'get' }, {})
   assert.equal(r.ok, true)
   r = await settingsTool.execute({ action: 'set', patch: { uiPrefs: { theme: 'dark' } } }, {})

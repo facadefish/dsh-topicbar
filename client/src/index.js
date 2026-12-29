@@ -2087,8 +2087,224 @@ function BenchmarksPage(props) {
   )
 }
 
+function DiscoverSignalsPanel(props) {
+  const { mode, t, refreshKey, onUnreadChange } = props
+  const [data, setData] = React.useState({ loading: true, error: null, payload: null, quality: null })
+  const [subs, setSubs] = React.useState({ items: [], unreadTotal: 0 })
+  const [hitState, setHitState] = React.useState('unread')
+  const [ruleDraft, setRuleDraft] = React.useState({ name: '', rule: '', platforms: '' })
+  const [busy, setBusy] = React.useState(false)
+  const [actError, setActError] = React.useState(null)
+  const [notice, setNotice] = React.useState(null)
+  const [tick, setTick] = React.useState(0)
+
+  React.useEffect(() => {
+    let alive = true
+    setData((s) => ({ ...s, loading: true, error: null }))
+    if (mode === 'clusters') {
+      Promise.all([
+        tbApi('/signals/clusters?windowHours=72&minPlatforms=1&limit=40'),
+        tbApi('/signals/quality').catch(() => null),
+      ]).then(([payload, quality]) => {
+        if (alive) setData({ loading: false, error: null, payload, quality })
+      }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
+    } else if (mode === 'rising') {
+      Promise.all([
+        tbApi('/signals/rising?windowHours=72&limit=30'),
+        tbApi('/signals/quality').catch(() => null),
+      ]).then(([payload, quality]) => {
+        if (alive) setData({ loading: false, error: null, payload, quality })
+      }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
+    } else if (mode === 'push') {
+      const qs = new URLSearchParams({ limit: '50' })
+      if (hitState) qs.set('state', hitState)
+      Promise.all([
+        tbApi('/subscriptions'),
+        tbApi('/subscriptions/inbox?' + qs.toString()),
+      ]).then(([subRes, inboxRes]) => {
+        if (!alive) return
+        setSubs(subRes || { items: [], unreadTotal: 0 })
+        if (onUnreadChange) onUnreadChange(subRes?.unreadTotal ?? inboxRes?.unreadTotal ?? 0)
+        setData({ loading: false, error: null, payload: inboxRes, quality: null })
+      }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
+    }
+    return () => { alive = false }
+  }, [mode, hitState, refreshKey, tick])
+
+  async function addSubscription(e) {
+    if (e && e.preventDefault) e.preventDefault()
+    if (!ruleDraft.rule.trim()) { setActError(new Error('请输入订阅词规则（支持普通词、+必须词、!排除词）')); return }
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      const platforms = ruleDraft.platforms.split(/[,，]/).map((x) => x.trim()).filter(Boolean)
+      const res = await tbApi('/subscriptions', {
+        method: 'POST',
+        body: { name: ruleDraft.name.trim() || null, rule: ruleDraft.rule.trim(), platforms: platforms.length ? platforms : null },
+      })
+      setRuleDraft({ name: '', rule: '', platforms: '' })
+      const bf = res?.backfill
+      setNotice(bf ? ('已添加订阅并回填命中 ' + bf.matched + ' 条（扫描 ' + bf.scanned + ' 条）') : '已添加订阅')
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  async function toggleSub(sub) {
+    setBusy(true); setActError(null)
+    try {
+      await tbApi('/subscriptions/' + encodeURIComponent(sub.id), { method: 'PATCH', body: { enabled: !sub.enabled } })
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  async function backfillSub(sub) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      const res = await tbApi('/subscriptions/' + encodeURIComponent(sub.id) + '/backfill', { method: 'POST', body: { limit: 500 } })
+      setNotice('回填完成：新增 ' + res.matched + ' 条（跳过 ' + res.skipped + ' 条）')
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  async function removeSub(sub) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/subscriptions/' + encodeURIComponent(sub.id), { method: 'DELETE' })
+      setNotice('已删除订阅及其历史命中记录')
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  async function markHit(hit, state) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      const res = await tbApi('/subscriptions/hits', {
+        method: 'POST',
+        body: { subscriptionId: hit.subscriptionId, itemId: hit.itemId, state },
+      })
+      if (onUnreadChange && typeof res?.unreadTotal === 'number') onUnreadChange(res.unreadTotal)
+      setNotice(state === 'saved' ? '已收藏到素材库并记录偏好' : (state === 'dismissed' ? '已忽略并记录偏好' : '已标记已读'))
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  const quality = data.quality
+  const qualityBar = quality ? React.createElement('div', { className: 'tb-card tb-muted', 'data-topicbar-quality': 'true' },
+    '情报质量 · 健康源 ' + quality.sources.healthy + '/' + quality.sources.enabled
+    + ' · 失败 ' + quality.sources.failing
+    + ' · 冷却 ' + quality.sources.cooling
+    + ' · 近 24h 新增 ' + quality.content.fetchedLast24h
+    + ' · 正文完整率 ' + (quality.content.bodyCoveragePercent === null ? '—' : quality.content.bodyCoveragePercent + '%')
+    + ' · 双样本趋势覆盖率 ' + (quality.content.multiSnapshotCoveragePercent === null ? '—' : quality.content.multiSnapshotCoveragePercent + '%')) : null
+
+  if (data.loading) return React.createElement('div', { className: 'tb-muted', role: 'status' }, t('discover.loading'))
+  if (data.error) return React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' },
+    tbErrorText(t, data.error), ' ',
+    React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setTick((x) => x + 1) }, t('common.retry')))
+
+  if (mode === 'clusters') {
+    const items = data.payload?.items || []
+    return React.createElement('div', { 'data-topicbar-panel': 'clusters' },
+      qualityBar,
+      !items.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '当前时间窗内暂无事件簇，先刷新热榜积累情报。')
+        : React.createElement('div', { className: 'tb-list' }, items.map((cl) => React.createElement('div', { className: 'tb-card', key: cl.clusterKey },
+          React.createElement('div', { className: 'tb-item-head' },
+            React.createElement('span', { className: 'tb-badge' }, cl.platformCount + ' 平台 · ' + cl.itemCount + ' 条'),
+            React.createElement('strong', { className: 'tb-item-title' }, cl.title),
+            cl.bestRank ? React.createElement('span', { className: 'tb-rank' }, '#' + cl.bestRank) : null,
+          ),
+          React.createElement('div', { className: 'tb-item-meta' },
+            ...cl.platforms.map((p) => React.createElement('span', { className: 'tb-chip', key: p }, p)),
+            ...(cl.reasons || []).map((r, i) => React.createElement('span', { className: 'tb-lib-tag', key: 'r' + i }, r)),
+          ),
+          React.createElement('div', { className: 'tb-muted', style: { marginTop: '6px' } },
+            (cl.items || []).map((it, idx) => React.createElement('div', { key: it.id || idx },
+              React.createElement('a', { href: it.url, target: '_blank', rel: 'noreferrer' }, '[' + it.platform + '] ' + it.title)))),
+        ))),
+    )
+  }
+
+  if (mode === 'rising') {
+    const byMetric = data.payload?.byMetric || []
+    const byRank = data.payload?.byRank || []
+    return React.createElement('div', { 'data-topicbar-panel': 'rising' },
+      qualityBar,
+      React.createElement('div', { className: 'tb-muted', style: { marginBottom: '8px' } }, data.payload?.note || ''),
+      React.createElement('h3', null, '计数升温（同源同口径）'),
+      !byMetric.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '暂无足够双样本计数升温条目，持续刷新几次热榜后会自动出现。')
+        : React.createElement('div', { className: 'tb-list' }, byMetric.map((it) => React.createElement('div', { className: 'tb-card', key: it.itemId },
+          React.createElement('a', { className: 'tb-item-title', href: it.url, target: '_blank', rel: 'noreferrer' }, it.title),
+          React.createElement('div', { className: 'tb-item-meta' },
+            React.createElement('span', null, it.platform),
+            React.createElement('span', null, it.momentum.metric + ' +' + it.momentum.delta + '（' + (it.momentum.velocityPerHour ?? '-') + '/h）'),
+            it.momentum.acceleration ? React.createElement('span', { className: 'tb-chip' }, it.momentum.acceleration) : null),
+        ))),
+      React.createElement('h3', { style: { marginTop: '12px' } }, '名次跃升（同源真实排名）'),
+      !byRank.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '暂无足够双样本名次跃升条目。')
+        : React.createElement('div', { className: 'tb-list' }, byRank.map((it) => React.createElement('div', { className: 'tb-card', key: it.itemId },
+          React.createElement('a', { className: 'tb-item-title', href: it.url, target: '_blank', rel: 'noreferrer' }, it.title),
+          React.createElement('div', { className: 'tb-item-meta' },
+            React.createElement('span', null, it.platform),
+            React.createElement('span', null, '上升 ' + it.momentum.delta + ' 位（当前 #' + it.momentum.latestValue + '）')),
+        ))),
+    )
+  }
+
+  // push: 关键词订阅管理 + 本地收件箱
+  const hits = data.payload?.items || []
+  return React.createElement('div', { 'data-topicbar-panel': 'push' },
+    React.createElement('form', { className: 'tb-card', onSubmit: addSubscription },
+      React.createElement('div', { className: 'tb-muted', style: { marginBottom: '6px' } }, '关键词推送（本地收件箱 · 支持普通词、+必须词、!/-排除词、双引号短语；关闭程序期间无后台推送）'),
+      React.createElement('div', { className: 'tb-toolbar' },
+        React.createElement('input', { className: 'tb-input tb-search-input', placeholder: '例如：AI +agent !广告', value: ruleDraft.rule, onChange: (e) => setRuleDraft((d) => ({ ...d, rule: e.target.value })) }),
+        React.createElement('input', { className: 'tb-input', placeholder: '名称（可选）', value: ruleDraft.name, onChange: (e) => setRuleDraft((d) => ({ ...d, name: e.target.value })) }),
+        React.createElement('input', { className: 'tb-input', placeholder: '平台过滤（逗号分隔，可选）', value: ruleDraft.platforms, onChange: (e) => setRuleDraft((d) => ({ ...d, platforms: e.target.value })) }),
+        React.createElement('button', { className: 'tb-btn', type: 'submit', disabled: busy }, '添加订阅'),
+      ),
+    ),
+    actError ? React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, actError)) : null,
+    notice ? React.createElement('div', { className: 'tb-notice tb-ok', role: 'status' }, notice) : null,
+    (subs.items || []).length ? React.createElement('div', { className: 'tb-card' },
+      React.createElement('strong', null, '我的订阅（' + subs.items.length + '）'),
+      subs.items.map((sub) => React.createElement('div', { className: 'tb-lib-row', key: sub.id },
+        React.createElement('span', null, (sub.name ? sub.name + ' · ' : '') + sub.rule),
+        React.createElement('span', { className: 'tb-chip' }, '未读 ' + sub.unreadCount + ' / ' + sub.totalHits),
+        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => toggleSub(sub) }, sub.enabled ? '暂停' : '启用'),
+        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => backfillSub(sub) }, '回填历史'),
+        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, title: '删除订阅同时清理该订阅的命中记录', onClick: () => removeSub(sub) }, '删除'),
+      )),
+    ) : React.createElement('div', { className: 'tb-card tb-muted' }, '还没有关键词订阅，添加一个开始自动捕获线索。'),
+    React.createElement('div', { className: 'tb-toolbar' },
+      [['unread', '未读'], ['read', '已读'], ['saved', '已收藏'], ['dismissed', '已忽略'], ['', '全部']].map(([val, label]) =>
+        React.createElement('button', {
+          key: val || 'all', type: 'button',
+          className: 'tb-btn', 'data-active': String(hitState === val),
+          onClick: () => setHitState(val),
+        }, label)),
+    ),
+    !hits.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '该筛选下暂无命中。')
+      : React.createElement('div', { className: 'tb-list' }, hits.map((h) => React.createElement('div', { className: 'tb-card', key: h.subscriptionId + ':' + h.itemId },
+        React.createElement('div', { className: 'tb-item-head' },
+          React.createElement('span', { className: 'tb-badge' }, h.platform),
+          React.createElement('a', { className: 'tb-item-title', href: h.url, target: '_blank', rel: 'noreferrer' }, h.title),
+        ),
+        React.createElement('div', { className: 'tb-item-meta' },
+          React.createElement('span', null, '订阅：' + (h.subscriptionName || h.subscriptionRule)),
+          ...(h.matchedTerms || []).map((mt) => React.createElement('span', { className: 'tb-lib-tag', key: mt }, mt)),
+          React.createElement('span', { className: 'tb-muted' }, h.state),
+        ),
+        React.createElement('div', { className: 'tb-result-actions' },
+          h.state === 'unread' ? React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => markHit(h, 'read') }, '标已读') : null,
+          h.state !== 'saved' ? React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => markHit(h, 'saved') }, '收藏') : null,
+          h.state !== 'dismissed' ? React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => markHit(h, 'dismissed') }, '忽略') : null,
+        ),
+      ))),
+  )
+}
+
 function DiscoverPage(props) {
   const { t, query, refreshKey, offline } = props
+  const [tab, setTab] = React.useState('list')
+  const [unreadTotal, setUnreadTotal] = React.useState(0)
   const [category, setCategory] = React.useState('')
   const [platform, setPlatform] = React.useState('')
   const [sort, setSort] = React.useState('rank')
@@ -2210,9 +2426,32 @@ function DiscoverPage(props) {
     favoriteError ? React.createElement('div', { className: 'tb-error', role: 'alert' }, tbErrorText(t, favoriteError, 'discover.favoriteError')) : null,
   )
 
+  React.useEffect(() => {
+    let live = true
+    tbApi('/subscriptions/unread')
+      .then((res) => { if (live && typeof res?.unreadTotal === 'number') setUnreadTotal(res.unreadTotal) })
+      .catch(() => {})
+    return () => { live = false }
+  }, [refreshKey, nonce])
+
+  const tabBar = React.createElement('div', { className: 'tb-toolbar', role: 'tablist', 'aria-label': '热点视图' },
+    [
+      ['list', '热榜列表'],
+      ['clusters', '跨平台共振'],
+      ['rising', '升温信号'],
+      ['push', '关键词推送' + (unreadTotal > 0 ? ' (' + unreadTotal + ')' : '')],
+    ].map(([id, label]) => React.createElement('button', {
+      key: id, type: 'button', role: 'tab', 'aria-selected': tab === id,
+      className: 'tb-btn', 'data-active': String(tab === id),
+      onClick: () => setTab(id),
+    }, label)),
+  )
+
   return React.createElement('div', { 'data-topicbar-page': 'discover' },
     React.createElement('h2', { className: 'tb-page-title' }, t('page.discover')),
     React.createElement('p', { className: 'tb-sub tb-muted' }, t('discover.subtitle')),
+    tabBar,
+    tab !== 'list' ? React.createElement(DiscoverSignalsPanel, { mode: tab, t, refreshKey: refreshKey + nonce, onUnreadChange: setUnreadTotal }) : React.createElement(React.Fragment, null,
     showGuide ? React.createElement('div', { className: 'tb-card tb-guide' },
       React.createElement('strong', null, t('guide.title')),
       React.createElement('ol', { className: 'tb-guide-steps' },
@@ -2273,6 +2512,7 @@ function DiscoverPage(props) {
       React.createElement('span', { className: 'tb-muted' }, formatText(t('discover.page'), { p: page }) + ' / ' + totalPages),
       React.createElement('button', { className: 'tb-btn', disabled: page >= totalPages, onClick: () => setPage((p) => p + 1) }, t('discover.next')),
     ) : null,
+    ),
   )
 }
 
@@ -2837,6 +3077,124 @@ function LibraryPage(props) {
   )
 }
 
+function TopicsInspirationPanel(props) {
+  const { t, refreshKey, onUseDraft } = props
+  const [open, setOpen] = React.useState(false)
+  const [data, setData] = React.useState({ loading: false, error: null, suggestions: [], profile: null })
+  const [ruleDraft, setRuleDraft] = React.useState({ facet: 'keyword', value: '', stance: 'hide', scope: '*' })
+  const [busy, setBusy] = React.useState(false)
+  const [notice, setNotice] = React.useState(null)
+  const [actError, setActError] = React.useState(null)
+  const [tick, setTick] = React.useState(0)
+
+  React.useEffect(() => {
+    if (!open) return
+    let alive = true
+    setData((s) => ({ ...s, loading: true, error: null }))
+    Promise.all([
+      tbApi('/signals/suggestions?windowHours=72&limit=10'),
+      tbApi('/signals/profile'),
+    ]).then(([sRes, pRes]) => {
+      if (alive) setData({ loading: false, error: null, suggestions: sRes?.items || [], profile: pRes || null })
+    }).catch((e) => { if (alive) setData((s) => ({ ...s, loading: false, error: e })) })
+    return () => { alive = false }
+  }, [open, refreshKey, tick])
+
+  async function dismiss(item) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/signals/feedback', {
+        method: 'POST',
+        body: { dedupeKey: 'dismiss:' + item.itemId, itemId: item.itemId, action: 'dismiss' },
+      })
+      setNotice('已记录“不感兴趣”，后续推荐会降低类似方向权重')
+      setTick((x) => x + 1)
+    } catch (e) { setActError(e) } finally { setBusy(false) }
+  }
+
+  async function addRule(e) {
+    if (e && e.preventDefault) e.preventDefault()
+    if (!ruleDraft.value.trim()) { setActError(new Error('请输入规则值')); return }
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/signals/rules', {
+        method: 'POST',
+        body: { facet: ruleDraft.facet, value: ruleDraft.value.trim(), stance: ruleDraft.stance, scope: ruleDraft.scope.trim() || '*' },
+      })
+      setRuleDraft((d) => ({ ...d, value: '' }))
+      setNotice('已保存偏好规则（硬屏蔽规则优先级高于加权规则）')
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  async function removeRule(id) {
+    setBusy(true); setActError(null)
+    try {
+      await tbApi('/signals/rules/' + encodeURIComponent(id), { method: 'DELETE' })
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  async function clearFeedback() {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      const res = await tbApi('/signals/feedback', { method: 'DELETE' })
+      setNotice('已清空历史行为反馈（共 ' + (res?.deleted ?? 0) + ' 条）')
+      setTick((x) => x + 1)
+    } catch (err) { setActError(err) } finally { setBusy(false) }
+  }
+
+  const rules = data.profile?.rules || []
+  return React.createElement('div', { className: 'tb-card', 'data-topicbar-inspiration': 'true' },
+    React.createElement('div', { className: 'tb-toolbar' },
+      React.createElement('strong', null, '灵感参考（附带 · 基于你的偏好与真实信号，不自动建卡）'),
+      React.createElement('button', { className: 'tb-btn', type: 'button', 'aria-expanded': open, onClick: () => setOpen((x) => !x) }, open ? '收起' : '展开灵感参考'),
+    ),
+    open ? React.createElement('div', null,
+      actError ? React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, actError)) : null,
+      notice ? React.createElement('div', { className: 'tb-notice tb-ok', role: 'status' }, notice) : null,
+      data.loading ? React.createElement('div', { className: 'tb-muted' }, t('topics.loading'))
+        : data.error ? React.createElement('div', { className: 'tb-error', role: 'alert' }, tbErrorText(t, data.error))
+          : !data.suggestions.length ? React.createElement('div', { className: 'tb-muted' }, '当前暂无推荐灵感，刷新热榜或添加订阅后会自动浮现。')
+            : React.createElement('div', { className: 'tb-list', style: { marginTop: '8px' } }, data.suggestions.map((s) =>
+              React.createElement('div', { className: 'tb-card', key: s.clusterKey },
+                React.createElement('div', { className: 'tb-item-head' },
+                  React.createElement('span', { className: 'tb-badge' }, s.platformCount + ' 平台'),
+                  React.createElement('a', { className: 'tb-item-title', href: s.url, target: '_blank', rel: 'noreferrer' }, s.title),
+                ),
+                React.createElement('div', { className: 'tb-item-meta' },
+                  ...(s.reasons || []).map((r, idx) => React.createElement('span', { className: 'tb-lib-tag', key: idx }, r))),
+                React.createElement('div', { className: 'tb-result-actions' },
+                  React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => onUseDraft(s) }, '填入草稿'),
+                  React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => dismiss(s) }, '不感兴趣'),
+                ),
+              ))),
+      React.createElement('form', { className: 'tb-toolbar', style: { marginTop: '10px' }, onSubmit: addRule },
+        React.createElement('span', { className: 'tb-muted' }, '偏好规则：'),
+        React.createElement('select', { className: 'tb-select', value: ruleDraft.facet, onChange: (e) => setRuleDraft((d) => ({ ...d, facet: e.target.value })) },
+          React.createElement('option', { value: 'keyword' }, '关键词'),
+          React.createElement('option', { value: 'author' }, '作者'),
+          React.createElement('option', { value: 'tag' }, '标签'),
+          React.createElement('option', { value: 'platform' }, '平台'),
+        ),
+        React.createElement('input', { className: 'tb-input', placeholder: '值（如：广告 / bilibili）', value: ruleDraft.value, onChange: (e) => setRuleDraft((d) => ({ ...d, value: e.target.value })) }),
+        React.createElement('select', { className: 'tb-select', value: ruleDraft.stance, onChange: (e) => setRuleDraft((d) => ({ ...d, stance: e.target.value })) },
+          React.createElement('option', { value: 'hide' }, '硬屏蔽（hide）'),
+          React.createElement('option', { value: 'demote' }, '降权（demote）'),
+          React.createElement('option', { value: 'boost' }, '关注加权（boost）'),
+        ),
+        React.createElement('input', { className: 'tb-input', style: { maxWidth: '100px' }, placeholder: '作用域（*）', value: ruleDraft.scope, onChange: (e) => setRuleDraft((d) => ({ ...d, scope: e.target.value })) }),
+        React.createElement('button', { className: 'tb-btn', type: 'submit', disabled: busy }, '保存规则'),
+        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: clearFeedback }, '清空行为反馈'),
+      ),
+      rules.length ? React.createElement('div', { className: 'tb-item-meta', style: { marginTop: '6px' } },
+        rules.map((r) => React.createElement('span', { className: 'tb-chip', key: r.id },
+          r.stance + ' ' + r.facet + ':' + r.value + (r.scope !== '*' ? '@' + r.scope : '') + ' ',
+          React.createElement('button', { type: 'button', className: 'tb-btn', style: { padding: '0 4px' }, 'aria-label': '删除规则', onClick: () => removeRule(r.id) }, '×')))) : null,
+    ) : null,
+  )
+}
+
 function TopicsPage(props) {
   const { t, refreshKey } = props
   const STATUSES = ['idea', 'researching', 'ready', 'used', 'archived']
@@ -2844,7 +3202,7 @@ function TopicsPage(props) {
   const [reload, setReload] = React.useState(0)
   const [filters, setFilters] = React.useState({ platform: '', tag: '', from: '', to: '' })
   const [materials, setMaterials] = React.useState([])
-  const [form, setForm] = React.useState({ title: '', angle: '', audience: '', rationale: '', quote: '', materialIds: [] })
+  const [form, setForm] = React.useState({ title: '', angle: '', audience: '', rationale: '', quote: '', materialIds: [], evidenceItem: null })
   const [expanded, setExpanded] = React.useState(null)
   const [drafts, setDrafts] = React.useState({})
   const [evidenceDrafts, setEvidenceDrafts] = React.useState({})
@@ -2885,15 +3243,22 @@ function TopicsPage(props) {
       if (titleRef.current) titleRef.current.focus()
       return
     }
-    if (!form.materialIds.length) { setActError(new Error(t('topics.needEvidence'))); return }
+    if (!form.materialIds.length && !form.evidenceItem) { setActError(new Error(t('topics.needEvidence'))); return }
     const quoteFor = (id) => String(form.quote || '').trim() || String(materials.find((m) => m.id === id)?.title || id)
+    const evidence = form.materialIds.map((id) => ({ materialId: id, quote: quoteFor(id) }))
+    if (form.evidenceItem) {
+      evidence.push({
+        itemId: form.evidenceItem.itemId,
+        quote: String(form.quote || '').trim() || String(form.evidenceItem.title || form.evidenceItem.itemId),
+      })
+    }
     setBusy(true); setActError(null); setNotice(null)
     try {
       await postJson('/topicbar/api/topics', {
         title: form.title.trim(), angle: form.angle || null, audience: form.audience || null, rationale: form.rationale || null,
-        evidence: form.materialIds.map((id) => ({ materialId: id, quote: quoteFor(id) })),
+        evidence,
       })
-      setForm({ title: '', angle: '', audience: '', rationale: '', quote: '', materialIds: [] })
+      setForm({ title: '', angle: '', audience: '', rationale: '', quote: '', materialIds: [], evidenceItem: null })
       setNotice(t('topics.created'))
       setReload((x) => x + 1)
     }
@@ -2971,8 +3336,29 @@ function TopicsPage(props) {
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/topics/export?format=md' }, t('topics.exportMarkdown')),
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/topics/export?format=zip' }, t('topics.exportZip')),
     ),
+    React.createElement(TopicsInspirationPanel, {
+      t,
+      refreshKey: refreshKey + reload,
+      onUseDraft: (s) => {
+        setForm((cur) => {
+          const hasDraft = Boolean(cur.title.trim())
+          return {
+            ...cur,
+            title: hasDraft ? cur.title : (s.title || ''),
+            quote: cur.quote || (s.title || ''),
+            evidenceItem: { itemId: s.itemId, title: s.title || s.itemId },
+          }
+        })
+        setNotice('已填入灵感证据草稿（未覆盖已有标题，请确认角度后点击「新建选题」保存）')
+        if (titleRef.current) titleRef.current.focus()
+      },
+    }),
     React.createElement('div', { className: 'tb-card' },
       React.createElement('div', { className: 'tb-muted' }, t('topics.new')),
+      form.evidenceItem ? React.createElement('div', { className: 'tb-toolbar' },
+        React.createElement('span', { className: 'tb-chip' }, '灵感证据：' + form.evidenceItem.title),
+        React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setForm((cur) => ({ ...cur, evidenceItem: null })) }, '移除证据'),
+      ) : null,
       React.createElement('div', { className: 'tb-toolbar' },
         React.createElement('input', { className: 'tb-input tb-search-input', ref: titleRef, 'aria-label': t('topics.new'), placeholder: t('topics.newPlaceholder'), value: form.title, onChange: (e) => setForm({ ...form, title: e.target.value }), onKeyDown: (e) => { if (e.key === 'Enter') createTopic() } }),
         React.createElement('button', { className: 'tb-btn', disabled: busy, onClick: createTopic }, t('topics.new')),

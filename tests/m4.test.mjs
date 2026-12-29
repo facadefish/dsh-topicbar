@@ -90,10 +90,10 @@ test('M4 TopicService：素材生成 ≥3 卡、每卡 ≥1 证据、评分与�
   await rt.dispose(); fs.rmSync(dir, { recursive: true, force: true })
 })
 
-test('M4 API 与工具：library/topics 路由、owner 校验和 7 个工具', async () => {
+test('M4 API 与工具：library/topics 路由、owner 校验和 8 个工具', async () => {
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
-  assert.deepEqual(rt.tools.map((t) => t.name).slice(-3, -1), ['topicbar_library', 'topicbar_topics'])
+  assert.deepEqual(rt.tools.map((t) => t.name).slice(-4, -2), ['topicbar_library', 'topicbar_topics'])
   let res = resObj()
   await rt.handle({ method: 'POST', url: '/topicbar/api/library', body: { type: 'text', title: '路由素材', text: '路由正文' } }, res, OWNER)
   assert.equal(res.statusCode, 200); assert.ok(res.body.data.id)

@@ -102,7 +102,7 @@ dsh plugin add <本仓库绝对路径> --profile <profile>
 - **界面**：主题、默认页、每页条数等本地偏好。
 - **诊断**：版本/DB/迁移/文件/源健康、失败源、事件流、运行记录、脱敏日志。
 
-## 3. 七个 Agent 工具
+## 3. 八个 Agent 工具
 
 在 DSH 对话里可直接让 Agent 调用：
 
@@ -115,6 +115,7 @@ dsh plugin add <本仓库绝对路径> --profile <profile>
 | `topicbar_topics` | 「从这 3 条素材建一个选题，评分」 |
 | `topicbar_accounts` | 「同步我的 B站账号，看看对标账号最新作品」 |
 | `topicbar_settings` | 「备份数据库」「导出全部数据」「看诊断」 |
+| `topicbar_signals` | 「订阅 AI +agent !广告」「看关键词推送未读」「看跨平台共振与升温信号」「屏蔽某关键词」 |
 
 工具和 UI 共用同一套服务与数据库；Agent 写入的内容会立即出现在页面里。
 
@@ -149,7 +150,7 @@ exports/         导出临时文件
 
 ## 5. 数据格式与迁移
 
-- 数据库 schema 当前为 v5（`0005_topic_keywords.sql` 新增 `topics.keywords_json`）；迁移文件位于 `lib/infra/sqlite/migrations/`，只增不改。
+- 数据库 schema 当前为 v6（21 张普通表；`0005` 新增 `topics.keywords_json`，`0006` 新增关键词订阅推送与创作者反馈/偏好规则四表）；迁移文件位于 `lib/infra/sqlite/migrations/`，只增不改。
 - 内容统一为 `ContentItem`，素材为 `Material`，选题为 `TopicCard`，账号为 `Account`。
 - `content_hash` 是内容指纹，`dedupe_group` 默认等于它；同内容跨来源会合并展示。
 - 开放导出：JSONL、Markdown、ZIP；数据库为 SQLite，可用任意 SQLite 工具打开。

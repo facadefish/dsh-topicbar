@@ -9,11 +9,11 @@
 3. 运行时零第三方依赖：只用 Node 24 内置模块，SQLite 用 `node:sqlite`，浏览器用系统 Chrome/Edge + CDP。
 4. 所有平台内容统一为 `ContentItem`，单库 SQLite + 内容寻址文件库。
 5. 入口链：`index.js` → `lib/index.js`（组合根）→ 服务 → 仓储/适配器。
-6. UI 与 7 个 Agent 工具共用 `lib/app` 服务，不允许各写一套业务逻辑。
+6. UI 与 8 个 Agent 工具共用 `lib/app` 服务，不允许各写一套业务逻辑。
 7. 数据目录默认 `{DSH_HOME}/topicbar`；卸载插件不删数据。
 8. 改 schema 必须新增迁移，旧迁移只增不改；同时更新 `docs/ARCHITECTURE.md` 与 `docs/PRD.md` 数据字典。
 9. 提交前至少跑：`node --test`、`node scripts/check.mjs`；改客户端还要 `node scripts/build-client.mjs`。
-10. 当前基线：347/347 测试通过，`check.mjs` 与 `export-verify.mjs` 退出 0。
+10. 当前基线：354/354 测试通过（32 个文件），schema v6（21 表），8 个 Agent 工具，`check.mjs` 与 `export-verify.mjs` 退出 0。
 
 ## 1. 它解决什么问题
 
@@ -56,11 +56,11 @@ lib/infra/
   scheduler/interval-scheduler.js 单飞周期调度（backup/retention/autoSync 共用）
   logger.js / fs-permissions.js / redact 相关
 lib/api/router.js           /topicbar/api，owner 校验，envelope
-lib/tools/index.js          7 个 Agent 工具
+lib/tools/index.js          8 个 Agent 工具（末尾追加 topicbar_signals）
 client/src/index.js         React UI（单文件组件函数 + 少量 hooks）
 client/dist/client.js       构建产物，必须与源码同步
 scripts/                    构建、门禁、冒烟、性能、导出 CLI
-tests/                      node:test（31 个文件，347 项）
+tests/                      node:test（32 个文件，354 项）
 fixtures/                   离线契约样本
 docs/                       PRD、架构、使用指南、开发指南
 ```
@@ -193,7 +193,7 @@ node scripts/build-client.mjs
 node scripts/export-verify.mjs --help
 ```
 
-- 347 项测试覆盖领域、仓储、迁移、适配器、HTTP/SSRF、浏览器、账号、备份、设置、去重/离线、客户端源码与重构回归。
+- 354 项测试覆盖领域、信号聚合/趋势/订阅、三态偏好、仓储、迁移（v6 / 21 表）、适配器、HTTP/SSRF、浏览器、账号、备份、设置、去重/离线、客户端源码与重构回归。
 - `check-layers` 检查依赖方向；`check-structure` 检查插件清单、零依赖、禁止 Cookie 读取/平台写操作、必需文件；`migrate-check` 验证迁移；`smoke` 用临时目录离线启动。
 - 新增源必须有 fixture 与离线契约测试；新 UI 必须有源码/行为测试；新增 API 必须同时有 HTTP 与工具测试。
 - 真实 UI 走查不跑在 `node --test` 里，但发版前必须按 `README` 的截图/页面流程实际走一遍；不要用「本地看了一眼」代替自动化门禁。
