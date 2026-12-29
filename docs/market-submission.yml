@@ -1,0 +1,7 @@
+url: https://github.com/facadefish/dsh-topicbar
+name: facadefish/dsh-topicbar
+category: workflow
+description:
+  en: Local, read-only social content research workbench for DSH. It aggregates 57 hot lists plus public search and reading, and keeps saved materials, benchmark accounts, and topic evidence in one SQLite file.
+  zh: 选题吧 TopicBar：装在 DSH 里的本地只读社媒选题工作台。聚合 57 路热榜、公开搜索与阅读，把素材、对标账号和选题证据放进一个 SQLite 文件。
+tarball: https://github.com/facadefish/dsh-topicbar/releases/download/v1.0.0/dsh-topicbar-1.0.0.tgz

@@ -14,3 +14,5 @@
 | [第三方声明](../THIRD-PARTY-NOTICES.md) | NewsNow 等开源归属 |
 
 代码、迁移和测试是事实来源；文档与代码冲突时，以代码为准，并在同一个 PR 里修正文档。
+
+门面资产：`docs/assets/social-preview-1280x640.png` 是 1280×640 社交预览图（在 GitHub Settings → Social preview 手动上传）；`docs/market-submission.yml` 是 awesome-dsh-plugin 收录条目草稿（仓库创建满 1 天后提交为 `data/plugins/facadefish__dsh-topicbar.yml`）。

@@ -54,7 +54,8 @@
     "LICENSE",
     "CONTRIBUTING.md",
     "SECURITY.md",
-    "THIRD-PARTY-NOTICES.md"
+    "THIRD-PARTY-NOTICES.md",
+    "screenshots.json"
   ],
   "engines": {
     "node": "^24.22.3 || >=26.13.1",
