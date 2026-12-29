@@ -12,6 +12,7 @@
 | [参与贡献](../CONTRIBUTING.md) | 提交与代码约定 |
 | [安全策略](../SECURITY.md) | 报告问题与隐私边界 |
 | [第三方声明](../THIRD-PARTY-NOTICES.md) | NewsNow 等开源归属 |
+| [门面基线](storefront-baseline.md) | repo-storefront 评分与待办 |
 
 代码、迁移和测试是事实来源；文档与代码冲突时，以代码为准，并在同一个 PR 里修正文档。
 
