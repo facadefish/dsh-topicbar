@@ -8,7 +8,7 @@
 
 [English](README.en.md) · [使用指南](docs/DETAIL.md) · [架构](docs/ARCHITECTURE.md) · [参与贡献](CONTRIBUTING.md)
 
-[![npm](https://img.shields.io/npm/v/dsh-topicbar?color=2f6fed)](https://www.npmjs.com/package/dsh-topicbar)
+[![release](https://img.shields.io/github/v/release/facadefish/dsh-topicbar?color=2f6fed)](https://github.com/facadefish/dsh-topicbar/releases/latest)
 [![CI](https://github.com/facadefish/dsh-topicbar/actions/workflows/ci.yml/badge.svg)](https://github.com/facadefish/dsh-topicbar/actions/workflows/ci.yml)
 [![DSH plugin](https://img.shields.io/badge/DSH-plugin-4d6bfe)](https://github.com/facadefish/dsh-topicbar)
 [![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -41,15 +41,15 @@
 
 ## 快速开始
 
-1. 在 DSH 的插件管理里搜索 **选题吧** 或 `dsh-topicbar`，点击安装并启用。
-2. 刷新 DSH，打开左侧栏的「选题吧」。
+1. 用下面的命令从 GitHub 安装并启用（需要 DSH 0.3.0-rc.5+ 与 Node 24.22.3+）。
+2. 重启 DSH，打开左侧栏的「选题吧」。
 3. 在「热榜」挑一条内容，点「存为素材」，再到「选题」写下你的角度。
 
 命令行安装（与插件管理等价）：
 
 ```bash
 # 前置：已安装 DSH 0.3.0-rc.5+ 与 Node 24.22.3+
-dsh plugin --profile web add dsh-topicbar
+dsh plugin --profile web add github:facadefish/dsh-topicbar
 ```
 
 预期：命令成功结束后重启 DSH，左侧栏出现「选题吧」。
@@ -69,8 +69,10 @@ node scripts/check.mjs
 
 ## 安装渠道
 
-- DSH 插件市场：搜索「选题吧」或 `dsh-topicbar`。
-- npm：包名 `dsh-topicbar`（`dsh plugin --profile web add dsh-topicbar`）。
+- GitHub 仓库（当前）：`dsh plugin --profile web add github:facadefish/dsh-topicbar`
+- GitHub Release：[v1.0.0 · dsh-topicbar-1.0.0.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.0)
+- DSH 插件市场：收录申请待提交（awesome-dsh-plugin 要求仓库创建满 1 天）。
+- npm：暂未发布。
 - 源码与问题：<https://github.com/facadefish/dsh-topicbar>
 
 ## 平台与权限

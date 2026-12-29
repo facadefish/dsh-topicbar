@@ -1,12 +1,12 @@
 node_modules/
-data/
+/data/
 *.db
 *.db-wal
 *.db-shm
-backups/
-files/
-exports/
-logs/
+/backups/
+/files/
+/exports/
+/logs/
 /dist/
 .DS_Store
 .tmp/

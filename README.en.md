@@ -8,7 +8,7 @@
 
 [中文](README.md) · [User guide](docs/DETAIL.md) · [Architecture](docs/ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md)
 
-[![npm](https://img.shields.io/npm/v/dsh-topicbar?color=2f6fed)](https://www.npmjs.com/package/dsh-topicbar)
+[![release](https://img.shields.io/github/v/release/facadefish/dsh-topicbar?color=2f6fed)](https://github.com/facadefish/dsh-topicbar/releases/latest)
 [![CI](https://github.com/facadefish/dsh-topicbar/actions/workflows/ci.yml/badge.svg)](https://github.com/facadefish/dsh-topicbar/actions/workflows/ci.yml)
 [![DSH plugin](https://img.shields.io/badge/DSH-plugin-4d6bfe)](https://github.com/facadefish/dsh-topicbar)
 [![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -41,15 +41,15 @@ TopicBar puts the whole loop — find a lead, save material, shape a topic, keep
 
 ## Quick start
 
-1. Open DSH's plugin manager, search for **TopicBar** or `dsh-topicbar`, install it and enable it.
-2. Refresh DSH and open **TopicBar** in the left sidebar.
+1. Install it from GitHub with the command below (DSH 0.3.0-rc.5+ and Node 24.22.3+ required).
+2. Restart DSH and open **TopicBar** in the left sidebar.
 3. Pick an item from a hot list, save it as material, then write an angle on the topic board.
 
 Command-line install (equivalent to the plugin manager):
 
 ```bash
 # Prerequisites: DSH 0.3.0-rc.5+ and Node 24.22.3+
-dsh plugin --profile web add dsh-topicbar
+dsh plugin --profile web add github:facadefish/dsh-topicbar
 ```
 
 Expected: after the command succeeds, restart DSH and open **TopicBar** from the left sidebar.
@@ -69,8 +69,10 @@ Upgrading uses the same plugin manager. Uninstalling leaves `{DSH_HOME}/topicbar
 
 ## Install channels
 
-- DSH plugin market: search for **TopicBar** or `dsh-topicbar`.
-- npm: package `dsh-topicbar` (`dsh plugin --profile web add dsh-topicbar`).
+- GitHub repository (now): `dsh plugin --profile web add github:facadefish/dsh-topicbar`
+- GitHub Release: [v1.0.0 · dsh-topicbar-1.0.0.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.0)
+- DSH plugin market: submission pending (awesome-dsh-plugin requires a repository to be at least 1 day old).
+- npm: not published yet.
 - Source and issues: <https://github.com/facadefish/dsh-topicbar>
 
 ## Platform and privacy
