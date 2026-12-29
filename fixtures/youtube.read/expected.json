@@ -1,0 +1,18 @@
+[
+  {
+    "id": "youtube:TST12345678",
+    "platform": "youtube",
+    "native_id": "TST12345678",
+    "kind": "video",
+    "url": "https://www.youtube.com/watch?v=TST12345678",
+    "canonical_url": "https://www.youtube.com/watch?v=TST12345678",
+    "title": "Fixture YouTube Video",
+    "summary": "Fixture video description.",
+    "author_name": "Fixture Author",
+    "stats_json": "{\"views\":123450,\"comments\":7}",
+    "published_at": "2025-01-02",
+    "cover_path": "https://i.test/thumb.jpg",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "4ebdd8c0a23c9bd146dca639e2ac6e0345b929d9dc2e8d7332c0174d209b3774"
+  }
+]

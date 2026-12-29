@@ -1,0 +1,211 @@
+{
+  "upstream": "chongbuluo-latest",
+  "id": "chongbuluo.hot.latest",
+  "platform": "chongbuluo",
+  "recordedAt": "2026-12-28T17:42:21.947Z",
+  "requests": [
+    {
+      "url": "https://www.chongbuluo.com/forum.php?mod=rss&view=newthread",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/xml"
+      },
+      "text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<rss version=\"2.0\">\n  <channel>\n    <title>虫部落</title>\n    <link>https://www.chongbuluo.com/forum.php</link>\n    <description>Latest 20 threads of all forums</description>\n    <copyright>Copyright(C) 虫部落</copyright>\n    <generator>Discuz! Board by Comsenz Inc.</generator>\n    <lastBuildDate>Mon, 28 Dec 2026 17:42:20 +0000</lastBuildDate>\n    <ttl>60</ttl>\n    <image>\n      <url>https://www.chongbuluo.com/static/image/common/logo_88_31.gif</url>\n      <title>虫部落</title>\n      <link>https://www.chongbuluo.com/</link>\n    </image>\n    <item>\n      <title>吴恩达机器学习+深度学习笔记合集 PDF+原稿+代码【1593个文件/352MB】</title>\n      <link>https://www.chongbuluo.com/thread-25658-1-1.html</link>\n      <description><![CDATA[之前跟着吴恩达的课学，视频看的时候觉得都懂了，过两天一写代码就抓瞎，后来才知道有黄海广他们整理的这套中文笔记，公式推导都给写下来了，还有作业代码，查起来比翻视频快多了。深度学习那个781页的PDF我放平板里看的，翻着还挺顺\r\n\r\n包里就两部分：深度学习笔记完整包 ...]]></description>\n      <category>资源</category>\n      <author>crackpear</author>\n      <pubDate>Mon, 28 Dec 2026 14:29:11 +0000</pubDate>\n    </item>\n    <item>\n      <title>【珍藏版】星球大战电影系列（11部）4K超高清原盘Remux 国粤英多音轨【750GB】</title>\n      <link>https://www.chongbuluo.com/thread-25657-1-1.html</link>\n      <description><![CDATA[​​《星球大战》系列（Star Wars）是一部由乔治·卢卡斯（George Lucas）创作的科幻电影系列，自1977年首部作品《星球大战：新希望》（Star Wars: Episode IV - A New Hope）上映以来，已经成为全球流行文化现象，拥有 ...]]></description>\n      <category>资源</category>\n      <author>星空下的华尔兹</author>\n<enclosure url=\"https://static-beesseek.oss-cn-hangzhou.aliyuncs.com/forum/202612/28/161045t3gzwi3zhq59hrg9.webp\" length=\"51052\" type=\"image/jpeg\" />      <pubDate>Mon, 28 Dec 2026 08:10:52 +0000</pubDate>\n    </item>\n    <item>\n      <title>糟糕的历史系列 电子书+BBC剧集</title>\n      <link>https://www.chongbuluo.com/thread-25656-1-1.html</link>\n      <description><![CDATA[收藏吃灰：https://pan.quark.cn/s/56635ae33b04]]></description>\n      <category>资源</category>\n      <author>xuzitong</author>\n      <pubDate>Mon, 28 Dec 2026 07:50:22 +0000</pubDate>\n    </item>\n    <item>\n      <title>muse10 亿 token，来吧</title>\n      <link>https://www.chongbuluo.com/thread-25655-1-1.html</link>\n      <description><![CDATA[]]></description>\n      <category>AI Search</category>\n      <author>ainidewowjf1992</author>\n<enclosure url=\"https://static-beesseek.oss-cn-hangzhou.aliyuncs.com/forum/202612/28/124140jmuamjuak1j2m3rx.webp\" length=\"54954\" type=\"image/jpeg\" />      <pubDate>Mon, 28 Dec 2026 04:42:03 +0000</pubDate>\n    </item>\n    <item>\n      <title>抖音国际版/TikTok-Prime-v48.2.5免拔卡解锁版【774MB】</title>\n      <link>https://www.chongbuluo.com/thread-25654-1-1.html</link>\n      <description><![CDATA[重构的TikTok修改版，无需单独安装插件，所有功能均已集成至应用内部设置菜单。支持设备解封、CDN加速、地区切换、广告屏蔽、无水印下载、1080P+高清播放、120FPS、后台播放、画中画、隐身浏览及界面深度自定义等功能。 ...]]></description>\n      <category>软件</category>\n      <author>星空下的华尔兹</author>\n<enclosure url=\"https://static-beesseek.oss-cn-hangzhou.aliyuncs.com/forum/202612/28/102115yneoc382oye2x9oc.webp\" length=\"52370\" type=\"image/jpeg\" />      <pubDate>Mon, 28 Dec 2026 02:21:21 +0000</pubDate>\n    </item>\n    <item>\n      <title>【 绝命毒师(五季合集)】[1080p 原盘REMUX][内封简繁英双语字幕]</title>\n      <link>https://www.chongbuluo.com/thread-25653-1-1.html</link>\n      <description><![CDATA[不愧是经常被各大排行榜放第一位的美剧。剧情确实很棒。后劲很足。\r\n杰西，杰西，listen to me ！\r\n\r\n传送门：https://pan.quark.cn/s/d57084153744]]></description>\n      <category>资源</category>\n      <author>xuzitong</author>\n      <pubDate>Sun, 27 Dec 2026 13:19:04 +0000</pubDate>\n    </item>\n    <item>\n      <title>沟通，可能是ai时代最硬的实力</title>\n      <link>https://www.chongbuluo.com/thread-25652-1-1.html</link>\n      <description><![CDATA[上周我去参加了一场新人销售培训，我是一个佛系销售，他们身上有一种我很欣赏的特质，敢开口、台上吭哧吭哧演讲一个小时就过去了、闲聊能力、沟通能力、谈判能力，文字表达是苍白无力的，现场才能感受\r\n\r\n虽然沟通能力作为基础软实力一直跟随影响着生活的方方面面，但是在 ...]]></description>\n      <category>生活</category>\n      <author>笑笑</author>\n      <pubDate>Sun, 27 Dec 2026 07:22:11 +0000</pubDate>\n    </item>\n    <item>\n      <title>【珍藏级】孙燕姿2000-2024 所有专辑歌曲合集无损FLAC+MP3【9.8GB】</title>\n      <link>https://www.chongbuluo.com/thread-25651-1-1.html</link>\n      <description><![CDATA[孙燕姿作为华语乐坛的代表性天后，自2000年凭同名专辑及首支主打歌《天黑黑》出道以来，便以清爽的形象与极具辨识度的独特音色迅速席卷乐坛，缔造了独树一帜的“孙燕姿现象”。无论是《遇见》、《开始懂了》还是《我怀 ...]]></description>\n      <category>资源</category>\n      <author>星空下的华尔兹</author>\n<enclosure url=\"https://static-beesseek.oss-cn-hangzhou.aliyuncs.com/forum/202612/27/111826zi48nn89fxufki88.webp\" length=\"16468\" type=\"image/jpeg\" />      <pubDate>Sun, 27 Dec 2026 03:18:32 +0000</pubDate>\n    </item>\n    <item>\n      <title>恒诚 - 免翻检索 394.3 万+ 香港法团、商业登记与 CC BY 4.0 开放数据</title>\n      <link>https://www.chongbuluo.com/thread-25650-1-1.html</link>\n      <description><![CDATA[来自虫友邮件投稿，有些类似大陆的天眼查，企查查之类。\r\n\r\n恒诚是一个面向跨境商业、学术实证与尽调检索的香港公开数据与合规工具站：支持国内免翻按中英文名、8 位商业登记号码（BRN）或 7 位公司编号（CR No.）秒级检索  ...]]></description>\n      <category>Wiki</category>\n      <author>虫子</author>\n<enclosure url=\"https://static-beesseek.oss-cn-hangzhou.aliyuncs.com/forum/202612/26/233524h1ux4xx5u6ro5oos.webp\" length=\"8048\" type=\"image/jpeg\" />      <pubDate>Sat, 26 Dec 2026 15:37:11 +0000</pubDate>\n    </item>\n    <item>\n      <title>哈利·波特与魔法石（2026）4K （附八部合集典藏版）</title>\n      <link>https://www.chongbuluo.com/thread-25649-1-1.html</link>\n      <description><![CDATA[传送门：https://pan.quark.cn/s/2672c38b08cc\r\n\r\n附八部合集典藏版 ：https://pan.quark.cn/s/2cbbf71f097b]]></description>\n      <category>资源</category>\n      <author>xuzitong</author>\n      <pubDate>Sat, 26 Dec 2026 13:51:46 +0000</pubDate>\n    </item>\n    <item>\n      <title>装修问题之柔光砖 or 亮光砖！</title>\n      <link>https://www.chongbuluo.com/thread-25648-1-1.html</link>\n      <description><![CDATA[已经定了马可波罗的柔光砖（慕白），但视频越刷越焦虑。有没有实际用过的小伙伴，来说说真实体验？]]></description>\n      <category>Tips</category>\n      <author>梁子</author>\n      <pubDate>Sat, 26 Dec 2026 13:29:58 +0000</pubDate>\n    </item>\n    <item>\n      <title>花10分钟给论坛做了一个发帖用的插件</title>\n      <link>https://www.chongbuluo.com/thread-25647-1-1.html</link>\n      <description><![CDATA[现在很多人都喜欢用md语法来编辑内容，加粗，列表，表格，图片都非常方便\r\nhttps://wwava.lanzoub.com/iWsPc4kubqob    \r\n\r\n所以我就自己花10分钟写了一个适配论坛的插件，所见即所得，写好之后，点一下插入到编辑器就可以 ...]]></description>\n      <category>软件</category>\n      <author>笑笑</author>\n<enclosure url=\"https://static-beesseek.oss-cn-hangzhou.aliyuncs.com/forum/202612/26/145916ze9blivp9f1bi8d9.webp\" length=\"47932\" type=\"image/jpeg\" />      <pubDate>Sat, 26 Dec 2026 07:01:08 +0000</pubDate>\n    </item>\n    <item>\n      <title>从小到大，被女生主动搭讪过2次</title>\n      <link>https://www.chongbuluo.com/thread-25646-1-1.html</link>\n      <description><![CDATA[起初是在v2ex看到一个帖子，说自己从来没被女生搭讪过\r\n然后想了想自己，被女生主动搭讪有2次，而且都是在初中的时候，第一位勇士是坐在我后排的女生，有一天她说喜欢我，从那之后开始，每一天都从家里带东西给我吃，吃的我老爽了，又爽又刺激，女生每天送你东西吃能不开 ...]]></description>\n      <category>生活</category>\n      <author>笑笑</author>\n      <pubDate>Sat, 26 Dec 2026 05:45:55 +0000</pubDate>\n    </item>\n    <item>\n      <title>家里小朋友问倒我之后，我找到了这个 TED-Ed 合集【442个文件/10.5G】</title>\n      <link>https://www.chongbuluo.com/thread-25645-1-1.html</link>\n      <description><![CDATA[说起来有点丢人，家里小朋友前段时间老问我一些问题，什么盐为什么是咸的、树懒为什么那么慢，我张嘴就来一句“因为它本来就这样”，说完自己都心虚。后来我就去找了 TED-Ed 这个《你应该知道的知识》，本来是想给小朋友看的，结果我自己先看进去了。\r\n\r\n它每集就几分钟， ...]]></description>\n      <category>资源</category>\n      <author>crackpear</author>\n      <pubDate>Sat, 26 Dec 2026 05:12:30 +0000</pubDate>\n    </item>\n    <item>\n      <title>圣诞快乐🎄赠送匿名社区永久高级会员1位</title>\n      <link>https://www.chongbuluo.com/thread-25644-1-1.html</link>\n      <description><![CDATA[🎄 首先，祝大家圣诞快乐！\r\n\r\n匿名社区 (niming.org) 感谢大家一年以来的支持与包容。\r\n现举行年度圣诞抽奖：赠送永久高级会员 1 位。\r\n\r\n参与要求：\r\n(1) 评论本帖\r\n(2) 注册为匿名社区用户（已有账号无需重新注册）\r\n\r\n满足以上要求的用户，均可参与自动抽奖。元旦前开奖。开 ...]]></description>\n      <category>资源</category>\n      <author>cao</author>\n      <pubDate>Fri, 25 Dec 2026 17:15:20 +0000</pubDate>\n    </item>\n    <item>\n      <title>聊一聊你们的手机吧</title>\n      <link>https://www.chongbuluo.com/thread-25643-1-1.html</link>\n      <description><![CDATA[最近本来有很大的冲动，想要把现在的手机换成苹果的。\r\n\r\n我现在使用的是 vivo X300的手机，当初买它是为了拍照。好看，大家都知道 vivo 手机拍照好看。\r\n\r\n但是在使用这个 vivo X300这这个手机的过程中，就发现说它的相机 APP 实际上是有问题的。\r\n\r\n就是很多时候打开相机， ...]]></description>\n      <category>生活</category>\n      <author>1945</author>\n      <pubDate>Fri, 25 Dec 2026 17:04:57 +0000</pubDate>\n    </item>\n    <item>\n      <title>到年底了，各位公司老板及单位骨干，都赚到钱了吗？</title>\n      <link>https://www.chongbuluo.com/thread-25641-1-1.html</link>\n      <description><![CDATA[回顾今年，从1月到12月感觉过的很快，今年最后一单业绩签订，整体感觉今年还算顺利，不过这一年咋感觉没赚到钱呢？是我的错觉吗?\r\n我所在的公司销售提成是合同额的1%（回款了给提成），各位大佬有没有做销售的，这个销售提成合理吗？ ...]]></description>\n      <category>职场</category>\n      <author>GGE</author>\n      <pubDate>Fri, 25 Dec 2026 03:33:39 +0000</pubDate>\n    </item>\n    <item>\n      <title>八天前，安娜的档案被下线了。</title>\n      <link>https://www.chongbuluo.com/thread-25622-1-1.html</link>\n      <description><![CDATA[Z-Library和Anna’s的存在，让我读到了许多我原不可能或难以接触到的书籍，我从中收获了很多。\r\n\r\n但我却无法每次都在它们需要募捐时捐上一小笔钱，也会想着“会有更富有的人来捐助的，先顾好自己“；所以当发现无法再打开时，除了感到很惊讶，也感到很无力，这次真的我什 ...]]></description>\n      <category>资源</category>\n      <author>momao</author>\n      <pubDate>Thu, 24 Dec 2026 16:28:24 +0000</pubDate>\n    </item>\n    <item>\n      <title>1500+经典儿童绘本推荐 国内外优质绘本精选合集</title>\n      <link>https://www.chongbuluo.com/thread-25621-1-1.html</link>\n      <description><![CDATA[赢在起跑线：https://pan.quark.cn/s/3329f02b7433]]></description>\n      <category>资源</category>\n      <author>xuzitong</author>\n      <pubDate>Thu, 24 Dec 2026 07:31:03 +0000</pubDate>\n    </item>\n    <item>\n      <title>微信视频号视频下载器 V1.04 输入链接就可下载 无需登录【15MB】</title>\n      <link>https://www.chongbuluo.com/thread-25619-1-1.html</link>\n      <description><![CDATA[这是我见过的最方便的视频号视频的下载工具了。\r\n\r\n\r\n\r\n也可能是现在视频号的视频支持链接分享了。\r\n打开后，你只需要输入分享链接，就可以解析并下载了。\r\n比较好的是，该工具可以配置内在的解析接口。可以自己研究一下，工具 ...]]></description>\n      <category>软件</category>\n      <author>星空下的华尔兹</author>\n<enclosure url=\"https://static-beesseek.oss-cn-hangzhou.aliyuncs.com/forum/202612/24/140801bss66obtm174k1of.webp\" length=\"22014\" type=\"image/jpeg\" />      <pubDate>Thu, 24 Dec 2026 06:08:47 +0000</pubDate>\n    </item>\n  </channel>\n</rss>",
+      "json": null
+    }
+  ],
+  "expected": {
+    "count": 20,
+    "rows": 20,
+    "uniqueUrls": 20,
+    "uniqueIds": 20,
+    "first": {
+      "title": "吴恩达机器学习+深度学习笔记合集 PDF+原稿+代码【1593个文件/352MB】",
+      "url": "https://www.chongbuluo.com/thread-25658-1-1.html",
+      "nativeId": "https://www.chongbuluo.com/thread-25658-1-1.html"
+    },
+    "items": [
+      {
+        "title": "吴恩达机器学习+深度学习笔记合集 PDF+原稿+代码【1593个文件/352MB】",
+        "url": "https://www.chongbuluo.com/thread-25658-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25658-1-1.html",
+        "summary": "之前跟着吴恩达的课学，视频看的时候觉得都懂了，过两天一写代码就抓瞎，后来才知道有黄海广他们整理的这套中文笔记，公式推导都给写下来了，还有作业代码，查起来比翻视频快多了。深度学习那个781页的PDF我放平板里看的，翻着还挺顺 包里就两部分：深度学习笔记完整包 ...",
+        "publishedAt": "2026-12-28T14:29:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "【珍藏版】星球大战电影系列（11部）4K超高清原盘Remux 国粤英多音轨【750GB】",
+        "url": "https://www.chongbuluo.com/thread-25657-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25657-1-1.html",
+        "summary": "​​《星球大战》系列（Star Wars）是一部由乔治·卢卡斯（George Lucas）创作的科幻电影系列，自1977年首部作品《星球大战：新希望》（Star Wars: Episode IV - A New Hope）上映以来，已经成为全球流行文化现象，拥有 ...",
+        "publishedAt": "2026-12-28T08:10:52.000Z",
+        "stats": null
+      },
+      {
+        "title": "糟糕的历史系列 电子书+BBC剧集",
+        "url": "https://www.chongbuluo.com/thread-25656-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25656-1-1.html",
+        "summary": "收藏吃灰：https://pan.quark.cn/s/56635ae33b04",
+        "publishedAt": "2026-12-28T07:50:22.000Z",
+        "stats": null
+      },
+      {
+        "title": "muse10 亿 token，来吧",
+        "url": "https://www.chongbuluo.com/thread-25655-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25655-1-1.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T04:42:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "抖音国际版/TikTok-Prime-v48.2.5免拔卡解锁版【774MB】",
+        "url": "https://www.chongbuluo.com/thread-25654-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25654-1-1.html",
+        "summary": "重构的TikTok修改版，无需单独安装插件，所有功能均已集成至应用内部设置菜单。支持设备解封、CDN加速、地区切换、广告屏蔽、无水印下载、1080P+高清播放、120FPS、后台播放、画中画、隐身浏览及界面深度自定义等功能。 ...",
+        "publishedAt": "2026-12-28T02:21:21.000Z",
+        "stats": null
+      },
+      {
+        "title": "【 绝命毒师(五季合集)】[1080p 原盘REMUX][内封简繁英双语字幕]",
+        "url": "https://www.chongbuluo.com/thread-25653-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25653-1-1.html",
+        "summary": "不愧是经常被各大排行榜放第一位的美剧。剧情确实很棒。后劲很足。 杰西，杰西，listen to me ！ 传送门：https://pan.quark.cn/s/d57084153744",
+        "publishedAt": "2026-12-27T13:19:04.000Z",
+        "stats": null
+      },
+      {
+        "title": "沟通，可能是ai时代最硬的实力",
+        "url": "https://www.chongbuluo.com/thread-25652-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25652-1-1.html",
+        "summary": "上周我去参加了一场新人销售培训，我是一个佛系销售，他们身上有一种我很欣赏的特质，敢开口、台上吭哧吭哧演讲一个小时就过去了、闲聊能力、沟通能力、谈判能力，文字表达是苍白无力的，现场才能感受 虽然沟通能力作为基础软实力一直跟随影响着生活的方方面面，但是在 ...",
+        "publishedAt": "2026-12-27T07:22:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "【珍藏级】孙燕姿2000-2024 所有专辑歌曲合集无损FLAC+MP3【9.8GB】",
+        "url": "https://www.chongbuluo.com/thread-25651-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25651-1-1.html",
+        "summary": "孙燕姿作为华语乐坛的代表性天后，自2000年凭同名专辑及首支主打歌《天黑黑》出道以来，便以清爽的形象与极具辨识度的独特音色迅速席卷乐坛，缔造了独树一帜的“孙燕姿现象”。无论是《遇见》、《开始懂了》还是《我怀 ...",
+        "publishedAt": "2026-12-27T03:18:32.000Z",
+        "stats": null
+      },
+      {
+        "title": "恒诚 - 免翻检索 394.3 万+ 香港法团、商业登记与 CC BY 4.0 开放数据",
+        "url": "https://www.chongbuluo.com/thread-25650-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25650-1-1.html",
+        "summary": "来自虫友邮件投稿，有些类似大陆的天眼查，企查查之类。 恒诚是一个面向跨境商业、学术实证与尽调检索的香港公开数据与合规工具站：支持国内免翻按中英文名、8 位商业登记号码（BRN）或 7 位公司编号（CR No.）秒级检索 ...",
+        "publishedAt": "2026-12-26T15:37:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "哈利·波特与魔法石（2026）4K （附八部合集典藏版）",
+        "url": "https://www.chongbuluo.com/thread-25649-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25649-1-1.html",
+        "summary": "传送门：https://pan.quark.cn/s/2672c38b08cc 附八部合集典藏版 ：https://pan.quark.cn/s/2cbbf71f097b",
+        "publishedAt": "2026-12-26T13:51:46.000Z",
+        "stats": null
+      },
+      {
+        "title": "装修问题之柔光砖 or 亮光砖！",
+        "url": "https://www.chongbuluo.com/thread-25648-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25648-1-1.html",
+        "summary": "已经定了马可波罗的柔光砖（慕白），但视频越刷越焦虑。有没有实际用过的小伙伴，来说说真实体验？",
+        "publishedAt": "2026-12-26T13:29:58.000Z",
+        "stats": null
+      },
+      {
+        "title": "花10分钟给论坛做了一个发帖用的插件",
+        "url": "https://www.chongbuluo.com/thread-25647-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25647-1-1.html",
+        "summary": "现在很多人都喜欢用md语法来编辑内容，加粗，列表，表格，图片都非常方便 https://wwava.lanzoub.com/iWsPc4kubqob 所以我就自己花10分钟写了一个适配论坛的插件，所见即所得，写好之后，点一下插入到编辑器就可以 ...",
+        "publishedAt": "2026-12-26T07:01:08.000Z",
+        "stats": null
+      },
+      {
+        "title": "从小到大，被女生主动搭讪过2次",
+        "url": "https://www.chongbuluo.com/thread-25646-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25646-1-1.html",
+        "summary": "起初是在v2ex看到一个帖子，说自己从来没被女生搭讪过 然后想了想自己，被女生主动搭讪有2次，而且都是在初中的时候，第一位勇士是坐在我后排的女生，有一天她说喜欢我，从那之后开始，每一天都从家里带东西给我吃，吃的我老爽了，又爽又刺激，女生每天送你东西吃能不开 ...",
+        "publishedAt": "2026-12-26T05:45:55.000Z",
+        "stats": null
+      },
+      {
+        "title": "家里小朋友问倒我之后，我找到了这个 TED-Ed 合集【442个文件/10.5G】",
+        "url": "https://www.chongbuluo.com/thread-25645-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25645-1-1.html",
+        "summary": "说起来有点丢人，家里小朋友前段时间老问我一些问题，什么盐为什么是咸的、树懒为什么那么慢，我张嘴就来一句“因为它本来就这样”，说完自己都心虚。后来我就去找了 TED-Ed 这个《你应该知道的知识》，本来是想给小朋友看的，结果我自己先看进去了。 它每集就几分钟， ...",
+        "publishedAt": "2026-12-26T05:12:30.000Z",
+        "stats": null
+      },
+      {
+        "title": "圣诞快乐🎄赠送匿名社区永久高级会员1位",
+        "url": "https://www.chongbuluo.com/thread-25644-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25644-1-1.html",
+        "summary": "🎄 首先，祝大家圣诞快乐！ 匿名社区 (niming.org) 感谢大家一年以来的支持与包容。 现举行年度圣诞抽奖：赠送永久高级会员 1 位。 参与要求： (1) 评论本帖 (2) 注册为匿名社区用户（已有账号无需重新注册） 满足以上要求的用户，均可参与自动抽奖。元旦前开奖。开 ...",
+        "publishedAt": "2026-12-25T17:15:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "聊一聊你们的手机吧",
+        "url": "https://www.chongbuluo.com/thread-25643-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25643-1-1.html",
+        "summary": "最近本来有很大的冲动，想要把现在的手机换成苹果的。 我现在使用的是 vivo X300的手机，当初买它是为了拍照。好看，大家都知道 vivo 手机拍照好看。 但是在使用这个 vivo X300这这个手机的过程中，就发现说它的相机 APP 实际上是有问题的。 就是很多时候打开相机， ...",
+        "publishedAt": "2026-12-25T17:04:57.000Z",
+        "stats": null
+      },
+      {
+        "title": "到年底了，各位公司老板及单位骨干，都赚到钱了吗？",
+        "url": "https://www.chongbuluo.com/thread-25641-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25641-1-1.html",
+        "summary": "回顾今年，从1月到12月感觉过的很快，今年最后一单业绩签订，整体感觉今年还算顺利，不过这一年咋感觉没赚到钱呢？是我的错觉吗? 我所在的公司销售提成是合同额的1%（回款了给提成），各位大佬有没有做销售的，这个销售提成合理吗？ ...",
+        "publishedAt": "2026-12-25T03:33:39.000Z",
+        "stats": null
+      },
+      {
+        "title": "八天前，安娜的档案被下线了。",
+        "url": "https://www.chongbuluo.com/thread-25622-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25622-1-1.html",
+        "summary": "Z-Library和Anna’s的存在，让我读到了许多我原不可能或难以接触到的书籍，我从中收获了很多。 但我却无法每次都在它们需要募捐时捐上一小笔钱，也会想着“会有更富有的人来捐助的，先顾好自己“；所以当发现无法再打开时，除了感到很惊讶，也感到很无力，这次真的我什 ...",
+        "publishedAt": "2026-12-24T16:28:24.000Z",
+        "stats": null
+      },
+      {
+        "title": "1500+经典儿童绘本推荐 国内外优质绘本精选合集",
+        "url": "https://www.chongbuluo.com/thread-25621-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25621-1-1.html",
+        "summary": "赢在起跑线：https://pan.quark.cn/s/3329f02b7433",
+        "publishedAt": "2026-12-24T07:31:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "微信视频号视频下载器 V1.04 输入链接就可下载 无需登录【15MB】",
+        "url": "https://www.chongbuluo.com/thread-25619-1-1.html",
+        "kind": "article",
+        "nativeId": "https://www.chongbuluo.com/thread-25619-1-1.html",
+        "summary": "这是我见过的最方便的视频号视频的下载工具了。 也可能是现在视频号的视频支持链接分享了。 打开后，你只需要输入分享链接，就可以解析并下载了。 比较好的是，该工具可以配置内在的解析接口。可以自己研究一下，工具 ...",
+        "publishedAt": "2026-12-24T06:08:47.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

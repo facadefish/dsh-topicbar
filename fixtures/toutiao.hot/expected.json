@@ -1,0 +1,32 @@
+[
+  {
+    "id": "toutiao:2001",
+    "platform": "toutiao",
+    "native_id": "2001",
+    "kind": "article",
+    "url": "https://www.toutiao.com/trending/2001/",
+    "canonical_url": "https://www.toutiao.com/trending/2001",
+    "title": "头条热榜一",
+    "summary": "搜索词一",
+    "author_name": null,
+    "stats_json": "{\"views\":12345678}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "aecf2f794cc8a684ace048db056f2061a74e9dbdbb55221098c58506c45777f3"
+  },
+  {
+    "id": "toutiao:2002",
+    "platform": "toutiao",
+    "native_id": "2002",
+    "kind": "article",
+    "url": "https://www.toutiao.com/trending/2002/",
+    "canonical_url": "https://www.toutiao.com/trending/2002",
+    "title": "头条热榜二",
+    "summary": "搜索词二",
+    "author_name": null,
+    "stats_json": "{\"views\":8765432}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "15124030c157bc4f3187378b7e325d370b2756dd522dfafc241c0cad9ee6f15c"
+  }
+]

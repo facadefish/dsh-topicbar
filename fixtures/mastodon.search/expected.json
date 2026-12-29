@@ -1,0 +1,32 @@
+[
+  {
+    "id": "mastodon:117856171501787906",
+    "platform": "mastodon",
+    "native_id": "117856171501787906",
+    "kind": "post",
+    "url": "https://mastodon.sdf.org/@jamiepaxton/117856171289644545",
+    "canonical_url": "https://mastodon.sdf.org/@jamiepaxton/117856171289644545",
+    "title": "University of Wisconsin Madison is bucking the trend and investing in the humanities. The number of history majors has d",
+    "summary": "University of Wisconsin Madison is bucking the trend and investing in the humanities. The number of history majors has doubled in five years. \"Students “are hungry” to learn the humanities in a world where artificial intelligence continues ",
+    "author_name": "Jamie Paxton",
+    "stats_json": "{\"likes\":0,\"comments\":0,\"shares\":1}",
+    "published_at": "2026-12-27T03:34:17.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "0c329899d340b5c6bfc73ca585262b39ad403f5ded5afbac0b079c05fde90f37"
+  },
+  {
+    "id": "mastodon:117856139512191878",
+    "platform": "mastodon",
+    "native_id": "117856139512191878",
+    "kind": "post",
+    "url": "https://jforo.com/@yayafa/117856139221516670",
+    "canonical_url": "https://jforo.com/@yayafa/117856139221516670",
+    "title": "オーランド・ヘルス ARTEX AIフレームワークのサイバー攻撃を解説 https://www. yayafa.com/2967958/ # AgenticAi # AI # ArtificialGeneralIntelligence #",
+    "summary": "オーランド・ヘルス ARTEX AIフレームワークのサイバー攻撃を解説 https://www. yayafa.com/2967958/ # AgenticAi # AI # ArtificialGeneralIntelligence # ArtificialIntelligence # エージェント型AI # 人工知能 # 汎用人工知能",
+    "author_name": "YAYAFA",
+    "stats_json": "{\"likes\":0,\"comments\":0,\"shares\":0}",
+    "published_at": "2026-12-27T03:26:08.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "a4b059449f8b8a84c0fd04462cb9ad6c03e89ec50f551b69321e598a0fda95fd"
+  }
+]

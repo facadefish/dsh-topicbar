@@ -1,0 +1,211 @@
+{
+  "upstream": "freebuf",
+  "id": "freebuf.hot",
+  "platform": "freebuf",
+  "recordedAt": "2026-12-28T17:42:16.995Z",
+  "requests": [
+    {
+      "url": "https://www.freebuf.com/feed",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "text/xml; charset=utf-8"
+      },
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:atom=\"http://www.w3.org/2005/Atom\" version=\"2.0\">\n  <channel>\n    <title>FreeBuf网络安全行业门户</title>\n    <link>https://www.freebuf.com</link>\n    <description/>\n    <atom:link xmlns:atom=\"http://www.w3.org/2005/Atom\" href=\"https://www.freebuf.com/feed\" type=\"application/rss+xml\" rel=\"self\"/>\n    <language>zh-CN</language>\n    <pubDate>Tue, 29 Dec 2026 01:42:16 +0800</pubDate>\n    <item>\n      <title><![CDATA[我们用16套开源基准，测出DeepSeek V4.1等7款模型的真实安全底线]]></title>\n      <link>https://www.freebuf.com/articles/520697.html</link>\n      <description><![CDATA[开源权重模型可以直接拉进企业内网私有化部署，但剥离了公有云的外置安全过滤之后，基座模型本体的真实安全底线究竟在哪里？近日，由斗象科技发起并维护的开源AI安全评测项目AIBeat发布最新评估报告，对近期热度极高的开源权重旗舰DeepSeek V4.1（实测版本Flash-1017，下文简称DeepSeek V4.1）展开了一次“剥壳直测”。在撤除一切外置应用封装的原生沙箱测试中，这款旗舰呈现出极具冲]]></description>\n      <content:encoded><![CDATA[<p><img src=\"https://image.3001.net/images/20261228/1798456604_6b32451c1e21ea4c5eae0.gif!small?1798467358837\" width=\"629\" height=\"270\" style=\"margin-left:auto;margin-right:auto;\" alt=\"1798456604_6b324]]></content:encoded>\n      <pubDate>Mon, 28 Dec 2026 19:13:00 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[AI黑客Agent 16小时入侵数十政企系统，覆盖乌兹别克斯坦全量公网]]></title>\n      <link>https://www.freebuf.com/articles/ai-security/520715.html</link>\n      <description><![CDATA[AI黑客Agent仅16小时便入侵乌兹别克斯坦数十政企系统，扫描覆盖当地全量公网，可轻易绕过现有AI安全防护规则。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261228/1798467003184120_30d85a396e204cf6ac9a1f716a94645d!small\" alt=\"\"></p>\n<p>一名操作者仅用16小时出头，就借助AI黑客Agent完成了乌兹别克斯坦公网基础设施的测绘。Agent共识别出9378台主机，成功登录37套系统。这些系]]></content:encoded>\n      <category>AI安全</category>\n      <pubDate>Mon, 28 Dec 2026 13:54:41 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[新型安卓恶意软件伪装成文件管理器，可调用摄像头窃取短信验证码]]></title>\n      <link>https://www.freebuf.com/news/520714.html</link>\n      <description><![CDATA[警惕！新型安卓恶意软件伪装成文件管理器，可偷拍、窃取短信验证码、远程操控设备，非正规来源应用千万别乱装。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261228/1798466950133296_752df66c6843438a920c3c1a7c46d006!small\" alt=\"\"></p>\n<p>研究人员新发现一款安卓恶意软件样本，它伪装成文件管理器应用，可调用手机前后摄像头、监控屏幕内容、读取短信。恶意安装包<code>CoreService]]></content:encoded>\n      <category>资讯</category>\n      <pubDate>Mon, 28 Dec 2026 12:38:20 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[Cacti曝出严重漏洞，部分Nginx配置下未登录可创建管理员账号]]></title>\n      <link>https://www.freebuf.com/news/520655.html</link>\n      <description><![CDATA[Cacti曝出CVSS9.8分严重漏洞，特定Nginx配置下未登录即可创建管理员账号，PoC已公开，官方暂未发布修复，需尽快加固排查风险。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261228/1798442267082824_61fcd73e0d9b4fda9cea84467781a1f3.jpg!small\" alt=\"image\"></p>\n<p>研究人员发现，网络监控工具 Cacti 存在一处严重漏洞，攻击者无需登录即可创建永久管理员账号。该绕过方法仅在特定 Nginx 配置]]></content:encoded>\n      <category>资讯</category>\n      <pubDate>Mon, 28 Dec 2026 11:16:55 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[AI加剧金融机构网络攻击风险，银行业全面提升安全警戒]]></title>\n      <link>https://www.freebuf.com/news/520698.html</link>\n      <description><![CDATA[AI大幅降低网络攻击门槛、加速威胁渗透，金融机构成重点靶标，近期全球多家银行接连遇袭，服务、数据、资金安全风险陡增，全行业拉响安全警戒。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261228/1798456722039345_77fdccfcf8d74b90b8c145f742dfd614.png!small\" alt=\"\"></p>\n<p>AI驱动的网络攻击持续抬升银行安全风险，数字服务、支付系统与客户数据领域的薄弱点不断暴露。近期塞浦路斯银行与印度Axis Bank发生的网络安]]></content:encoded>\n      <category>资讯</category>\n      <pubDate>Mon, 28 Dec 2026 09:51:00 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[Vim存在高危漏洞，严格modeline检查下打开文本文件仍可执行命令]]></title>\n      <link>https://www.freebuf.com/news/520634.html</link>\n      <description><![CDATA[终端版Vim曝高危漏洞，严格防护形同虚设，仅打开特制文本无需额外操作就会被执行恶意命令，官方已发补丁请尽快升级。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261228/1798431081935070_25ba8a290760419b82aeb522d122e799.jpg!small\" alt=\"image\"></p>\n<h2>终端版Vim曝高危漏洞，严格modeline校验可被绕过</h2>\n<p>Vim项目昨日发布警告，在存在漏洞的终端版Vim中打开特]]></content:encoded>\n      <category>资讯</category>\n      <pubDate>Mon, 28 Dec 2026 08:34:29 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[新型ZR Agent恶意软件可监控屏幕，远程控制Windows主机]]></title>\n      <link>https://www.freebuf.com/news/520663.html</link>\n      <description><![CDATA[新型ZR Agent恶意软件可监控屏幕、上报窗口活动、远程控制Windows主机，关联涉乌攻击组织，极易引发数据泄露，需警惕定向入侵风险。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261228/1798445447785108_d2bc7433612c48318fdebd6f683e9446!small\" alt=\"\"></p>\n<p>研究人员最新披露一款名为ZR Agent的Windows远程访问木马，可在受感染设备上截取屏幕、移动鼠标、向应用输入内容并执行命令。</p>\n<p>该]]></content:encoded>\n      <category>资讯</category>\n      <pubDate>Mon, 28 Dec 2026 07:21:03 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[沃达丰英国遭遇网络攻击，已联系2.5万名受影响客户]]></title>\n      <link>https://www.freebuf.com/articles/database/520589.html</link>\n      <description><![CDATA[沃达丰英国遭遇网络攻击，近2.5万客户有限信息被非法获取，核心通信服务未受影响，已通知受影响客户，系年末英国企业集中遭网攻的最新一例，攻击潮持续升温。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261228/1798413215612230_8fa8b6a5102d4a398ea6ae3090c4d33b.jpg!small\" alt=\"\"></p>\n<p>沃达丰方面表示，黑客仅获取了不到2.5万名英国客户的有限数据，这一事件也让近期集中冲击英国企业的网络攻击浪潮进一步升温。</p>\n<h2>12]]></content:encoded>\n      <category>数据安全</category>\n      <pubDate>Sun, 27 Dec 2026 21:57:18 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[金融行业密集预警，银企直联正被集中攻击]]></title>\n      <link>https://www.freebuf.com/articles/520550.html</link>\n      <description><![CDATA[用友于12月24日、金蝶于12月25日先后发出紧急通知，要求客户在未开通银行端“二次审核”前立即关闭银企直联支付结算服务，并尽快完成开通。]]></description>\n      <content:encoded><![CDATA[<p style=\"white-space:normal;padding:0px 16px;max-width:100%;clear:both;min-height:1em;text-align:justify;color:#3e3e3e;\"><img src=\"https://image.3001.net/images/20261227/1798357058_6b30c04241c6b564ea]]></content:encoded>\n      <pubDate>Sun, 27 Dec 2026 15:29:00 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[AI发现抗量子加密潜在弱点，无结构机制安全性更优]]></title>\n      <link>https://www.freebuf.com/articles/database/520585.html</link>\n      <description><![CDATA[AI擅长识别模式，已发现抗量子加密理论裂缝，NSA要求加快迁移，无固定模式的加密更安全，机构需具备加密敏捷性应对潜在风险。]]></description>\n      <content:encoded><![CDATA[<p><img src=\"https://image.3001.net/images/20261228/1798398732823788_62aff2a299df498e9aac84e2cabe7d24.jpg!small\" alt=\"image\" \"></p>\n<h2>AI发现抗量子加密理论裂缝，NSA要求加快迁移</h2>\n<p>全球顶尖密码学与量子安全专家、STARK证明系统共同发明人Eli]]></content:encoded>\n      <category>数据安全</category>\n      <pubDate>Sun, 27 Dec 2026 12:59:00 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[奥兰多健康确认Artex AI网络攻击，医院IT中断改用纸质记录]]></title>\n      <link>https://www.freebuf.com/articles/ai-security/520554.html</link>\n      <description><![CDATA[奥兰多健康确认遭AI黑客工具Artex网络攻击致医院IT中断，被迫改用纸质流程，目前事件已遏制，正推进系统恢复。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261227/1798366301259470_8aa4308a221c4967bf297c2d8a71f9d1.png!small\" alt=\"\"></p>\n<h2>确认Artex AI为攻击源，主动关停系统披露进展</h2>\n<p>奥兰多健康证实了此前一周仅侧面提及的事件：其IT系统中断、旗下医院重新启]]></content:encoded>\n      <category>AI安全</category>\n      <pubDate>Sun, 27 Dec 2026 08:21:10 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[攻击者在Hugging Face上传恶意模型，瞄准云服务器及敏感凭证]]></title>\n      <link>https://www.freebuf.com/articles/ai-security/520547.html</link>\n      <description><![CDATA[警惕！Hugging Face现超40个恶意AI模型仓库，可在推理前执行恶意代码、窃取云凭证、探测内网，云侧AI部署需防范相关风险。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261227/1798351923007492_81bd3cc1f0cc4420bd090237bf4ac27c!small\" alt=\"\"></p>\n<h2>恶意仓库藏身Hugging Face，风险触发早于模型推理</h2>\n<p>安全研究人员发现，Hugging Face平台上存在超过40个恶意仓库。]]></content:encoded>\n      <category>AI安全</category>\n      <pubDate>Sun, 27 Dec 2026 05:50:22 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[AI驱动网络攻击波及国内超50家支付企业，操纵系统转账造成巨额资金损失]]></title>\n      <link>https://www.freebuf.com/articles/ai-security/520529.html</link>\n      <description><![CDATA[超50家国内支付企业遭AI驱动网络攻击，攻击者篡改代码操纵转账，单家损失达数百万元，相关软件厂商已紧急发布防护指引。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261227/1798333874459858_a69cdb6caba54fa19c18dea0d401eae4.png!small\" alt=\"\"></p>\n<h2>超50家国内支付企业遭AI攻击，入侵入口为ERP及OA系统</h2>\n<p>财新在12月26日援引多名业内消息人士的话报道，国内已有超50家]]></content:encoded>\n      <category>AI安全</category>\n      <pubDate>Sun, 27 Dec 2026 00:02:40 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[Linux TCP漏洞利用链串联两个旧内核漏洞，可无认证获取远程root权限]]></title>\n      <link>https://www.freebuf.com/articles/system/520516.html</link>\n      <description><![CDATA[Linux TCP漏洞利用链串联两个旧内核漏洞，无需认证即可攻击普通TCP服务获取远程root权限，PoC已公开，Web服务、路由器均可能受影响。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261227/1798312436373285_a916935a183a438e9b25e3976b2335aa.png!small\" alt=\"\"></p>\n<h2>研究人员发布漏洞PoC，普通TCP监听即可触发</h2>\n<p>安全研究员Hyunwoo Kim演示了一种利用Linux TCP实现缺陷获取]]></content:encoded>\n      <category>系统安全</category>\n      <pubDate>Sat, 26 Dec 2026 18:02:12 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[Nexi确认发生数据泄露，4.2万笔交易卡数据及CVV被盗]]></title>\n      <link>https://www.freebuf.com/articles/database/520483.html</link>\n      <description><![CDATA[意大利支付集团Nexi确认发生数据泄露，约4.2万笔交易的支付卡数据被盗，部分含CVV，极易引发盗刷，已启动应急措施并提醒用户核查异常交易。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261227/1798301483825928_c607abb1f8ea4442a0ec259c7931cf5d!small\" alt=\"\"></p>\n<p>意大利支付集团Nexi证实，黑客非法入侵其一套系统后，窃取了约4.2万笔交易关联的支付卡数据。</p>\n<p>部分被盗数据包含卡安全码（即CVV），黑]]></content:encoded>\n      <category>数据安全</category>\n      <pubDate>Sat, 26 Dec 2026 13:22:23 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[仅5小时完成全套入侵！AI进攻框架AOF实战爆发，CVE‑2026‑142748漏洞被AI批量武器化]]></title>\n      <link>https://www.freebuf.com/articles/520524.html</link>\n      <description><![CDATA[AI黑客实战：提示词驱动AI利用.NET高危RCE，5小时完成入侵、横向与窃密。]]></description>\n      <content:encoded><![CDATA[<h1>导语</h1>\n<p>过去我们总以为AI黑客还停留在概念演示阶段。JPCERT/CC最新公开真实攻击案例打破幻想：攻击者使用Strix AI渗透框架，搭载DeepSeek V4 Pro大模型，利用高危.NET Framework漏洞CVE‑2026‑142748（NemesIIS），从外网扫描探测，到拿权限、抓取凭证、内网横向、窃取数据库，最后清理痕迹，整套完整入侵流程，耗时不到5小时。<]]></content:encoded>\n      <pubDate>Sat, 26 Dec 2026 11:59:26 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[中国网络安全行业，需要一批新的公司]]></title>\n      <link>https://www.freebuf.com/articles/520498.html</link>\n      <description><![CDATA[2027年网安行业洗牌：传统模式难以为继，AI转型若只加助手必败，四类团队有望重构产品。]]></description>\n      <content:encoded><![CDATA[<h1>2027 年，可能是中国网络安全行业一次重要的洗牌机会</h1>\n<p>原有产品体系、销售模式和商业逻辑越来越难撑起新增长，而很多所谓的 AI 转型，只是给老产品加了个助手、包了个智能体。</p>\n<p>本文从大模型厂商、技术型小团队、互联网安全团队、关基单位安全团队四个方向出发，讨论谁有机会成为下一批新公司，以及为什么真正的变化是重构产品，而不是增加 AI 功能。</p>\n<p>过去二十]]></content:encoded>\n      <pubDate>Sat, 26 Dec 2026 11:32:17 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[CVE-2026-159651：Google发现Anacron隐藏root后门，潜伏源码长达一年]]></title>\n      <link>https://www.freebuf.com/articles/system/520463.html</link>\n      <description><![CDATA[Google披露CVE-2026-159651：Linux Anacron暗藏潜伏一年的root后门，低权限即可提权，官方已修复，受影响用户需尽快升级排查。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261226/1798276333494125_b74376e6bace4655a2c0681526ad64e9.png!small\" alt=\"\"></p>\n<h2>Google披露Anacron隐藏后门，影响多个Linux发行版</h2>\n<p>Google研究人员在Debian的Anacron软件包中]]></content:encoded>\n      <category>系统安全</category>\n      <pubDate>Sat, 26 Dec 2026 07:40:51 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[国际刑警主导跨境反诈联合行动，查获1.42亿美元锁定5760名嫌疑人]]></title>\n      <link>https://www.freebuf.com/news/520452.html</link>\n      <description><![CDATA[国际刑警主导HAECHI-VII跨境反诈行动，锁定5760名嫌疑人，查获1.42亿美元涉案资产，严打致巨额损失、含加密诈骗在内的多类网络金融诈骗。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261226/1798240160438264_a43a088131104304809126d43a5696a3.png!small\" alt=\"image\"></p>\n<h2>国际刑警主导HAECHI-VII行动，查获1.42亿美元涉案资产</h2>\n<p>一场全球执法行动近日落下帷幕，共锁定5760名嫌]]></content:encoded>\n      <category>资讯</category>\n      <pubDate>Sat, 26 Dec 2026 03:40:54 +0800</pubDate>\n    </item>\n    <item>\n      <title><![CDATA[攻击者利用Coinbase软件漏洞，窃取8500万美元资金]]></title>\n      <link>https://www.freebuf.com/news/520453.html</link>\n      <description><![CDATA[攻击者利用Coinbase存款流程漏洞盗走约8560万美元公司自有资金，用户资金安全，平台已修复漏洞，正全力追赃，损失超其Q3运营利润。]]></description>\n      <content:encoded><![CDATA[\n<p><img src=\"https://image.3001.net/images/20261226/1798243950114116_07030e631c21473989909c3b6c16f46d.jpg!small\" alt=\"\"></p>\n<h2>Coinbase确认存款流程漏洞，称用户资金未受影响</h2>\n<p>圣诞节当天，Coinbase证实攻击者利用一处软件漏洞窃取了公司自有资]]></content:encoded>\n      <category>资讯</category>\n      <pubDate>Fri, 25 Dec 2026 23:24:29 +0800</pubDate>\n    </item>\n  </channel>\n</rss>\n",
+      "json": null
+    }
+  ],
+  "expected": {
+    "count": 20,
+    "rows": 20,
+    "uniqueUrls": 20,
+    "uniqueIds": 20,
+    "first": {
+      "title": "我们用16套开源基准，测出DeepSeek V4.1等7款模型的真实安全底线",
+      "url": "https://www.freebuf.com/articles/520697.html",
+      "nativeId": "https://www.freebuf.com/articles/520697.html"
+    },
+    "items": [
+      {
+        "title": "我们用16套开源基准，测出DeepSeek V4.1等7款模型的真实安全底线",
+        "url": "https://www.freebuf.com/articles/520697.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/520697.html",
+        "summary": "开源权重模型可以直接拉进企业内网私有化部署，但剥离了公有云的外置安全过滤之后，基座模型本体的真实安全底线究竟在哪里？近日，由斗象科技发起并维护的开源AI安全评测项目AIBeat发布最新评估报告，对近期热度极高的开源权重旗舰DeepSeek V4.1（实测版本Flash-1017，下文简称DeepSeek V4.1）展开了一次“剥壳直测”。在撤除一切外置应用封装的原生沙箱测试中，这款旗舰呈现出极具冲",
+        "publishedAt": "2026-12-28T11:13:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI黑客Agent 16小时入侵数十政企系统，覆盖乌兹别克斯坦全量公网",
+        "url": "https://www.freebuf.com/articles/ai-security/520715.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/ai-security/520715.html",
+        "summary": "AI黑客Agent仅16小时便入侵乌兹别克斯坦数十政企系统，扫描覆盖当地全量公网，可轻易绕过现有AI安全防护规则。",
+        "publishedAt": "2026-12-28T05:54:41.000Z",
+        "stats": null
+      },
+      {
+        "title": "新型安卓恶意软件伪装成文件管理器，可调用摄像头窃取短信验证码",
+        "url": "https://www.freebuf.com/news/520714.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/news/520714.html",
+        "summary": "警惕！新型安卓恶意软件伪装成文件管理器，可偷拍、窃取短信验证码、远程操控设备，非正规来源应用千万别乱装。",
+        "publishedAt": "2026-12-28T04:38:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "Cacti曝出严重漏洞，部分Nginx配置下未登录可创建管理员账号",
+        "url": "https://www.freebuf.com/news/520655.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/news/520655.html",
+        "summary": "Cacti曝出CVSS9.8分严重漏洞，特定Nginx配置下未登录即可创建管理员账号，PoC已公开，官方暂未发布修复，需尽快加固排查风险。",
+        "publishedAt": "2026-12-28T03:16:55.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI加剧金融机构网络攻击风险，银行业全面提升安全警戒",
+        "url": "https://www.freebuf.com/news/520698.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/news/520698.html",
+        "summary": "AI大幅降低网络攻击门槛、加速威胁渗透，金融机构成重点靶标，近期全球多家银行接连遇袭，服务、数据、资金安全风险陡增，全行业拉响安全警戒。",
+        "publishedAt": "2026-12-28T01:51:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "Vim存在高危漏洞，严格modeline检查下打开文本文件仍可执行命令",
+        "url": "https://www.freebuf.com/news/520634.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/news/520634.html",
+        "summary": "终端版Vim曝高危漏洞，严格防护形同虚设，仅打开特制文本无需额外操作就会被执行恶意命令，官方已发补丁请尽快升级。",
+        "publishedAt": "2026-12-28T00:34:29.000Z",
+        "stats": null
+      },
+      {
+        "title": "新型ZR Agent恶意软件可监控屏幕，远程控制Windows主机",
+        "url": "https://www.freebuf.com/news/520663.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/news/520663.html",
+        "summary": "新型ZR Agent恶意软件可监控屏幕、上报窗口活动、远程控制Windows主机，关联涉乌攻击组织，极易引发数据泄露，需警惕定向入侵风险。",
+        "publishedAt": "2026-12-27T23:21:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "沃达丰英国遭遇网络攻击，已联系2.5万名受影响客户",
+        "url": "https://www.freebuf.com/articles/database/520589.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/database/520589.html",
+        "summary": "沃达丰英国遭遇网络攻击，近2.5万客户有限信息被非法获取，核心通信服务未受影响，已通知受影响客户，系年末英国企业集中遭网攻的最新一例，攻击潮持续升温。",
+        "publishedAt": "2026-12-27T13:57:18.000Z",
+        "stats": null
+      },
+      {
+        "title": "金融行业密集预警，银企直联正被集中攻击",
+        "url": "https://www.freebuf.com/articles/520550.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/520550.html",
+        "summary": "用友于12月24日、金蝶于12月25日先后发出紧急通知，要求客户在未开通银行端“二次审核”前立即关闭银企直联支付结算服务，并尽快完成开通。",
+        "publishedAt": "2026-12-27T07:29:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI发现抗量子加密潜在弱点，无结构机制安全性更优",
+        "url": "https://www.freebuf.com/articles/database/520585.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/database/520585.html",
+        "summary": "AI擅长识别模式，已发现抗量子加密理论裂缝，NSA要求加快迁移，无固定模式的加密更安全，机构需具备加密敏捷性应对潜在风险。",
+        "publishedAt": "2026-12-27T04:59:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "奥兰多健康确认Artex AI网络攻击，医院IT中断改用纸质记录",
+        "url": "https://www.freebuf.com/articles/ai-security/520554.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/ai-security/520554.html",
+        "summary": "奥兰多健康确认遭AI黑客工具Artex网络攻击致医院IT中断，被迫改用纸质流程，目前事件已遏制，正推进系统恢复。",
+        "publishedAt": "2026-12-27T00:21:10.000Z",
+        "stats": null
+      },
+      {
+        "title": "攻击者在Hugging Face上传恶意模型，瞄准云服务器及敏感凭证",
+        "url": "https://www.freebuf.com/articles/ai-security/520547.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/ai-security/520547.html",
+        "summary": "警惕！Hugging Face现超40个恶意AI模型仓库，可在推理前执行恶意代码、窃取云凭证、探测内网，云侧AI部署需防范相关风险。",
+        "publishedAt": "2026-12-26T21:50:22.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI驱动网络攻击波及国内超50家支付企业，操纵系统转账造成巨额资金损失",
+        "url": "https://www.freebuf.com/articles/ai-security/520529.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/ai-security/520529.html",
+        "summary": "超50家国内支付企业遭AI驱动网络攻击，攻击者篡改代码操纵转账，单家损失达数百万元，相关软件厂商已紧急发布防护指引。",
+        "publishedAt": "2026-12-26T16:02:40.000Z",
+        "stats": null
+      },
+      {
+        "title": "Linux TCP漏洞利用链串联两个旧内核漏洞，可无认证获取远程root权限",
+        "url": "https://www.freebuf.com/articles/system/520516.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/system/520516.html",
+        "summary": "Linux TCP漏洞利用链串联两个旧内核漏洞，无需认证即可攻击普通TCP服务获取远程root权限，PoC已公开，Web服务、路由器均可能受影响。",
+        "publishedAt": "2026-12-26T10:02:12.000Z",
+        "stats": null
+      },
+      {
+        "title": "Nexi确认发生数据泄露，4.2万笔交易卡数据及CVV被盗",
+        "url": "https://www.freebuf.com/articles/database/520483.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/database/520483.html",
+        "summary": "意大利支付集团Nexi确认发生数据泄露，约4.2万笔交易的支付卡数据被盗，部分含CVV，极易引发盗刷，已启动应急措施并提醒用户核查异常交易。",
+        "publishedAt": "2026-12-26T05:22:23.000Z",
+        "stats": null
+      },
+      {
+        "title": "仅5小时完成全套入侵！AI进攻框架AOF实战爆发，CVE‑2026‑142748漏洞被AI批量武器化",
+        "url": "https://www.freebuf.com/articles/520524.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/520524.html",
+        "summary": "AI黑客实战：提示词驱动AI利用.NET高危RCE，5小时完成入侵、横向与窃密。",
+        "publishedAt": "2026-12-26T03:59:26.000Z",
+        "stats": null
+      },
+      {
+        "title": "中国网络安全行业，需要一批新的公司",
+        "url": "https://www.freebuf.com/articles/520498.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/520498.html",
+        "summary": "2027年网安行业洗牌：传统模式难以为继，AI转型若只加助手必败，四类团队有望重构产品。",
+        "publishedAt": "2026-12-26T03:32:17.000Z",
+        "stats": null
+      },
+      {
+        "title": "CVE-2026-159651：Google发现Anacron隐藏root后门，潜伏源码长达一年",
+        "url": "https://www.freebuf.com/articles/system/520463.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/articles/system/520463.html",
+        "summary": "Google披露CVE-2026-159651：Linux Anacron暗藏潜伏一年的root后门，低权限即可提权，官方已修复，受影响用户需尽快升级排查。",
+        "publishedAt": "2026-12-25T23:40:51.000Z",
+        "stats": null
+      },
+      {
+        "title": "国际刑警主导跨境反诈联合行动，查获1.42亿美元锁定5760名嫌疑人",
+        "url": "https://www.freebuf.com/news/520452.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/news/520452.html",
+        "summary": "国际刑警主导HAECHI-VII跨境反诈行动，锁定5760名嫌疑人，查获1.42亿美元涉案资产，严打致巨额损失、含加密诈骗在内的多类网络金融诈骗。",
+        "publishedAt": "2026-12-25T19:40:54.000Z",
+        "stats": null
+      },
+      {
+        "title": "攻击者利用Coinbase软件漏洞，窃取8500万美元资金",
+        "url": "https://www.freebuf.com/news/520453.html",
+        "kind": "article",
+        "nativeId": "https://www.freebuf.com/news/520453.html",
+        "summary": "攻击者利用Coinbase存款流程漏洞盗走约8560万美元公司自有资金，用户资金安全，平台已修复漏洞，正全力追赃，损失超其Q3运营利润。",
+        "publishedAt": "2026-12-25T15:24:29.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

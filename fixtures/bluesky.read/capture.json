@@ -1,0 +1,16 @@
+{
+  "calls": [
+    {
+      "method": "GET",
+      "url": "https://api.bsky.app/xrpc/com.atproto.identity.resolveHandle?handle=cjrat.bsky.social",
+      "status": 200,
+      "text": "{\"did\":\"did:plc:6ubgzmygpjopiphbdti2r3ef\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3A6ubgzmygpjopiphbdti2r3ef%2Fapp.bsky.feed.post%2F3n5mp4wet3c2b",
+      "status": 200,
+      "text": "{\"thread\":{\"post\":{\"uri\":\"at://did:plc:6ubgzmygpjopiphbdti2r3ef/app.bsky.feed.post/3n5mp4wet3c2b\",\"cid\":\"bafyreiatlvciszhehfnxynu2ngo2xm2zptty7izikk2k4xtypeehdncy4e\",\"author\":{\"did\":\"did:plc:6ubgzmygpjopiphbdti2r3ef\",\"handle\":\"cjrat.bsky.social\",\"displayName\":\"\",\"avatar\":\"https://cdn.bsky.app/img/avatar/plain/did:plc:6ubgzmygpjopiphbdti2r3ef/bafkreigbg6meezmm5k6nrbqvacxws6m5j56v4rmd7pvkhii4isqu3bttum\",\"associated\":{\"chat\":{\"allowIncoming\":\"none\",\"allowGroupInvites\":\"none\"},\"activitySubscription\":{\"allowSubscriptions\":\"followers\"}},\"labels\":[],\"createdAt\":\"2024-11-11T06:47:07.679Z\"},\"record\":{\"$type\":\"app.bsky.feed.post\",\"createdAt\":\"2026-12-27T03:37:12.105Z\",\"langs\":[\"en\"],\"reply\":{\"parent\":{\"cid\":\"bafyreia4oys6snj55ctog3g2bsxfkjfmopzxzausvesckugvxdzybh33a4\",\"uri\":\"at://did:plc:v3age3xmvu33bamkwqcupdwc/app.bsky.feed.post/3n5mo37r54s22\"},\"root\":{\"cid\":\"bafyreia4oys6snj55ctog3g2bsxfkjfmopzxzausvesckugvxdzybh33a4\",\"uri\":\"at://did:plc:v3age3xmvu33bamkwqcupdwc/app.bsky.feed.post/3n5mo37r54s22\"}},\"text\":\"They look like a first draft of an AI-generated prompt that was pixie manic purple\"},\"bookmarkCount\":0,\"replyCount\":0,\"repostCount\":0,\"likeCount\":0,\"quoteCount\":0,\"indexedAt\":\"2026-12-27T03:37:12.542Z\",\"labels\":[]},\"parent\":{\"post\":{\"uri\":\"at://did:plc:v3age3xmvu33bamkwqcupdwc/app.bsky.feed.post/3n5mo37r54s22\",\"cid\":\"bafyreia4oys6snj55ctog3g2bsxfkjfmopzxzausvesckugvxdzybh33a4\",\"author\":{\"did\":\"did:plc:v3age3xmvu33bamkwqcupdwc\",\"handle\":\"vincemancini.bsky.social\",\"displayName\":\"Vince Mancini\",\"avatar\":\"https://cdn.bsky.app/img/avatar/plain/did:plc:v3age3xmvu33bamkwqcupdwc/bafkreifxw3k3iwelawyuo4igpay6x7fbfvisqn5qrp74hcu27tawiinukq\",\"banner\":\"https://cdn.bsky.app/img/banner/plain/did:plc:v3age3xmvu33bamkwqcupdwc/bafkreibkt7uiu34k2jjqvgw4lz6j3mmajwa7guifyrb3zzzhtmqix3gnbe\",\"associated\":{\"chat\":{\"allowIncoming\":\"following\"},\"activitySubscription\":{\"allowSubscriptions\":\"followers\"}},\"labels\":[],\"createdAt\":\"2023-05-09T17:25:00.825Z\"},\"record\":{\"$type\":\"app.bsky.feed.post\",\"createdAt\":\"2026-12-27T03:18:21.096Z\",\"langs\":[\"en\"],\"text\":\"Vikings don’t deserve to win with these Snowqueens Icedragon ass jerseys\"},\"bookmarkCount\":0,\"replyCount\":1,\"repostCount\":0,\"likeCount\":13,\"quoteCount\":0,\"indexedAt\":\"2026-12-27T03:18:21.442Z\",\"labels\":[]},\"threadContext\":{},\"$type\":\"app.bsky.feed.defs#threadViewPost\"},\"replies\":[],\"threadContext\":{},\"$type\":\"app.bsky.feed.defs#threadViewPost\"}}"
+    }
+  ]
+}

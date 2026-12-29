@@ -1,0 +1,8 @@
+{
+  "data": {
+    "word_list": [
+      { "sentence_id": 2836818, "word": "抖音热搜一", "sentence": "抖音说明一", "hot_value": 12345678 },
+      { "sentence_id": 2836819, "word": "抖音热搜二", "sentence": "抖音说明二", "hot_value": 9876543 }
+    ]
+  }
+}

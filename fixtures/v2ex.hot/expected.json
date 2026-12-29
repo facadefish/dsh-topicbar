@@ -1,0 +1,32 @@
+[
+  {
+    "id": "v2ex:100001",
+    "platform": "v2ex",
+    "native_id": "100001",
+    "kind": "article",
+    "url": "https://www.v2ex.com/t/100001",
+    "canonical_url": "https://www.v2ex.com/t/100001",
+    "title": "V2EX 热门一",
+    "summary": "帖子内容一",
+    "author_name": "alice",
+    "stats_json": "{\"comments\":42}",
+    "published_at": "2025-01-01T00:00:00.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "24a768fb63564827c6a7f3d0e552438fc58e43abba9c8248797a797033226701"
+  },
+  {
+    "id": "v2ex:100002",
+    "platform": "v2ex",
+    "native_id": "100002",
+    "kind": "article",
+    "url": "https://www.v2ex.com/t/100002",
+    "canonical_url": "https://www.v2ex.com/t/100002",
+    "title": "V2EX 热门二",
+    "summary": "帖子内容二",
+    "author_name": "bob",
+    "stats_json": "{\"comments\":7}",
+    "published_at": "2025-01-02T00:00:00.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "07a7ab5bc0d338dd461efb22070f1f6ee0e834aa1ad9a709efd1022a223f03eb"
+  }
+]

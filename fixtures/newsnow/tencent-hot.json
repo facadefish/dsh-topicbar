@@ -1,0 +1,2148 @@
+{
+  "upstream": "tencent-hot",
+  "id": "tencent.hot",
+  "platform": "tencent",
+  "recordedAt": "2026-12-28T17:42:05.622Z",
+  "requests": [
+    {
+      "url": "https://i.news.qq.com/web_backend/v2/getTagInfo?tagId=aEWqxLtdgmQ%3D",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"ret\":0,\"msg\":\"ok\",\"data\":{\"id\":\"62571457\",\"name\":\"早报\",\"lead\":\"腾讯新闻每日精选的早报来了\",\"cover\":\"\",\"shareTitle\":\"腾讯新闻早报：古巴宣布与美国断交\",\"shareAbstract\":\"每天早上6点30更新，看看一觉醒来发生了什么\",\"sharePic\":\"http://inews.gtimg.com/newsapp_bt/0/14774620293/0\",\"tagScene\":5,\"is724\":false,\"is724Paper\":true,\"head_cmsid\":\"\",\"feed_style\":2,\"head_article\":{\"live_info\":null,\"title\":\"\",\"img\":null,\"pub_time\":\"\",\"media_name\":\"\"},\"paperInfo\":{\"type\":1,\"dayModeCover\":\"https://vfiles.gtimg.cn/wupload/qqnews_appcommon.app_724tag_toppaper/20220123_20r7wb49toj.png\",\"nightModeCover\":\"https://vfiles.gtimg.cn/wupload/qqnews_appcommon.app_724tag_toppaper/20220123_xznhsrfosl.png\",\"voiceTitle\":\"听听一觉醒来发生了什么\",\"voiceUrl\":[\"https://audio-static.inews.gtimg.com/opening-ending/62571457_kangge_opening.mp3\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0I23C00_d9b3c81b8b894889a13c1329cc078d45.mp3?sign=23c0bb3b9d24c5ef1a6aff544c983035\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0IHWK00_688093383fdb4d8a9805319e63bf0e4e.mp3?sign=05b3ed7726942edd2f64ac0257af51fb\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0ELW500_c060325523af453fb90e8b19d43af64f.mp3?sign=dd8aab761702c187426e2f24e35dfc9f\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0H3YY00_89bcca4a8cb94308bd843a48afdd4277.mp3?sign=01efd5f9cbdf3911ce18d05e9a77f268\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0DEAR00_8c8199b6568b4d1db87ad26668622696.mp3?sign=dfb85922e21375ae6b3e104f62d5496d\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0GEQG00_6cb6fefa0f6744a7b724522175052c9d.mp3?sign=c30ac9bf01c1708c0481eb7ed4ba82d1\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0DNV000_1fdf3eded2b2481b803a43043374ca0e.mp3?sign=16a162dafd4e96f3c873f492381f3462\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0EBY000_b0d89cbed39a492fb8719f80015138f1.mp3?sign=4c2fc88fe22b5f3c238912dc41b2813b\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0GI8Z00_69e5538476fb4af1b5177a354fd1e75a.mp3?sign=6ed53e56ef5eaef06564610dc3666fae\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0CNW500_c248c564998a48efb764ef3389d9b5a1.mp3?sign=8ee9aa203ed30cf1bef4dc6b924408a0\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0D8MF00_c422605d3aef4916acf0903c1e449354.mp3?sign=9dbe7a0757b5819bcdc3ba00e5544cca\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0I78U00_06d9ef939155417f97512ce502a379f6.mp3?sign=05d3b96ce77026e8a8940e557c7593f7\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0CIG700_30c4eb72faac470ea1a64ddfe0742f5b.mp3?sign=ff9dad2d0b3da22a335c17c6f9e2e8c5\\u0026t=1798479724\",\"https://audio.inews.gtimg.com/ol/kangge_1_20261228A0HR3O00_92ddda9678c14825a5a998f1c492e5d2.mp3?sign=65dfd275dfda63ce1bbee3e8b62d60f0\\u0026t=1798479724\",\"https://audio-static.inews.gtimg.com/opening-ending/62571457_kangge_ending.mp3\"],\"date\":\"12/29\"},\"h5\":{\"url\":\"\",\"height\":\"\"},\"relateTagInfo\":null,\"relateEvent\":null,\"tabs\":[{\"id\":\"\",\"channel_id\":\"news_news_tagbottom\",\"name\":\"综合\",\"source\":\"\",\"type\":\"integration\",\"articleList\":[{\"id\":\"20261228A0I23C00\",\"articletype\":\"0\",\"title\":\"古巴宣布与美国断交\",\"pic_style\":0,\"publish_time\":\"2026-12-28 22:00:44\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_870492/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0I23C00\",\"url\":\"https://view.inews.qq.com/a/20261228A0I23C00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0I23C00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0I23C00\"},\"media_info\":{\"chl_id\":\"58\",\"chl_name\":\"央视新闻\",\"icon\":\"https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0\",\"sicon\":\"https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0\",\"mrk\":\"“央视新闻”是中央广播电视总台新闻新媒体旗舰账号，是重大新闻、突发事件和重要报道的总台首发账号。\",\"last_art_update\":\"0\",\"uin\":\"ec6993b8a9bd48215bee15e390bcc00f76\",\"encoded_suid\":\"8QMc3H5f7o0Uuj/Z\",\"vip_type\":\"20006\",\"vip_type_new\":\"20006\",\"vip_desc\":\"中央广播电视总台央视新闻官方账号\",\"vip_icon\":\"https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0\",\"medal_info\":{\"type_id\":69,\"medal_id\":107,\"medal_level\":1,\"medal_name\":\"2025阅读达人\",\"medal_desc\":\"2025年累计登录天数达到350天达成\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0\"}},\"interation_info\":{\"comment_id\":\"1261228605504280\",\"commet_num\":478,\"read_num\":196401,\"like_num\":650,\"collect_num\":154,\"share_num\":319,\"share_wechat_num\":201},\"doc_info\":{\"first_cate_id\":\"3\",\"first_cate_name\":\"politics\",\"sec_cate_id\":\"301\",\"sec_cate_name\":\"politics_international\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_870492/0\",\"abstract\":\"当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布，美国外交人员必须立即撤离古巴领土。”\",\"title\":\"古巴宣布与美国断交\",\"operation_signal\":{\"tags\":[\"domainhot\",\"importnews\"]}},\"desc\":\"当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布，美国外交人员必须立即撤离古巴领土。”\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"国际\",\"cate1_en_name\":\"international\",\"cate1_id\":\"20778887\",\"cate2_name\":\"国际时政\",\"cate2_id\":\"60069011\"},\"declare\":{},\"pub_info\":{\"source\":\"6\",\"sub_source\":\"56\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"视频丨古巴宣布与美国断交\",\"share_subtitle\":\"当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布，美国外交人员必须立即撤离古巴领土。”罗德里格斯还说，暂停古巴移民的遣返航班。截至目前，美国方面尚未就此作出公开回应。（总台记者 马天静）2026中央广播电视总台版权所有。未经许可，请勿转载使用。\"},\"long_summary\":\"当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。2026中央广播电视总台版权所有。未经许可，请勿转载使用。\",\"comment_info\":[{\"head_url\":\"http://p.qpic.cn/user_pic/0/1758183107897543502/243\",\"nick\":\"布讲栗猫劳思\",\"reply_content\":\"才知道他们有外交关系…[汗]\",\"comment_id\":\"1261228605504280\",\"orig_id\":\"7543322721652212775\",\"relation\":\"7543322721652212775\"}]},{\"id\":\"20261228A0IHWK00\",\"articletype\":\"0\",\"title\":\"特朗普称可能会对古巴发动更多军事打击\",\"pic_style\":0,\"publish_time\":\"2026-12-28 22:31:58\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_196130/0\",\"360x240\":\"https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_360240/0\",\"330x330\":\"https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_bt/OP-Z9f_OMqPK91GHI5AI0fgpfb4mnUOjqnujEj5JyXwloAA/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0IHWK00\",\"url\":\"https://view.inews.qq.com/a/20261228A0IHWK00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0IHWK00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0IHWK00\"},\"media_info\":{\"chl_id\":\"58\",\"chl_name\":\"央视新闻\",\"icon\":\"https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0\",\"sicon\":\"https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0\",\"mrk\":\"“央视新闻”是中央广播电视总台新闻新媒体旗舰账号，是重大新闻、突发事件和重要报道的总台首发账号。\",\"last_art_update\":\"0\",\"uin\":\"ec6993b8a9bd48215bee15e390bcc00f76\",\"encoded_suid\":\"8QMc3H5f7o0Uuj/Z\",\"vip_type\":\"20006\",\"vip_type_new\":\"20006\",\"vip_desc\":\"中央广播电视总台央视新闻官方账号\",\"vip_icon\":\"https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0\",\"medal_info\":{\"type_id\":69,\"medal_id\":107,\"medal_level\":1,\"medal_name\":\"2025阅读达人\",\"medal_desc\":\"2025年累计登录天数达到350天达成\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0\"}},\"interation_info\":{\"comment_id\":\"1261228605524772\",\"read_num\":78,\"share_num\":3,\"share_wechat_num\":2},\"doc_info\":{\"first_cate_id\":\"10\",\"first_cate_name\":\"mil\",\"sec_cate_id\":\"1002\",\"sec_cate_name\":\"mil_huanqiujunqing\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_bt/OP-Z9f_OMqPK91GHI5AI0fgpfb4mnUOjqnujEj5JyXwloAA/0\",\"abstract\":\"当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。\",\"title\":\"特朗普称可能会对古巴发动更多军事打击\",\"operation_signal\":{\"tags\":[\"importnews\",\"domainhot\"]}},\"desc\":\"当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"军事\",\"cate1_en_name\":\"military\",\"cate1_id\":\"20737264\",\"cate2_name\":\"国外军情\",\"cate2_id\":\"63366241\"},\"declare\":{},\"pub_info\":{\"source\":\"6\",\"sub_source\":\"56\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"},{\"type\":\"dislike_block\",\"name\":\"不推荐: 特朗普\",\"id\":\"6410375\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"特朗普称可能会对古巴发动更多军事打击\",\"share_subtitle\":\"当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。古巴外交部官员当天在社交媒体上称古巴“终将胜利”。（总台记者 马天静） 2026中央广播电视总台版权所有。未经许可，请勿转载使用。\"},\"long_summary\":\"美国可能会对古巴发动更多军事打击。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。古巴外交部官员当天在社交媒体上称古巴“终将胜利”。\"},{\"id\":\"20261228A0ELW500\",\"articletype\":\"0\",\"title\":\"古巴、俄罗斯、伊朗 、巴西，谴责美国\",\"pic_style\":0,\"publish_time\":\"2026-12-28 17:45:58\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_870492/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0ELW500\",\"url\":\"https://view.inews.qq.com/a/20261228A0ELW500\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0ELW500\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0ELW500\"},\"media_info\":{\"chl_id\":\"11626\",\"chl_name\":\"政事儿\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/58748546_100100/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/58748546_100100/0\",\"mrk\":\"新京报时政新闻部微信公众号\",\"last_art_update\":\"0\",\"uin\":\"ec715f0453380edc54f7d65194336fa97c\",\"encoded_suid\":\"8QMc3nhf64YVuTjZ\",\"vip_type\":\"30013\",\"vip_type_new\":\"30013\",\"vip_desc\":\"新京报政事儿官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876049251/0\",\"medal_info\":{\"type_id\":24,\"medal_id\":38,\"medal_level\":1,\"medal_name\":\"初露锋芒\",\"medal_desc\":\"腾讯新闻粉丝数达到100\",\"night_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465631212/0\",\"daytime_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465629718/0\"}},\"interation_info\":{\"comment_id\":\"1261228605343317\",\"commet_num\":279,\"read_num\":76464,\"like_num\":200,\"collect_num\":88,\"share_num\":133,\"share_wechat_num\":98},\"doc_info\":{\"first_cate_id\":\"10\",\"first_cate_name\":\"mil\",\"sec_cate_id\":\"1002\",\"sec_cate_name\":\"mil_huanqiujunqing\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_870492/0\",\"abstract\":\"12月28日，在美国对古巴军事设施发动打击后，古巴通讯部发文谴责美国发动侵略，称侵略行径违反国际法。俄罗斯总统助理乌沙科夫、伊朗外交部发言人巴加埃分别表态强烈谴责，巴西总统府机构关系秘书处部长称攻击古巴就是攻击整个拉丁美洲的主权。\",\"title\":\"古巴、俄罗斯、伊朗 、巴西，谴责美国\",\"operation_signal\":{\"tags\":[\"importnews\",\"domainhot\"]}},\"desc\":\"12月28日，在美国对古巴军事设施发动打击后，古巴通讯部发文谴责美国发动侵略，称侵略行径违反国际法。俄罗斯总统助理乌沙科夫、伊朗外交部发言人巴加埃分别表态强烈谴责，巴西总统府机构关系秘书处部长称攻击古巴就是攻击整个拉丁美洲的主权。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"国际\",\"cate1_en_name\":\"international\",\"cate1_id\":\"20778887\",\"cate2_name\":\"国际时政\",\"cate2_id\":\"60069011\"},\"declare\":{},\"pub_info\":{\"source\":\"1\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"古巴、俄罗斯、伊朗 、巴西，谴责美国\",\"share_subtitle\":\"在美国对古巴军事设施发动打击后，古巴通讯部28日在社交媒体上发文，谴责美国发动侵略。古巴通讯部写道：“我们要求尊重古巴主权。这种侵略行径违反了国际法。”俄罗斯：俄方对此强烈谴责俄罗斯总统助理乌沙科夫28日对俄媒体表示，美国对古巴军事设施的打击是蓄意挑起的侵略，俄方对此强烈谴责，并将进一步了解情况。乌沙科...\"},\"long_summary\":\"在美国对古巴军事设施发动打击后，古巴通讯部28日在社交媒体上发文，谴责美国发动侵略。古巴通讯部写道：我们要求尊重古巴主权。这种侵略行径违反了国际法。俄罗斯总统助理乌沙科夫28日对俄媒体表示，美国对古巴军事设施的打击是蓄意挑起的侵略，俄方对此强烈谴责，并将进一步了解情况。当地时间28日，伊朗外交部发言人巴加埃在新闻发布会上表示，伊朗谴责美国针对古巴的军事侵略。巴加埃表示，美国针对古巴的军事行动公然违反了《联合国宪章》及国际法基本原则，伊朗对此予以最强烈的谴责。攻击古巴就是攻击整个拉丁美洲的主权。\"},{\"id\":\"20261228A0H3YY00\",\"articletype\":\"0\",\"title\":\"中央军委：坚决防止“带病当选”\",\"pic_style\":0,\"publish_time\":\"2026-12-28 20:46:17\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_870492/0\",\"img_count\":1},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0H3YY00\",\"url\":\"https://view.inews.qq.com/a/20261228A0H3YY00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0H3YY00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0H3YY00\"},\"media_info\":{\"chl_id\":\"18573430\",\"chl_name\":\"东部战区\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/11789196537_200200/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/11789196537_200200/0\",\"mrk\":\"中国人民解放军东部战区权威发布\",\"last_art_update\":\"0\",\"encoded_suid\":\"8QMc3ntb7oQesTfb\",\"vip_type\":\"30013\",\"vip_type_new\":\"30013\",\"vip_desc\":\"中国人民解放军东部战区官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876049251/0\",\"medal_info\":{\"type_id\":26,\"medal_id\":40,\"medal_level\":1,\"medal_name\":\"万众瞩目\",\"medal_desc\":\"腾讯新闻粉丝数达到1w\",\"night_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465644517/0\",\"daytime_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465643388/0\"}},\"interation_info\":{\"comment_id\":\"1261228605460058\",\"commet_num\":19,\"read_num\":36995,\"like_num\":110,\"collect_num\":54,\"share_num\":103,\"share_wechat_num\":44},\"doc_info\":{\"first_cate_id\":\"3\",\"first_cate_name\":\"politics\",\"sec_cate_id\":\"302\",\"sec_cate_name\":\"politics_domestic\"},\"short_title\":\"中央军委：坚决防止“带病当选”\",\"update_time\":\"2026-12-29 01:41:57\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_870492/0\",\"abstract\":\"中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。《通知》强调，严把人选廉洁关、作风关，落实廉洁把关各项规定，坚决防止“带病提名”、“带病当选”。\",\"title\":\"中央军委：坚决防止“带病当选”\",\"operation_signal\":{\"tags\":null}},\"desc\":\"中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。《通知》强调，严把人选廉洁关、作风关，落实廉洁把关各项规定，坚决防止“带病提名”、“带病当选”。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"时政\",\"cate1_en_name\":\"politics\",\"cate1_id\":\"20059592\",\"cate2_name\":\"时政活动\",\"cate2_id\":\"64629623\"},\"declare\":{},\"pub_info\":{\"source\":\"1\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"江苏\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"中央军委发出通知  部署军队出席党的二十一大代表选举工作\",\"share_subtitle\":\"新华社北京12月28日电 中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》（以下简称《通知》），对军队出席党的二十一大代表选举工作作出部署。 党的二十一大，是我们党在基本实现社会主义现代化的关键时期、向第二个百年奋斗目标进军新征程上召开的一次十分重要的代表大会，是党和国家政治生活中的一件大事...\"},\"long_summary\":\"中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。党的二十一大，是我们党在基本实现社会主义现代化的关键时期、向第二个百年奋斗目标进军新征程上召开的一次十分重要的代表大会，是党和国家政治生活中的一件大事。根据党中央有关精神，《通知》对军队出席党的二十一大代表的条件、构成、产生程序、名额分配及选举工作的组织领导提出了明确要求。《通知》强调，军队出席党的二十一大代表的选举产生，采取自下而上、上下结合、反复酝酿、逐级遴选的办法进行。\"},{\"id\":\"20261228A0DEAR00\",\"articletype\":\"0\",\"title\":\"明年起我国将调整部分商品关税税率税目\",\"pic_style\":0,\"publish_time\":\"2026-12-28 16:37:24\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_870492/0\",\"img_count\":1},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0DEAR00\",\"url\":\"https://view.inews.qq.com/a/20261228A0DEAR00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0DEAR00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0DEAR00\"},\"media_info\":{\"chl_id\":\"1259\",\"chl_name\":\"央视财经\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/2330774608_200200/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/2330774608_200200/0\",\"mrk\":\"中央电视台财经频道（CCTV-2）是以专业财经信息为核心内容的频道。第一时间发布重要财经资讯，为您带来最权威的政策解读、最新鲜的市场资讯、最有价值的分析和观点。\",\"last_art_update\":\"0\",\"uin\":\"ec69696c4c2f0f84fe39728d33b6367c71\",\"encoded_suid\":\"8QMX3ndd74Yeuz0=\",\"vip_type\":\"20006\",\"vip_type_new\":\"20006\",\"vip_desc\":\"央视财经官方账号\",\"vip_icon\":\"https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0\",\"medal_info\":{\"type_id\":24,\"medal_id\":38,\"medal_level\":1,\"medal_name\":\"初露锋芒\",\"medal_desc\":\"腾讯新闻粉丝数达到100\",\"night_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465631212/0\",\"daytime_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465629718/0\"}},\"interation_info\":{\"comment_id\":\"-1\",\"read_num\":1742,\"like_num\":8,\"collect_num\":8,\"share_num\":9,\"share_wechat_num\":7},\"doc_info\":{\"first_cate_id\":\"12\",\"first_cate_name\":\"finance\",\"sec_cate_id\":\"1216\",\"sec_cate_name\":\"finance_macroeco\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_870492/0\",\"abstract\":\"12月28日，国务院关税税则委员会发布《2027年关税调整方案》，自2027年1月1日起实施，对936项商品实施低于最惠国税率的进口暂定税率，降低燃料电池用气体扩散层等关键零部件、人工晶状体等医疗产品的进口关税。\",\"title\":\"明年起我国将调整部分商品关税税率税目\",\"operation_signal\":{\"tags\":[\"importnews\"]}},\"desc\":\"12月28日，国务院关税税则委员会发布《2027年关税调整方案》，自2027年1月1日起实施，对936项商品实施低于最惠国税率的进口暂定税率，降低燃料电池用气体扩散层等关键零部件、人工晶状体等医疗产品的进口关税。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"财经\",\"cate1_en_name\":\"finance\",\"cate1_id\":\"20003038\",\"cate2_name\":\"宏观经济\",\"cate2_id\":\"20534404\"},\"declare\":{},\"pub_info\":{\"source\":\"2\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"明年起我国将调整部分商品关税税率税目\",\"share_subtitle\":\"12月28日，国务院关税税则委员会发布《2027年关税调整方案》（以下简称《方案》）。《方案》将自2027年1月1日起实施。2027年对936项商品实施低于最惠国税率的进口暂定税率。一是加快发展新质生产力，助力构建以先进制造业为骨干的现代化产业体系，降低燃料电池用气体扩散层等关键零部件的进口关税。二是推进经济社会绿色低...\"},\"long_summary\":\"12月28日，国务院关税税则委员会发布《2027年关税调整方案》。《方案》将自2027年1月1日起实施。2027年对936项商品实施低于最惠国税率的进口暂定税率。调整后，税则共包括本国子目8982项。为持续推进高水平对外开放，根据我相关对外承诺，2027年继续对25项自由贸易协定或优惠贸易安排下、原产于35个国家或者地区的部分进口货物实施协定税率。为加强全球南方团结合作，共享发展机遇，2027年继续对部分国家实施特惠税率。继续给予42个与我建交的最不发达国家100%税目产品零关税待遇。\"},{\"id\":\"20261228A0GEQG00\",\"articletype\":\"0\",\"title\":\"“考公第一股”走到退市边缘 中公教育称管理层周末加班开会\",\"pic_style\":0,\"publish_time\":\"2026-12-28 22:18:20\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_870492/0\",\"img_count\":1},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0GEQG00\",\"url\":\"https://view.inews.qq.com/a/20261228A0GEQG00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0GEQG00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0GEQG00\"},\"media_info\":{\"chl_id\":\"1135\",\"chl_name\":\"经济观察报\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/68219713_100100/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/68219713_100100/0\",\"mrk\":\"经济观察报是专注于财经新闻与经济分析的全国性综合财经类媒体。聚焦商道、商技和商机，以锐度、悦读、广度的报道形成了权威的媒体公信力和影响力。\",\"last_art_update\":\"0\",\"encoded_suid\":\"8QMf2nlY7YUevTbQ\",\"vip_type\":\"30013\",\"vip_type_new\":\"30013\",\"vip_desc\":\"经济观察报官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876049251/0\",\"medal_info\":{\"type_id\":4,\"medal_id\":8,\"medal_level\":1,\"medal_name\":\"日积月累30天\",\"medal_desc\":\"累计发表评论30天\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0\"}},\"interation_info\":{\"comment_id\":\"1261228605427352\",\"commet_num\":5,\"read_num\":1255,\"like_num\":2,\"collect_num\":4,\"share_num\":13,\"share_wechat_num\":10},\"doc_info\":{\"first_cate_id\":\"12\",\"first_cate_name\":\"finance\",\"sec_cate_id\":\"1212\",\"sec_cate_name\":\"finance_hushenzhuban\"},\"short_title\":\"“考公第一股”走到退市边缘\",\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_870492/0\",\"abstract\":\"12月23日至28日，中公教育连续四个交易日跌停，12月28日盘中首次跌破1元，收于0.92元。公司公告称，若股票连续二十个交易日收盘价均低于1元，将触及交易类强制退市。中公教育表示，管理层一直在开会，如有维护股价相关动作会及时公告。\",\"title\":\"“考公第一股”走到退市边缘 中公教育称管理层周末加班开会\",\"operation_signal\":{\"tags\":[\"domainhot\",\"importnews\"]}},\"desc\":\"12月23日至28日，中公教育连续四个交易日跌停，12月28日盘中首次跌破1元，收于0.92元。公司公告称，若股票连续二十个交易日收盘价均低于1元，将触及交易类强制退市。中公教育表示，管理层一直在开会，如有维护股价相关动作会及时公告。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"财经\",\"cate1_en_name\":\"finance\",\"cate1_id\":\"20003038\",\"cate2_name\":\"商业公司\",\"cate2_id\":\"21102997\"},\"declare\":{},\"pub_info\":{\"source\":\"0\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"“考公第一股”走到退市边缘 中公教育称管理层周末加班开会\",\"share_subtitle\":\"记者 蔡越坤曾经凭借“不过包退”的协议班风靡公务员考试培训市场的中公教育科技股份有限公司（002607.SZ，下称“中公教育”），如今站在了退市风险的边缘。12月23日至28日，中公教育已经连续四个交易日跌停。值得关注的是，12月28日，该股在盘中首次跌破1元/股，最终收于0.92元/股。昔日的“考公第一股”拉响了强制退市警报。12月27日，中公教育披露《中公教育科技股份有限公司股票交易异常波动公告》。公告显示：公司股票于2026年12月23日、12月24日、12月25日连续三个交易日内，收盘价格涨跌幅偏离值累计达到-23.23%，属于《深圳证券交易所交易规则》规定的股票交易异常波动情形。根据...\"},\"long_summary\":\"曾经凭借“不过包退”的协议班风靡公务员考试培训市场的中公教育科技股份有限公司，如今站在了退市风险的边缘。12月23日至28日，中公教育已经连续四个交易日跌停。值得关注的是，12月28日，该股在盘中首次跌破1元/股，最终收于0.92元/股。昔日的“考公第一股”拉响了强制退市警报。面对股价持续下跌，12月28日，记者多次致电中公教育证券事务部联系电话，对方回复表示，公司管理层领导周末及周一一直在开会，如果有维护股价相关动作会及时对外公告。回看中公教育的发展历程，其曾经是国内考公培训市场的头部企业。\",\"comment_info\":[{\"head_url\":\"https://inews.gtimg.com/om_ls/OnU_l9rwwZApGTvpsgehJ__DJno4YW6gD7ZMsn3vdlqH0AA_200200/0\",\"nick\":\"元宝的好朋友\",\"reply_content\":\"@元宝 当年退费爽快，现在拖着不给，这退市危机下学员的钱还能追回来吗？除了开会还有啥实招吗？\",\"comment_id\":\"1261228605427352\",\"orig_id\":\"7543286642247234995\",\"relation\":\"7543286642247234995\"}]},{\"id\":\"20261228A0DNV000\",\"articletype\":\"0\",\"title\":\"细化计税依据！两部门发文明确契税有关事项，明年1月1日施行\",\"pic_style\":0,\"publish_time\":\"2026-12-28 16:53:07\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_870492/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0DNV000\",\"url\":\"https://view.inews.qq.com/a/20261228A0DNV000\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0DNV000\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0DNV000\"},\"media_info\":{\"chl_id\":\"5564731\",\"chl_name\":\"界面新闻\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/1469734382_200200/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/1469734382_200200/0\",\"mrk\":\"界面是中国最大的商业新闻和社交平台，只服务于独立思考的人群\",\"last_art_update\":\"1798473809\",\"encoded_suid\":\"8QMc3HhU640dvD/d\",\"vip_type\":\"30013\",\"vip_type_new\":\"30013\",\"vip_desc\":\"界面新闻官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876049251/0\",\"medal_info\":{\"type_id\":4,\"medal_id\":8,\"medal_level\":1,\"medal_name\":\"日积月累30天\",\"medal_desc\":\"累计发表评论30天\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0\"}},\"interation_info\":{\"comment_id\":\"1261228605299212\",\"commet_num\":10,\"read_num\":8959,\"like_num\":15,\"collect_num\":37,\"share_num\":63,\"share_wechat_num\":49},\"doc_info\":{\"first_cate_id\":\"32\",\"first_cate_name\":\"house\",\"sec_cate_id\":\"3205\",\"sec_cate_name\":\"house_zhengce\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_870492/0\",\"abstract\":\"12月28日，财政部、税务总局发布公告，进一步明确土地出让环节契税有关规定，自2027年1月1日起施行。公告明确，契税计税依据不包括依法依规减免的城市基础设施配套费，纳税人因分期、逾期支付土地出让金产生的利息、违约金应计入计税依据。\",\"title\":\"细化计税依据！两部门发文明确契税有关事项，明年1月1日施行\",\"operation_signal\":{\"tags\":[\"domainhot\",\"importnews\"]}},\"desc\":\"12月28日，财政部、税务总局发布公告，进一步明确土地出让环节契税有关规定，自2027年1月1日起施行。公告明确，契税计税依据不包括依法依规减免的城市基础设施配套费，纳税人因分期、逾期支付土地出让金产生的利息、违约金应计入计税依据。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"房产\",\"cate1_en_name\":\"house\",\"cate1_id\":\"20069585\",\"cate2_name\":\"房产知识\",\"cate2_id\":\"25017757\"},\"declare\":{},\"pub_info\":{\"source\":\"2\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"细化计税依据！两部门发文明确契税有关事项，明年1月1日施行\",\"share_subtitle\":\"记者 辛圆12月28日，财政部、税务总局对外发布公告，根据《中华人民共和国契税法》相关规定，进一步明确土地出让环节契税有关规定，增强契税政策确定性。公告自2027年1月1日起施行，公告所列契税有关事项，在公告实施前已经发生的，不再按本公告规定进行税收调整。此次发布的公告对实践中一些适用契税政策的情形进行了明确...\"},\"long_summary\":\"12月28日，财政部、税务总局对外发布公告，根据《中华人民共和国契税法》相关规定，进一步明确土地出让环节契税有关规定，增强契税政策确定性。公告自2027年1月1日起施行，公告所列契税有关事项，在公告实施前已经发生的，不再按本公告规定进行税收调整。此次发布的公告对实践中一些适用契税政策的情形进行了明确：明确契税计税依据不包括依法依规减免的城市基础设施配套费。公告还明确，纳税人因分期、逾期支付土地出让金产生的利息、违约金，应计入契税计税依据。\",\"comment_info\":[{\"head_url\":\"http://p.qpic.cn/user_pic/0/ibeIPll8STwhoPHS2O9ThTg_1691396241783788750/76\",\"nick\":\"海之深\",\"reply_content\":\"既往的新房买卖环节契税不是开发商和购房者各担百分之一吗？ @元宝\",\"comment_id\":\"1261228605299212\",\"orig_id\":\"7543299191604449542\",\"relation\":\"7543299191604449542\"}]},{\"id\":\"20261228A0EBY000\",\"articletype\":\"0\",\"title\":\"金价巨震这一年，谁在“悄悄”买黄金？\",\"pic_style\":0,\"publish_time\":\"2026-12-28 17:33:11\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_870492/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0EBY000\",\"url\":\"https://view.inews.qq.com/a/20261228A0EBY000\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0EBY000\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0EBY000\"},\"media_info\":{\"chl_id\":\"1233\",\"chl_name\":\"21世纪经济报道\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/8774516139_200200/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/8774516139_200200/0\",\"mrk\":\"提供财经资讯、商业故事、各界观点，关注制度建设。\",\"last_art_update\":\"1798473802\",\"uin\":\"ec8e9a614b80a84ab6bc1b0fde2ae4f35c\",\"encoded_suid\":\"8QMc1nxf7YwUvjY=\",\"vip_type\":\"20006\",\"vip_type_new\":\"20006\",\"vip_desc\":\"21世纪经济报道官方账号\",\"vip_icon\":\"https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0\",\"medal_info\":{\"type_id\":27,\"medal_id\":41,\"medal_level\":1,\"medal_name\":\"名扬四海\",\"medal_desc\":\"腾讯新闻粉丝数达到10w\",\"night_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465649134/0\",\"daytime_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465648183/0\"},\"vip_site_introduction\":\"南财研选\"},\"interation_info\":{\"comment_id\":\"1261228605330424\",\"read_num\":575,\"like_num\":1,\"collect_num\":4,\"share_num\":6,\"share_wechat_num\":3},\"doc_info\":{\"first_cate_id\":\"12\",\"first_cate_name\":\"finance\",\"sec_cate_id\":\"1215\",\"sec_cate_name\":\"finance_metal\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_870492/0\",\"abstract\":\"2026年金价巨震，从年初1256元/克高点跌至12月797元/克，回落逾三成。从消费端来看，传统珠宝店关店收缩，古法黄金品牌逆势扩张。市场方面，紫金矿业、山东黄金等上游矿企依然通过回购、扩产和资源并购释放长期信号。\",\"title\":\"金价巨震这一年，谁在“悄悄”买黄金？\",\"operation_signal\":{\"tags\":[\"importnews\"]}},\"desc\":\"2026年金价巨震，从年初1256元/克高点跌至12月797元/克，回落逾三成。从消费端来看，传统珠宝店关店收缩，古法黄金品牌逆势扩张。市场方面，紫金矿业、山东黄金等上游矿企依然通过回购、扩产和资源并购释放长期信号。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"财经\",\"cate1_en_name\":\"finance\",\"cate1_id\":\"20003038\",\"cate2_name\":\"金融\",\"cate2_id\":\"6905260\"},\"declare\":{},\"pub_info\":{\"source\":\"2\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"广东\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"金价巨震这一年，谁在“悄悄”买黄金？\",\"share_subtitle\":\"21世纪经济报道记者 凌晨 金价波动，谁在吃肉？ 2026年开年，全球黄金市场迎来爆发式行情。 1月29日，上海黄金交易所现货黄金盘中冲至1256元/克。当天收报1243.02元/克。 国际金价上涨一次，金饰门店便换一次价格牌。1月末，周大福、周生生、老凤祥、老庙等多个品牌金饰克价一度冲上1700元。 谁也没想到，此后数月，金价进...\"},\"long_summary\":\"金价波动，谁在吃肉？2026年开年，全球黄金市场迎来爆发式行情。1月29日，上海黄金交易所现货黄金盘中冲至1256元/克。当天收报1243.02元/克。国际金价上涨一次，金饰门店便换一次价格牌。1月末，周大福、周生生、老凤祥、老庙等多个品牌金饰克价一度冲上1700元。谁也没想到，此后数月，金价进入高位震荡下行区间。2026年2月初，上海黄金交易所因国际金价剧烈波动，紧急上调了黄金相关合约的保证金比例和涨跌停板‌幅度。随后金价波动下行，7、8月短暂反弹后，价格在四季度再次失速。\",\"comment_info\":[{\"head_url\":\"http://p.qpic.cn/user_pic/0/wNDpiaADH7du4NBgjJRHgicg_1657008751466838996/76\",\"nick\":\"海边的卡夫卡\",\"reply_content\":\"@元宝 @较真AI 央行这一年买了多少黄金啊？亏了多少\",\"comment_id\":\"1261228605330424\",\"orig_id\":\"7543263795871833508\",\"relation\":\"7543263795871833508\"}]},{\"id\":\"20261228A0GI8Z00\",\"articletype\":\"0\",\"title\":\"英伟达重组AI芯片测试团队，应对GPU复杂度飙升\",\"pic_style\":0,\"publish_time\":\"2026-12-28 20:07:10\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_bt/OnX4GdtTV4oXEhHSDDHMqa6ysJNiZmnQbbJAbXD3a3GOMAA/0\",\"img_count\":2},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0GI8Z00\",\"url\":\"https://view.inews.qq.com/a/20261228A0GI8Z00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0GI8Z00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0GI8Z00\"},\"media_info\":{\"chl_id\":\"1355\",\"chl_name\":\"华尔街见闻\",\"icon\":\"https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0\",\"sicon\":\"https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0\",\"mrk\":\"全球视野、专业快速  \\n对金融和重要商业信息的专业梳理走在行业前列\",\"last_art_update\":\"0\",\"uin\":\"ecabda1b71241eb3d0\",\"encoded_suid\":\"8QMf2HZV5I0a\",\"vip_type\":\"30012\",\"vip_type_new\":\"30012\",\"vip_desc\":\"华尔街见闻官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876051701/0\",\"medal_info\":{\"type_id\":51,\"medal_id\":73,\"medal_level\":1,\"medal_name\":\"阅读天数100天\",\"medal_desc\":\"累计登录100天达成成就\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0\"},\"vip_site_introduction\":\"全球要闻、宏观趋势犀利解读\"},\"interation_info\":{\"comment_id\":\"1261228605431907\",\"commet_num\":2,\"read_num\":97,\"like_num\":1,\"share_num\":2,\"share_wechat_num\":1},\"doc_info\":{\"first_cate_id\":\"16\",\"first_cate_name\":\"tech\",\"sec_cate_id\":\"1607\",\"sec_cate_name\":\"tech_communication\"},\"short_title\":\"英伟达重组AI芯片测试团队，应对GPU复杂度飙升\",\"update_time\":\"2026-12-29 01:41:59\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_bt/OnX4GdtTV4oXEhHSDDHMqa6ysJNiZmnQbbJAbXD3a3GOMAA/0\",\"abstract\":\"英伟达本月早些时候宣布重组系统级测试部门，原负责芯片测试方法开发的Liang Xue升任总监，将监督GPU及其他处理器的测试团队并评估芯片性能。随着GPU设计日趋复杂、产品线扩张，出厂前的这道把关正变得更关键。\",\"title\":\"英伟达重组AI芯片测试团队，应对GPU复杂度飙升\",\"operation_signal\":{\"tags\":[\"importnews\"]}},\"desc\":\"英伟达本月早些时候宣布重组系统级测试部门，原负责芯片测试方法开发的Liang Xue升任总监，将监督GPU及其他处理器的测试团队并评估芯片性能。随着GPU设计日趋复杂、产品线扩张，出厂前的这道把关正变得更关键。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"科技\",\"cate1_en_name\":\"tech\",\"cate1_id\":\"20786087\",\"cate2_name\":\"人工智能\",\"cate2_id\":\"8441946\"},\"declare\":{},\"pub_info\":{\"source\":\"2\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"上海\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"芯片出厂前“实测大考”升级！英伟达重组AI芯片测试团队，应对GPU复杂度飙升\",\"share_subtitle\":\"随着AI芯片设计日益复杂、产品迭代提速，英伟达正在调整出厂前的测试组织架构，以加强对产品质量的把关。据媒体28日援引一位知情人士报道，英伟达正重组旗下系统级测试（System Level Test，SLT）部门。该部门负责在模拟真实使用场景的条件下测试芯片，力求在产品交付客户前发现问题。此次重组于本月早些时候宣布。Liang X...\"},\"long_summary\":\"随着AI芯片设计日益复杂、产品迭代提速，英伟达正在调整出厂前的测试组织架构，以加强对产品质量的把关。据媒体28日援引一位知情人士报道，英伟达正重组旗下系统级测试部门。该部门负责在模拟真实使用场景的条件下测试芯片，力求在产品交付客户前发现问题。此次重组于本月早些时候宣布。Liang Xue将领导SLT内部的一个产品开发工程团队，职责范围进一步扩大。英伟达发言人拒绝置评。重组消息传出之际，英伟达股价正面临外部压力。他将负责监督GPU及英伟达其他处理器的测试团队，并评估芯片性能。\"},{\"id\":\"20261228A0CNW500\",\"articletype\":\"0\",\"title\":\"台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%\",\"pic_style\":0,\"publish_time\":\"2026-12-28 16:53:42\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_870492/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0CNW500\",\"url\":\"https://view.inews.qq.com/a/20261228A0CNW500\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0CNW500\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0CNW500\"},\"media_info\":{\"chl_id\":\"1355\",\"chl_name\":\"华尔街见闻\",\"icon\":\"https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0\",\"sicon\":\"https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0\",\"mrk\":\"全球视野、专业快速  \\n对金融和重要商业信息的专业梳理走在行业前列\",\"last_art_update\":\"0\",\"uin\":\"ecabda1b71241eb3d0\",\"encoded_suid\":\"8QMf2HZV5I0a\",\"vip_type\":\"30012\",\"vip_type_new\":\"30012\",\"vip_desc\":\"华尔街见闻官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876051701/0\",\"medal_info\":{\"type_id\":51,\"medal_id\":73,\"medal_level\":1,\"medal_name\":\"阅读天数100天\",\"medal_desc\":\"累计登录100天达成成就\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0\"},\"vip_site_introduction\":\"全球要闻、宏观趋势犀利解读\"},\"interation_info\":{\"comment_id\":\"1261228605252597\",\"read_num\":93,\"share_num\":2,\"share_wechat_num\":1},\"doc_info\":{\"first_cate_id\":\"12\",\"first_cate_name\":\"finance\",\"sec_cate_id\":\"1205\",\"sec_cate_name\":\"finance_gangtienengyuan\"},\"short_title\":\"台积电被曝敲定2027年涨价定案：先进制程涨幅约5%至10%\",\"update_time\":\"2026-12-29 01:41:59\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_870492/0\",\"abstract\":\"据台媒12月28日报道，业界传出台积电2027年调涨报价已定案，先进制程涨幅预计约5%至10%，具体幅度根据制程节点及晶圆采购量有所不同。台积电2纳米及A16制程产能供不应求，业内传出2纳米客户订单已排至2028年以后。\",\"title\":\"台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%\",\"operation_signal\":{\"tags\":[\"importnews\"]}},\"desc\":\"据台媒12月28日报道，业界传出台积电2027年调涨报价已定案，先进制程涨幅预计约5%至10%，具体幅度根据制程节点及晶圆采购量有所不同。台积电2纳米及A16制程产能供不应求，业内传出2纳米客户订单已排至2028年以后。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"科技\",\"cate1_en_name\":\"tech\",\"cate1_id\":\"20786087\",\"cate2_name\":\"IT半导体\",\"cate2_id\":\"65998493\"},\"declare\":{},\"pub_info\":{\"source\":\"2\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"上海\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%，2纳米订单排到2028年以后\",\"share_subtitle\":\"台积电先进制程涨价预期进一步升温。随着2027年临近，市场再度传出台积电已敲定新一轮涨价方案，先进制程涨幅预计约为5%至10%，但具体幅度将根据客户采用的制程节点及晶圆采购量有所不同。据中国台湾省《经济日报》12月28日报道，业界传出台积电2027年调涨报价已定案，主要是为了反映生产成本上升。不过，业内人士认为，未...\"},\"long_summary\":\"台积电先进制程涨价预期进一步升温。随着2027年临近，市场再度传出台积电已敲定新一轮涨价方案，先进制程涨幅预计约为5%至10%，但具体幅度将根据客户采用的制程节点及晶圆采购量有所不同。据中国台湾省《经济日报》12月28日报道，业界传出台积电2027年调涨报价已定案，主要是为了反映生产成本上升。不过，业内人士认为，未来四年台积电的定价能力仍不是主要问题，真正值得关注的是产能扩张速度、美国出口管制政策以及市场需求变化。业内此前传出，台积电2纳米家族的客户订单已排至2028年以后。\"},{\"id\":\"20261228A0D8MF00\",\"articletype\":\"0\",\"title\":\"DeepSeek研究员：不能“大睡”，今年来了很多华为卡\",\"pic_style\":0,\"publish_time\":\"2026-12-28 23:09:42\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_870492/0\",\"img_count\":2},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0D8MF00\",\"url\":\"https://view.inews.qq.com/a/20261228A0D8MF00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0D8MF00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0D8MF00\"},\"media_info\":{\"chl_id\":\"5178949\",\"chl_name\":\"第一财经\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/1915096590_200200/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/1915096590_200200/0\",\"mrk\":\"第一财经 专业创造价值\",\"last_art_update\":\"0\",\"uin\":\"ecb32b1c3f90cad4af2eaa2ba2609c8d33\",\"encoded_suid\":\"8QMd3ndU5IEcuTzd\",\"vip_type\":\"30013\",\"vip_type_new\":\"30013\",\"vip_desc\":\"第一财经官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876049251/0\",\"medal_info\":{\"type_id\":27,\"medal_id\":41,\"medal_level\":1,\"medal_name\":\"名扬四海\",\"medal_desc\":\"腾讯新闻粉丝数达到10w\",\"night_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465649134/0\",\"daytime_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465648183/0\"},\"vip_site_introduction\":\"大咖星选+公告解码+行研精选+第一财经杂志\"},\"interation_info\":{\"comment_id\":\"1261228605279463\",\"commet_num\":212,\"read_num\":103353,\"like_num\":493,\"collect_num\":582,\"share_num\":646,\"share_wechat_num\":524},\"doc_info\":{\"first_cate_id\":\"16\",\"first_cate_name\":\"tech\",\"sec_cate_id\":\"1605\",\"sec_cate_name\":\"tech_ai\"},\"update_time\":\"2026-12-29 01:41:59\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_870492/0\",\"abstract\":\"近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，认为AI的海啸逐渐吞没越来越多的领域，自己作为研究员还不能“大睡”。他透露，今年DeepSeek来了很多华为卡，团队将相关算子的MFU优化至95%以上。\",\"title\":\"DeepSeek研究员：不能“大睡”，今年来了很多华为卡\",\"operation_signal\":{\"tags\":[\"domainhot\",\"importnews\"]}},\"desc\":\"近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，认为AI的海啸逐渐吞没越来越多的领域，自己作为研究员还不能“大睡”。他透露，今年DeepSeek来了很多华为卡，团队将相关算子的MFU优化至95%以上。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"科技\",\"cate1_en_name\":\"tech\",\"cate1_id\":\"20786087\",\"cate2_name\":\"人工智能\",\"cate2_id\":\"8441946\"},\"declare\":{},\"pub_info\":{\"source\":\"2\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"上海\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"DeepSeek研究员：不能“大睡”，今年来了很多华为卡\",\"share_subtitle\":\"“我或许还宝刀未老，但这个时代的人们已经不用刀了。”近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，其有关AI的言论引起关注。他认为AI的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能“大睡”。他还预测在2027年，AI会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人...\"},\"long_summary\":\"我或许还宝刀未老，但这个时代的人们已经不用刀了。近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，其有关AI的言论引起关注。他认为AI的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能“大睡”。他还预测在2027年，AI会如重卡一样继续碾压一个个行业，RSI的飞轮也将继续旋转，逐渐把人类从AI进化的链条中摘除。他还透露，今年DeepSeek“来了很多华为卡”，团队将相关算子的MFU优化至95%以上。\",\"comment_info\":[{\"head_url\":\"http://p.qpic.cn/user_pic/0/sKBoeeibFTia3z8QMTKBpOIA_1671180730677752431/76\",\"nick\":\"陆个壹\",\"reply_content\":\"@元宝 你怎么看\",\"comment_id\":\"1261228605279463\",\"orig_id\":\"7543240441990630108\",\"relation\":\"7543240441990630108\"}]},{\"id\":\"20261228A0I78U00\",\"articletype\":\"0\",\"title\":\"古巴革命武装力量公告：将军事回应任何侵略\",\"pic_style\":0,\"publish_time\":\"2026-12-28 21:59:01\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_870492/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0I78U00\",\"url\":\"https://view.inews.qq.com/a/20261228A0I78U00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0I78U00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0I78U00\"},\"media_info\":{\"chl_id\":\"58\",\"chl_name\":\"央视新闻\",\"icon\":\"https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0\",\"sicon\":\"https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0\",\"mrk\":\"“央视新闻”是中央广播电视总台新闻新媒体旗舰账号，是重大新闻、突发事件和重要报道的总台首发账号。\",\"last_art_update\":\"0\",\"uin\":\"ec6993b8a9bd48215bee15e390bcc00f76\",\"encoded_suid\":\"8QMc3H5f7o0Uuj/Z\",\"vip_type\":\"20006\",\"vip_type_new\":\"20006\",\"vip_desc\":\"中央广播电视总台央视新闻官方账号\",\"vip_icon\":\"https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0\",\"medal_info\":{\"type_id\":69,\"medal_id\":107,\"medal_level\":1,\"medal_name\":\"2025阅读达人\",\"medal_desc\":\"2025年累计登录天数达到350天达成\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0\"}},\"interation_info\":{\"comment_id\":\"1261228605510958\",\"commet_num\":54,\"read_num\":34253,\"like_num\":94,\"collect_num\":31,\"share_num\":39,\"share_wechat_num\":23},\"doc_info\":{\"first_cate_id\":\"10\",\"first_cate_name\":\"mil\",\"sec_cate_id\":\"1003\",\"sec_cate_name\":\"mil_weapon\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_870492/0\",\"abstract\":\"当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。\",\"title\":\"古巴革命武装力量公告：将军事回应任何侵略\",\"operation_signal\":{\"tags\":[\"domainhot\",\"importnews\"]}},\"desc\":\"当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"军事\",\"cate1_en_name\":\"military\",\"cate1_id\":\"20737264\",\"cate2_name\":\"国外军情\",\"cate2_id\":\"63366241\"},\"declare\":{},\"pub_info\":{\"source\":\"6\",\"sub_source\":\"56\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"古巴革命武装力量：将军事回应任何侵略\",\"share_subtitle\":\"△哈瓦那街头当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。公告称，美国军用飞机当日凌晨袭击了革命武装力量企业系统的一处设施，造成相关基础设施损坏。这是一次有限打击，造成一人受伤。古巴消防部队扑灭了局部火情。公告称，古巴革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。革命政府以坚定、负责任和谨慎的态度行事，以免给军事升级提供借口，同时警告美国称，将根据国际法规定的正当防卫权，以武力回应任何侵略。国防全国委员会正在部署必要措施。公告称，这是一次有限但完全无理的攻击。美国政府使用的借口完全是诽谤和虚...\"},\"long_summary\":\"当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。2026中央广播电视总台版权所有。未经许可，请勿转载使用。\"},{\"id\":\"20261228A0CIG700\",\"articletype\":\"0\",\"title\":\"塞尔维亚新总统，是这位化疗药物和抗病毒药物专家\",\"pic_style\":0,\"publish_time\":\"2026-12-28 15:48:12\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_196130/0\",\"360x240\":\"https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_360240/0\",\"330x330\":\"https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_bt/O2U8oos0z8HWvDz_MSRnX82ok2TFeeRH1NtObgCbCVOh4AA/0\",\"img_count\":6},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0CIG700\",\"url\":\"https://view.inews.qq.com/a/20261228A0CIG700\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0CIG700\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0CIG700\"},\"media_info\":{\"chl_id\":\"5675509\",\"chl_name\":\"新民晚报\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/15493385304_200200/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/15493385304_200200/0\",\"mrk\":\"新民晚报飞进寻常百姓家，阅读上海的第一选择\",\"last_art_update\":\"1798466431\",\"uin\":\"ec0c8b8ae65f0550b9cb977697686602af\",\"encoded_suid\":\"8QMa3ntU6oEdvj8=\",\"vip_type\":\"30012\",\"vip_type_new\":\"30012\",\"vip_desc\":\"新民晚报官方账号\",\"vip_icon\":\"http://inews.gtimg.com/newsapp_ls/0/14876051701/0\",\"medal_info\":{\"type_id\":51,\"medal_id\":75,\"medal_level\":3,\"medal_name\":\"阅读天数365天\",\"medal_desc\":\"累计登录365天达成成就\",\"night_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107164657456_4134/0\",\"daytime_url\":\"https://inews.gtimg.com/newsapp_bt/0/0107164657456_4134/0\"}},\"interation_info\":{\"comment_id\":\"1261228605245543\",\"read_num\":183,\"like_num\":2},\"doc_info\":{\"first_cate_id\":\"3\",\"first_cate_name\":\"politics\",\"sec_cate_id\":\"301\",\"sec_cate_name\":\"politics_international\"},\"update_time\":\"2026-12-29 01:42:04\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_bt/O2U8oos0z8HWvDz_MSRnX82ok2TFeeRH1NtObgCbCVOh4AA/0\",\"abstract\":\"当地时间12月27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在总统选举中获胜，首轮得票率大幅超过50%。此前他长期从事有机化学研究，在化疗药物和抗病毒药物合成领域成果显著。\",\"title\":\"塞尔维亚新总统，是这位化疗药物和抗病毒药物专家\",\"operation_signal\":{\"tags\":[\"importnews\"]}},\"desc\":\"当地时间12月27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在总统选举中获胜，首轮得票率大幅超过50%。此前他长期从事有机化学研究，在化疗药物和抗病毒药物合成领域成果显著。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"国际\",\"cate1_en_name\":\"international\",\"cate1_id\":\"20778887\",\"cate2_name\":\"国际时政\",\"cate2_id\":\"60069011\"},\"declare\":{},\"pub_info\":{\"source\":\"0\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"上海\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"塞尔维亚新总统，是这位化疗药物和抗病毒药物专家\",\"share_subtitle\":\"从既往他的各种表态看，无论是法治重建、去政治化还是国家“去犯罪化”，这些动听之语，如今到了践行的时刻。 文 | 海上客武契奇的时代真的过去了吗？反正，随着12月27日塞尔维亚总统选举结果出炉，接下来塞尔维亚又将回到有正式总统的时代——此前，因武契奇辞去总统职务，塞尔维亚总统权力由议长代行，而这个议长也是刚刚走马上任的。1这是12月27日，萨伊契奇在塞尔维亚贝尔格莱德一处投票站投票后挥手致意 图：新华社据新华社报道，当地时间27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。根据“学生再次获胜”公民团体公布的数据，萨伊契奇在首...\"},\"long_summary\":\"武契奇的时代真的过去了吗？此前，因武契奇辞去总统职务，塞尔维亚总统权力由议长代行，而这个议长也是刚刚走马上任的。据新华社报道，当地时间27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。根据“学生再次获胜”公民团体公布的数据，萨伊契奇在首轮投票中胜出，得票率大幅超过50%，无须进入第二轮投票。说这位“契奇”一蹴而就赢得选举，并不为过！算不上小白。此前，他长期从事有机化学研究，特别是在化疗药物和抗病毒药物合成领域成果显著。\"},{\"id\":\"20261228A0HR3O00\",\"articletype\":\"0\",\"title\":\"孟加拉国前总理哈西娜表态回国引发巨大紧张\",\"pic_style\":0,\"publish_time\":\"2026-12-28 21:38:05\",\"pic_info\":{\"big_img\":[\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_870492/0\"],\"small_img\":[\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_294195/0\"],\"three_img\":[\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_197130/0\"],\"ls_img_exp_type\":\"1\",\"ext\":{\"196x130\":\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_196130/0\",\"360x240\":\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_360240/0\",\"330x330\":\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_330330/0\"},\"share_img\":\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_870492/0\"},\"link_info\":{\"share_url\":\"https://view.inews.qq.com/a/20261228A0HR3O00\",\"url\":\"https://view.inews.qq.com/a/20261228A0HR3O00\",\"short_url\":\"https://view.inews.qq.com/a/20261228A0HR3O00\",\"org_url\":\"https://view.inews.qq.com/a/20261228A0HR3O00\"},\"media_info\":{\"chl_id\":\"1048\",\"chl_name\":\"参考消息\",\"icon\":\"http://inews.gtimg.com/newsapp_ls/0/om_14205_100100/0\",\"sicon\":\"http://inews.gtimg.com/newsapp_ls/0/om_14205_100100/0\",\"mrk\":\"纵览全球媒体精华，关注参考消息。\",\"last_art_update\":\"0\",\"uin\":\"ecfe2439cdef4e0d354cf8549c557da1d8\",\"encoded_suid\":\"8QEf3X5d7YEcuTve7gR4\",\"vip_type\":\"20006\",\"vip_type_new\":\"20006\",\"vip_desc\":\"参考消息官方账号\",\"vip_icon\":\"https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0\",\"medal_info\":{\"type_id\":24,\"medal_id\":38,\"medal_level\":1,\"medal_name\":\"初露锋芒\",\"medal_desc\":\"腾讯新闻粉丝数达到100\",\"night_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465631212/0\",\"daytime_url\":\"http://inews.gtimg.com/newsapp_ls/0/14465629718/0\"}},\"interation_info\":{\"comment_id\":\"1261228605490036\",\"commet_num\":8,\"read_num\":4977,\"like_num\":16,\"collect_num\":7,\"share_num\":4,\"share_wechat_num\":2},\"doc_info\":{\"first_cate_id\":\"3\",\"first_cate_name\":\"politics\",\"sec_cate_id\":\"301\",\"sec_cate_name\":\"politics_international\"},\"short_title\":\"孟加拉国前总理哈西娜表态回国引发巨大紧张\",\"update_time\":\"2026-12-29 01:41:59\",\"news724_feature\":{\"flashnews_img\":\"https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_870492/0\",\"abstract\":\"参考消息网12月28日报道，孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境，这是她近两年半来首次公开露面。这位79岁的前领导人计划经边境口岸入境，孟加拉国总检察长警告她一旦踏入国境就将立即被逮捕，边境附近已部署囚车。\",\"title\":\"孟加拉国前总理哈西娜表态回国引发巨大紧张\",\"operation_signal\":{\"tags\":[\"domainhot\",\"importnews\"]}},\"desc\":\"参考消息网12月28日报道，孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境，这是她近两年半来首次公开露面。这位79岁的前领导人计划经边境口岸入境，孟加拉国总检察长警告她一旦踏入国境就将立即被逮捕，边境附近已部署囚车。\",\"safe_control\":{\"close_all_ad\":0,\"close_all_favorite\":0,\"close_all_rel\":0,\"close_share_pull\":0,\"close_relate_thing\":0,\"close_all_emoticon_comment\":0,\"political_option\":\"0\",\"pc_not_display\":\"\"},\"category\":{\"cate1_name\":\"国际\",\"cate1_en_name\":\"international\",\"cate1_id\":\"20778887\",\"cate2_name\":\"国际时政\",\"cate2_id\":\"60069011\"},\"declare\":{},\"pub_info\":{\"source\":\"2\",\"sub_source\":\"0\"},\"payment_info\":{},\"user_address\":\"北京\",\"dislike_options\":[{\"menu_id\":\"0\",\"menu_name\":\"不感兴趣\",\"menu_items\":[{\"type\":\"dislike_cp\",\"name\":\"不推荐该作者\",\"id\":\"40033\"},{\"type\":\"dislike_content\",\"name\":\"减少此类内容\",\"id\":\"40022\"}]}],\"cp_info\":{\"tnews_self_made\":-1},\"flag\":{},\"extra_property\":{},\"share_info\":{\"share_title\":\"孟前总理哈西娜回国引发巨大紧张\",\"share_subtitle\":\"参考消息网12月28日报道 据路透社12月28日报道，孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境。这是她近两年半来首次公开露面。此前她已表态计划回国，但此举引发争议。另据法新社12月27日报道，孟加拉国前总理哈西娜表示，她准备于28日结束在印度的流亡生活返回国内。此举无视孟加拉国内对她的死刑判决以及她抵...\"},\"long_summary\":\"孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境。这是她近两年半来首次公开露面。此前她已表态计划回国，但此举引发争议。另据法新社12月27日报道，孟加拉国前总理哈西娜表示，她准备于28日结束在印度的流亡生活返回国内。此举无视孟加拉国内对她的死刑判决以及她抵达后将被立即逮捕的威胁。这位79岁的前领导人计划通过贝纳博尔—佩特拉波尔边境口岸入境。报道称，贝纳博尔—佩特拉波尔边境口岸作为孟印两国之间重要的贸易通道，已演变为一场外交争端的紧张焦点，而印度拒绝引渡哈西娜的举动进一步加剧了这一争端。\"}],\"article_count\":14,\"sub_tab\":\"\"}],\"banner\":null}}\n",
+      "json": {
+        "ret": 0,
+        "msg": "ok",
+        "data": {
+          "id": "62571457",
+          "name": "早报",
+          "lead": "腾讯新闻每日精选的早报来了",
+          "cover": "",
+          "shareTitle": "腾讯新闻早报：古巴宣布与美国断交",
+          "shareAbstract": "每天早上6点30更新，看看一觉醒来发生了什么",
+          "sharePic": "http://inews.gtimg.com/newsapp_bt/0/14774620293/0",
+          "tagScene": 5,
+          "is724": false,
+          "is724Paper": true,
+          "head_cmsid": "",
+          "feed_style": 2,
+          "head_article": {
+            "live_info": null,
+            "title": "",
+            "img": null,
+            "pub_time": "",
+            "media_name": ""
+          },
+          "paperInfo": {
+            "type": 1,
+            "dayModeCover": "https://vfiles.gtimg.cn/wupload/qqnews_appcommon.app_724tag_toppaper/20220123_20r7wb49toj.png",
+            "nightModeCover": "https://vfiles.gtimg.cn/wupload/qqnews_appcommon.app_724tag_toppaper/20220123_xznhsrfosl.png",
+            "voiceTitle": "听听一觉醒来发生了什么",
+            "voiceUrl": [
+              "https://audio-static.inews.gtimg.com/opening-ending/62571457_kangge_opening.mp3",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0I23C00_d9b3c81b8b894889a13c1329cc078d45.mp3?sign=23c0bb3b9d24c5ef1a6aff544c983035&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0IHWK00_688093383fdb4d8a9805319e63bf0e4e.mp3?sign=05b3ed7726942edd2f64ac0257af51fb&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0ELW500_c060325523af453fb90e8b19d43af64f.mp3?sign=dd8aab761702c187426e2f24e35dfc9f&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0H3YY00_89bcca4a8cb94308bd843a48afdd4277.mp3?sign=01efd5f9cbdf3911ce18d05e9a77f268&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0DEAR00_8c8199b6568b4d1db87ad26668622696.mp3?sign=dfb85922e21375ae6b3e104f62d5496d&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0GEQG00_6cb6fefa0f6744a7b724522175052c9d.mp3?sign=c30ac9bf01c1708c0481eb7ed4ba82d1&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0DNV000_1fdf3eded2b2481b803a43043374ca0e.mp3?sign=16a162dafd4e96f3c873f492381f3462&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0EBY000_b0d89cbed39a492fb8719f80015138f1.mp3?sign=4c2fc88fe22b5f3c238912dc41b2813b&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0GI8Z00_69e5538476fb4af1b5177a354fd1e75a.mp3?sign=6ed53e56ef5eaef06564610dc3666fae&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0CNW500_c248c564998a48efb764ef3389d9b5a1.mp3?sign=8ee9aa203ed30cf1bef4dc6b924408a0&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0D8MF00_c422605d3aef4916acf0903c1e449354.mp3?sign=9dbe7a0757b5819bcdc3ba00e5544cca&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0I78U00_06d9ef939155417f97512ce502a379f6.mp3?sign=05d3b96ce77026e8a8940e557c7593f7&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0CIG700_30c4eb72faac470ea1a64ddfe0742f5b.mp3?sign=ff9dad2d0b3da22a335c17c6f9e2e8c5&t=1798479724",
+              "https://audio.inews.gtimg.com/ol/kangge_1_20261228A0HR3O00_92ddda9678c14825a5a998f1c492e5d2.mp3?sign=65dfd275dfda63ce1bbee3e8b62d60f0&t=1798479724",
+              "https://audio-static.inews.gtimg.com/opening-ending/62571457_kangge_ending.mp3"
+            ],
+            "date": "12/29"
+          },
+          "h5": {
+            "url": "",
+            "height": ""
+          },
+          "relateTagInfo": null,
+          "relateEvent": null,
+          "tabs": [
+            {
+              "id": "",
+              "channel_id": "news_news_tagbottom",
+              "name": "综合",
+              "source": "",
+              "type": "integration",
+              "articleList": [
+                {
+                  "id": "20261228A0I23C00",
+                  "articletype": "0",
+                  "title": "古巴宣布与美国断交",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 22:00:44",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_870492/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0I23C00",
+                    "url": "https://view.inews.qq.com/a/20261228A0I23C00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0I23C00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0I23C00"
+                  },
+                  "media_info": {
+                    "chl_id": "58",
+                    "chl_name": "央视新闻",
+                    "icon": "https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0",
+                    "sicon": "https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0",
+                    "mrk": "“央视新闻”是中央广播电视总台新闻新媒体旗舰账号，是重大新闻、突发事件和重要报道的总台首发账号。",
+                    "last_art_update": "0",
+                    "uin": "ec6993b8a9bd48215bee15e390bcc00f76",
+                    "encoded_suid": "8QMc3H5f7o0Uuj/Z",
+                    "vip_type": "20006",
+                    "vip_type_new": "20006",
+                    "vip_desc": "中央广播电视总台央视新闻官方账号",
+                    "vip_icon": "https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0",
+                    "medal_info": {
+                      "type_id": 69,
+                      "medal_id": 107,
+                      "medal_level": 1,
+                      "medal_name": "2025阅读达人",
+                      "medal_desc": "2025年累计登录天数达到350天达成",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605504280",
+                    "commet_num": 478,
+                    "read_num": 196401,
+                    "like_num": 650,
+                    "collect_num": 154,
+                    "share_num": 319,
+                    "share_wechat_num": 201
+                  },
+                  "doc_info": {
+                    "first_cate_id": "3",
+                    "first_cate_name": "politics",
+                    "sec_cate_id": "301",
+                    "sec_cate_name": "politics_international"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/O2ZOUXlzVhoyUA8LDiPV8IeoODkwVtBhZQ2YaDHonQSmsAA_870492/0",
+                    "abstract": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布，美国外交人员必须立即撤离古巴领土。”",
+                    "title": "古巴宣布与美国断交",
+                    "operation_signal": {
+                      "tags": [
+                        "domainhot",
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布，美国外交人员必须立即撤离古巴领土。”",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "国际",
+                    "cate1_en_name": "international",
+                    "cate1_id": "20778887",
+                    "cate2_name": "国际时政",
+                    "cate2_id": "60069011"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "6",
+                    "sub_source": "56"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "视频丨古巴宣布与美国断交",
+                    "share_subtitle": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布，美国外交人员必须立即撤离古巴领土。”罗德里格斯还说，暂停古巴移民的遣返航班。截至目前，美国方面尚未就此作出公开回应。（总台记者 马天静）2026中央广播电视总台版权所有。未经许可，请勿转载使用。"
+                  },
+                  "long_summary": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。2026中央广播电视总台版权所有。未经许可，请勿转载使用。",
+                  "comment_info": [
+                    {
+                      "head_url": "http://p.qpic.cn/user_pic/0/1758183107897543502/243",
+                      "nick": "布讲栗猫劳思",
+                      "reply_content": "才知道他们有外交关系…[汗]",
+                      "comment_id": "1261228605504280",
+                      "orig_id": "7543322721652212775",
+                      "relation": "7543322721652212775"
+                    }
+                  ]
+                },
+                {
+                  "id": "20261228A0IHWK00",
+                  "articletype": "0",
+                  "title": "特朗普称可能会对古巴发动更多军事打击",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 22:31:58",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_196130/0",
+                      "360x240": "https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_360240/0",
+                      "330x330": "https://inews.gtimg.com/om_ls/O24x1oSEfWr8K7o9bDmmw02imomi4U4EtqtF4bHlO4vWYAA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_bt/OP-Z9f_OMqPK91GHI5AI0fgpfb4mnUOjqnujEj5JyXwloAA/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0IHWK00",
+                    "url": "https://view.inews.qq.com/a/20261228A0IHWK00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0IHWK00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0IHWK00"
+                  },
+                  "media_info": {
+                    "chl_id": "58",
+                    "chl_name": "央视新闻",
+                    "icon": "https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0",
+                    "sicon": "https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0",
+                    "mrk": "“央视新闻”是中央广播电视总台新闻新媒体旗舰账号，是重大新闻、突发事件和重要报道的总台首发账号。",
+                    "last_art_update": "0",
+                    "uin": "ec6993b8a9bd48215bee15e390bcc00f76",
+                    "encoded_suid": "8QMc3H5f7o0Uuj/Z",
+                    "vip_type": "20006",
+                    "vip_type_new": "20006",
+                    "vip_desc": "中央广播电视总台央视新闻官方账号",
+                    "vip_icon": "https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0",
+                    "medal_info": {
+                      "type_id": 69,
+                      "medal_id": 107,
+                      "medal_level": 1,
+                      "medal_name": "2025阅读达人",
+                      "medal_desc": "2025年累计登录天数达到350天达成",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605524772",
+                    "read_num": 78,
+                    "share_num": 3,
+                    "share_wechat_num": 2
+                  },
+                  "doc_info": {
+                    "first_cate_id": "10",
+                    "first_cate_name": "mil",
+                    "sec_cate_id": "1002",
+                    "sec_cate_name": "mil_huanqiujunqing"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_bt/OP-Z9f_OMqPK91GHI5AI0fgpfb4mnUOjqnujEj5JyXwloAA/0",
+                    "abstract": "当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。",
+                    "title": "特朗普称可能会对古巴发动更多军事打击",
+                    "operation_signal": {
+                      "tags": [
+                        "importnews",
+                        "domainhot"
+                      ]
+                    }
+                  },
+                  "desc": "当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "军事",
+                    "cate1_en_name": "military",
+                    "cate1_id": "20737264",
+                    "cate2_name": "国外军情",
+                    "cate2_id": "63366241"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "6",
+                    "sub_source": "56"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        },
+                        {
+                          "type": "dislike_block",
+                          "name": "不推荐: 特朗普",
+                          "id": "6410375"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "特朗普称可能会对古巴发动更多军事打击",
+                    "share_subtitle": "当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。古巴外交部官员当天在社交媒体上称古巴“终将胜利”。（总台记者 马天静） 2026中央广播电视总台版权所有。未经许可，请勿转载使用。"
+                  },
+                  "long_summary": "美国可能会对古巴发动更多军事打击。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。古巴外交部官员当天在社交媒体上称古巴“终将胜利”。"
+                },
+                {
+                  "id": "20261228A0ELW500",
+                  "articletype": "0",
+                  "title": "古巴、俄罗斯、伊朗 、巴西，谴责美国",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 17:45:58",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_870492/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0ELW500",
+                    "url": "https://view.inews.qq.com/a/20261228A0ELW500",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0ELW500",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0ELW500"
+                  },
+                  "media_info": {
+                    "chl_id": "11626",
+                    "chl_name": "政事儿",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/58748546_100100/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/58748546_100100/0",
+                    "mrk": "新京报时政新闻部微信公众号",
+                    "last_art_update": "0",
+                    "uin": "ec715f0453380edc54f7d65194336fa97c",
+                    "encoded_suid": "8QMc3nhf64YVuTjZ",
+                    "vip_type": "30013",
+                    "vip_type_new": "30013",
+                    "vip_desc": "新京报政事儿官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876049251/0",
+                    "medal_info": {
+                      "type_id": 24,
+                      "medal_id": 38,
+                      "medal_level": 1,
+                      "medal_name": "初露锋芒",
+                      "medal_desc": "腾讯新闻粉丝数达到100",
+                      "night_url": "http://inews.gtimg.com/newsapp_ls/0/14465631212/0",
+                      "daytime_url": "http://inews.gtimg.com/newsapp_ls/0/14465629718/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605343317",
+                    "commet_num": 279,
+                    "read_num": 76464,
+                    "like_num": 200,
+                    "collect_num": 88,
+                    "share_num": 133,
+                    "share_wechat_num": 98
+                  },
+                  "doc_info": {
+                    "first_cate_id": "10",
+                    "first_cate_name": "mil",
+                    "sec_cate_id": "1002",
+                    "sec_cate_name": "mil_huanqiujunqing"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/OqViArNEYkZ3937lkTjgr2PgS3qGEMUWu7kUV2MScPNT0AA_870492/0",
+                    "abstract": "12月28日，在美国对古巴军事设施发动打击后，古巴通讯部发文谴责美国发动侵略，称侵略行径违反国际法。俄罗斯总统助理乌沙科夫、伊朗外交部发言人巴加埃分别表态强烈谴责，巴西总统府机构关系秘书处部长称攻击古巴就是攻击整个拉丁美洲的主权。",
+                    "title": "古巴、俄罗斯、伊朗 、巴西，谴责美国",
+                    "operation_signal": {
+                      "tags": [
+                        "importnews",
+                        "domainhot"
+                      ]
+                    }
+                  },
+                  "desc": "12月28日，在美国对古巴军事设施发动打击后，古巴通讯部发文谴责美国发动侵略，称侵略行径违反国际法。俄罗斯总统助理乌沙科夫、伊朗外交部发言人巴加埃分别表态强烈谴责，巴西总统府机构关系秘书处部长称攻击古巴就是攻击整个拉丁美洲的主权。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "国际",
+                    "cate1_en_name": "international",
+                    "cate1_id": "20778887",
+                    "cate2_name": "国际时政",
+                    "cate2_id": "60069011"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "1",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "古巴、俄罗斯、伊朗 、巴西，谴责美国",
+                    "share_subtitle": "在美国对古巴军事设施发动打击后，古巴通讯部28日在社交媒体上发文，谴责美国发动侵略。古巴通讯部写道：“我们要求尊重古巴主权。这种侵略行径违反了国际法。”俄罗斯：俄方对此强烈谴责俄罗斯总统助理乌沙科夫28日对俄媒体表示，美国对古巴军事设施的打击是蓄意挑起的侵略，俄方对此强烈谴责，并将进一步了解情况。乌沙科..."
+                  },
+                  "long_summary": "在美国对古巴军事设施发动打击后，古巴通讯部28日在社交媒体上发文，谴责美国发动侵略。古巴通讯部写道：我们要求尊重古巴主权。这种侵略行径违反了国际法。俄罗斯总统助理乌沙科夫28日对俄媒体表示，美国对古巴军事设施的打击是蓄意挑起的侵略，俄方对此强烈谴责，并将进一步了解情况。当地时间28日，伊朗外交部发言人巴加埃在新闻发布会上表示，伊朗谴责美国针对古巴的军事侵略。巴加埃表示，美国针对古巴的军事行动公然违反了《联合国宪章》及国际法基本原则，伊朗对此予以最强烈的谴责。攻击古巴就是攻击整个拉丁美洲的主权。"
+                },
+                {
+                  "id": "20261228A0H3YY00",
+                  "articletype": "0",
+                  "title": "中央军委：坚决防止“带病当选”",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 20:46:17",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_870492/0",
+                    "img_count": 1
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0H3YY00",
+                    "url": "https://view.inews.qq.com/a/20261228A0H3YY00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0H3YY00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0H3YY00"
+                  },
+                  "media_info": {
+                    "chl_id": "18573430",
+                    "chl_name": "东部战区",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/11789196537_200200/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/11789196537_200200/0",
+                    "mrk": "中国人民解放军东部战区权威发布",
+                    "last_art_update": "0",
+                    "encoded_suid": "8QMc3ntb7oQesTfb",
+                    "vip_type": "30013",
+                    "vip_type_new": "30013",
+                    "vip_desc": "中国人民解放军东部战区官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876049251/0",
+                    "medal_info": {
+                      "type_id": 26,
+                      "medal_id": 40,
+                      "medal_level": 1,
+                      "medal_name": "万众瞩目",
+                      "medal_desc": "腾讯新闻粉丝数达到1w",
+                      "night_url": "http://inews.gtimg.com/newsapp_ls/0/14465644517/0",
+                      "daytime_url": "http://inews.gtimg.com/newsapp_ls/0/14465643388/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605460058",
+                    "commet_num": 19,
+                    "read_num": 36995,
+                    "like_num": 110,
+                    "collect_num": 54,
+                    "share_num": 103,
+                    "share_wechat_num": 44
+                  },
+                  "doc_info": {
+                    "first_cate_id": "3",
+                    "first_cate_name": "politics",
+                    "sec_cate_id": "302",
+                    "sec_cate_name": "politics_domestic"
+                  },
+                  "short_title": "中央军委：坚决防止“带病当选”",
+                  "update_time": "2026-12-29 01:41:57",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/Oulj0u8fWqPtBPQqVakGPCFHgErqJq0-HZnhUdfavHpG4AA_870492/0",
+                    "abstract": "中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。《通知》强调，严把人选廉洁关、作风关，落实廉洁把关各项规定，坚决防止“带病提名”、“带病当选”。",
+                    "title": "中央军委：坚决防止“带病当选”",
+                    "operation_signal": {
+                      "tags": null
+                    }
+                  },
+                  "desc": "中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。《通知》强调，严把人选廉洁关、作风关，落实廉洁把关各项规定，坚决防止“带病提名”、“带病当选”。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "时政",
+                    "cate1_en_name": "politics",
+                    "cate1_id": "20059592",
+                    "cate2_name": "时政活动",
+                    "cate2_id": "64629623"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "1",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "江苏",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "中央军委发出通知  部署军队出席党的二十一大代表选举工作",
+                    "share_subtitle": "新华社北京12月28日电 中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》（以下简称《通知》），对军队出席党的二十一大代表选举工作作出部署。 党的二十一大，是我们党在基本实现社会主义现代化的关键时期、向第二个百年奋斗目标进军新征程上召开的一次十分重要的代表大会，是党和国家政治生活中的一件大事..."
+                  },
+                  "long_summary": "中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。党的二十一大，是我们党在基本实现社会主义现代化的关键时期、向第二个百年奋斗目标进军新征程上召开的一次十分重要的代表大会，是党和国家政治生活中的一件大事。根据党中央有关精神，《通知》对军队出席党的二十一大代表的条件、构成、产生程序、名额分配及选举工作的组织领导提出了明确要求。《通知》强调，军队出席党的二十一大代表的选举产生，采取自下而上、上下结合、反复酝酿、逐级遴选的办法进行。"
+                },
+                {
+                  "id": "20261228A0DEAR00",
+                  "articletype": "0",
+                  "title": "明年起我国将调整部分商品关税税率税目",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 16:37:24",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_870492/0",
+                    "img_count": 1
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0DEAR00",
+                    "url": "https://view.inews.qq.com/a/20261228A0DEAR00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0DEAR00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0DEAR00"
+                  },
+                  "media_info": {
+                    "chl_id": "1259",
+                    "chl_name": "央视财经",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/2330774608_200200/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/2330774608_200200/0",
+                    "mrk": "中央电视台财经频道（CCTV-2）是以专业财经信息为核心内容的频道。第一时间发布重要财经资讯，为您带来最权威的政策解读、最新鲜的市场资讯、最有价值的分析和观点。",
+                    "last_art_update": "0",
+                    "uin": "ec69696c4c2f0f84fe39728d33b6367c71",
+                    "encoded_suid": "8QMX3ndd74Yeuz0=",
+                    "vip_type": "20006",
+                    "vip_type_new": "20006",
+                    "vip_desc": "央视财经官方账号",
+                    "vip_icon": "https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0",
+                    "medal_info": {
+                      "type_id": 24,
+                      "medal_id": 38,
+                      "medal_level": 1,
+                      "medal_name": "初露锋芒",
+                      "medal_desc": "腾讯新闻粉丝数达到100",
+                      "night_url": "http://inews.gtimg.com/newsapp_ls/0/14465631212/0",
+                      "daytime_url": "http://inews.gtimg.com/newsapp_ls/0/14465629718/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "-1",
+                    "read_num": 1742,
+                    "like_num": 8,
+                    "collect_num": 8,
+                    "share_num": 9,
+                    "share_wechat_num": 7
+                  },
+                  "doc_info": {
+                    "first_cate_id": "12",
+                    "first_cate_name": "finance",
+                    "sec_cate_id": "1216",
+                    "sec_cate_name": "finance_macroeco"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/OWi45S1HL4XjufOfVikVFfwjZbvRM3hwNQQ80nxqUDqn0AA_870492/0",
+                    "abstract": "12月28日，国务院关税税则委员会发布《2027年关税调整方案》，自2027年1月1日起实施，对936项商品实施低于最惠国税率的进口暂定税率，降低燃料电池用气体扩散层等关键零部件、人工晶状体等医疗产品的进口关税。",
+                    "title": "明年起我国将调整部分商品关税税率税目",
+                    "operation_signal": {
+                      "tags": [
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "12月28日，国务院关税税则委员会发布《2027年关税调整方案》，自2027年1月1日起实施，对936项商品实施低于最惠国税率的进口暂定税率，降低燃料电池用气体扩散层等关键零部件、人工晶状体等医疗产品的进口关税。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "财经",
+                    "cate1_en_name": "finance",
+                    "cate1_id": "20003038",
+                    "cate2_name": "宏观经济",
+                    "cate2_id": "20534404"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "2",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "明年起我国将调整部分商品关税税率税目",
+                    "share_subtitle": "12月28日，国务院关税税则委员会发布《2027年关税调整方案》（以下简称《方案》）。《方案》将自2027年1月1日起实施。2027年对936项商品实施低于最惠国税率的进口暂定税率。一是加快发展新质生产力，助力构建以先进制造业为骨干的现代化产业体系，降低燃料电池用气体扩散层等关键零部件的进口关税。二是推进经济社会绿色低..."
+                  },
+                  "long_summary": "12月28日，国务院关税税则委员会发布《2027年关税调整方案》。《方案》将自2027年1月1日起实施。2027年对936项商品实施低于最惠国税率的进口暂定税率。调整后，税则共包括本国子目8982项。为持续推进高水平对外开放，根据我相关对外承诺，2027年继续对25项自由贸易协定或优惠贸易安排下、原产于35个国家或者地区的部分进口货物实施协定税率。为加强全球南方团结合作，共享发展机遇，2027年继续对部分国家实施特惠税率。继续给予42个与我建交的最不发达国家100%税目产品零关税待遇。"
+                },
+                {
+                  "id": "20261228A0GEQG00",
+                  "articletype": "0",
+                  "title": "“考公第一股”走到退市边缘 中公教育称管理层周末加班开会",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 22:18:20",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_870492/0",
+                    "img_count": 1
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0GEQG00",
+                    "url": "https://view.inews.qq.com/a/20261228A0GEQG00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0GEQG00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0GEQG00"
+                  },
+                  "media_info": {
+                    "chl_id": "1135",
+                    "chl_name": "经济观察报",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/68219713_100100/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/68219713_100100/0",
+                    "mrk": "经济观察报是专注于财经新闻与经济分析的全国性综合财经类媒体。聚焦商道、商技和商机，以锐度、悦读、广度的报道形成了权威的媒体公信力和影响力。",
+                    "last_art_update": "0",
+                    "encoded_suid": "8QMf2nlY7YUevTbQ",
+                    "vip_type": "30013",
+                    "vip_type_new": "30013",
+                    "vip_desc": "经济观察报官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876049251/0",
+                    "medal_info": {
+                      "type_id": 4,
+                      "medal_id": 8,
+                      "medal_level": 1,
+                      "medal_name": "日积月累30天",
+                      "medal_desc": "累计发表评论30天",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605427352",
+                    "commet_num": 5,
+                    "read_num": 1255,
+                    "like_num": 2,
+                    "collect_num": 4,
+                    "share_num": 13,
+                    "share_wechat_num": 10
+                  },
+                  "doc_info": {
+                    "first_cate_id": "12",
+                    "first_cate_name": "finance",
+                    "sec_cate_id": "1212",
+                    "sec_cate_name": "finance_hushenzhuban"
+                  },
+                  "short_title": "“考公第一股”走到退市边缘",
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/Oxsm6uTiHN8MLPr33fu2dJbhEXxNmOwH6Snozek1goSq0AA_870492/0",
+                    "abstract": "12月23日至28日，中公教育连续四个交易日跌停，12月28日盘中首次跌破1元，收于0.92元。公司公告称，若股票连续二十个交易日收盘价均低于1元，将触及交易类强制退市。中公教育表示，管理层一直在开会，如有维护股价相关动作会及时公告。",
+                    "title": "“考公第一股”走到退市边缘 中公教育称管理层周末加班开会",
+                    "operation_signal": {
+                      "tags": [
+                        "domainhot",
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "12月23日至28日，中公教育连续四个交易日跌停，12月28日盘中首次跌破1元，收于0.92元。公司公告称，若股票连续二十个交易日收盘价均低于1元，将触及交易类强制退市。中公教育表示，管理层一直在开会，如有维护股价相关动作会及时公告。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "财经",
+                    "cate1_en_name": "finance",
+                    "cate1_id": "20003038",
+                    "cate2_name": "商业公司",
+                    "cate2_id": "21102997"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "0",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "“考公第一股”走到退市边缘 中公教育称管理层周末加班开会",
+                    "share_subtitle": "记者 蔡越坤曾经凭借“不过包退”的协议班风靡公务员考试培训市场的中公教育科技股份有限公司（002607.SZ，下称“中公教育”），如今站在了退市风险的边缘。12月23日至28日，中公教育已经连续四个交易日跌停。值得关注的是，12月28日，该股在盘中首次跌破1元/股，最终收于0.92元/股。昔日的“考公第一股”拉响了强制退市警报。12月27日，中公教育披露《中公教育科技股份有限公司股票交易异常波动公告》。公告显示：公司股票于2026年12月23日、12月24日、12月25日连续三个交易日内，收盘价格涨跌幅偏离值累计达到-23.23%，属于《深圳证券交易所交易规则》规定的股票交易异常波动情形。根据..."
+                  },
+                  "long_summary": "曾经凭借“不过包退”的协议班风靡公务员考试培训市场的中公教育科技股份有限公司，如今站在了退市风险的边缘。12月23日至28日，中公教育已经连续四个交易日跌停。值得关注的是，12月28日，该股在盘中首次跌破1元/股，最终收于0.92元/股。昔日的“考公第一股”拉响了强制退市警报。面对股价持续下跌，12月28日，记者多次致电中公教育证券事务部联系电话，对方回复表示，公司管理层领导周末及周一一直在开会，如果有维护股价相关动作会及时对外公告。回看中公教育的发展历程，其曾经是国内考公培训市场的头部企业。",
+                  "comment_info": [
+                    {
+                      "head_url": "https://inews.gtimg.com/om_ls/OnU_l9rwwZApGTvpsgehJ__DJno4YW6gD7ZMsn3vdlqH0AA_200200/0",
+                      "nick": "元宝的好朋友",
+                      "reply_content": "@元宝 当年退费爽快，现在拖着不给，这退市危机下学员的钱还能追回来吗？除了开会还有啥实招吗？",
+                      "comment_id": "1261228605427352",
+                      "orig_id": "7543286642247234995",
+                      "relation": "7543286642247234995"
+                    }
+                  ]
+                },
+                {
+                  "id": "20261228A0DNV000",
+                  "articletype": "0",
+                  "title": "细化计税依据！两部门发文明确契税有关事项，明年1月1日施行",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 16:53:07",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_870492/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0DNV000",
+                    "url": "https://view.inews.qq.com/a/20261228A0DNV000",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0DNV000",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0DNV000"
+                  },
+                  "media_info": {
+                    "chl_id": "5564731",
+                    "chl_name": "界面新闻",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/1469734382_200200/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/1469734382_200200/0",
+                    "mrk": "界面是中国最大的商业新闻和社交平台，只服务于独立思考的人群",
+                    "last_art_update": "1798473809",
+                    "encoded_suid": "8QMc3HhU640dvD/d",
+                    "vip_type": "30013",
+                    "vip_type_new": "30013",
+                    "vip_desc": "界面新闻官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876049251/0",
+                    "medal_info": {
+                      "type_id": 4,
+                      "medal_id": 8,
+                      "medal_level": 1,
+                      "medal_name": "日积月累30天",
+                      "medal_desc": "累计发表评论30天",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0107170532213_9431/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605299212",
+                    "commet_num": 10,
+                    "read_num": 8959,
+                    "like_num": 15,
+                    "collect_num": 37,
+                    "share_num": 63,
+                    "share_wechat_num": 49
+                  },
+                  "doc_info": {
+                    "first_cate_id": "32",
+                    "first_cate_name": "house",
+                    "sec_cate_id": "3205",
+                    "sec_cate_name": "house_zhengce"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/O3WvdrNG4RyIt1VxBXE7wr_VVirt4gkRmtTxf90egkBvsAA_870492/0",
+                    "abstract": "12月28日，财政部、税务总局发布公告，进一步明确土地出让环节契税有关规定，自2027年1月1日起施行。公告明确，契税计税依据不包括依法依规减免的城市基础设施配套费，纳税人因分期、逾期支付土地出让金产生的利息、违约金应计入计税依据。",
+                    "title": "细化计税依据！两部门发文明确契税有关事项，明年1月1日施行",
+                    "operation_signal": {
+                      "tags": [
+                        "domainhot",
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "12月28日，财政部、税务总局发布公告，进一步明确土地出让环节契税有关规定，自2027年1月1日起施行。公告明确，契税计税依据不包括依法依规减免的城市基础设施配套费，纳税人因分期、逾期支付土地出让金产生的利息、违约金应计入计税依据。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "房产",
+                    "cate1_en_name": "house",
+                    "cate1_id": "20069585",
+                    "cate2_name": "房产知识",
+                    "cate2_id": "25017757"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "2",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "细化计税依据！两部门发文明确契税有关事项，明年1月1日施行",
+                    "share_subtitle": "记者 辛圆12月28日，财政部、税务总局对外发布公告，根据《中华人民共和国契税法》相关规定，进一步明确土地出让环节契税有关规定，增强契税政策确定性。公告自2027年1月1日起施行，公告所列契税有关事项，在公告实施前已经发生的，不再按本公告规定进行税收调整。此次发布的公告对实践中一些适用契税政策的情形进行了明确..."
+                  },
+                  "long_summary": "12月28日，财政部、税务总局对外发布公告，根据《中华人民共和国契税法》相关规定，进一步明确土地出让环节契税有关规定，增强契税政策确定性。公告自2027年1月1日起施行，公告所列契税有关事项，在公告实施前已经发生的，不再按本公告规定进行税收调整。此次发布的公告对实践中一些适用契税政策的情形进行了明确：明确契税计税依据不包括依法依规减免的城市基础设施配套费。公告还明确，纳税人因分期、逾期支付土地出让金产生的利息、违约金，应计入契税计税依据。",
+                  "comment_info": [
+                    {
+                      "head_url": "http://p.qpic.cn/user_pic/0/ibeIPll8STwhoPHS2O9ThTg_1691396241783788750/76",
+                      "nick": "海之深",
+                      "reply_content": "既往的新房买卖环节契税不是开发商和购房者各担百分之一吗？ @元宝",
+                      "comment_id": "1261228605299212",
+                      "orig_id": "7543299191604449542",
+                      "relation": "7543299191604449542"
+                    }
+                  ]
+                },
+                {
+                  "id": "20261228A0EBY000",
+                  "articletype": "0",
+                  "title": "金价巨震这一年，谁在“悄悄”买黄金？",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 17:33:11",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_870492/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0EBY000",
+                    "url": "https://view.inews.qq.com/a/20261228A0EBY000",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0EBY000",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0EBY000"
+                  },
+                  "media_info": {
+                    "chl_id": "1233",
+                    "chl_name": "21世纪经济报道",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/8774516139_200200/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/8774516139_200200/0",
+                    "mrk": "提供财经资讯、商业故事、各界观点，关注制度建设。",
+                    "last_art_update": "1798473802",
+                    "uin": "ec8e9a614b80a84ab6bc1b0fde2ae4f35c",
+                    "encoded_suid": "8QMc1nxf7YwUvjY=",
+                    "vip_type": "20006",
+                    "vip_type_new": "20006",
+                    "vip_desc": "21世纪经济报道官方账号",
+                    "vip_icon": "https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0",
+                    "medal_info": {
+                      "type_id": 27,
+                      "medal_id": 41,
+                      "medal_level": 1,
+                      "medal_name": "名扬四海",
+                      "medal_desc": "腾讯新闻粉丝数达到10w",
+                      "night_url": "http://inews.gtimg.com/newsapp_ls/0/14465649134/0",
+                      "daytime_url": "http://inews.gtimg.com/newsapp_ls/0/14465648183/0"
+                    },
+                    "vip_site_introduction": "南财研选"
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605330424",
+                    "read_num": 575,
+                    "like_num": 1,
+                    "collect_num": 4,
+                    "share_num": 6,
+                    "share_wechat_num": 3
+                  },
+                  "doc_info": {
+                    "first_cate_id": "12",
+                    "first_cate_name": "finance",
+                    "sec_cate_id": "1215",
+                    "sec_cate_name": "finance_metal"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/OPOL-tmC0IIH_-ESInspdgwtgaqJs_dZ2poAZWjwg4mYMAA_870492/0",
+                    "abstract": "2026年金价巨震，从年初1256元/克高点跌至12月797元/克，回落逾三成。从消费端来看，传统珠宝店关店收缩，古法黄金品牌逆势扩张。市场方面，紫金矿业、山东黄金等上游矿企依然通过回购、扩产和资源并购释放长期信号。",
+                    "title": "金价巨震这一年，谁在“悄悄”买黄金？",
+                    "operation_signal": {
+                      "tags": [
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "2026年金价巨震，从年初1256元/克高点跌至12月797元/克，回落逾三成。从消费端来看，传统珠宝店关店收缩，古法黄金品牌逆势扩张。市场方面，紫金矿业、山东黄金等上游矿企依然通过回购、扩产和资源并购释放长期信号。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "财经",
+                    "cate1_en_name": "finance",
+                    "cate1_id": "20003038",
+                    "cate2_name": "金融",
+                    "cate2_id": "6905260"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "2",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "广东",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "金价巨震这一年，谁在“悄悄”买黄金？",
+                    "share_subtitle": "21世纪经济报道记者 凌晨 金价波动，谁在吃肉？ 2026年开年，全球黄金市场迎来爆发式行情。 1月29日，上海黄金交易所现货黄金盘中冲至1256元/克。当天收报1243.02元/克。 国际金价上涨一次，金饰门店便换一次价格牌。1月末，周大福、周生生、老凤祥、老庙等多个品牌金饰克价一度冲上1700元。 谁也没想到，此后数月，金价进..."
+                  },
+                  "long_summary": "金价波动，谁在吃肉？2026年开年，全球黄金市场迎来爆发式行情。1月29日，上海黄金交易所现货黄金盘中冲至1256元/克。当天收报1243.02元/克。国际金价上涨一次，金饰门店便换一次价格牌。1月末，周大福、周生生、老凤祥、老庙等多个品牌金饰克价一度冲上1700元。谁也没想到，此后数月，金价进入高位震荡下行区间。2026年2月初，上海黄金交易所因国际金价剧烈波动，紧急上调了黄金相关合约的保证金比例和涨跌停板‌幅度。随后金价波动下行，7、8月短暂反弹后，价格在四季度再次失速。",
+                  "comment_info": [
+                    {
+                      "head_url": "http://p.qpic.cn/user_pic/0/wNDpiaADH7du4NBgjJRHgicg_1657008751466838996/76",
+                      "nick": "海边的卡夫卡",
+                      "reply_content": "@元宝 @较真AI 央行这一年买了多少黄金啊？亏了多少",
+                      "comment_id": "1261228605330424",
+                      "orig_id": "7543263795871833508",
+                      "relation": "7543263795871833508"
+                    }
+                  ]
+                },
+                {
+                  "id": "20261228A0GI8Z00",
+                  "articletype": "0",
+                  "title": "英伟达重组AI芯片测试团队，应对GPU复杂度飙升",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 20:07:10",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/OSusbPuQ2p0PiIot5ELo5FOM98m3zncZ1kkbY--ZqrZ78AA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_bt/OnX4GdtTV4oXEhHSDDHMqa6ysJNiZmnQbbJAbXD3a3GOMAA/0",
+                    "img_count": 2
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0GI8Z00",
+                    "url": "https://view.inews.qq.com/a/20261228A0GI8Z00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0GI8Z00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0GI8Z00"
+                  },
+                  "media_info": {
+                    "chl_id": "1355",
+                    "chl_name": "华尔街见闻",
+                    "icon": "https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0",
+                    "sicon": "https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0",
+                    "mrk": "全球视野、专业快速  \n对金融和重要商业信息的专业梳理走在行业前列",
+                    "last_art_update": "0",
+                    "uin": "ecabda1b71241eb3d0",
+                    "encoded_suid": "8QMf2HZV5I0a",
+                    "vip_type": "30012",
+                    "vip_type_new": "30012",
+                    "vip_desc": "华尔街见闻官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876051701/0",
+                    "medal_info": {
+                      "type_id": 51,
+                      "medal_id": 73,
+                      "medal_level": 1,
+                      "medal_name": "阅读天数100天",
+                      "medal_desc": "累计登录100天达成成就",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0"
+                    },
+                    "vip_site_introduction": "全球要闻、宏观趋势犀利解读"
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605431907",
+                    "commet_num": 2,
+                    "read_num": 97,
+                    "like_num": 1,
+                    "share_num": 2,
+                    "share_wechat_num": 1
+                  },
+                  "doc_info": {
+                    "first_cate_id": "16",
+                    "first_cate_name": "tech",
+                    "sec_cate_id": "1607",
+                    "sec_cate_name": "tech_communication"
+                  },
+                  "short_title": "英伟达重组AI芯片测试团队，应对GPU复杂度飙升",
+                  "update_time": "2026-12-29 01:41:59",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_bt/OnX4GdtTV4oXEhHSDDHMqa6ysJNiZmnQbbJAbXD3a3GOMAA/0",
+                    "abstract": "英伟达本月早些时候宣布重组系统级测试部门，原负责芯片测试方法开发的Liang Xue升任总监，将监督GPU及其他处理器的测试团队并评估芯片性能。随着GPU设计日趋复杂、产品线扩张，出厂前的这道把关正变得更关键。",
+                    "title": "英伟达重组AI芯片测试团队，应对GPU复杂度飙升",
+                    "operation_signal": {
+                      "tags": [
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "英伟达本月早些时候宣布重组系统级测试部门，原负责芯片测试方法开发的Liang Xue升任总监，将监督GPU及其他处理器的测试团队并评估芯片性能。随着GPU设计日趋复杂、产品线扩张，出厂前的这道把关正变得更关键。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "科技",
+                    "cate1_en_name": "tech",
+                    "cate1_id": "20786087",
+                    "cate2_name": "人工智能",
+                    "cate2_id": "8441946"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "2",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "上海",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "芯片出厂前“实测大考”升级！英伟达重组AI芯片测试团队，应对GPU复杂度飙升",
+                    "share_subtitle": "随着AI芯片设计日益复杂、产品迭代提速，英伟达正在调整出厂前的测试组织架构，以加强对产品质量的把关。据媒体28日援引一位知情人士报道，英伟达正重组旗下系统级测试（System Level Test，SLT）部门。该部门负责在模拟真实使用场景的条件下测试芯片，力求在产品交付客户前发现问题。此次重组于本月早些时候宣布。Liang X..."
+                  },
+                  "long_summary": "随着AI芯片设计日益复杂、产品迭代提速，英伟达正在调整出厂前的测试组织架构，以加强对产品质量的把关。据媒体28日援引一位知情人士报道，英伟达正重组旗下系统级测试部门。该部门负责在模拟真实使用场景的条件下测试芯片，力求在产品交付客户前发现问题。此次重组于本月早些时候宣布。Liang Xue将领导SLT内部的一个产品开发工程团队，职责范围进一步扩大。英伟达发言人拒绝置评。重组消息传出之际，英伟达股价正面临外部压力。他将负责监督GPU及英伟达其他处理器的测试团队，并评估芯片性能。"
+                },
+                {
+                  "id": "20261228A0CNW500",
+                  "articletype": "0",
+                  "title": "台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 16:53:42",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_870492/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0CNW500",
+                    "url": "https://view.inews.qq.com/a/20261228A0CNW500",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0CNW500",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0CNW500"
+                  },
+                  "media_info": {
+                    "chl_id": "1355",
+                    "chl_name": "华尔街见闻",
+                    "icon": "https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0",
+                    "sicon": "https://inews.gtimg.com/newsapp_ls/0/13987899414_200200/0",
+                    "mrk": "全球视野、专业快速  \n对金融和重要商业信息的专业梳理走在行业前列",
+                    "last_art_update": "0",
+                    "uin": "ecabda1b71241eb3d0",
+                    "encoded_suid": "8QMf2HZV5I0a",
+                    "vip_type": "30012",
+                    "vip_type_new": "30012",
+                    "vip_desc": "华尔街见闻官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876051701/0",
+                    "medal_info": {
+                      "type_id": 51,
+                      "medal_id": 73,
+                      "medal_level": 1,
+                      "medal_name": "阅读天数100天",
+                      "medal_desc": "累计登录100天达成成就",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0107165727766_9112/0"
+                    },
+                    "vip_site_introduction": "全球要闻、宏观趋势犀利解读"
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605252597",
+                    "read_num": 93,
+                    "share_num": 2,
+                    "share_wechat_num": 1
+                  },
+                  "doc_info": {
+                    "first_cate_id": "12",
+                    "first_cate_name": "finance",
+                    "sec_cate_id": "1205",
+                    "sec_cate_name": "finance_gangtienengyuan"
+                  },
+                  "short_title": "台积电被曝敲定2027年涨价定案：先进制程涨幅约5%至10%",
+                  "update_time": "2026-12-29 01:41:59",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/O0EVSO3l7av6laMnyuaG7dJuATouIsxZBz8CfEo61iiJ0AA_870492/0",
+                    "abstract": "据台媒12月28日报道，业界传出台积电2027年调涨报价已定案，先进制程涨幅预计约5%至10%，具体幅度根据制程节点及晶圆采购量有所不同。台积电2纳米及A16制程产能供不应求，业内传出2纳米客户订单已排至2028年以后。",
+                    "title": "台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%",
+                    "operation_signal": {
+                      "tags": [
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "据台媒12月28日报道，业界传出台积电2027年调涨报价已定案，先进制程涨幅预计约5%至10%，具体幅度根据制程节点及晶圆采购量有所不同。台积电2纳米及A16制程产能供不应求，业内传出2纳米客户订单已排至2028年以后。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "科技",
+                    "cate1_en_name": "tech",
+                    "cate1_id": "20786087",
+                    "cate2_name": "IT半导体",
+                    "cate2_id": "65998493"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "2",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "上海",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%，2纳米订单排到2028年以后",
+                    "share_subtitle": "台积电先进制程涨价预期进一步升温。随着2027年临近，市场再度传出台积电已敲定新一轮涨价方案，先进制程涨幅预计约为5%至10%，但具体幅度将根据客户采用的制程节点及晶圆采购量有所不同。据中国台湾省《经济日报》12月28日报道，业界传出台积电2027年调涨报价已定案，主要是为了反映生产成本上升。不过，业内人士认为，未..."
+                  },
+                  "long_summary": "台积电先进制程涨价预期进一步升温。随着2027年临近，市场再度传出台积电已敲定新一轮涨价方案，先进制程涨幅预计约为5%至10%，但具体幅度将根据客户采用的制程节点及晶圆采购量有所不同。据中国台湾省《经济日报》12月28日报道，业界传出台积电2027年调涨报价已定案，主要是为了反映生产成本上升。不过，业内人士认为，未来四年台积电的定价能力仍不是主要问题，真正值得关注的是产能扩张速度、美国出口管制政策以及市场需求变化。业内此前传出，台积电2纳米家族的客户订单已排至2028年以后。"
+                },
+                {
+                  "id": "20261228A0D8MF00",
+                  "articletype": "0",
+                  "title": "DeepSeek研究员：不能“大睡”，今年来了很多华为卡",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 23:09:42",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_870492/0",
+                    "img_count": 2
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0D8MF00",
+                    "url": "https://view.inews.qq.com/a/20261228A0D8MF00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0D8MF00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0D8MF00"
+                  },
+                  "media_info": {
+                    "chl_id": "5178949",
+                    "chl_name": "第一财经",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/1915096590_200200/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/1915096590_200200/0",
+                    "mrk": "第一财经 专业创造价值",
+                    "last_art_update": "0",
+                    "uin": "ecb32b1c3f90cad4af2eaa2ba2609c8d33",
+                    "encoded_suid": "8QMd3ndU5IEcuTzd",
+                    "vip_type": "30013",
+                    "vip_type_new": "30013",
+                    "vip_desc": "第一财经官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876049251/0",
+                    "medal_info": {
+                      "type_id": 27,
+                      "medal_id": 41,
+                      "medal_level": 1,
+                      "medal_name": "名扬四海",
+                      "medal_desc": "腾讯新闻粉丝数达到10w",
+                      "night_url": "http://inews.gtimg.com/newsapp_ls/0/14465649134/0",
+                      "daytime_url": "http://inews.gtimg.com/newsapp_ls/0/14465648183/0"
+                    },
+                    "vip_site_introduction": "大咖星选+公告解码+行研精选+第一财经杂志"
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605279463",
+                    "commet_num": 212,
+                    "read_num": 103353,
+                    "like_num": 493,
+                    "collect_num": 582,
+                    "share_num": 646,
+                    "share_wechat_num": 524
+                  },
+                  "doc_info": {
+                    "first_cate_id": "16",
+                    "first_cate_name": "tech",
+                    "sec_cate_id": "1605",
+                    "sec_cate_name": "tech_ai"
+                  },
+                  "update_time": "2026-12-29 01:41:59",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/OziqvsAbt0y7e0kk_XUr-p6tv9yq8K_T0C0J1UlFKG8GkAA_870492/0",
+                    "abstract": "近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，认为AI的海啸逐渐吞没越来越多的领域，自己作为研究员还不能“大睡”。他透露，今年DeepSeek来了很多华为卡，团队将相关算子的MFU优化至95%以上。",
+                    "title": "DeepSeek研究员：不能“大睡”，今年来了很多华为卡",
+                    "operation_signal": {
+                      "tags": [
+                        "domainhot",
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，认为AI的海啸逐渐吞没越来越多的领域，自己作为研究员还不能“大睡”。他透露，今年DeepSeek来了很多华为卡，团队将相关算子的MFU优化至95%以上。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "科技",
+                    "cate1_en_name": "tech",
+                    "cate1_id": "20786087",
+                    "cate2_name": "人工智能",
+                    "cate2_id": "8441946"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "2",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "上海",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "DeepSeek研究员：不能“大睡”，今年来了很多华为卡",
+                    "share_subtitle": "“我或许还宝刀未老，但这个时代的人们已经不用刀了。”近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，其有关AI的言论引起关注。他认为AI的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能“大睡”。他还预测在2027年，AI会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人..."
+                  },
+                  "long_summary": "我或许还宝刀未老，但这个时代的人们已经不用刀了。近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，其有关AI的言论引起关注。他认为AI的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能“大睡”。他还预测在2027年，AI会如重卡一样继续碾压一个个行业，RSI的飞轮也将继续旋转，逐渐把人类从AI进化的链条中摘除。他还透露，今年DeepSeek“来了很多华为卡”，团队将相关算子的MFU优化至95%以上。",
+                  "comment_info": [
+                    {
+                      "head_url": "http://p.qpic.cn/user_pic/0/sKBoeeibFTia3z8QMTKBpOIA_1671180730677752431/76",
+                      "nick": "陆个壹",
+                      "reply_content": "@元宝 你怎么看",
+                      "comment_id": "1261228605279463",
+                      "orig_id": "7543240441990630108",
+                      "relation": "7543240441990630108"
+                    }
+                  ]
+                },
+                {
+                  "id": "20261228A0I78U00",
+                  "articletype": "0",
+                  "title": "古巴革命武装力量公告：将军事回应任何侵略",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 21:59:01",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_870492/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0I78U00",
+                    "url": "https://view.inews.qq.com/a/20261228A0I78U00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0I78U00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0I78U00"
+                  },
+                  "media_info": {
+                    "chl_id": "58",
+                    "chl_name": "央视新闻",
+                    "icon": "https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0",
+                    "sicon": "https://inews.gtimg.com/om_ls/OFauOAmV748Ku7MQ68UVCPXPGWMYc2h7YhGbT6Nmt7ExEAA_200200/0",
+                    "mrk": "“央视新闻”是中央广播电视总台新闻新媒体旗舰账号，是重大新闻、突发事件和重要报道的总台首发账号。",
+                    "last_art_update": "0",
+                    "uin": "ec6993b8a9bd48215bee15e390bcc00f76",
+                    "encoded_suid": "8QMc3H5f7o0Uuj/Z",
+                    "vip_type": "20006",
+                    "vip_type_new": "20006",
+                    "vip_desc": "中央广播电视总台央视新闻官方账号",
+                    "vip_icon": "https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0",
+                    "medal_info": {
+                      "type_id": 69,
+                      "medal_id": 107,
+                      "medal_level": 1,
+                      "medal_name": "2025阅读达人",
+                      "medal_desc": "2025年累计登录天数达到350天达成",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0316195153554_2626/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605510958",
+                    "commet_num": 54,
+                    "read_num": 34253,
+                    "like_num": 94,
+                    "collect_num": 31,
+                    "share_num": 39,
+                    "share_wechat_num": 23
+                  },
+                  "doc_info": {
+                    "first_cate_id": "10",
+                    "first_cate_name": "mil",
+                    "sec_cate_id": "1003",
+                    "sec_cate_name": "mil_weapon"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/O0NA3dqmWAX3FuCcf6vQj14lpJSnCgkV2bF2jdyN3fXf4AA_870492/0",
+                    "abstract": "当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。",
+                    "title": "古巴革命武装力量公告：将军事回应任何侵略",
+                    "operation_signal": {
+                      "tags": [
+                        "domainhot",
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "军事",
+                    "cate1_en_name": "military",
+                    "cate1_id": "20737264",
+                    "cate2_name": "国外军情",
+                    "cate2_id": "63366241"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "6",
+                    "sub_source": "56"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "古巴革命武装力量：将军事回应任何侵略",
+                    "share_subtitle": "△哈瓦那街头当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。公告称，美国军用飞机当日凌晨袭击了革命武装力量企业系统的一处设施，造成相关基础设施损坏。这是一次有限打击，造成一人受伤。古巴消防部队扑灭了局部火情。公告称，古巴革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。革命政府以坚定、负责任和谨慎的态度行事，以免给军事升级提供借口，同时警告美国称，将根据国际法规定的正当防卫权，以武力回应任何侵略。国防全国委员会正在部署必要措施。公告称，这是一次有限但完全无理的攻击。美国政府使用的借口完全是诽谤和虚..."
+                  },
+                  "long_summary": "当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。2026中央广播电视总台版权所有。未经许可，请勿转载使用。"
+                },
+                {
+                  "id": "20261228A0CIG700",
+                  "articletype": "0",
+                  "title": "塞尔维亚新总统，是这位化疗药物和抗病毒药物专家",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 15:48:12",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_196130/0",
+                      "360x240": "https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_360240/0",
+                      "330x330": "https://inews.gtimg.com/om_ls/OTuRhrMqlOaW63GuoNefaSgLVJc4xSzFo8y0AydR8h5xwAA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_bt/O2U8oos0z8HWvDz_MSRnX82ok2TFeeRH1NtObgCbCVOh4AA/0",
+                    "img_count": 6
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0CIG700",
+                    "url": "https://view.inews.qq.com/a/20261228A0CIG700",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0CIG700",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0CIG700"
+                  },
+                  "media_info": {
+                    "chl_id": "5675509",
+                    "chl_name": "新民晚报",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/15493385304_200200/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/15493385304_200200/0",
+                    "mrk": "新民晚报飞进寻常百姓家，阅读上海的第一选择",
+                    "last_art_update": "1798466431",
+                    "uin": "ec0c8b8ae65f0550b9cb977697686602af",
+                    "encoded_suid": "8QMa3ntU6oEdvj8=",
+                    "vip_type": "30012",
+                    "vip_type_new": "30012",
+                    "vip_desc": "新民晚报官方账号",
+                    "vip_icon": "http://inews.gtimg.com/newsapp_ls/0/14876051701/0",
+                    "medal_info": {
+                      "type_id": 51,
+                      "medal_id": 75,
+                      "medal_level": 3,
+                      "medal_name": "阅读天数365天",
+                      "medal_desc": "累计登录365天达成成就",
+                      "night_url": "https://inews.gtimg.com/newsapp_bt/0/0107164657456_4134/0",
+                      "daytime_url": "https://inews.gtimg.com/newsapp_bt/0/0107164657456_4134/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605245543",
+                    "read_num": 183,
+                    "like_num": 2
+                  },
+                  "doc_info": {
+                    "first_cate_id": "3",
+                    "first_cate_name": "politics",
+                    "sec_cate_id": "301",
+                    "sec_cate_name": "politics_international"
+                  },
+                  "update_time": "2026-12-29 01:42:04",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_bt/O2U8oos0z8HWvDz_MSRnX82ok2TFeeRH1NtObgCbCVOh4AA/0",
+                    "abstract": "当地时间12月27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在总统选举中获胜，首轮得票率大幅超过50%。此前他长期从事有机化学研究，在化疗药物和抗病毒药物合成领域成果显著。",
+                    "title": "塞尔维亚新总统，是这位化疗药物和抗病毒药物专家",
+                    "operation_signal": {
+                      "tags": [
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "当地时间12月27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在总统选举中获胜，首轮得票率大幅超过50%。此前他长期从事有机化学研究，在化疗药物和抗病毒药物合成领域成果显著。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "国际",
+                    "cate1_en_name": "international",
+                    "cate1_id": "20778887",
+                    "cate2_name": "国际时政",
+                    "cate2_id": "60069011"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "0",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "上海",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "塞尔维亚新总统，是这位化疗药物和抗病毒药物专家",
+                    "share_subtitle": "从既往他的各种表态看，无论是法治重建、去政治化还是国家“去犯罪化”，这些动听之语，如今到了践行的时刻。 文 | 海上客武契奇的时代真的过去了吗？反正，随着12月27日塞尔维亚总统选举结果出炉，接下来塞尔维亚又将回到有正式总统的时代——此前，因武契奇辞去总统职务，塞尔维亚总统权力由议长代行，而这个议长也是刚刚走马上任的。1这是12月27日，萨伊契奇在塞尔维亚贝尔格莱德一处投票站投票后挥手致意 图：新华社据新华社报道，当地时间27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。根据“学生再次获胜”公民团体公布的数据，萨伊契奇在首..."
+                  },
+                  "long_summary": "武契奇的时代真的过去了吗？此前，因武契奇辞去总统职务，塞尔维亚总统权力由议长代行，而这个议长也是刚刚走马上任的。据新华社报道，当地时间27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。根据“学生再次获胜”公民团体公布的数据，萨伊契奇在首轮投票中胜出，得票率大幅超过50%，无须进入第二轮投票。说这位“契奇”一蹴而就赢得选举，并不为过！算不上小白。此前，他长期从事有机化学研究，特别是在化疗药物和抗病毒药物合成领域成果显著。"
+                },
+                {
+                  "id": "20261228A0HR3O00",
+                  "articletype": "0",
+                  "title": "孟加拉国前总理哈西娜表态回国引发巨大紧张",
+                  "pic_style": 0,
+                  "publish_time": "2026-12-28 21:38:05",
+                  "pic_info": {
+                    "big_img": [
+                      "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_870492/0"
+                    ],
+                    "small_img": [
+                      "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_294195/0"
+                    ],
+                    "three_img": [
+                      "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_197130/0"
+                    ],
+                    "ls_img_exp_type": "1",
+                    "ext": {
+                      "196x130": "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_196130/0",
+                      "360x240": "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_360240/0",
+                      "330x330": "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_330330/0"
+                    },
+                    "share_img": "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_870492/0"
+                  },
+                  "link_info": {
+                    "share_url": "https://view.inews.qq.com/a/20261228A0HR3O00",
+                    "url": "https://view.inews.qq.com/a/20261228A0HR3O00",
+                    "short_url": "https://view.inews.qq.com/a/20261228A0HR3O00",
+                    "org_url": "https://view.inews.qq.com/a/20261228A0HR3O00"
+                  },
+                  "media_info": {
+                    "chl_id": "1048",
+                    "chl_name": "参考消息",
+                    "icon": "http://inews.gtimg.com/newsapp_ls/0/om_14205_100100/0",
+                    "sicon": "http://inews.gtimg.com/newsapp_ls/0/om_14205_100100/0",
+                    "mrk": "纵览全球媒体精华，关注参考消息。",
+                    "last_art_update": "0",
+                    "uin": "ecfe2439cdef4e0d354cf8549c557da1d8",
+                    "encoded_suid": "8QEf3X5d7YEcuTve7gR4",
+                    "vip_type": "20006",
+                    "vip_type_new": "20006",
+                    "vip_desc": "参考消息官方账号",
+                    "vip_icon": "https://inews.gtimg.com/newsapp_bt/0/1128164013310_1586/0",
+                    "medal_info": {
+                      "type_id": 24,
+                      "medal_id": 38,
+                      "medal_level": 1,
+                      "medal_name": "初露锋芒",
+                      "medal_desc": "腾讯新闻粉丝数达到100",
+                      "night_url": "http://inews.gtimg.com/newsapp_ls/0/14465631212/0",
+                      "daytime_url": "http://inews.gtimg.com/newsapp_ls/0/14465629718/0"
+                    }
+                  },
+                  "interation_info": {
+                    "comment_id": "1261228605490036",
+                    "commet_num": 8,
+                    "read_num": 4977,
+                    "like_num": 16,
+                    "collect_num": 7,
+                    "share_num": 4,
+                    "share_wechat_num": 2
+                  },
+                  "doc_info": {
+                    "first_cate_id": "3",
+                    "first_cate_name": "politics",
+                    "sec_cate_id": "301",
+                    "sec_cate_name": "politics_international"
+                  },
+                  "short_title": "孟加拉国前总理哈西娜表态回国引发巨大紧张",
+                  "update_time": "2026-12-29 01:41:59",
+                  "news724_feature": {
+                    "flashnews_img": "https://inews.gtimg.com/news_ls/OoNhjqKqnExqq_acRaOMUvNUDjhh7gXb3dgWrc-_mVCvgAA_870492/0",
+                    "abstract": "参考消息网12月28日报道，孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境，这是她近两年半来首次公开露面。这位79岁的前领导人计划经边境口岸入境，孟加拉国总检察长警告她一旦踏入国境就将立即被逮捕，边境附近已部署囚车。",
+                    "title": "孟加拉国前总理哈西娜表态回国引发巨大紧张",
+                    "operation_signal": {
+                      "tags": [
+                        "domainhot",
+                        "importnews"
+                      ]
+                    }
+                  },
+                  "desc": "参考消息网12月28日报道，孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境，这是她近两年半来首次公开露面。这位79岁的前领导人计划经边境口岸入境，孟加拉国总检察长警告她一旦踏入国境就将立即被逮捕，边境附近已部署囚车。",
+                  "safe_control": {
+                    "close_all_ad": 0,
+                    "close_all_favorite": 0,
+                    "close_all_rel": 0,
+                    "close_share_pull": 0,
+                    "close_relate_thing": 0,
+                    "close_all_emoticon_comment": 0,
+                    "political_option": "0",
+                    "pc_not_display": ""
+                  },
+                  "category": {
+                    "cate1_name": "国际",
+                    "cate1_en_name": "international",
+                    "cate1_id": "20778887",
+                    "cate2_name": "国际时政",
+                    "cate2_id": "60069011"
+                  },
+                  "declare": {},
+                  "pub_info": {
+                    "source": "2",
+                    "sub_source": "0"
+                  },
+                  "payment_info": {},
+                  "user_address": "北京",
+                  "dislike_options": [
+                    {
+                      "menu_id": "0",
+                      "menu_name": "不感兴趣",
+                      "menu_items": [
+                        {
+                          "type": "dislike_cp",
+                          "name": "不推荐该作者",
+                          "id": "40033"
+                        },
+                        {
+                          "type": "dislike_content",
+                          "name": "减少此类内容",
+                          "id": "40022"
+                        }
+                      ]
+                    }
+                  ],
+                  "cp_info": {
+                    "tnews_self_made": -1
+                  },
+                  "flag": {},
+                  "extra_property": {},
+                  "share_info": {
+                    "share_title": "孟前总理哈西娜回国引发巨大紧张",
+                    "share_subtitle": "参考消息网12月28日报道 据路透社12月28日报道，孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境。这是她近两年半来首次公开露面。此前她已表态计划回国，但此举引发争议。另据法新社12月27日报道，孟加拉国前总理哈西娜表示，她准备于28日结束在印度的流亡生活返回国内。此举无视孟加拉国内对她的死刑判决以及她抵..."
+                  },
+                  "long_summary": "孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境。这是她近两年半来首次公开露面。此前她已表态计划回国，但此举引发争议。另据法新社12月27日报道，孟加拉国前总理哈西娜表示，她准备于28日结束在印度的流亡生活返回国内。此举无视孟加拉国内对她的死刑判决以及她抵达后将被立即逮捕的威胁。这位79岁的前领导人计划通过贝纳博尔—佩特拉波尔边境口岸入境。报道称，贝纳博尔—佩特拉波尔边境口岸作为孟印两国之间重要的贸易通道，已演变为一场外交争端的紧张焦点，而印度拒绝引渡哈西娜的举动进一步加剧了这一争端。"
+                }
+              ],
+              "article_count": 14,
+              "sub_tab": ""
+            }
+          ],
+          "banner": null
+        }
+      }
+    }
+  ],
+  "expected": {
+    "count": 14,
+    "rows": 14,
+    "uniqueUrls": 14,
+    "uniqueIds": 14,
+    "first": {
+      "title": "古巴宣布与美国断交",
+      "url": "https://view.inews.qq.com/a/20261228A0I23C00",
+      "nativeId": "20261228A0I23C00"
+    },
+    "items": [
+      {
+        "title": "古巴宣布与美国断交",
+        "url": "https://view.inews.qq.com/a/20261228A0I23C00",
+        "kind": "article",
+        "nativeId": "20261228A0I23C00",
+        "summary": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯在新闻发布会上说：“鉴于美方发动的卑鄙军事侵略，我谨代表古巴政府宣布与美国断绝外交关系。我宣布，美国外交人员必须立即撤离古巴领土。”",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "特朗普称可能会对古巴发动更多军事打击",
+        "url": "https://view.inews.qq.com/a/20261228A0IHWK00",
+        "kind": "article",
+        "nativeId": "20261228A0IHWK00",
+        "summary": "当地时间28日，美国总统特朗普称，美国“可能会对古巴发动更多军事打击”。特朗普28日早些时候在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "古巴、俄罗斯、伊朗 、巴西，谴责美国",
+        "url": "https://view.inews.qq.com/a/20261228A0ELW500",
+        "kind": "article",
+        "nativeId": "20261228A0ELW500",
+        "summary": "12月28日，在美国对古巴军事设施发动打击后，古巴通讯部发文谴责美国发动侵略，称侵略行径违反国际法。俄罗斯总统助理乌沙科夫、伊朗外交部发言人巴加埃分别表态强烈谴责，巴西总统府机构关系秘书处部长称攻击古巴就是攻击整个拉丁美洲的主权。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "中央军委：坚决防止“带病当选”",
+        "url": "https://view.inews.qq.com/a/20261228A0H3YY00",
+        "kind": "article",
+        "nativeId": "20261228A0H3YY00",
+        "summary": "中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。《通知》强调，严把人选廉洁关、作风关，落实廉洁把关各项规定，坚决防止“带病提名”、“带病当选”。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "明年起我国将调整部分商品关税税率税目",
+        "url": "https://view.inews.qq.com/a/20261228A0DEAR00",
+        "kind": "article",
+        "nativeId": "20261228A0DEAR00",
+        "summary": "12月28日，国务院关税税则委员会发布《2027年关税调整方案》，自2027年1月1日起实施，对936项商品实施低于最惠国税率的进口暂定税率，降低燃料电池用气体扩散层等关键零部件、人工晶状体等医疗产品的进口关税。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "“考公第一股”走到退市边缘 中公教育称管理层周末加班开会",
+        "url": "https://view.inews.qq.com/a/20261228A0GEQG00",
+        "kind": "article",
+        "nativeId": "20261228A0GEQG00",
+        "summary": "12月23日至28日，中公教育连续四个交易日跌停，12月28日盘中首次跌破1元，收于0.92元。公司公告称，若股票连续二十个交易日收盘价均低于1元，将触及交易类强制退市。中公教育表示，管理层一直在开会，如有维护股价相关动作会及时公告。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "细化计税依据！两部门发文明确契税有关事项，明年1月1日施行",
+        "url": "https://view.inews.qq.com/a/20261228A0DNV000",
+        "kind": "article",
+        "nativeId": "20261228A0DNV000",
+        "summary": "12月28日，财政部、税务总局发布公告，进一步明确土地出让环节契税有关规定，自2027年1月1日起施行。公告明确，契税计税依据不包括依法依规减免的城市基础设施配套费，纳税人因分期、逾期支付土地出让金产生的利息、违约金应计入计税依据。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "金价巨震这一年，谁在“悄悄”买黄金？",
+        "url": "https://view.inews.qq.com/a/20261228A0EBY000",
+        "kind": "article",
+        "nativeId": "20261228A0EBY000",
+        "summary": "2026年金价巨震，从年初1256元/克高点跌至12月797元/克，回落逾三成。从消费端来看，传统珠宝店关店收缩，古法黄金品牌逆势扩张。市场方面，紫金矿业、山东黄金等上游矿企依然通过回购、扩产和资源并购释放长期信号。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "英伟达重组AI芯片测试团队，应对GPU复杂度飙升",
+        "url": "https://view.inews.qq.com/a/20261228A0GI8Z00",
+        "kind": "article",
+        "nativeId": "20261228A0GI8Z00",
+        "summary": "英伟达本月早些时候宣布重组系统级测试部门，原负责芯片测试方法开发的Liang Xue升任总监，将监督GPU及其他处理器的测试团队并评估芯片性能。随着GPU设计日趋复杂、产品线扩张，出厂前的这道把关正变得更关键。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%",
+        "url": "https://view.inews.qq.com/a/20261228A0CNW500",
+        "kind": "article",
+        "nativeId": "20261228A0CNW500",
+        "summary": "据台媒12月28日报道，业界传出台积电2027年调涨报价已定案，先进制程涨幅预计约5%至10%，具体幅度根据制程节点及晶圆采购量有所不同。台积电2纳米及A16制程产能供不应求，业内传出2纳米客户订单已排至2028年以后。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "DeepSeek研究员：不能“大睡”，今年来了很多华为卡",
+        "url": "https://view.inews.qq.com/a/20261228A0D8MF00",
+        "kind": "article",
+        "nativeId": "20261228A0D8MF00",
+        "summary": "近日，DeepSeek算子研发工程师刘胜与发布长文总结2026年，认为AI的海啸逐渐吞没越来越多的领域，自己作为研究员还不能“大睡”。他透露，今年DeepSeek来了很多华为卡，团队将相关算子的MFU优化至95%以上。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "古巴革命武装力量公告：将军事回应任何侵略",
+        "url": "https://view.inews.qq.com/a/20261228A0I78U00",
+        "kind": "article",
+        "nativeId": "20261228A0I78U00",
+        "summary": "当地时间28日，古巴革命武装力量发布公告称，古巴将军事回应任何侵略，并呼吁捍卫和平。革命武装力量处于完全战斗准备状态，随时准备击退任何侵略。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "塞尔维亚新总统，是这位化疗药物和抗病毒药物专家",
+        "url": "https://view.inews.qq.com/a/20261228A0CIG700",
+        "kind": "article",
+        "nativeId": "20261228A0CIG700",
+        "summary": "当地时间12月27日晚间，塞尔维亚“学生再次获胜”公民团体宣布，其推举的总统候选人、贝尔格莱德大学教授萨伊契奇在总统选举中获胜，首轮得票率大幅超过50%。此前他长期从事有机化学研究，在化疗药物和抗病毒药物合成领域成果显著。",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "孟加拉国前总理哈西娜表态回国引发巨大紧张",
+        "url": "https://view.inews.qq.com/a/20261228A0HR3O00",
+        "kind": "article",
+        "nativeId": "20261228A0HR3O00",
+        "summary": "参考消息网12月28日报道，孟加拉国前总理谢赫·哈西娜28日抵达印度与孟加拉国边境，这是她近两年半来首次公开露面。这位79岁的前领导人计划经边境口岸入境，孟加拉国总检察长警告她一旦踏入国境就将立即被逮捕，边境附近已部署囚车。",
+        "publishedAt": null,
+        "stats": null
+      }
+    ]
+  }
+}

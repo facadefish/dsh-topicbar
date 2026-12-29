@@ -1,0 +1,32 @@
+[
+  {
+    "id": "v2ex:500996",
+    "platform": "v2ex",
+    "native_id": "500996",
+    "kind": "thread",
+    "url": "https://www.v2ex.com/t/500996",
+    "canonical_url": "https://www.v2ex.com/t/500996",
+    "title": "AI 时代前的隐忧 !",
+    "summary": "今天又看到了 李彦宏的 一书，看到这一年多以来国内众多大佬出来给 AI 站台，李开复多次在 各种视频中提到 AI 革命，还发了新书：《人工智能》。 马云，马化腾，雷军....在这一年多时间内都对 AI 发表了正面积极的看法。 我这里只想说下，自己的一份隐忧： 1.这两年自动驾驶技术确实飞跃性的提高，自动驾驶出租车未来一旦上路，那么现有的大量司机的工作前途在哪里？他们将何去？ 自动驾驶卡车如果上路，那么卡车司机该如何？ 自动驾驶公交出现，那么公交车司机该下岗吗？ 未来就不会再有",
+    "author_name": "onc",
+    "stats_json": "{\"comments\":84}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "ad6d33bd36b7d58f4e6796150b48e0beb9a9d97c35bd8d03150fa4899e0cd626"
+  },
+  {
+    "id": "v2ex:501976",
+    "platform": "v2ex",
+    "native_id": "501976",
+    "kind": "thread",
+    "url": "https://www.v2ex.com/t/501976",
+    "canonical_url": "https://www.v2ex.com/t/501976",
+    "title": ".ai 域名重定向到 .com 求助",
+    "summary": "公司买了一个 .ai 域名，发现备案不了。（如果 v 友知道怎么备案 .ai 域名，感激不尽） 所以只能用 .com 域名了 然后还是希望用户访问 .ai 域名时，能 302 到 .com 域名。但在配置时出现了以下问题 环境： .ai .com 域名均由 aliyun dns 解析， .com 域名已备案， .ai 域名未备案 方法一： 在 aliyun 的 dns 解析里，给 .ai 域名的加一个显示 URL 重定向记录 aliyun dns 配置失败，看提示是 .ai ",
+    "author_name": "meowhuang",
+    "stats_json": "{\"comments\":20}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "2911d29e7bb82a5d7c82f850d41cd2459ad2b23674ac0c2e7fe66a76c3454ee7"
+  }
+]

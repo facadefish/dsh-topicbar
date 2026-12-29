@@ -1,0 +1,32 @@
+[
+  {
+    "id": "douyin:2836818",
+    "platform": "douyin",
+    "native_id": "2836818",
+    "kind": "article",
+    "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E6%90%9C%E4%B8%80",
+    "canonical_url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E6%90%9C%E4%B8%80",
+    "title": "抖音热搜一",
+    "summary": "抖音说明一",
+    "author_name": null,
+    "stats_json": "{\"views\":12345678}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "5119f5c129c281ec42d2d12b68c922709c3a61e0b13cdc1645bf4db9dad2eb50"
+  },
+  {
+    "id": "douyin:2836819",
+    "platform": "douyin",
+    "native_id": "2836819",
+    "kind": "article",
+    "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E6%90%9C%E4%BA%8C",
+    "canonical_url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E6%90%9C%E4%BA%8C",
+    "title": "抖音热搜二",
+    "summary": "抖音说明二",
+    "author_name": null,
+    "stats_json": "{\"views\":9876543}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "665425fed1b74c19e88ff4924737641a30d6759b24e329f6fd91d7567b3332fc"
+  }
+]

@@ -1,0 +1,4 @@
+[
+  { "id": 100001, "title": "V2EX 热门一", "content": "帖子内容一", "url": "https://www.v2ex.com/t/100001", "member": { "username": "alice" }, "created": 1735689600, "replies": 42 },
+  { "id": 100002, "title": "V2EX 热门二", "content": "帖子内容二", "url": "https://www.v2ex.com/t/100002", "member": { "username": "bob" }, "created": 1735776000, "replies": 7 }
+]

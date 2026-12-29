@@ -1,0 +1,32 @@
+[
+  {
+    "id": "weibo:微博热搜一",
+    "platform": "weibo",
+    "native_id": "微博热搜一",
+    "kind": "article",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E7%83%AD%E6%90%9C%E4%B8%80%23",
+    "canonical_url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E7%83%AD%E6%90%9C%E4%B8%80%23",
+    "title": "微博热搜一",
+    "summary": "热搜说明一",
+    "author_name": null,
+    "stats_json": "{\"views\":1234567,\"hot\":987654}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "d9a96b3ecd5aeebb45e7b70032d16e1701fb148fed53303094996e78c285b9e3"
+  },
+  {
+    "id": "weibo:微博热搜二",
+    "platform": "weibo",
+    "native_id": "微博热搜二",
+    "kind": "article",
+    "url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E7%83%AD%E6%90%9C%E4%BA%8C%23",
+    "canonical_url": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E7%83%AD%E6%90%9C%E4%BA%8C%23",
+    "title": "微博热搜二",
+    "summary": "",
+    "author_name": null,
+    "stats_json": "{\"views\":7654321,\"hot\":123456}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "850348b5c852b252234e3b87e3bbfdae048c0e0acfd650fcad2271511349ee84"
+  }
+]

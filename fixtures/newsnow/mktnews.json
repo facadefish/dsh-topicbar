@@ -1,0 +1,1716 @@
+{
+  "upstream": "mktnews",
+  "id": "mktnews.hot",
+  "platform": "mktnews",
+  "recordedAt": "2026-12-28T17:43:02.696Z",
+  "requests": [
+    {
+      "url": "https://api.mktnews.net/api/flash?type=0&limit=50",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"status\":200,\"data\":[{\"id\":\"01a2bdbd-9c54-7dd3-b2b0-9420aa9d8c57\",\"type\":0,\"time\":\"2026-12-28T17:40:49.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Cuba's president says policy toward Cuba should not be dictated by a small group in Florida.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bdbd-53c5-7dd3-b2b0-8c702939412f\",\"type\":0,\"time\":\"2026-12-28T17:40:30.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Cuban president says the U.S. government is seeking to destroy Cuba, adding that he hopes the Cuban people's future is not death. He distinguishes between the American people and their government.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bdba-7a9e-7dd3-b2b0-84d04624df87\",\"type\":0,\"time\":\"2026-12-28T17:37:24.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Cuba’s president said no force could deter the country’s resolve to defend its sovereignty, calling diplomatic relations with a country that attacks Cuba “intolerable.”\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bdb9-a115-7dd3-b2b0-7ed02df59990\",\"type\":0,\"time\":\"2026-12-28T17:36:28.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Senate Democratic leader Chuck Schumer called for an immediate briefing for all senators on Cuba and said Democrats would introduce a war powers resolution to compel Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and others to testify publicly.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bdb6-b33e-7dd3-b2b0-762448d25dd9\",\"type\":0,\"time\":\"2026-12-28T17:33:16.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Cuba’s deputy foreign minister said it was shocking that U.S. politicians could commit what he called an unjustified military aggression and blatant international crime, then claim on camera that Cuba posed an imminent threat, had offensive weapons and endangered Americans, without facing consequences.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bdb2-4014-7dd3-b2b0-6bbf7c1e8d04\",\"type\":0,\"time\":\"2026-12-28T17:28:25.000Z\",\"important\":0,\"data\":{\"title\":\"\",\"content\":\"【Israeli military establishes robotics branch】On the 28th, the Israel Defense Forces reorganized its former Depth Command, which is responsible for cross-border operations, into the Robotics, Autonomous and Depth branch, known as the Robotics branch. It is the IDF’s fourth service branch, alongside the army, air force and navy, and will be led by a major general.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bda5-b83c-7dd3-b2b0-6398f45c726d\",\"type\":0,\"time\":\"2026-12-28T17:14:43.000Z\",\"important\":0,\"data\":{\"title\":\"\",\"content\":\"【U.S. extends flight ban over Cuban airspace, airlines adjust schedules】The FAA extended a ban on U.S. airlines and some U.S.-registered civil aircraft flying over Cuban airspace until 9 a.m. ET on Dec. 29, disrupting air travel between the United States, Cuba and other parts of the Caribbean and the Americas. American Airlines canceled all flights to and from Cuba on Dec. 28. Delta canceled round-trip flights between Miami and Havana and rerouted other flights, potentially extending travel times and causing delays. Southwest and United said some flights would also be affected.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bearish\",\"symbol\":\"AAL.O\"},{\"impact\":\"bearish\",\"symbol\":\"DAL.N\"},{\"impact\":\"bearish\",\"symbol\":\"LUV.N\"}],\"classification\":[]},{\"id\":\"01a2bda4-3d86-7dd3-b2b0-5c84afa42169\",\"type\":0,\"time\":\"2026-12-28T17:13:07.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Russia's Defence Ministry said air defenses shot down 29 Ukrainian drones over Krasnodar Krai, Crimea and the Black Sea in the past 24 hours.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bda3-7b48-7dd3-b2b0-5564558267c6\",\"type\":0,\"time\":\"2026-12-28T17:12:17.000Z\",\"important\":0,\"data\":{\"title\":\"\",\"content\":\"【Former U.S. officials say Cuba poses no security threat】After the U.S. said on the 28th that Cuba could pose a “direct threat” and launched military strikes against the island, several former U.S. officials said Cuba was not a security threat. Jeffrey DeLaurentis, a former U.S. chargé d’affaires in Havana, said Cuba’s economy was in dire shape and its power supply severely strained, leaving it unable to threaten the United States. He described the U.S. action as “coercive diplomacy”: “strike first, then see how the Cubans respond.”\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bullish\",\"symbol\":\"XAUUSD\"},{\"impact\":\"bullish\",\"symbol\":\"DXY\"},{\"impact\":\"bearish\",\"symbol\":\"S&P500\"}],\"classification\":[]},{\"id\":\"01a2bd99-d660-7dd3-b2b0-4b8e1815d87f\",\"type\":0,\"time\":\"2026-12-28T17:01:45.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Iranian Foreign Ministry spokesman Baghaei: Remember U.S. aggression against Cuba and its violations of the UN Charter and international law, as well as the silence, indifference and political calculations of Europe and international institutions.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd8e-d2ab-7dd3-b2b0-43291a18e88d\",\"type\":0,\"time\":\"2026-12-28T16:49:43.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"UKMTO: The vessel is able to continue sailing under its own power.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd8e-c70e-7dd3-b2b0-3db6df42c07a\",\"type\":0,\"time\":\"2026-12-28T16:49:40.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"UKMTO: One crew member injured.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd8e-ae1c-7dd3-b2b0-3606a26b98f9\",\"type\":0,\"time\":\"2026-12-28T16:49:33.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"UKMTO: A tanker completing an outbound transit of the Strait of Hormuz was struck by an unidentified projectile on the starboard side of its bridge.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bullish\",\"symbol\":\"Brent\"},{\"impact\":\"bullish\",\"symbol\":\"WTI\"}],\"classification\":[]},{\"id\":\"01a2bd8e-8c4e-7dd3-b2b0-2fafda15adc7\",\"type\":0,\"time\":\"2026-12-28T16:49:25.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"UKMTO received a delayed report of an incident 9 nautical miles east of Kumzar, Oman.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd8e-5602-7dd3-b2b0-268f228e0045\",\"type\":0,\"time\":\"2026-12-28T16:49:11.000Z\",\"important\":0,\"data\":{\"title\":\"\",\"content\":\"【Finland, Putin discuss missile airspace incursion】Finland’s President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Dec. 28 about a Russian cruise missile that entered Finnish airspace on Dec. 23 and was shot down. Putin said a technical malfunction caused the incursion. Stubb said such incidents must not recur and Finland would decide on its response nationally and in coordination with EU and NATO allies. Finland has said it has no evidence the incident was a deliberate attack.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50005,\"pid\":0,\"name\":\"Market Regions\",\"child\":[{\"id\":80028,\"name\":\"Europe & UK\"}]}]},{\"id\":\"01a2bd8a-9141-7dd3-b2b0-1ea2d8e02b36\",\"type\":0,\"time\":\"2026-12-28T16:45:04.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Yemen's Houthis said Saudi warplanes carried out 204 airstrikes and missile attacks on civilian facilities in Sanaa and elsewhere over the past 24 hours, bringing the total number of Saudi and U.S. airstrikes to 9,834 since the conflict escalated.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd88-7998-7dd3-b2b0-16be70fd0096\",\"type\":0,\"time\":\"2026-12-28T16:42:46.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"U.S. President Trump signed the Kelly Act, requiring federal courts to issue lifetime no-contact orders against people convicted of federal violent felonies or sex offenses.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd85-ce7e-7dd3-b2b0-0b5e2abcf39f\",\"type\":0,\"time\":\"2026-12-28T16:39:52.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"The U.S. 2-year Bond yield rose after the auction, last at 4.86%.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50004,\"pid\":0,\"name\":\"Macro & Rates\",\"child\":[{\"id\":80024,\"name\":\"Treasury Yields\"}]}]},{\"id\":\"01a2bd84-7b86-7dd3-b2b0-00e73e8e36ec\",\"type\":0,\"time\":\"2026-12-28T16:38:25.000Z\",\"important\":0,\"data\":{\"title\":\"\",\"content\":\"【Rubio to be called to testify before Congress】Senator Chris Coons, the incoming chair of the Senate Foreign Relations Committee, said Secretary of State Rubio texted him early on Dec. 28 about plans for military action against Cuba. In a call later that morning, Rubio said the operation was designed to minimize casualties and that there were currently no plans to forcibly seize Cuba’s head of state or senior leaders. Coons said the committee would require Rubio to testify on the operation after Democrats take control of both chambers in January.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd82-0178-7dd3-b2af-fa04eccc0b4b\",\"type\":0,\"time\":\"2026-12-28T16:35:43.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"EU foreign policy chief Kallas: Further escalation in Cuba must be avoided under any circumstances.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd81-6816-7dd3-b2af-f57186adbdae\",\"type\":0,\"time\":\"2026-12-28T16:35:03.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"EU foreign policy chief Kallas: I am in contact with the EU chargé d’affaires in Havana.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50005,\"pid\":0,\"name\":\"Market Regions\",\"child\":[{\"id\":80028,\"name\":\"Europe & UK\"}]}]},{\"id\":\"01a2bd81-5911-7dd3-b2af-eae614e30385\",\"type\":0,\"time\":\"2026-12-28T16:35:00.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"EU foreign policy chief Kallas: The use of force against Cuba raises serious questions about its legal basis under international law and the UN Charter.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd80-2a43-7dd3-b2af-e027b308049f\",\"type\":0,\"time\":\"2026-12-28T16:33:42.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"The Cruise Lines International Association said cruise lines are closely monitoring developments in areas where they operate following U.S. strikes on Cuba.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd7f-6f43-7dd3-b2af-d9b3cf3f3225\",\"type\":0,\"time\":\"2026-12-28T16:32:54.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"The bid-cover ratio at the U.S. 2-year Treasury auction on Dec. 28 was 2.47, down from 2.65.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bullish\",\"symbol\":\"US10Y\"}],\"classification\":[{\"id\":50004,\"pid\":0,\"name\":\"Macro & Rates\",\"child\":[{\"id\":80024,\"name\":\"Treasury Yields\"}]}]},{\"id\":\"01a2bd7f-58cf-7dd3-b2af-d54d6735ab23\",\"type\":1,\"time\":\"2026-12-28T16:32:49.000Z\",\"important\":0,\"data\":{\"id\":1190691,\"name\":\"2-Year Note Auction Bid/Cover Ratio\",\"star\":2,\"type\":0,\"unit\":\"\",\"title\":\"2-Year Note Auction Bid/Cover Ratio (Dec.28)\",\"actual\":2.47,\"affect\":0,\"country\":\"United States\",\"revised\":null,\"previous\":\"2.65\",\"pub_time\":\"2026-12-29 02:00:00\",\"consensus\":null,\"num_decimal\":3,\"show_affect\":1,\"time_period\":\"Dec.28\",\"time_status\":null,\"country_code\":\"US\",\"indicator_id\":8017,\"affect_status\":\"NEGATIVE\",\"currency_code\":\"USD\",\"compare_period\":null},\"remark\":null,\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":null,\"classification\":[]},{\"id\":\"01a2bd7f-4426-7dd3-b2af-ce3a3d261f04\",\"type\":0,\"time\":\"2026-12-28T16:32:43.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"U.S. 2-year Bond auction on Dec. 28: 82% allotted at the high yield, versus 74.54% previously.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bullish\",\"symbol\":\"US10Y\"}],\"classification\":[{\"id\":50004,\"pid\":0,\"name\":\"Macro & Rates\",\"child\":[{\"id\":80024,\"name\":\"Treasury Yields\"}]}]},{\"id\":\"01a2bd7f-2f58-7dd3-b2af-c3cfc6f32b7a\",\"type\":1,\"time\":\"2026-12-28T16:32:38.000Z\",\"important\":0,\"data\":{\"id\":1195232,\"name\":\"2-Year Note Auction Accepted at High\",\"star\":2,\"type\":0,\"unit\":\"%\",\"title\":\"2-Year Note Auction Accepted at High (Dec.28)\",\"actual\":82,\"affect\":0,\"country\":\"United States\",\"revised\":null,\"previous\":\"74.54\",\"pub_time\":\"2026-12-29 02:00:00\",\"consensus\":null,\"num_decimal\":3,\"show_affect\":1,\"time_period\":\"Dec.28\",\"time_status\":null,\"country_code\":\"US\",\"indicator_id\":8019,\"affect_status\":\"POSITIVE\",\"currency_code\":\"USD\",\"compare_period\":null},\"remark\":null,\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":null,\"classification\":[]},{\"id\":\"01a2bd7f-144e-7dd3-b2af-b9de18897697\",\"type\":0,\"time\":\"2026-12-28T16:32:31.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"U.S. 2-year Bond auction high yield: 4.864%, vs. 4.70% previously.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bullish\",\"symbol\":\"US10Y\"}],\"classification\":[{\"id\":50004,\"pid\":0,\"name\":\"Macro & Rates\",\"child\":[{\"id\":80024,\"name\":\"Treasury Yields\"}]}]},{\"id\":\"01a2bd7e-f814-7dd3-b2af-b351fe51f682\",\"type\":1,\"time\":\"2026-12-28T16:32:24.000Z\",\"important\":0,\"data\":{\"id\":1190692,\"name\":\"2-Year Note Auction High Yield Rate\",\"star\":2,\"type\":0,\"unit\":\"%\",\"title\":\"2-Year Note Auction High Yield Rate (Dec.28)\",\"actual\":4.864,\"affect\":1,\"country\":\"United States\",\"revised\":null,\"previous\":\"4.70\",\"pub_time\":\"2026-12-29 02:00:00\",\"consensus\":null,\"num_decimal\":3,\"show_affect\":1,\"time_period\":\"Dec.28\",\"time_status\":null,\"country_code\":\"US\",\"indicator_id\":8018,\"affect_status\":\"NEGATIVE\",\"currency_code\":\"USD\",\"compare_period\":null},\"remark\":null,\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":null,\"classification\":[]},{\"id\":\"01a2bd7e-864f-7dd3-b2af-adfe6f47bffc\",\"type\":0,\"time\":\"2026-12-28T16:31:54.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"U.S. 6-month Treasury bill auction on Dec. 28: high-rate allocation was 74.74%, up from 10.68% previously.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bullish\",\"symbol\":\"US10Y\"}],\"classification\":[{\"id\":50004,\"pid\":0,\"name\":\"Macro & Rates\",\"child\":[{\"id\":80024,\"name\":\"Treasury Yields\"}]}]},{\"id\":\"01a2bd7e-7af7-7dd3-b2af-a7d5dfbdfc9c\",\"type\":0,\"time\":\"2026-12-28T16:31:52.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"The U.S. six-month Bond auction yield was 4.51%, versus 4.5% previously.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50004,\"pid\":0,\"name\":\"Macro & Rates\",\"child\":[{\"id\":80024,\"name\":\"Treasury Yields\"}]}]},{\"id\":\"01a2bd7e-7791-7dd3-b2af-99c228087c04\",\"type\":0,\"time\":\"2026-12-28T16:31:51.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"U.S. 6-month Treasury bill auction bid-cover ratio: 3.02 vs. 2.69 previously.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[{\"impact\":\"bearish\",\"symbol\":\"US10Y\"}],\"classification\":[{\"id\":50004,\"pid\":0,\"name\":\"Macro & Rates\",\"child\":[{\"id\":80024,\"name\":\"Treasury Yields\"}]}]},{\"id\":\"01a2bd7e-6109-7dd3-b2af-9340bda5df18\",\"type\":1,\"time\":\"2026-12-28T16:31:45.000Z\",\"important\":0,\"data\":{\"id\":1198481,\"name\":\"6-Month Bill Auction Accepted at High\",\"star\":1,\"type\":0,\"unit\":\"%\",\"title\":\"6-Month Bill Auction Accepted at High (Dec.28)\",\"actual\":74.74,\"affect\":0,\"country\":\"United States\",\"revised\":null,\"previous\":\"10.68\",\"pub_time\":\"2026-12-29 00:30:00\",\"consensus\":null,\"num_decimal\":3,\"show_affect\":1,\"time_period\":\"Dec.28\",\"time_status\":null,\"country_code\":\"US\",\"indicator_id\":8011,\"affect_status\":\"POSITIVE\",\"currency_code\":\"USD\",\"compare_period\":null},\"remark\":null,\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":null,\"classification\":[]},{\"id\":\"01a2bd7e-60df-7dd3-b2af-834bc68dd28a\",\"type\":1,\"time\":\"2026-12-28T16:31:45.000Z\",\"important\":0,\"data\":{\"id\":1190690,\"name\":\"6-Month Bill Auction  Bid/Cover Ratio\",\"star\":1,\"type\":0,\"unit\":\"\",\"title\":\"6-Month Bill Auction  Bid/Cover Ratio (Dec.28)\",\"actual\":3.02,\"affect\":0,\"country\":\"United States\",\"revised\":null,\"previous\":\"2.69\",\"pub_time\":\"2026-12-29 00:30:00\",\"consensus\":null,\"num_decimal\":3,\"show_affect\":1,\"time_period\":\"Dec.28\",\"time_status\":null,\"country_code\":\"US\",\"indicator_id\":8009,\"affect_status\":\"POSITIVE\",\"currency_code\":\"USD\",\"compare_period\":null},\"remark\":null,\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":null,\"classification\":[]},{\"id\":\"01a2bd7e-60f6-7dd3-b2af-8a589381aae3\",\"type\":1,\"time\":\"2026-12-28T16:31:45.000Z\",\"important\":0,\"data\":{\"id\":1190689,\"name\":\"6-Month Bill Auction  High Yield Rate\",\"star\":1,\"type\":0,\"unit\":\"%\",\"title\":\"6-Month Bill Auction  High Yield Rate (Dec.28)\",\"actual\":4.51,\"affect\":1,\"country\":\"United States\",\"revised\":null,\"previous\":\"4.5\",\"pub_time\":\"2026-12-29 00:30:00\",\"consensus\":null,\"num_decimal\":3,\"show_affect\":1,\"time_period\":\"Dec.28\",\"time_status\":null,\"country_code\":\"US\",\"indicator_id\":8010,\"affect_status\":\"NEGATIVE\",\"currency_code\":\"USD\",\"compare_period\":null},\"remark\":null,\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":null,\"classification\":[]},{\"id\":\"01a2bd7d-26cf-7dd3-b2af-7e8aef01f088\",\"type\":0,\"time\":\"2026-12-28T16:30:24.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Elon Musk said that in about three to four years, Starship could put more payload into orbit in a single day than the rest of the world does in a year.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd78-3161-7dd3-b2af-7627a2af45ba\",\"type\":0,\"time\":\"2026-12-28T16:25:00.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Mexican President Claudia Sheinbaum said the Cuban people are suffering under a longstanding commercial blockade, compounded by restrictions on oil and fuel. Mexico will help people in need where it can, she said.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd76-2e8a-7dd3-b2af-6bdbcaf39247\",\"type\":0,\"time\":\"2026-12-28T16:22:48.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"MS NOW reports that Democratic Senator Chris Coons has asked Secretary of State Rubio to testify at a Senate Foreign Relations Committee hearing on Jan. 27 local time.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd73-7d33-7dd3-b2af-636e8732cf20\",\"type\":0,\"time\":\"2026-12-28T16:19:51.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"RIA: Putin said Poland’s claim that Russian drones violated its airspace was untrue.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50005,\"pid\":0,\"name\":\"Market Regions\",\"child\":[{\"id\":80028,\"name\":\"Europe & UK\"}]}]},{\"id\":\"01a2bd72-ba6e-7dd3-b2af-5f1a97c81782\",\"type\":0,\"time\":\"2026-12-28T16:19:01.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"RIA: Putin said a Russian An-124 aircraft briefly entered Finnish airspace over the Gulf of Finland for three minutes while flying its established route.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50005,\"pid\":0,\"name\":\"Market Regions\",\"child\":[{\"id\":80028,\"name\":\"Europe & UK\"}]}]},{\"id\":\"01a2bd72-7d0a-7dd3-b2af-50f33f49a0ee\",\"type\":0,\"time\":\"2026-12-28T16:18:46.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Interfax: Putin said Russia acknowledges responsibility for the incident and recognizes its gravity.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd72-3fbf-7dd3-b2af-4ff46c198722\",\"type\":0,\"time\":\"2026-12-28T16:18:30.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Putin said the incident was unintentional and caused by a technical malfunction, Interfax reported.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd71-836f-7dd3-b2af-47be1f8517c4\",\"type\":0,\"time\":\"2026-12-28T16:17:42.000Z\",\"important\":0,\"data\":{\"title\":\"\",\"content\":\"【Trump says lawmakers were contacted before U.S. strikes on Cuba】Trump said Rubio called lawmakers before and during U.S. military strikes on Cuba, though some did not answer. His remarks contradicted Senate Minority Leader Chuck Schumer, who said Congress received no advance notice of the operation.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd70-dd01-7dd3-b2af-3b296a5cc265\",\"type\":0,\"time\":\"2026-12-28T16:16:59.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Interfax: Putin expressed regret over a Russian missile violating Finnish airspace.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50005,\"pid\":0,\"name\":\"Market Regions\",\"child\":[{\"id\":80028,\"name\":\"Europe & UK\"}]}]},{\"id\":\"01a2bd70-0264-7dd3-b2af-30dca4dd8408\",\"type\":0,\"time\":\"2026-12-28T16:16:03.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"RIA: Putin spoke by phone with Finnish President Stubb.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd6f-4155-7dd3-b2af-2bde89ac60d9\",\"type\":0,\"time\":\"2026-12-28T16:15:14.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"U.S. President Trump: We could not allow Cuba to have those weapons, so we destroyed them. The operation was completely successful.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd6c-1e66-7dd3-b2af-22fd1fdce34d\",\"type\":0,\"time\":\"2026-12-28T16:11:48.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Trump said Cuba had behaved badly for many decades, to an extent few had ever seen.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd6b-0048-7dd3-b2af-1e4bd850565e\",\"type\":0,\"time\":\"2026-12-28T16:10:35.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Prosecutors said a Russian jet-powered drone killed four people in Ukraine’s northeastern Kharkiv region.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[{\"id\":50005,\"pid\":0,\"name\":\"Market Regions\",\"child\":[{\"id\":80028,\"name\":\"Europe & UK\"}]}]},{\"id\":\"01a2bd69-e50e-7dd3-b2af-15c41c9336bd\",\"type\":0,\"time\":\"2026-12-28T16:09:23.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Cuba's representative to the United Nations said the United States was the only aggressor.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]},{\"id\":\"01a2bd69-4a23-7dd3-b2af-08986bbdfe72\",\"type\":0,\"time\":\"2026-12-28T16:08:43.000Z\",\"important\":0,\"data\":{\"title\":null,\"content\":\"Cuba has the right to self-defense but has never planned an attack on the United States, Cuba’s permanent representative to the United Nations said.\",\"exclusive_to\":[]},\"remark\":[],\"hot\":false,\"hot_start\":null,\"hot_end\":null,\"classify\":[],\"impact\":[],\"classification\":[]}],\"message\":\"\"}",
+      "json": {
+        "status": 200,
+        "data": [
+          {
+            "id": "01a2bdbd-9c54-7dd3-b2b0-9420aa9d8c57",
+            "type": 0,
+            "time": "2026-12-28T17:40:49.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Cuba's president says policy toward Cuba should not be dictated by a small group in Florida.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bdbd-53c5-7dd3-b2b0-8c702939412f",
+            "type": 0,
+            "time": "2026-12-28T17:40:30.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Cuban president says the U.S. government is seeking to destroy Cuba, adding that he hopes the Cuban people's future is not death. He distinguishes between the American people and their government.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bdba-7a9e-7dd3-b2b0-84d04624df87",
+            "type": 0,
+            "time": "2026-12-28T17:37:24.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Cuba’s president said no force could deter the country’s resolve to defend its sovereignty, calling diplomatic relations with a country that attacks Cuba “intolerable.”",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bdb9-a115-7dd3-b2b0-7ed02df59990",
+            "type": 0,
+            "time": "2026-12-28T17:36:28.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Senate Democratic leader Chuck Schumer called for an immediate briefing for all senators on Cuba and said Democrats would introduce a war powers resolution to compel Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and others to testify publicly.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bdb6-b33e-7dd3-b2b0-762448d25dd9",
+            "type": 0,
+            "time": "2026-12-28T17:33:16.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Cuba’s deputy foreign minister said it was shocking that U.S. politicians could commit what he called an unjustified military aggression and blatant international crime, then claim on camera that Cuba posed an imminent threat, had offensive weapons and endangered Americans, without facing consequences.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bdb2-4014-7dd3-b2b0-6bbf7c1e8d04",
+            "type": 0,
+            "time": "2026-12-28T17:28:25.000Z",
+            "important": 0,
+            "data": {
+              "title": "",
+              "content": "【Israeli military establishes robotics branch】On the 28th, the Israel Defense Forces reorganized its former Depth Command, which is responsible for cross-border operations, into the Robotics, Autonomous and Depth branch, known as the Robotics branch. It is the IDF’s fourth service branch, alongside the army, air force and navy, and will be led by a major general.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bda5-b83c-7dd3-b2b0-6398f45c726d",
+            "type": 0,
+            "time": "2026-12-28T17:14:43.000Z",
+            "important": 0,
+            "data": {
+              "title": "",
+              "content": "【U.S. extends flight ban over Cuban airspace, airlines adjust schedules】The FAA extended a ban on U.S. airlines and some U.S.-registered civil aircraft flying over Cuban airspace until 9 a.m. ET on Dec. 29, disrupting air travel between the United States, Cuba and other parts of the Caribbean and the Americas. American Airlines canceled all flights to and from Cuba on Dec. 28. Delta canceled round-trip flights between Miami and Havana and rerouted other flights, potentially extending travel times and causing delays. Southwest and United said some flights would also be affected.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bearish",
+                "symbol": "AAL.O"
+              },
+              {
+                "impact": "bearish",
+                "symbol": "DAL.N"
+              },
+              {
+                "impact": "bearish",
+                "symbol": "LUV.N"
+              }
+            ],
+            "classification": []
+          },
+          {
+            "id": "01a2bda4-3d86-7dd3-b2b0-5c84afa42169",
+            "type": 0,
+            "time": "2026-12-28T17:13:07.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Russia's Defence Ministry said air defenses shot down 29 Ukrainian drones over Krasnodar Krai, Crimea and the Black Sea in the past 24 hours.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bda3-7b48-7dd3-b2b0-5564558267c6",
+            "type": 0,
+            "time": "2026-12-28T17:12:17.000Z",
+            "important": 0,
+            "data": {
+              "title": "",
+              "content": "【Former U.S. officials say Cuba poses no security threat】After the U.S. said on the 28th that Cuba could pose a “direct threat” and launched military strikes against the island, several former U.S. officials said Cuba was not a security threat. Jeffrey DeLaurentis, a former U.S. chargé d’affaires in Havana, said Cuba’s economy was in dire shape and its power supply severely strained, leaving it unable to threaten the United States. He described the U.S. action as “coercive diplomacy”: “strike first, then see how the Cubans respond.”",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bullish",
+                "symbol": "XAUUSD"
+              },
+              {
+                "impact": "bullish",
+                "symbol": "DXY"
+              },
+              {
+                "impact": "bearish",
+                "symbol": "S&P500"
+              }
+            ],
+            "classification": []
+          },
+          {
+            "id": "01a2bd99-d660-7dd3-b2b0-4b8e1815d87f",
+            "type": 0,
+            "time": "2026-12-28T17:01:45.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Iranian Foreign Ministry spokesman Baghaei: Remember U.S. aggression against Cuba and its violations of the UN Charter and international law, as well as the silence, indifference and political calculations of Europe and international institutions.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd8e-d2ab-7dd3-b2b0-43291a18e88d",
+            "type": 0,
+            "time": "2026-12-28T16:49:43.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "UKMTO: The vessel is able to continue sailing under its own power.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd8e-c70e-7dd3-b2b0-3db6df42c07a",
+            "type": 0,
+            "time": "2026-12-28T16:49:40.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "UKMTO: One crew member injured.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd8e-ae1c-7dd3-b2b0-3606a26b98f9",
+            "type": 0,
+            "time": "2026-12-28T16:49:33.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "UKMTO: A tanker completing an outbound transit of the Strait of Hormuz was struck by an unidentified projectile on the starboard side of its bridge.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bullish",
+                "symbol": "Brent"
+              },
+              {
+                "impact": "bullish",
+                "symbol": "WTI"
+              }
+            ],
+            "classification": []
+          },
+          {
+            "id": "01a2bd8e-8c4e-7dd3-b2b0-2fafda15adc7",
+            "type": 0,
+            "time": "2026-12-28T16:49:25.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "UKMTO received a delayed report of an incident 9 nautical miles east of Kumzar, Oman.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd8e-5602-7dd3-b2b0-268f228e0045",
+            "type": 0,
+            "time": "2026-12-28T16:49:11.000Z",
+            "important": 0,
+            "data": {
+              "title": "",
+              "content": "【Finland, Putin discuss missile airspace incursion】Finland’s President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Dec. 28 about a Russian cruise missile that entered Finnish airspace on Dec. 23 and was shot down. Putin said a technical malfunction caused the incursion. Stubb said such incidents must not recur and Finland would decide on its response nationally and in coordination with EU and NATO allies. Finland has said it has no evidence the incident was a deliberate attack.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50005,
+                "pid": 0,
+                "name": "Market Regions",
+                "child": [
+                  {
+                    "id": 80028,
+                    "name": "Europe & UK"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd8a-9141-7dd3-b2b0-1ea2d8e02b36",
+            "type": 0,
+            "time": "2026-12-28T16:45:04.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Yemen's Houthis said Saudi warplanes carried out 204 airstrikes and missile attacks on civilian facilities in Sanaa and elsewhere over the past 24 hours, bringing the total number of Saudi and U.S. airstrikes to 9,834 since the conflict escalated.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd88-7998-7dd3-b2b0-16be70fd0096",
+            "type": 0,
+            "time": "2026-12-28T16:42:46.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "U.S. President Trump signed the Kelly Act, requiring federal courts to issue lifetime no-contact orders against people convicted of federal violent felonies or sex offenses.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd85-ce7e-7dd3-b2b0-0b5e2abcf39f",
+            "type": 0,
+            "time": "2026-12-28T16:39:52.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "The U.S. 2-year Bond yield rose after the auction, last at 4.86%.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50004,
+                "pid": 0,
+                "name": "Macro & Rates",
+                "child": [
+                  {
+                    "id": 80024,
+                    "name": "Treasury Yields"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd84-7b86-7dd3-b2b0-00e73e8e36ec",
+            "type": 0,
+            "time": "2026-12-28T16:38:25.000Z",
+            "important": 0,
+            "data": {
+              "title": "",
+              "content": "【Rubio to be called to testify before Congress】Senator Chris Coons, the incoming chair of the Senate Foreign Relations Committee, said Secretary of State Rubio texted him early on Dec. 28 about plans for military action against Cuba. In a call later that morning, Rubio said the operation was designed to minimize casualties and that there were currently no plans to forcibly seize Cuba’s head of state or senior leaders. Coons said the committee would require Rubio to testify on the operation after Democrats take control of both chambers in January.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd82-0178-7dd3-b2af-fa04eccc0b4b",
+            "type": 0,
+            "time": "2026-12-28T16:35:43.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "EU foreign policy chief Kallas: Further escalation in Cuba must be avoided under any circumstances.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd81-6816-7dd3-b2af-f57186adbdae",
+            "type": 0,
+            "time": "2026-12-28T16:35:03.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "EU foreign policy chief Kallas: I am in contact with the EU chargé d’affaires in Havana.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50005,
+                "pid": 0,
+                "name": "Market Regions",
+                "child": [
+                  {
+                    "id": 80028,
+                    "name": "Europe & UK"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd81-5911-7dd3-b2af-eae614e30385",
+            "type": 0,
+            "time": "2026-12-28T16:35:00.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "EU foreign policy chief Kallas: The use of force against Cuba raises serious questions about its legal basis under international law and the UN Charter.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd80-2a43-7dd3-b2af-e027b308049f",
+            "type": 0,
+            "time": "2026-12-28T16:33:42.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "The Cruise Lines International Association said cruise lines are closely monitoring developments in areas where they operate following U.S. strikes on Cuba.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd7f-6f43-7dd3-b2af-d9b3cf3f3225",
+            "type": 0,
+            "time": "2026-12-28T16:32:54.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "The bid-cover ratio at the U.S. 2-year Treasury auction on Dec. 28 was 2.47, down from 2.65.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bullish",
+                "symbol": "US10Y"
+              }
+            ],
+            "classification": [
+              {
+                "id": 50004,
+                "pid": 0,
+                "name": "Macro & Rates",
+                "child": [
+                  {
+                    "id": 80024,
+                    "name": "Treasury Yields"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd7f-58cf-7dd3-b2af-d54d6735ab23",
+            "type": 1,
+            "time": "2026-12-28T16:32:49.000Z",
+            "important": 0,
+            "data": {
+              "id": 1190691,
+              "name": "2-Year Note Auction Bid/Cover Ratio",
+              "star": 2,
+              "type": 0,
+              "unit": "",
+              "title": "2-Year Note Auction Bid/Cover Ratio (Dec.28)",
+              "actual": 2.47,
+              "affect": 0,
+              "country": "United States",
+              "revised": null,
+              "previous": "2.65",
+              "pub_time": "2026-12-29 02:00:00",
+              "consensus": null,
+              "num_decimal": 3,
+              "show_affect": 1,
+              "time_period": "Dec.28",
+              "time_status": null,
+              "country_code": "US",
+              "indicator_id": 8017,
+              "affect_status": "NEGATIVE",
+              "currency_code": "USD",
+              "compare_period": null
+            },
+            "remark": null,
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": null,
+            "classification": []
+          },
+          {
+            "id": "01a2bd7f-4426-7dd3-b2af-ce3a3d261f04",
+            "type": 0,
+            "time": "2026-12-28T16:32:43.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "U.S. 2-year Bond auction on Dec. 28: 82% allotted at the high yield, versus 74.54% previously.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bullish",
+                "symbol": "US10Y"
+              }
+            ],
+            "classification": [
+              {
+                "id": 50004,
+                "pid": 0,
+                "name": "Macro & Rates",
+                "child": [
+                  {
+                    "id": 80024,
+                    "name": "Treasury Yields"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd7f-2f58-7dd3-b2af-c3cfc6f32b7a",
+            "type": 1,
+            "time": "2026-12-28T16:32:38.000Z",
+            "important": 0,
+            "data": {
+              "id": 1195232,
+              "name": "2-Year Note Auction Accepted at High",
+              "star": 2,
+              "type": 0,
+              "unit": "%",
+              "title": "2-Year Note Auction Accepted at High (Dec.28)",
+              "actual": 82,
+              "affect": 0,
+              "country": "United States",
+              "revised": null,
+              "previous": "74.54",
+              "pub_time": "2026-12-29 02:00:00",
+              "consensus": null,
+              "num_decimal": 3,
+              "show_affect": 1,
+              "time_period": "Dec.28",
+              "time_status": null,
+              "country_code": "US",
+              "indicator_id": 8019,
+              "affect_status": "POSITIVE",
+              "currency_code": "USD",
+              "compare_period": null
+            },
+            "remark": null,
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": null,
+            "classification": []
+          },
+          {
+            "id": "01a2bd7f-144e-7dd3-b2af-b9de18897697",
+            "type": 0,
+            "time": "2026-12-28T16:32:31.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "U.S. 2-year Bond auction high yield: 4.864%, vs. 4.70% previously.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bullish",
+                "symbol": "US10Y"
+              }
+            ],
+            "classification": [
+              {
+                "id": 50004,
+                "pid": 0,
+                "name": "Macro & Rates",
+                "child": [
+                  {
+                    "id": 80024,
+                    "name": "Treasury Yields"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd7e-f814-7dd3-b2af-b351fe51f682",
+            "type": 1,
+            "time": "2026-12-28T16:32:24.000Z",
+            "important": 0,
+            "data": {
+              "id": 1190692,
+              "name": "2-Year Note Auction High Yield Rate",
+              "star": 2,
+              "type": 0,
+              "unit": "%",
+              "title": "2-Year Note Auction High Yield Rate (Dec.28)",
+              "actual": 4.864,
+              "affect": 1,
+              "country": "United States",
+              "revised": null,
+              "previous": "4.70",
+              "pub_time": "2026-12-29 02:00:00",
+              "consensus": null,
+              "num_decimal": 3,
+              "show_affect": 1,
+              "time_period": "Dec.28",
+              "time_status": null,
+              "country_code": "US",
+              "indicator_id": 8018,
+              "affect_status": "NEGATIVE",
+              "currency_code": "USD",
+              "compare_period": null
+            },
+            "remark": null,
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": null,
+            "classification": []
+          },
+          {
+            "id": "01a2bd7e-864f-7dd3-b2af-adfe6f47bffc",
+            "type": 0,
+            "time": "2026-12-28T16:31:54.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "U.S. 6-month Treasury bill auction on Dec. 28: high-rate allocation was 74.74%, up from 10.68% previously.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bullish",
+                "symbol": "US10Y"
+              }
+            ],
+            "classification": [
+              {
+                "id": 50004,
+                "pid": 0,
+                "name": "Macro & Rates",
+                "child": [
+                  {
+                    "id": 80024,
+                    "name": "Treasury Yields"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd7e-7af7-7dd3-b2af-a7d5dfbdfc9c",
+            "type": 0,
+            "time": "2026-12-28T16:31:52.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "The U.S. six-month Bond auction yield was 4.51%, versus 4.5% previously.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50004,
+                "pid": 0,
+                "name": "Macro & Rates",
+                "child": [
+                  {
+                    "id": 80024,
+                    "name": "Treasury Yields"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd7e-7791-7dd3-b2af-99c228087c04",
+            "type": 0,
+            "time": "2026-12-28T16:31:51.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "U.S. 6-month Treasury bill auction bid-cover ratio: 3.02 vs. 2.69 previously.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [
+              {
+                "impact": "bearish",
+                "symbol": "US10Y"
+              }
+            ],
+            "classification": [
+              {
+                "id": 50004,
+                "pid": 0,
+                "name": "Macro & Rates",
+                "child": [
+                  {
+                    "id": 80024,
+                    "name": "Treasury Yields"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd7e-6109-7dd3-b2af-9340bda5df18",
+            "type": 1,
+            "time": "2026-12-28T16:31:45.000Z",
+            "important": 0,
+            "data": {
+              "id": 1198481,
+              "name": "6-Month Bill Auction Accepted at High",
+              "star": 1,
+              "type": 0,
+              "unit": "%",
+              "title": "6-Month Bill Auction Accepted at High (Dec.28)",
+              "actual": 74.74,
+              "affect": 0,
+              "country": "United States",
+              "revised": null,
+              "previous": "10.68",
+              "pub_time": "2026-12-29 00:30:00",
+              "consensus": null,
+              "num_decimal": 3,
+              "show_affect": 1,
+              "time_period": "Dec.28",
+              "time_status": null,
+              "country_code": "US",
+              "indicator_id": 8011,
+              "affect_status": "POSITIVE",
+              "currency_code": "USD",
+              "compare_period": null
+            },
+            "remark": null,
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": null,
+            "classification": []
+          },
+          {
+            "id": "01a2bd7e-60df-7dd3-b2af-834bc68dd28a",
+            "type": 1,
+            "time": "2026-12-28T16:31:45.000Z",
+            "important": 0,
+            "data": {
+              "id": 1190690,
+              "name": "6-Month Bill Auction  Bid/Cover Ratio",
+              "star": 1,
+              "type": 0,
+              "unit": "",
+              "title": "6-Month Bill Auction  Bid/Cover Ratio (Dec.28)",
+              "actual": 3.02,
+              "affect": 0,
+              "country": "United States",
+              "revised": null,
+              "previous": "2.69",
+              "pub_time": "2026-12-29 00:30:00",
+              "consensus": null,
+              "num_decimal": 3,
+              "show_affect": 1,
+              "time_period": "Dec.28",
+              "time_status": null,
+              "country_code": "US",
+              "indicator_id": 8009,
+              "affect_status": "POSITIVE",
+              "currency_code": "USD",
+              "compare_period": null
+            },
+            "remark": null,
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": null,
+            "classification": []
+          },
+          {
+            "id": "01a2bd7e-60f6-7dd3-b2af-8a589381aae3",
+            "type": 1,
+            "time": "2026-12-28T16:31:45.000Z",
+            "important": 0,
+            "data": {
+              "id": 1190689,
+              "name": "6-Month Bill Auction  High Yield Rate",
+              "star": 1,
+              "type": 0,
+              "unit": "%",
+              "title": "6-Month Bill Auction  High Yield Rate (Dec.28)",
+              "actual": 4.51,
+              "affect": 1,
+              "country": "United States",
+              "revised": null,
+              "previous": "4.5",
+              "pub_time": "2026-12-29 00:30:00",
+              "consensus": null,
+              "num_decimal": 3,
+              "show_affect": 1,
+              "time_period": "Dec.28",
+              "time_status": null,
+              "country_code": "US",
+              "indicator_id": 8010,
+              "affect_status": "NEGATIVE",
+              "currency_code": "USD",
+              "compare_period": null
+            },
+            "remark": null,
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": null,
+            "classification": []
+          },
+          {
+            "id": "01a2bd7d-26cf-7dd3-b2af-7e8aef01f088",
+            "type": 0,
+            "time": "2026-12-28T16:30:24.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Elon Musk said that in about three to four years, Starship could put more payload into orbit in a single day than the rest of the world does in a year.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd78-3161-7dd3-b2af-7627a2af45ba",
+            "type": 0,
+            "time": "2026-12-28T16:25:00.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Mexican President Claudia Sheinbaum said the Cuban people are suffering under a longstanding commercial blockade, compounded by restrictions on oil and fuel. Mexico will help people in need where it can, she said.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd76-2e8a-7dd3-b2af-6bdbcaf39247",
+            "type": 0,
+            "time": "2026-12-28T16:22:48.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "MS NOW reports that Democratic Senator Chris Coons has asked Secretary of State Rubio to testify at a Senate Foreign Relations Committee hearing on Jan. 27 local time.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd73-7d33-7dd3-b2af-636e8732cf20",
+            "type": 0,
+            "time": "2026-12-28T16:19:51.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "RIA: Putin said Poland’s claim that Russian drones violated its airspace was untrue.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50005,
+                "pid": 0,
+                "name": "Market Regions",
+                "child": [
+                  {
+                    "id": 80028,
+                    "name": "Europe & UK"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd72-ba6e-7dd3-b2af-5f1a97c81782",
+            "type": 0,
+            "time": "2026-12-28T16:19:01.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "RIA: Putin said a Russian An-124 aircraft briefly entered Finnish airspace over the Gulf of Finland for three minutes while flying its established route.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50005,
+                "pid": 0,
+                "name": "Market Regions",
+                "child": [
+                  {
+                    "id": 80028,
+                    "name": "Europe & UK"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd72-7d0a-7dd3-b2af-50f33f49a0ee",
+            "type": 0,
+            "time": "2026-12-28T16:18:46.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Interfax: Putin said Russia acknowledges responsibility for the incident and recognizes its gravity.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd72-3fbf-7dd3-b2af-4ff46c198722",
+            "type": 0,
+            "time": "2026-12-28T16:18:30.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Putin said the incident was unintentional and caused by a technical malfunction, Interfax reported.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd71-836f-7dd3-b2af-47be1f8517c4",
+            "type": 0,
+            "time": "2026-12-28T16:17:42.000Z",
+            "important": 0,
+            "data": {
+              "title": "",
+              "content": "【Trump says lawmakers were contacted before U.S. strikes on Cuba】Trump said Rubio called lawmakers before and during U.S. military strikes on Cuba, though some did not answer. His remarks contradicted Senate Minority Leader Chuck Schumer, who said Congress received no advance notice of the operation.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd70-dd01-7dd3-b2af-3b296a5cc265",
+            "type": 0,
+            "time": "2026-12-28T16:16:59.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Interfax: Putin expressed regret over a Russian missile violating Finnish airspace.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50005,
+                "pid": 0,
+                "name": "Market Regions",
+                "child": [
+                  {
+                    "id": 80028,
+                    "name": "Europe & UK"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd70-0264-7dd3-b2af-30dca4dd8408",
+            "type": 0,
+            "time": "2026-12-28T16:16:03.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "RIA: Putin spoke by phone with Finnish President Stubb.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd6f-4155-7dd3-b2af-2bde89ac60d9",
+            "type": 0,
+            "time": "2026-12-28T16:15:14.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "U.S. President Trump: We could not allow Cuba to have those weapons, so we destroyed them. The operation was completely successful.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd6c-1e66-7dd3-b2af-22fd1fdce34d",
+            "type": 0,
+            "time": "2026-12-28T16:11:48.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Trump said Cuba had behaved badly for many decades, to an extent few had ever seen.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd6b-0048-7dd3-b2af-1e4bd850565e",
+            "type": 0,
+            "time": "2026-12-28T16:10:35.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Prosecutors said a Russian jet-powered drone killed four people in Ukraine’s northeastern Kharkiv region.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": [
+              {
+                "id": 50005,
+                "pid": 0,
+                "name": "Market Regions",
+                "child": [
+                  {
+                    "id": 80028,
+                    "name": "Europe & UK"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "01a2bd69-e50e-7dd3-b2af-15c41c9336bd",
+            "type": 0,
+            "time": "2026-12-28T16:09:23.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Cuba's representative to the United Nations said the United States was the only aggressor.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          },
+          {
+            "id": "01a2bd69-4a23-7dd3-b2af-08986bbdfe72",
+            "type": 0,
+            "time": "2026-12-28T16:08:43.000Z",
+            "important": 0,
+            "data": {
+              "title": null,
+              "content": "Cuba has the right to self-defense but has never planned an attack on the United States, Cuba’s permanent representative to the United Nations said.",
+              "exclusive_to": []
+            },
+            "remark": [],
+            "hot": false,
+            "hot_start": null,
+            "hot_end": null,
+            "classify": [],
+            "impact": [],
+            "classification": []
+          }
+        ],
+        "message": ""
+      }
+    }
+  ],
+  "expected": {
+    "count": 50,
+    "rows": 50,
+    "uniqueUrls": 50,
+    "uniqueIds": 50,
+    "first": {
+      "title": "Cuba's president says policy toward Cuba should not be dictated by a small group in Florida.",
+      "url": "https://mktnews.net/flashDetail.html?id=01a2bdbd-9c54-7dd3-b2b0-9420aa9d8c57",
+      "nativeId": "01a2bdbd-9c54-7dd3-b2b0-9420aa9d8c57"
+    },
+    "items": [
+      {
+        "title": "Cuba's president says policy toward Cuba should not be dictated by a small group in Florida.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bdbd-9c54-7dd3-b2b0-9420aa9d8c57",
+        "kind": "article",
+        "nativeId": "01a2bdbd-9c54-7dd3-b2b0-9420aa9d8c57",
+        "summary": "Cuba's president says policy toward Cuba should not be dictated by a small group in Florida.",
+        "publishedAt": "2026-12-28T17:40:49.000Z",
+        "stats": null
+      },
+      {
+        "title": "Cuban president says the U.S. government is seeking to destroy Cuba, adding that he hopes the Cuban people's future is not death. He distinguishes between the American people and their government.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bdbd-53c5-7dd3-b2b0-8c702939412f",
+        "kind": "article",
+        "nativeId": "01a2bdbd-53c5-7dd3-b2b0-8c702939412f",
+        "summary": "Cuban president says the U.S. government is seeking to destroy Cuba, adding that he hopes the Cuban people's future is not death. He distinguishes between the American people and their government.",
+        "publishedAt": "2026-12-28T17:40:30.000Z",
+        "stats": null
+      },
+      {
+        "title": "Cuba’s president said no force could deter the country’s resolve to defend its sovereignty, calling diplomatic relations with a country that attacks Cuba “intolerable.”",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bdba-7a9e-7dd3-b2b0-84d04624df87",
+        "kind": "article",
+        "nativeId": "01a2bdba-7a9e-7dd3-b2b0-84d04624df87",
+        "summary": "Cuba’s president said no force could deter the country’s resolve to defend its sovereignty, calling diplomatic relations with a country that attacks Cuba “intolerable.”",
+        "publishedAt": "2026-12-28T17:37:24.000Z",
+        "stats": null
+      },
+      {
+        "title": "Senate Democratic leader Chuck Schumer called for an immediate briefing for all senators on Cuba and said Democrats would introduce a war powers resolution to compel Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and others to testify publicly.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bdb9-a115-7dd3-b2b0-7ed02df59990",
+        "kind": "article",
+        "nativeId": "01a2bdb9-a115-7dd3-b2b0-7ed02df59990",
+        "summary": "Senate Democratic leader Chuck Schumer called for an immediate briefing for all senators on Cuba and said Democrats would introduce a war powers resolution to compel Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and others to testify publicly.",
+        "publishedAt": "2026-12-28T17:36:28.000Z",
+        "stats": null
+      },
+      {
+        "title": "Cuba’s deputy foreign minister said it was shocking that U.S. politicians could commit what he called an unjustified military aggression and blatant international crime, then claim on camera that Cuba posed an imminent threat, had offensive weapons and endangered Americans, without facing consequences.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bdb6-b33e-7dd3-b2b0-762448d25dd9",
+        "kind": "article",
+        "nativeId": "01a2bdb6-b33e-7dd3-b2b0-762448d25dd9",
+        "summary": "Cuba’s deputy foreign minister said it was shocking that U.S. politicians could commit what he called an unjustified military aggression and blatant international crime, then claim on camera that Cuba posed an imminent threat, had offensive weapons and endangered Americans, without facing consequences.",
+        "publishedAt": "2026-12-28T17:33:16.000Z",
+        "stats": null
+      },
+      {
+        "title": "Israeli military establishes robotics branch",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bdb2-4014-7dd3-b2b0-6bbf7c1e8d04",
+        "kind": "article",
+        "nativeId": "01a2bdb2-4014-7dd3-b2b0-6bbf7c1e8d04",
+        "summary": "【Israeli military establishes robotics branch】On the 28th, the Israel Defense Forces reorganized its former Depth Command, which is responsible for cross-border operations, into the Robotics, Autonomous and Depth branch, known as the Robotics branch. It is the IDF’s fourth service branch, alongside the army, air force and navy, and will be led by a major general.",
+        "publishedAt": "2026-12-28T17:28:25.000Z",
+        "stats": null
+      },
+      {
+        "title": "U.S. extends flight ban over Cuban airspace, airlines adjust schedules",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bda5-b83c-7dd3-b2b0-6398f45c726d",
+        "kind": "article",
+        "nativeId": "01a2bda5-b83c-7dd3-b2b0-6398f45c726d",
+        "summary": "【U.S. extends flight ban over Cuban airspace, airlines adjust schedules】The FAA extended a ban on U.S. airlines and some U.S.-registered civil aircraft flying over Cuban airspace until 9 a.m. ET on Dec. 29, disrupting air travel between the United States, Cuba and other parts of the Caribbean and the Americas. American Airlines canceled all flights to and from Cuba on Dec. 28. Delta canceled round-trip flights between Miami and Havana and rerouted other flights, potentially extending travel times and causing delays. Southwest and United said some flights would also be affected.",
+        "publishedAt": "2026-12-28T17:14:43.000Z",
+        "stats": null
+      },
+      {
+        "title": "Russia's Defence Ministry said air defenses shot down 29 Ukrainian drones over Krasnodar Krai, Crimea and the Black Sea in the past 24 hours.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bda4-3d86-7dd3-b2b0-5c84afa42169",
+        "kind": "article",
+        "nativeId": "01a2bda4-3d86-7dd3-b2b0-5c84afa42169",
+        "summary": "Russia's Defence Ministry said air defenses shot down 29 Ukrainian drones over Krasnodar Krai, Crimea and the Black Sea in the past 24 hours.",
+        "publishedAt": "2026-12-28T17:13:07.000Z",
+        "stats": null
+      },
+      {
+        "title": "Former U.S. officials say Cuba poses no security threat",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bda3-7b48-7dd3-b2b0-5564558267c6",
+        "kind": "article",
+        "nativeId": "01a2bda3-7b48-7dd3-b2b0-5564558267c6",
+        "summary": "【Former U.S. officials say Cuba poses no security threat】After the U.S. said on the 28th that Cuba could pose a “direct threat” and launched military strikes against the island, several former U.S. officials said Cuba was not a security threat. Jeffrey DeLaurentis, a former U.S. chargé d’affaires in Havana, said Cuba’s economy was in dire shape and its power supply severely strained, leaving it unable to threaten the United States. He described the U.S. action as “coercive diplomacy”: “strike first, then see how the Cubans respond.”",
+        "publishedAt": "2026-12-28T17:12:17.000Z",
+        "stats": null
+      },
+      {
+        "title": "Iranian Foreign Ministry spokesman Baghaei: Remember U.S. aggression against Cuba and its violations of the UN Charter and international law, as well as the silence, indifference and political calculations of Europe and international institutions.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd99-d660-7dd3-b2b0-4b8e1815d87f",
+        "kind": "article",
+        "nativeId": "01a2bd99-d660-7dd3-b2b0-4b8e1815d87f",
+        "summary": "Iranian Foreign Ministry spokesman Baghaei: Remember U.S. aggression against Cuba and its violations of the UN Charter and international law, as well as the silence, indifference and political calculations of Europe and international institutions.",
+        "publishedAt": "2026-12-28T17:01:45.000Z",
+        "stats": null
+      },
+      {
+        "title": "UKMTO: The vessel is able to continue sailing under its own power.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd8e-d2ab-7dd3-b2b0-43291a18e88d",
+        "kind": "article",
+        "nativeId": "01a2bd8e-d2ab-7dd3-b2b0-43291a18e88d",
+        "summary": "UKMTO: The vessel is able to continue sailing under its own power.",
+        "publishedAt": "2026-12-28T16:49:43.000Z",
+        "stats": null
+      },
+      {
+        "title": "UKMTO: One crew member injured.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd8e-c70e-7dd3-b2b0-3db6df42c07a",
+        "kind": "article",
+        "nativeId": "01a2bd8e-c70e-7dd3-b2b0-3db6df42c07a",
+        "summary": "UKMTO: One crew member injured.",
+        "publishedAt": "2026-12-28T16:49:40.000Z",
+        "stats": null
+      },
+      {
+        "title": "UKMTO: A tanker completing an outbound transit of the Strait of Hormuz was struck by an unidentified projectile on the starboard side of its bridge.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd8e-ae1c-7dd3-b2b0-3606a26b98f9",
+        "kind": "article",
+        "nativeId": "01a2bd8e-ae1c-7dd3-b2b0-3606a26b98f9",
+        "summary": "UKMTO: A tanker completing an outbound transit of the Strait of Hormuz was struck by an unidentified projectile on the starboard side of its bridge.",
+        "publishedAt": "2026-12-28T16:49:33.000Z",
+        "stats": null
+      },
+      {
+        "title": "UKMTO received a delayed report of an incident 9 nautical miles east of Kumzar, Oman.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd8e-8c4e-7dd3-b2b0-2fafda15adc7",
+        "kind": "article",
+        "nativeId": "01a2bd8e-8c4e-7dd3-b2b0-2fafda15adc7",
+        "summary": "UKMTO received a delayed report of an incident 9 nautical miles east of Kumzar, Oman.",
+        "publishedAt": "2026-12-28T16:49:25.000Z",
+        "stats": null
+      },
+      {
+        "title": "Finland, Putin discuss missile airspace incursion",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd8e-5602-7dd3-b2b0-268f228e0045",
+        "kind": "article",
+        "nativeId": "01a2bd8e-5602-7dd3-b2b0-268f228e0045",
+        "summary": "【Finland, Putin discuss missile airspace incursion】Finland’s President Alexander Stubb spoke by phone with Russian President Vladimir Putin on Dec. 28 about a Russian cruise missile that entered Finnish airspace on Dec. 23 and was shot down. Putin said a technical malfunction caused the incursion. Stubb said such incidents must not recur and Finland would decide on its response nationally and in coordination with EU and NATO allies. Finland has said it has no evidence the incident was a deliberate attack.",
+        "publishedAt": "2026-12-28T16:49:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "Yemen's Houthis said Saudi warplanes carried out 204 airstrikes and missile attacks on civilian facilities in Sanaa and elsewhere over the past 24 hours, bringing the total number of Saudi and U.S. airstrikes to 9,834 since the conflict escalated.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd8a-9141-7dd3-b2b0-1ea2d8e02b36",
+        "kind": "article",
+        "nativeId": "01a2bd8a-9141-7dd3-b2b0-1ea2d8e02b36",
+        "summary": "Yemen's Houthis said Saudi warplanes carried out 204 airstrikes and missile attacks on civilian facilities in Sanaa and elsewhere over the past 24 hours, bringing the total number of Saudi and U.S. airstrikes to 9,834 since the conflict escalated.",
+        "publishedAt": "2026-12-28T16:45:04.000Z",
+        "stats": null
+      },
+      {
+        "title": "U.S. President Trump signed the Kelly Act, requiring federal courts to issue lifetime no-contact orders against people convicted of federal violent felonies or sex offenses.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd88-7998-7dd3-b2b0-16be70fd0096",
+        "kind": "article",
+        "nativeId": "01a2bd88-7998-7dd3-b2b0-16be70fd0096",
+        "summary": "U.S. President Trump signed the Kelly Act, requiring federal courts to issue lifetime no-contact orders against people convicted of federal violent felonies or sex offenses.",
+        "publishedAt": "2026-12-28T16:42:46.000Z",
+        "stats": null
+      },
+      {
+        "title": "The U.S. 2-year Bond yield rose after the auction, last at 4.86%.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd85-ce7e-7dd3-b2b0-0b5e2abcf39f",
+        "kind": "article",
+        "nativeId": "01a2bd85-ce7e-7dd3-b2b0-0b5e2abcf39f",
+        "summary": "The U.S. 2-year Bond yield rose after the auction, last at 4.86%.",
+        "publishedAt": "2026-12-28T16:39:52.000Z",
+        "stats": null
+      },
+      {
+        "title": "Rubio to be called to testify before Congress",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd84-7b86-7dd3-b2b0-00e73e8e36ec",
+        "kind": "article",
+        "nativeId": "01a2bd84-7b86-7dd3-b2b0-00e73e8e36ec",
+        "summary": "【Rubio to be called to testify before Congress】Senator Chris Coons, the incoming chair of the Senate Foreign Relations Committee, said Secretary of State Rubio texted him early on Dec. 28 about plans for military action against Cuba. In a call later that morning, Rubio said the operation was designed to minimize casualties and that there were currently no plans to forcibly seize Cuba’s head of state or senior leaders. Coons said the committee would require Rubio to testify on the operation after Democrats take control of both chambers in January.",
+        "publishedAt": "2026-12-28T16:38:25.000Z",
+        "stats": null
+      },
+      {
+        "title": "EU foreign policy chief Kallas: Further escalation in Cuba must be avoided under any circumstances.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd82-0178-7dd3-b2af-fa04eccc0b4b",
+        "kind": "article",
+        "nativeId": "01a2bd82-0178-7dd3-b2af-fa04eccc0b4b",
+        "summary": "EU foreign policy chief Kallas: Further escalation in Cuba must be avoided under any circumstances.",
+        "publishedAt": "2026-12-28T16:35:43.000Z",
+        "stats": null
+      },
+      {
+        "title": "EU foreign policy chief Kallas: I am in contact with the EU chargé d’affaires in Havana.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd81-6816-7dd3-b2af-f57186adbdae",
+        "kind": "article",
+        "nativeId": "01a2bd81-6816-7dd3-b2af-f57186adbdae",
+        "summary": "EU foreign policy chief Kallas: I am in contact with the EU chargé d’affaires in Havana.",
+        "publishedAt": "2026-12-28T16:35:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "EU foreign policy chief Kallas: The use of force against Cuba raises serious questions about its legal basis under international law and the UN Charter.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd81-5911-7dd3-b2af-eae614e30385",
+        "kind": "article",
+        "nativeId": "01a2bd81-5911-7dd3-b2af-eae614e30385",
+        "summary": "EU foreign policy chief Kallas: The use of force against Cuba raises serious questions about its legal basis under international law and the UN Charter.",
+        "publishedAt": "2026-12-28T16:35:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "The Cruise Lines International Association said cruise lines are closely monitoring developments in areas where they operate following U.S. strikes on Cuba.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd80-2a43-7dd3-b2af-e027b308049f",
+        "kind": "article",
+        "nativeId": "01a2bd80-2a43-7dd3-b2af-e027b308049f",
+        "summary": "The Cruise Lines International Association said cruise lines are closely monitoring developments in areas where they operate following U.S. strikes on Cuba.",
+        "publishedAt": "2026-12-28T16:33:42.000Z",
+        "stats": null
+      },
+      {
+        "title": "The bid-cover ratio at the U.S. 2-year Treasury auction on Dec. 28 was 2.47, down from 2.65.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7f-6f43-7dd3-b2af-d9b3cf3f3225",
+        "kind": "article",
+        "nativeId": "01a2bd7f-6f43-7dd3-b2af-d9b3cf3f3225",
+        "summary": "The bid-cover ratio at the U.S. 2-year Treasury auction on Dec. 28 was 2.47, down from 2.65.",
+        "publishedAt": "2026-12-28T16:32:54.000Z",
+        "stats": null
+      },
+      {
+        "title": "2-Year Note Auction Bid/Cover Ratio (Dec.28)",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7f-58cf-7dd3-b2af-d54d6735ab23",
+        "kind": "article",
+        "nativeId": "01a2bd7f-58cf-7dd3-b2af-d54d6735ab23",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:32:49.000Z",
+        "stats": null
+      },
+      {
+        "title": "U.S. 2-year Bond auction on Dec. 28: 82% allotted at the high yield, versus 74.54% previously.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7f-4426-7dd3-b2af-ce3a3d261f04",
+        "kind": "article",
+        "nativeId": "01a2bd7f-4426-7dd3-b2af-ce3a3d261f04",
+        "summary": "U.S. 2-year Bond auction on Dec. 28: 82% allotted at the high yield, versus 74.54% previously.",
+        "publishedAt": "2026-12-28T16:32:43.000Z",
+        "stats": null
+      },
+      {
+        "title": "2-Year Note Auction Accepted at High (Dec.28)",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7f-2f58-7dd3-b2af-c3cfc6f32b7a",
+        "kind": "article",
+        "nativeId": "01a2bd7f-2f58-7dd3-b2af-c3cfc6f32b7a",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:32:38.000Z",
+        "stats": null
+      },
+      {
+        "title": "U.S. 2-year Bond auction high yield: 4.864%, vs. 4.70% previously.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7f-144e-7dd3-b2af-b9de18897697",
+        "kind": "article",
+        "nativeId": "01a2bd7f-144e-7dd3-b2af-b9de18897697",
+        "summary": "U.S. 2-year Bond auction high yield: 4.864%, vs. 4.70% previously.",
+        "publishedAt": "2026-12-28T16:32:31.000Z",
+        "stats": null
+      },
+      {
+        "title": "2-Year Note Auction High Yield Rate (Dec.28)",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7e-f814-7dd3-b2af-b351fe51f682",
+        "kind": "article",
+        "nativeId": "01a2bd7e-f814-7dd3-b2af-b351fe51f682",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:32:24.000Z",
+        "stats": null
+      },
+      {
+        "title": "U.S. 6-month Treasury bill auction on Dec. 28: high-rate allocation was 74.74%, up from 10.68% previously.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7e-864f-7dd3-b2af-adfe6f47bffc",
+        "kind": "article",
+        "nativeId": "01a2bd7e-864f-7dd3-b2af-adfe6f47bffc",
+        "summary": "U.S. 6-month Treasury bill auction on Dec. 28: high-rate allocation was 74.74%, up from 10.68% previously.",
+        "publishedAt": "2026-12-28T16:31:54.000Z",
+        "stats": null
+      },
+      {
+        "title": "The U.S. six-month Bond auction yield was 4.51%, versus 4.5% previously.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7e-7af7-7dd3-b2af-a7d5dfbdfc9c",
+        "kind": "article",
+        "nativeId": "01a2bd7e-7af7-7dd3-b2af-a7d5dfbdfc9c",
+        "summary": "The U.S. six-month Bond auction yield was 4.51%, versus 4.5% previously.",
+        "publishedAt": "2026-12-28T16:31:52.000Z",
+        "stats": null
+      },
+      {
+        "title": "U.S. 6-month Treasury bill auction bid-cover ratio: 3.02 vs. 2.69 previously.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7e-7791-7dd3-b2af-99c228087c04",
+        "kind": "article",
+        "nativeId": "01a2bd7e-7791-7dd3-b2af-99c228087c04",
+        "summary": "U.S. 6-month Treasury bill auction bid-cover ratio: 3.02 vs. 2.69 previously.",
+        "publishedAt": "2026-12-28T16:31:51.000Z",
+        "stats": null
+      },
+      {
+        "title": "6-Month Bill Auction Accepted at High (Dec.28)",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7e-6109-7dd3-b2af-9340bda5df18",
+        "kind": "article",
+        "nativeId": "01a2bd7e-6109-7dd3-b2af-9340bda5df18",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:31:45.000Z",
+        "stats": null
+      },
+      {
+        "title": "6-Month Bill Auction  Bid/Cover Ratio (Dec.28)",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7e-60df-7dd3-b2af-834bc68dd28a",
+        "kind": "article",
+        "nativeId": "01a2bd7e-60df-7dd3-b2af-834bc68dd28a",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:31:45.000Z",
+        "stats": null
+      },
+      {
+        "title": "6-Month Bill Auction  High Yield Rate (Dec.28)",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7e-60f6-7dd3-b2af-8a589381aae3",
+        "kind": "article",
+        "nativeId": "01a2bd7e-60f6-7dd3-b2af-8a589381aae3",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:31:45.000Z",
+        "stats": null
+      },
+      {
+        "title": "Elon Musk said that in about three to four years, Starship could put more payload into orbit in a single day than the rest of the world does in a year.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd7d-26cf-7dd3-b2af-7e8aef01f088",
+        "kind": "article",
+        "nativeId": "01a2bd7d-26cf-7dd3-b2af-7e8aef01f088",
+        "summary": "Elon Musk said that in about three to four years, Starship could put more payload into orbit in a single day than the rest of the world does in a year.",
+        "publishedAt": "2026-12-28T16:30:24.000Z",
+        "stats": null
+      },
+      {
+        "title": "Mexican President Claudia Sheinbaum said the Cuban people are suffering under a longstanding commercial blockade, compounded by restrictions on oil and fuel. Mexico will help people in need where it can, she said.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd78-3161-7dd3-b2af-7627a2af45ba",
+        "kind": "article",
+        "nativeId": "01a2bd78-3161-7dd3-b2af-7627a2af45ba",
+        "summary": "Mexican President Claudia Sheinbaum said the Cuban people are suffering under a longstanding commercial blockade, compounded by restrictions on oil and fuel. Mexico will help people in need where it can, she said.",
+        "publishedAt": "2026-12-28T16:25:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "MS NOW reports that Democratic Senator Chris Coons has asked Secretary of State Rubio to testify at a Senate Foreign Relations Committee hearing on Jan. 27 local time.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd76-2e8a-7dd3-b2af-6bdbcaf39247",
+        "kind": "article",
+        "nativeId": "01a2bd76-2e8a-7dd3-b2af-6bdbcaf39247",
+        "summary": "MS NOW reports that Democratic Senator Chris Coons has asked Secretary of State Rubio to testify at a Senate Foreign Relations Committee hearing on Jan. 27 local time.",
+        "publishedAt": "2026-12-28T16:22:48.000Z",
+        "stats": null
+      },
+      {
+        "title": "RIA: Putin said Poland’s claim that Russian drones violated its airspace was untrue.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd73-7d33-7dd3-b2af-636e8732cf20",
+        "kind": "article",
+        "nativeId": "01a2bd73-7d33-7dd3-b2af-636e8732cf20",
+        "summary": "RIA: Putin said Poland’s claim that Russian drones violated its airspace was untrue.",
+        "publishedAt": "2026-12-28T16:19:51.000Z",
+        "stats": null
+      },
+      {
+        "title": "RIA: Putin said a Russian An-124 aircraft briefly entered Finnish airspace over the Gulf of Finland for three minutes while flying its established route.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd72-ba6e-7dd3-b2af-5f1a97c81782",
+        "kind": "article",
+        "nativeId": "01a2bd72-ba6e-7dd3-b2af-5f1a97c81782",
+        "summary": "RIA: Putin said a Russian An-124 aircraft briefly entered Finnish airspace over the Gulf of Finland for three minutes while flying its established route.",
+        "publishedAt": "2026-12-28T16:19:01.000Z",
+        "stats": null
+      },
+      {
+        "title": "Interfax: Putin said Russia acknowledges responsibility for the incident and recognizes its gravity.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd72-7d0a-7dd3-b2af-50f33f49a0ee",
+        "kind": "article",
+        "nativeId": "01a2bd72-7d0a-7dd3-b2af-50f33f49a0ee",
+        "summary": "Interfax: Putin said Russia acknowledges responsibility for the incident and recognizes its gravity.",
+        "publishedAt": "2026-12-28T16:18:46.000Z",
+        "stats": null
+      },
+      {
+        "title": "Putin said the incident was unintentional and caused by a technical malfunction, Interfax reported.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd72-3fbf-7dd3-b2af-4ff46c198722",
+        "kind": "article",
+        "nativeId": "01a2bd72-3fbf-7dd3-b2af-4ff46c198722",
+        "summary": "Putin said the incident was unintentional and caused by a technical malfunction, Interfax reported.",
+        "publishedAt": "2026-12-28T16:18:30.000Z",
+        "stats": null
+      },
+      {
+        "title": "Trump says lawmakers were contacted before U.S. strikes on Cuba",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd71-836f-7dd3-b2af-47be1f8517c4",
+        "kind": "article",
+        "nativeId": "01a2bd71-836f-7dd3-b2af-47be1f8517c4",
+        "summary": "【Trump says lawmakers were contacted before U.S. strikes on Cuba】Trump said Rubio called lawmakers before and during U.S. military strikes on Cuba, though some did not answer. His remarks contradicted Senate Minority Leader Chuck Schumer, who said Congress received no advance notice of the operation.",
+        "publishedAt": "2026-12-28T16:17:42.000Z",
+        "stats": null
+      },
+      {
+        "title": "Interfax: Putin expressed regret over a Russian missile violating Finnish airspace.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd70-dd01-7dd3-b2af-3b296a5cc265",
+        "kind": "article",
+        "nativeId": "01a2bd70-dd01-7dd3-b2af-3b296a5cc265",
+        "summary": "Interfax: Putin expressed regret over a Russian missile violating Finnish airspace.",
+        "publishedAt": "2026-12-28T16:16:59.000Z",
+        "stats": null
+      },
+      {
+        "title": "RIA: Putin spoke by phone with Finnish President Stubb.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd70-0264-7dd3-b2af-30dca4dd8408",
+        "kind": "article",
+        "nativeId": "01a2bd70-0264-7dd3-b2af-30dca4dd8408",
+        "summary": "RIA: Putin spoke by phone with Finnish President Stubb.",
+        "publishedAt": "2026-12-28T16:16:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "U.S. President Trump: We could not allow Cuba to have those weapons, so we destroyed them. The operation was completely successful.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd6f-4155-7dd3-b2af-2bde89ac60d9",
+        "kind": "article",
+        "nativeId": "01a2bd6f-4155-7dd3-b2af-2bde89ac60d9",
+        "summary": "U.S. President Trump: We could not allow Cuba to have those weapons, so we destroyed them. The operation was completely successful.",
+        "publishedAt": "2026-12-28T16:15:14.000Z",
+        "stats": null
+      },
+      {
+        "title": "Trump said Cuba had behaved badly for many decades, to an extent few had ever seen.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd6c-1e66-7dd3-b2af-22fd1fdce34d",
+        "kind": "article",
+        "nativeId": "01a2bd6c-1e66-7dd3-b2af-22fd1fdce34d",
+        "summary": "Trump said Cuba had behaved badly for many decades, to an extent few had ever seen.",
+        "publishedAt": "2026-12-28T16:11:48.000Z",
+        "stats": null
+      },
+      {
+        "title": "Prosecutors said a Russian jet-powered drone killed four people in Ukraine’s northeastern Kharkiv region.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd6b-0048-7dd3-b2af-1e4bd850565e",
+        "kind": "article",
+        "nativeId": "01a2bd6b-0048-7dd3-b2af-1e4bd850565e",
+        "summary": "Prosecutors said a Russian jet-powered drone killed four people in Ukraine’s northeastern Kharkiv region.",
+        "publishedAt": "2026-12-28T16:10:35.000Z",
+        "stats": null
+      },
+      {
+        "title": "Cuba's representative to the United Nations said the United States was the only aggressor.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd69-e50e-7dd3-b2af-15c41c9336bd",
+        "kind": "article",
+        "nativeId": "01a2bd69-e50e-7dd3-b2af-15c41c9336bd",
+        "summary": "Cuba's representative to the United Nations said the United States was the only aggressor.",
+        "publishedAt": "2026-12-28T16:09:23.000Z",
+        "stats": null
+      },
+      {
+        "title": "Cuba has the right to self-defense but has never planned an attack on the United States, Cuba’s permanent representative to the United Nations said.",
+        "url": "https://mktnews.net/flashDetail.html?id=01a2bd69-4a23-7dd3-b2af-08986bbdfe72",
+        "kind": "article",
+        "nativeId": "01a2bd69-4a23-7dd3-b2af-08986bbdfe72",
+        "summary": "Cuba has the right to self-defense but has never planned an attack on the United States, Cuba’s permanent representative to the United Nations said.",
+        "publishedAt": "2026-12-28T16:08:43.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

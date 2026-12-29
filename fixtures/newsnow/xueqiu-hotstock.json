@@ -1,0 +1,337 @@
+{
+  "upstream": "xueqiu-hotstock",
+  "id": "xueqiu.hot.stock",
+  "platform": "xueqiu",
+  "recordedAt": "2026-12-28T17:42:52.289Z",
+  "requests": [
+    {
+      "url": "https://www.xueqiu.com/hq",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html"
+      },
+      "text": "\n    <!doctype html>\n    <html lang=\"zh-Hans\">\n      <head>\n        <meta charSet=\"utf-8\" />\n        <title>行情中心 - 雪球</title>\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\" />\n        <meta name=\"renderer\" content=\"webkit\" />\n        <meta name=\"baidu-site-verification\" content=\"codeva-7uhtD1b5SH\" />\n        <meta name=\"msvalidate.01\" content=\"F6D63925850BD43393B18F8ACB4CE32F\" />\n        <meta name=\"force-rendering\" content=\"webkit\" />\n        <meta name=\"keywords\" content=\"股票,炒股,股票资讯,行情,财经,证券,投资,金融,港股,美股,基金,债券,期货,外汇,科创板,保险,雪球财经,雪球,雪球股票,投资社区,雪球投资\" />\n        <meta name=\"description\" content=\"雪球，聪明的投资者都在这里 - 超过7800万投资者都在用的投资社区和财富管理平台，沪深、港股、美股全球市场实时行情，公募私募股票基金债券免费热点资讯，与投资高手实战交流。支持股票基金在线开户，炒股、投资理财低佣金，交易安全、方便、快捷。提供选基工具、基金估值工具、基金定投、基金排名、指数估值、投资组合供投资者使用参考。\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover\" />\n        <meta name=\"format-detection\" content=\"telephone=no\" />\n        <meta property=\"og:site_name\" content=\"雪球\" />\n        <meta property=\"og:type\" content=\"website\" />\n        <meta property=\"og:url\" content=\"https://www.xueqiu.com/hq\" />\n        <meta property=\"og:image\" content=\"https://xqimg.imedao.com/19cd5916cfe718373fd85533.png\" />\n        <meta property=\"og:image:secure_url\" content=\"https://xqimg.imedao.com/19cd5916cfe718373fd85533.png\" />\n        <meta property=\"og:image:width\" content=\"1210\" />\n        <meta property=\"og:image:height\" content=\"750\" />\n        <meta name=\"image\" content=\"https://xqimg.imedao.com/19cd5916cfe718373fd85533.png\" />\n        <meta name=\"thumbnail\" content=\"https://xqimg.imedao.com/19cd5916cfe718373fd85533.png\" />\n        <meta itemprop=\"image\" content=\"https://xqimg.imedao.com/19cd5916cfe718373fd85533.png\" />\n        <meta name=\"twitter:card\" content=\"summary_large_image\" />\n        <meta name=\"twitter:image\" content=\"https://xqimg.imedao.com/19cd5916cfe718373fd85533.png\" />\n        <link rel=\"image_src\" href=\"https://xqimg.imedao.com/19cd5916cfe718373fd85533.png\" />\n        <meta property=\"og:title\" content=\"行情中心 - 雪球\" />\n        <meta property=\"og:description\" content=\"雪球，聪明的投资者都在这里 - 超过7800万投资者都在用的投资社区和财富管理平台，沪深、港股、美股全球市场实时行情，公募私募股票基金债券免费热点资讯，与投资高手实战交流。支持股票基金在线开户，炒股、投资理财低佣金，交易安全、方便、快捷。提供选基工具、基金估值工具、基金定投、基金排名、指数估值、投资组合供投资者使用参考。\" />\n        \n        \n        <link rel=\"dns-prefetch\" href=\"//assets.imedao.com\">\n        <link rel=\"dns-prefetch\" href=\"//xavatar.imedao.com\">\n        <link rel=\"dns-prefetch\" href=\"//xqimg.imedao.com\">\n        <link rel=\"dns-prefetch\" href=\"//xavatar.imedao.com\">\n        <link rel=\"manifest\" href=\"//xqdoc.imedao.com/18c3cec1ce530fef3fe4b4d7.json\">\n        <link href=\"//xqimg.imedao.com/17af5fe80fb1844b3fd48941.png\" rel=\"icon\">\n        <link data-chunk=\"main\" rel=\"stylesheet\" href=\"//assets.imedao.com/ugc/css/main.5046d69a6e.css\"><link data-chunk=\"main\" rel=\"preload\" as=\"style\" href=\"//assets.imedao.com/ugc/css/main.5046d69a6e.css\">\n<link data-chunk=\"main\" rel=\"preload\" as=\"script\" href=\"//assets.imedao.com/ugc/js/main.f7c6010476.js\">\n        \n        \n      </head>\n      <body >\n        <div id=\"app\"><div class=\"layout_snb-layout_18j\"><div class=\"Header_nav__placeholder_2vz\"></div><nav class=\"Header_nav_1XC Header_stickyFixed_1jw\"><div class=\"Header_container_2v5\"><div id=\"Header_logo_2mR\"><a class=\"Header_nav__logo_OXB\" href=\"/\" data-analytics=\"1036\" data-analytics-page=\"1000\"><img src=\"https://xqimg.imedao.com/18cafd6fcd467fa93fe1bf7e.png\" alt=\"雪球官方logo\" title=\"雪球官方logo\"/></a></div><div class=\"Header_navr_1CU\"><form class=\"index_nav__search_1Er \" method=\"get\" action=\"/k\"><input type=\"text\" autoComplete=\"off\" placeholder=\"搜索\" name=\"q\" data-analytics=\"1015\" data-analytics-page=\"1000\" data-analytics-data=\"{type: &#x27;搜索输入&#x27;}\"/><span class=\"index_nav__search__addon_3h8\" data-analytics=\"31\" data-analytics-data=\"{type: &#x27;搜索图标&#x27;}\"><button type=\"button\"><i class=\"iconfont_iconfont_9UW index_iconfont_mYK \"></i></button></span><div class=\"index_nav__search__result__container_dkb\" hidden=\"\"><div class=\"index_nav__search__result_l8q\"><div hidden=\"\"><a class=\"index_nav__search__result__list__hd_2Na index_nav__search__control_3zH\" href=\"https://xueqiu.com/k?q=#/stock\" rel=\"noreferrer noopener\" target=\"_blank\" data-analytics=\"0\" data-analytics-page=\"82\" data-analytics-data=\"{type: &#x27;全部股票&#x27;}\">股票<div class=\"index_more_2RK\"><i class=\"iconfont_iconfont_9UW  sidebar_more\"></i></div></a><div></div></div><div hidden=\"\"><a class=\"index_nav__search__result__list__hd_2Na index_nav__search__control_3zH\" href=\"https://xueqiu.com/k?q=#/people\" rel=\"noreferrer noopener\" target=\"_blank\" data-analytics=\"0\" data-analytics-page=\"82\" data-analytics-data=\"{type: &#x27;全部用户&#x27;}\">用户<div class=\"index_more_2RK\"><i class=\"iconfont_iconfont_9UW  sidebar_more\"></i></div></a><div class=\"undefined\"></div></div><div hidden=\"\"><a class=\"index_nav__search__result__list__hd_2Na index_nav__search__control_3zH\" href=\"https://xueqiu.com/k?q=#/portfolio\" target=\"_blank\" rel=\"noreferrer noopener\" data-analytics=\"0\" data-analytics-page=\"82\" data-analytics-data=\"{type: &#x27;全部组合&#x27;}\">组合<div class=\"index_more_2RK\"><i class=\"iconfont_iconfont_9UW  sidebar_more\"></i></div></a><div></div></div><div class=\"index_nav__search__result__more_2Hn\"><a href=\"https://xueqiu.com/k?q=\" rel=\"noreferrer noopener\" target=\"_blank\" data-analytics=\"0\" data-analytics-page=\"82\" data-analytics-data=\"{type: &#x27;全部&#x27;}\">查看「<!-- -->」全部搜索结果</a></div></div></div></form><ul class=\"Header_account_qXb\"><li><a class=\"Header_kf_3hu\" data-analytics=\"211\" data-analytics-page=\"1000\" href=\"/snb/web/cs?from=xq\" target=\"_blank\" rel=\"noopener noreferrer\"><i class=\"iconfont_iconfont_9UW Header_iconfont_3it \"></i></a></li><li class=\"Header_setting_3BX download\"><a href=\"javascript:;\">下载App</a><div class=\"Header_slide-bar-out_2bC\"><div class=\"Header_slide-bar_3nf\"><ul><li><p class=\"Header_ewm_1bG\">扫码下载雪球App</p><img class=\"Header_ewm_img_mvE\" src=\"https://xqimg.imedao.com/18bf0aab29a1c37c3f92e18f.png\"/></li><li><p class=\"Header_ewm_1bG\">财富陪伴官</p><img class=\"Header_ewm_img_mvE\" src=\"https://xqimg.imedao.com/18bf0aab267182c13fe89a54.png\"/></li></ul></div></div></li><li><a data-analytics=\"1013\" data-analytics-page=\"1000\" href=\"https://xueqiu.com/about\" target=\"_blank\" rel=\"noopener noreferrer\">关于雪球</a></li></ul></div></div><div hidden=\"\"></div></nav><div class=\"layout_snb-body_31I\" style=\"overflow-x:hidden\"><nav class=\"index_snb-navigation_sMt\"><div class=\"index_snb-recent_q_C index_nav-wrapper_t7l\"><h2 class=\"index_nav-title_1xR\">最近访问</h2><div class=\"nav-sub--1\"><ul class=\"index_sub-list_2Nk\"><li class=\"index_no-data_1Ws\">暂无数据</li></ul><button hidden=\"\" class=\"index_remove-all_2bL\">清空</button></div></div><div class=\"index_nav-wrapper_t7l\"><h2 class=\"index_nav-title_1xR\">沪深股市</h2><div class=\"nav-sub-0\"><ul class=\"index_sub-list_2Nk\"><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=0&amp;second_name=0&amp;type=sh_sz\">沪深一览</a></li><li class=\"index_has-subs_1dN\">基础分类<div class=\"index_draw-list-container_2jR\"><div class=\"index_draw-list_3UR index_xs-container_1hb\"><p><span><span class=\"index_initial_nfh\">C</span><a href=\"/hq/detail?type=cyb&amp;market=CN&amp;first_name=0&amp;second_name=1\">创业板</a></span></p><p><span><span class=\"index_initial_nfh\">H</span><a href=\"/hq/detail?type=sha&amp;market=CN&amp;first_name=0&amp;second_name=1\">沪市A股</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=shb&amp;market=CN&amp;first_name=0&amp;second_name=1\">沪市B股</a></span></p><p><span><span class=\"index_initial_nfh\">K</span><a href=\"/hq/detail?type=kcb&amp;market=CN&amp;first_name=0&amp;second_name=1\">科创板</a></span></p><p><span><span class=\"index_initial_nfh\">S</span><a href=\"/hq/detail?type=sza&amp;market=CN&amp;first_name=0&amp;second_name=1\">深市A股</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=szb&amp;market=CN&amp;first_name=0&amp;second_name=1\">深市B股</a></span></p><p><span><span class=\"index_initial_nfh\">X</span><a href=\"/hq/detail?type=xsbno&amp;market=CN&amp;first_name=0&amp;second_name=1\">新三板协议</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=xsbin&amp;market=CN&amp;first_name=0&amp;second_name=1\">新三板做市</a></span></p><p><span><span class=\"index_initial_nfh\">Z</span><a href=\"/hq/detail?type=zxb&amp;market=CN&amp;first_name=0&amp;second_name=1\">中小板</a></span></p></div></div></li><li class=\"index_has-subs_1dN\">申万行业<div class=\"index_draw-list-container_2jR\"><div class=\"index_draw-list_3UR index_xs-container_1hb\"></div></div></li><li class=\"index_has-subs_1dN\">排行<div class=\"index_draw-list-container_2jR\"><div class=\"index_draw-list_3UR index_sm-container_1OY\"><p><span><span class=\"index_initial_nfh\">C</span><a href=\"/hq/detail?type=cyb&amp;order=desc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">创业板涨幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=cyb&amp;order=asc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">创业板跌幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=cyb&amp;order=desc&amp;orderBy=amount&amp;market=CN&amp;first_name=0&amp;second_name=3\">创业板成交额</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=cyb&amp;order=desc&amp;orderBy=volume&amp;market=CN&amp;first_name=0&amp;second_name=3\">创业板成交量</a></span></p><p><span><span class=\"index_initial_nfh\">H</span><a href=\"/hq/detail?type=sha&amp;order=desc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪A涨幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=sha&amp;order=asc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪A跌幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=sha&amp;order=desc&amp;orderBy=amount&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪A成交额</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=sha&amp;order=desc&amp;orderBy=volume&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪A成交量</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=shb&amp;order=desc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪B涨幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=shb&amp;order=asc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪B跌幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=shb&amp;order=desc&amp;orderBy=amount&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪B成交额</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=shb&amp;order=desc&amp;orderBy=volume&amp;market=CN&amp;first_name=0&amp;second_name=3\">沪B成交量</a></span></p><p><span><span class=\"index_initial_nfh\">S</span><a href=\"/hq/detail?type=sza&amp;order=desc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">深A涨幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=sza&amp;order=asc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">深A跌幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=sza&amp;order=desc&amp;orderBy=amount&amp;market=CN&amp;first_name=0&amp;second_name=3\">深A成交额</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=sza&amp;order=desc&amp;orderBy=volume&amp;market=CN&amp;first_name=0&amp;second_name=3\">深A成交量</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=szb&amp;order=desc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">深B涨幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=szb&amp;order=asc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">深B跌幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=szb&amp;order=desc&amp;orderBy=amount&amp;market=CN&amp;first_name=0&amp;second_name=3\">深B成交额</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=szb&amp;order=desc&amp;orderBy=volume&amp;market=CN&amp;first_name=0&amp;second_name=3\">深B成交量</a></span></p><p><span><span class=\"index_initial_nfh\">Z</span><a href=\"/hq/detail?type=zxb&amp;order=desc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">中小板涨幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=zxb&amp;order=asc&amp;orderBy=percent&amp;market=CN&amp;first_name=0&amp;second_name=3\">中小板跌幅</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=zxb&amp;order=desc&amp;orderBy=amount&amp;market=CN&amp;first_name=0&amp;second_name=3\">中小板成交额</a></span></p><p><span><span class=\"index_empty_1e7\"></span><a href=\"/hq/detail?type=zxb&amp;order=desc&amp;orderBy=volume&amp;market=CN&amp;first_name=0&amp;second_name=3\">中小板成交量</a></span></p></div></div></li><li class=\"\"><a href=\"/hq/cnew?market=CN&amp;first_name=0&amp;second_name=4\">新股上市</a></li><li class=\"\"><a href=\"/hq/lhb?market=CN&amp;first_name=0&amp;second_name=5\">龙虎榜</a></li><li class=\"\"><a href=\"/hq/ah?market=CN&amp;first_name=0&amp;second_name=6\">AH股溢价</a></li><li class=\"\"><a href=\"/hq/insider?market=CN&amp;first_name=0&amp;second_name=7\">内部交易</a></li></ul></div></div><div class=\"index_nav-wrapper_t7l\"><h2 class=\"index_nav-title_1xR\">香港股市</h2><div class=\"nav-sub-1\"><ul class=\"index_sub-list_2Nk\"><li class=\"\"><a href=\"/hq/detail?market=HK&amp;first_name=1&amp;second_name=0&amp;type=hk\">港股一览</a></li><li class=\"index_has-subs_1dN\">恒生行业<div class=\"index_draw-list-container_2jR\"><div class=\"index_draw-list_3UR index_xs-container_1hb\"></div></div></li><li class=\"\"><a href=\"/hq/detail?market=HK&amp;first_name=1&amp;second_name=2&amp;type=unlisted&amp;order=desc&amp;orderBy=list_date&amp;source=new_hk\">新股上市</a></li></ul></div></div><div class=\"index_nav-wrapper_t7l\"><h2 class=\"index_nav-title_1xR\">美国股市</h2><div class=\"nav-sub-2\"><ul class=\"index_sub-list_2Nk\"><li class=\"\"><a href=\"/hq/detail?market=US&amp;first_name=2&amp;second_name=0&amp;type=us\">美股一览</a></li><li class=\"index_has-subs_1dN\">GICS行业<div class=\"index_draw-list-container_2jR\"><div class=\"index_draw-list_3UR index_xs-container_1hb\"></div></div></li><li class=\"\"><a href=\"/hq/detail?market=US&amp;first_name=2&amp;second_name=2&amp;type=us_star\">明星股</a></li><li class=\"\"><a href=\"/hq/detail?market=US&amp;first_name=2&amp;second_name=3&amp;type=us_china\">中国概念股</a></li><li class=\"\"><a href=\"/hq/detail?market=US&amp;first_name=2&amp;second_name=4&amp;source=new_us&amp;type=unlisted&amp;orderBy=list_date\">上市预告</a></li><li class=\"\"><a href=\"/hq/detail?market=US&amp;first_name=2&amp;second_name=5&amp;source=new_usd&amp;type=listed&amp;orderBy=list_date\">新上市公司</a></li></ul></div></div><div class=\"index_nav-wrapper_t7l\"><h2 class=\"index_nav-title_1xR\">债券及回购</h2><div class=\"nav-sub-3\"><ul class=\"index_sub-list_2Nk\"><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=3&amp;second_name=0&amp;type=convert&amp;source=convert\">可转债</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=3&amp;second_name=1&amp;type=national&amp;source=national\">国债</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=3&amp;second_name=2&amp;type=corp&amp;source=corp\">企债</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=3&amp;second_name=3&amp;type=repurchase&amp;source=repurchase\">回购</a></li></ul></div></div><div class=\"index_nav-wrapper_t7l\"><h2 class=\"index_nav-title_1xR\">基金</h2><div class=\"nav-sub-4\"><ul class=\"index_sub-list_2Nk\"><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=0&amp;parentType=1&amp;type=11&amp;source=fund\">分级基金</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=1&amp;parentType=1&amp;type=12&amp;source=fund_currency&amp;orderBy=current\">货币型</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=2&amp;parentType=1&amp;type=13&amp;source=fund\">股票型</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=3&amp;parentType=1&amp;type=14&amp;source=fund\">债券型</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=4&amp;parentType=1&amp;type=15&amp;source=fund\">混合型</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=5&amp;parentType=1&amp;type=16&amp;source=fund\">QDII基金</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=6&amp;parentType=1&amp;type=17&amp;source=fund\">指数型基金</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=7&amp;parentType=1&amp;type=18&amp;source=fund\">ETF</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=8&amp;parentType=1&amp;type=19&amp;source=fund\">LOF</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=9&amp;parentType=1&amp;type=20&amp;source=fund\">FOF</a></li><li class=\"\"><a href=\"/hq/detail?market=CN&amp;first_name=4&amp;second_name=10&amp;parentType=1&amp;type=21&amp;source=djfund\">场外基金</a></li></ul></div></div><div class=\"index_nav-wrapper_t7l\"><h2 class=\"index_nav-title_1xR\">选股工具</h2><div class=\"nav-sub-5\"><ul class=\"index_sub-list_2Nk\"><li class=\"\"><a href=\"javascript:;\">选股工具</a></li></ul></div></div></nav><div class=\"layout_snb-content_3QJ\"></div></div></div></div>\n        <script id=\"initStore\">window.__INITIAL_STORE__ = {\"initStore\":undefined,\"isMobile\":false,\"openApp\":undefined,\"isLogin\":undefined,\"originalUrl\":\"\\u002Fhq\",\"globalStore\":{\"globalStore\":{\"originalUrl\":\"\\u002Fhq\",\"supportWebp\":false,\"isMobile\":false,\"isSE\":false,\"isNightMode\":false,\"openApp\":false,\"isWechat\":false,\"antiCrawl\":{\"home\":true,\"hotStock\":true,\"article\":true,\"topic\":true,\"stock\":true,\"column\":true,\"search\":true}},\"loginStore\":{\"user\":{},\"isLogin\":false}}}</script>\n        \n        <script id=\"__LOADABLE_REQUIRED_CHUNKS__\" type=\"application/json\">[]</script>\n<script async data-chunk=\"main\" src=\"//assets.imedao.com/ugc/js/main.f7c6010476.js\"></script>\n        \n        \n        <script>var _hmt=_hmt || []; (function(){var hm=document.createElement(\"script\"); hm.src=\"//hm.baidu.com/hm.js?1db88642e346389874251b5a1eded6e3\"; var s=document.getElementsByTagName(\"script\")[0]; s.parentNode.insertBefore(hm, s);})();</script>\n      </body>\n    </html>",
+      "json": null
+    },
+    {
+      "url": "https://stock.xueqiu.com/v5/stock/hot_stock/list.json?size=30&_type=10&type=10",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json;charset=UTF-8"
+      },
+      "text": "{\"data\":{\"items\":[{\"type\":10,\"code\":\"NVDA\",\"name\":\"英伟达\",\"value\":5152.0,\"increment\":-247,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"NVDA\",\"percent\":-1.2727,\"current\":140.025,\"chg\":-1.805,\"exchange\":\"NASDAQ\",\"stock_type\":0,\"sub_type\":\"257\",\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":1,\"current_ext\":138.64,\"percent_ext\":-2.249172},{\"type\":10,\"code\":\"ANT\",\"name\":\"Anthropic\",\"value\":3256.0,\"increment\":-173,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"ANT\",\"percent\":-1.6747,\"current\":154.4199,\"chg\":-2.6301,\"exchange\":\"NASDAQ\",\"stock_type\":0,\"sub_type\":null,\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":1,\"current_ext\":157.48,\"percent_ext\":0.273798},{\"type\":10,\"code\":\"SNDK\",\"name\":\"闪迪\",\"value\":1866.0,\"increment\":-88,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"SNDK\",\"percent\":-0.655,\"current\":86.8871,\"chg\":-0.5729,\"exchange\":\"NASDAQ\",\"stock_type\":0,\"sub_type\":null,\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":1,\"current_ext\":83.63,\"percent_ext\":-4.379145},{\"type\":10,\"code\":\"02513\",\"name\":\"智谱\",\"value\":1811.0,\"increment\":-32,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"02513\",\"percent\":-19.32,\"current\":380.0,\"chg\":-91.0,\"exchange\":\"HK\",\"stock_type\":30,\"sub_type\":null,\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":null,\"current_ext\":null,\"percent_ext\":null},{\"type\":10,\"code\":\"MU\",\"name\":\"美光科技\",\"value\":1678.0,\"increment\":-80,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"MU\",\"percent\":-2.6439,\"current\":739.945,\"chg\":-20.095,\"exchange\":\"NASDAQ\",\"stock_type\":0,\"sub_type\":\"257\",\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":1,\"current_ext\":726.12,\"percent_ext\":-4.462923},{\"type\":10,\"code\":\"SKHY\",\"name\":\"SK海力士\",\"value\":1576.0,\"increment\":-45,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"SKHY\",\"percent\":-4.1791,\"current\":119.23,\"chg\":-5.2,\"exchange\":\"NASDAQ\",\"stock_type\":0,\"sub_type\":null,\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":1,\"current_ext\":119.79,\"percent_ext\":-3.729004},{\"type\":10,\"code\":\"SZ300308\",\"name\":\"中际旭创\",\"value\":1285.0,\"increment\":-60,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"SZ300308\",\"percent\":2.01,\"current\":369.02,\"chg\":7.28,\"exchange\":\"SZ\",\"stock_type\":11,\"sub_type\":\"3\",\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":null,\"current_ext\":null,\"percent_ext\":null},{\"type\":10,\"code\":\"SH688825\",\"name\":\"长鑫科技\",\"value\":1193.0,\"increment\":-82,\"rank_change\":0,\"has_exist\":null,\"symbol\":\"SH688825\",\"percent\":-1.46,\"current\":36.44,\"chg\":-0.54,\"exchange\":\"SH\",\"stock_type\":82,\"sub_type\":\"KSH\",\"ad\":0,\"ad_id\":null,\"content_id\":null,\"page\":null,\"model\":null,\"location\":null,\"trade_session\":null,\"current_ext\":null,\"percent_ext\":null}],\"items_size\":8},\"error_code\":0,\"error_description\":\"\"}",
+      "json": {
+        "data": {
+          "items": [
+            {
+              "type": 10,
+              "code": "NVDA",
+              "name": "英伟达",
+              "value": 5152,
+              "increment": -247,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "NVDA",
+              "percent": -1.2727,
+              "current": 140.025,
+              "chg": -1.805,
+              "exchange": "NASDAQ",
+              "stock_type": 0,
+              "sub_type": "257",
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": 1,
+              "current_ext": 138.64,
+              "percent_ext": -2.249172
+            },
+            {
+              "type": 10,
+              "code": "ANT",
+              "name": "Anthropic",
+              "value": 3256,
+              "increment": -173,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "ANT",
+              "percent": -1.6747,
+              "current": 154.4199,
+              "chg": -2.6301,
+              "exchange": "NASDAQ",
+              "stock_type": 0,
+              "sub_type": null,
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": 1,
+              "current_ext": 157.48,
+              "percent_ext": 0.273798
+            },
+            {
+              "type": 10,
+              "code": "SNDK",
+              "name": "闪迪",
+              "value": 1866,
+              "increment": -88,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "SNDK",
+              "percent": -0.655,
+              "current": 86.8871,
+              "chg": -0.5729,
+              "exchange": "NASDAQ",
+              "stock_type": 0,
+              "sub_type": null,
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": 1,
+              "current_ext": 83.63,
+              "percent_ext": -4.379145
+            },
+            {
+              "type": 10,
+              "code": "02513",
+              "name": "智谱",
+              "value": 1811,
+              "increment": -32,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "02513",
+              "percent": -19.32,
+              "current": 380,
+              "chg": -91,
+              "exchange": "HK",
+              "stock_type": 30,
+              "sub_type": null,
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": null,
+              "current_ext": null,
+              "percent_ext": null
+            },
+            {
+              "type": 10,
+              "code": "MU",
+              "name": "美光科技",
+              "value": 1678,
+              "increment": -80,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "MU",
+              "percent": -2.6439,
+              "current": 739.945,
+              "chg": -20.095,
+              "exchange": "NASDAQ",
+              "stock_type": 0,
+              "sub_type": "257",
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": 1,
+              "current_ext": 726.12,
+              "percent_ext": -4.462923
+            },
+            {
+              "type": 10,
+              "code": "SKHY",
+              "name": "SK海力士",
+              "value": 1576,
+              "increment": -45,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "SKHY",
+              "percent": -4.1791,
+              "current": 119.23,
+              "chg": -5.2,
+              "exchange": "NASDAQ",
+              "stock_type": 0,
+              "sub_type": null,
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": 1,
+              "current_ext": 119.79,
+              "percent_ext": -3.729004
+            },
+            {
+              "type": 10,
+              "code": "SZ300308",
+              "name": "中际旭创",
+              "value": 1285,
+              "increment": -60,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "SZ300308",
+              "percent": 2.01,
+              "current": 369.02,
+              "chg": 7.28,
+              "exchange": "SZ",
+              "stock_type": 11,
+              "sub_type": "3",
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": null,
+              "current_ext": null,
+              "percent_ext": null
+            },
+            {
+              "type": 10,
+              "code": "SH688825",
+              "name": "长鑫科技",
+              "value": 1193,
+              "increment": -82,
+              "rank_change": 0,
+              "has_exist": null,
+              "symbol": "SH688825",
+              "percent": -1.46,
+              "current": 36.44,
+              "chg": -0.54,
+              "exchange": "SH",
+              "stock_type": 82,
+              "sub_type": "KSH",
+              "ad": 0,
+              "ad_id": null,
+              "content_id": null,
+              "page": null,
+              "model": null,
+              "location": null,
+              "trade_session": null,
+              "current_ext": null,
+              "percent_ext": null
+            }
+          ],
+          "items_size": 8
+        },
+        "error_code": 0,
+        "error_description": ""
+      }
+    }
+  ],
+  "expected": {
+    "count": 8,
+    "rows": 8,
+    "uniqueUrls": 8,
+    "uniqueIds": 8,
+    "first": {
+      "title": "英伟达",
+      "url": "https://xueqiu.com/s/NVDA",
+      "nativeId": "NVDA"
+    },
+    "items": [
+      {
+        "title": "英伟达",
+        "url": "https://xueqiu.com/s/NVDA",
+        "kind": "page",
+        "nativeId": "NVDA",
+        "summary": "-1.2727% NASDAQ",
+        "publishedAt": null,
+        "stats": {
+          "percent": -1.2727
+        }
+      },
+      {
+        "title": "Anthropic",
+        "url": "https://xueqiu.com/s/ANT",
+        "kind": "page",
+        "nativeId": "ANT",
+        "summary": "-1.6747% NASDAQ",
+        "publishedAt": null,
+        "stats": {
+          "percent": -1.6747
+        }
+      },
+      {
+        "title": "闪迪",
+        "url": "https://xueqiu.com/s/SNDK",
+        "kind": "page",
+        "nativeId": "SNDK",
+        "summary": "-0.655% NASDAQ",
+        "publishedAt": null,
+        "stats": {
+          "percent": -0.655
+        }
+      },
+      {
+        "title": "智谱",
+        "url": "https://xueqiu.com/s/02513",
+        "kind": "page",
+        "nativeId": "02513",
+        "summary": "-19.32% HK",
+        "publishedAt": null,
+        "stats": {
+          "percent": -19.32
+        }
+      },
+      {
+        "title": "美光科技",
+        "url": "https://xueqiu.com/s/MU",
+        "kind": "page",
+        "nativeId": "MU",
+        "summary": "-2.6439% NASDAQ",
+        "publishedAt": null,
+        "stats": {
+          "percent": -2.6439
+        }
+      },
+      {
+        "title": "SK海力士",
+        "url": "https://xueqiu.com/s/SKHY",
+        "kind": "page",
+        "nativeId": "SKHY",
+        "summary": "-4.1791% NASDAQ",
+        "publishedAt": null,
+        "stats": {
+          "percent": -4.1791
+        }
+      },
+      {
+        "title": "中际旭创",
+        "url": "https://xueqiu.com/s/SZ300308",
+        "kind": "page",
+        "nativeId": "SZ300308",
+        "summary": "2.01% SZ",
+        "publishedAt": null,
+        "stats": {
+          "percent": 2.01
+        }
+      },
+      {
+        "title": "长鑫科技",
+        "url": "https://xueqiu.com/s/SH688825",
+        "kind": "page",
+        "nativeId": "SH688825",
+        "summary": "-1.46% SH",
+        "publishedAt": null,
+        "stats": {
+          "percent": -1.46
+        }
+      }
+    ]
+  }
+}

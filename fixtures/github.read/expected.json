@@ -1,0 +1,18 @@
+[
+  {
+    "id": "github:vercel/ai",
+    "platform": "github",
+    "native_id": "vercel/ai",
+    "kind": "page",
+    "url": "https://github.com/vercel/ai",
+    "canonical_url": "https://github.com/vercel/ai",
+    "title": "vercel/ai",
+    "summary": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents",
+    "author_name": "vercel",
+    "stats_json": "{\"likes\":28738,\"comments\":6070,\"views\":28738}",
+    "published_at": "2023-05-23T15:04:08Z",
+    "cover_path": "https://avatars.githubusercontent.com/u/14985020?v=4",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "16ce84b588e38e9533bc876e73ab67b73edc9f6b3c140174e4074d626ea9964e"
+  }
+]

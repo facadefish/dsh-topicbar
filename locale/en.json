@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TopicBar",
+    "description": "A local, read-only social-media topic workspace: hot lists, search, library and topics.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,2632 @@
+{
+  "upstream": "wallstreetcn-news",
+  "id": "wallstreetcn.hot.news",
+  "platform": "wallstreetcn",
+  "recordedAt": "2026-12-28T17:42:36.544Z",
+  "requests": [
+    {
+      "url": "https://api-one-wscn.awtmt.com/apiv1/content/information-flow?channel=global-channel&accept=article&limit=30",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=UTF-8"
+      },
+      "text": "{\"code\":20000,\"message\":\"OK\",\"data\":{\"is_inhouse\":false,\"item_count\":43,\"items\":[{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/da78b695-955a-450a-b021-a8cd85b013a3\",\"display_name\":\"李佳\",\"id\":120000004873,\"uri\":\"https://wallstreetcn.com/authors/120000004873\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"},{\"property_key\":\"bonds\",\"property_name\":\"\"},{\"property_key\":\"commodities\",\"property_name\":\"\"},{\"property_key\":\"forex\",\"property_name\":\"\"},{\"property_key\":\"other-assets\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"934\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/e2736144-dfe5-44e7-8a81-813a94d481c3.png\",\"type\":\"image\",\"width\":\"990\"},{\"class\":\" wscnph\",\"height\":\"650\",\"placeholder\":\"\\u003c!--image#1--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/bfee652f-9270-4ada-a3eb-393b8f7d3771.png\",\"type\":\"image\",\"width\":\"1028\"},{\"class\":\" wscnph\",\"height\":\"750\",\"placeholder\":\"\\u003c!--image#2--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/644f85da-62c5-4c8d-8eef-97faf41757f7.png\",\"type\":\"image\",\"width\":\"1282\"},{\"class\":\" wscnph\",\"height\":\"754\",\"placeholder\":\"\\u003c!--image#3--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/3008bc59-f1f4-4777-af62-ff6631322cc9.png\",\"type\":\"image\",\"width\":\"1282\"}],\"content_short\":\"存储芯片股领跌，盘中美光跌超3%、闪迪一度跌超4%；供应链担忧升温，盘中稀土股Critical Metals（CRML）涨超20%、USA Rare Earth（USAR）涨近9%；古巴局势冲击加勒比旅游预期，邮轮股齐跌，挪威邮轮盘中跌4%。比特币、黄金齐跌，美元走强，原油未受古巴局势明显提振，盘中美油跌近2%。更新中\",\"display_time\":1798475479,\"hang_down\":{},\"id\":3789038,\"image\":{\"height\":528,\"size\":601958,\"uri\":\"https://wpimg-wscn.awtmt.com/b196783a-e77b-46c8-9454-adb9225eef1d.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1005683,\"image_uri\":\"https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg\",\"key\":\"quanqiuyaowen\",\"title\":\"突发要闻-Breaking News\",\"uri\":\"https://wallstreetcn.com/themes/1005683\"}],\"source_name\":\"许超、李佳、张雅琦、李丹\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨\",\"uri\":\"https://wallstreetcn.com/articles/3789038\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://dn-wscn-avatar.qbox.me//59/4d/7c/-logo.png\",\"display_name\":\"李丹\",\"id\":75,\"uri\":\"https://wallstreetcn.com/authors/75\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"internal\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"},{\"property_key\":\"bonds\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"特朗普称，打击目标已达成，不认为有必要采取更多行动，若古巴报复，美方已做准备让对方遭遇“他们从未见过的力量“，”但我们认为没必要走到那一步”；美国愿同古巴谈判，但不会无限期持续，若短期内无进展，就会行动；国务卿鲁比奥已安排周一周二与古巴高层对话，若古方不能给出合适的答复，美方不会收手。特朗普为军事打击辩护，称古巴研发的武器对美国本土构成直接威胁。更新中\",\"display_time\":1798471151,\"hang_down\":{},\"id\":3789063,\"image\":{\"height\":507,\"size\":48907,\"uri\":\"https://wpimg-wscn.awtmt.com/25a46d2d-3410-4e99-a773-20befc5de84c.jpeg\",\"width\":858},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1005683,\"image_uri\":\"https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg\",\"key\":\"quanqiuyaowen\",\"title\":\"突发要闻-Breaking News\",\"uri\":\"https://wallstreetcn.com/themes/1005683\"}],\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"美军打击古巴后首次记者会：特朗普称行动目标已达成，警告报复将遭“前所未见”回应\",\"uri\":\"https://wallstreetcn.com/articles/3789063\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"id\":18447,\"is_hidden_in_review\":false,\"kind\":\"inline\",\"name\":\"12.28富国PC banner3\",\"position\":3},\"resource_owner\":\"\",\"resource_type\":\"ad\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/26b25eac-c662-4ef8-af15-838d4f0a5e28\",\"display_name\":\"高猷嘉\",\"id\":120000003854,\"uri\":\"https://wallstreetcn.com/authors/120000003854\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"shares\",\"property_name\":\"\"}],\"content_short\":\"AI扩大数据生产规模，也提高了网络攻击对企业经营的潜在影响。数据安全建设正延伸至备份隔离、异地保存和恢复验证。\",\"display_time\":1798469463,\"hang_down\":{},\"id\":3789018,\"image\":{\"height\":1667,\"size\":2188263,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_14.jpg\",\"width\":2500},\"is_in_vip_privilege\":true,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":true,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1006277,\"image_uri\":\"https://image.wscn.net/13ebcea1-77dc-480a-90f6-202fa0552221.jpg\",\"key\":\"xinpianyubandaotixingyezhuizong\",\"title\":\"芯片与半导体行业追踪\",\"uri\":\"https://wallstreetcn.com/themes/1006277\"}],\"related_topics\":[{\"id\":1000023,\"image_uri\":\"https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg\",\"title\":\"见闻主编精选\",\"uri\":\"https://wallstreetcn.com/premium/topics/1000023\"}],\"source_name\":\"万周\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"网络安全引爆存储文艺复兴，AI时代为何重新拥抱旧技术？\",\"uri\":\"https://wallstreetcn.com/member/articles/3789018\",\"vip_type\":\"gold\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://dn-wscn-avatar.qbox.me//59/4d/7c/-logo.png\",\"display_name\":\"李丹\",\"id\":75,\"uri\":\"https://wallstreetcn.com/authors/75\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"},{\"property_key\":\"bonds\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"古巴外长称，古巴革命武装力量已做好充分战斗准备，随时准备击退任何侵略；已请求召开联合国大会和安全理事会紧急会议；在美国袭击古巴期间和前后，均未与美方进行任何谈判。美民主党领袖痛批特朗普政府“鲁莽的军事冒险主义”，要求其立即说明军事打击的情报依据和法律依据。\",\"display_time\":1798468228,\"hang_down\":{},\"id\":3789045,\"image\":{\"height\":781,\"size\":1990258,\"uri\":\"https://wpimg-wscn.awtmt.com/fe241d8e-6be2-42e0-b4a1-06775a6e4620.png\",\"width\":1024},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1005683,\"image_uri\":\"https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg\",\"key\":\"quanqiuyaowen\",\"title\":\"突发要闻-Breaking News\",\"uri\":\"https://wallstreetcn.com/themes/1005683\"}],\"source_name\":\"李丹、卜淑情\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击\",\"uri\":\"https://wallstreetcn.com/articles/3789045\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"author\":{\"avatar\":\"\",\"display_name\":\"\",\"is_followed\":false,\"uri\":\"\"},\"comment_count\":0,\"content\":\"\\u003cp\\u003e杰弗里·辛顿：2027 年我们可能碰上相当于切尔诺贝利的 AI 事故\\u003c/p\\u003e\\n\",\"content_text\":\"杰弗里·辛顿：2027 年我们可能碰上相当于切尔诺贝利的 AI 事故\\n\",\"cover_images\":null,\"display_time\":1798467927,\"id\":41960460,\"images\":null,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"next\":null,\"previous\":null,\"related_themes\":[{\"description\":\"\",\"id\":1008335,\"image_uri\":\"https://image.wscn.net/518f1480-eb01-4c6c-8cf3-b0c167e7e486.jpg\",\"is_followed\":false,\"is_priced\":false,\"key\":\"yizhangtududong\",\"title\":\"一张图读懂\",\"type\":\"normal\",\"uri\":\"https://wallstreetcn.com/themes/1008335\"}],\"title\":\"辛顿警告：2027年AI或发生“切尔诺贝利式”事故\",\"type\":\"flash\",\"uri\":\"https://wallstreetcn.com/charts/41960460\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\",\"forex-channel\",\"oil-channel\"],\"content\":\"\\u003cp\\u003e古巴外长罗德里格斯28日说，在美国袭击古巴之前、期间、之后，古巴没有与美国政府进行任何谈判。美国总统特朗普此前称，美国国务卿鲁比奥“正在与古巴官员进行对话”。（新华社）\\u003c/p\\u003e\\n\",\"content_more\":\"\",\"content_text\":\"古巴外长罗德里格斯28日说，在美国袭击古巴之前、期间、之后，古巴没有与美国政府进行任何谈判。美国总统特朗普此前称，美国国务卿鲁比奥“正在与古巴官员进行对话”。（新华社）\",\"cover_images\":[],\"display_time\":1798467720,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221909,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"古巴否认与美国进行任何谈判\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221909\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"article\":{\"id\":3789045,\"image\":{\"height\":781,\"size\":1990258,\"uri\":\"https://wpimg-wscn.awtmt.com/fe241d8e-6be2-42e0-b4a1-06775a6e4620.png\",\"width\":1024},\"platforms\":[\"wscn-platform\"],\"title\":\"美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击\",\"uri\":\"https://wallstreetcn.com/articles/3789045\"},\"ban_comment\":false,\"channels\":[\"global-channel\",\"forex-channel\"],\"content\":\"\\u003cp\\u003e当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。（央视）\\u003c/p\\u003e\\n\",\"content_more\":\"\",\"content_text\":\"当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。（央视）\",\"cover_images\":[],\"display_time\":1798466612,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221900,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"古巴宣布与美国断交\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221900\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"id\":18448,\"is_hidden_in_review\":false,\"kind\":\"banner\",\"name\":\"12.28CMCF banner9\",\"position\":9},\"resource_owner\":\"\",\"resource_type\":\"ad\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/26b25eac-c662-4ef8-af15-838d4f0a5e28\",\"display_name\":\"高猷嘉\",\"id\":120000003854,\"uri\":\"https://wallstreetcn.com/authors/120000003854\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"shares\",\"property_name\":\"\"}],\"content_short\":\"部分头部险企拟将银保分红险保证利率降至1.5%，并限制高演示收益产品。负债端重新定价将影响险资的收益目标、股债配置和风险预算。展望2027年，权益总仓位未必继续快速扩张，稳定现金收益在组合中的地位有望提升，红利资产可能成为结构调整的主要受益方向。\",\"display_time\":1798465947,\"hang_down\":{},\"id\":3788558,\"image\":{\"height\":698,\"size\":346582,\"uri\":\"https://wpimg-wscn.awtmt.com/2359c18e-993e-4710-9545-1146e4a94e71.png\",\"width\":842},\"is_in_vip_privilege\":true,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":true,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1005209,\"image_uri\":\"https://image.wscn.net/d41c34b9-742a-4b78-8d7a-5ab9b83eefa7.png\",\"key\":\"baoxianchanpin\",\"title\":\"保险业动态跟踪\",\"uri\":\"https://wallstreetcn.com/themes/1005209\"}],\"related_topics\":[{\"id\":1000023,\"image_uri\":\"https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg\",\"title\":\"见闻主编精选\",\"uri\":\"https://wallstreetcn.com/premium/topics/1000023\"}],\"source_name\":\"万周\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"分红险再降25BP，40万亿险资的配置逻辑将如何改变？\",\"uri\":\"https://wallstreetcn.com/member/articles/3788558\",\"vip_type\":\"gold\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"ai\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\"wscnph\",\"height\":\"704\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"size\":\"\",\"src\":\"https://wpimg-wscn.awtmt.com/76460fb7-781f-48d9-9f20-a9bd313d902f.png\",\"type\":\"image\",\"width\":\"1147\"}],\"content_short\":\"圣诞假期前后，全球10个国家和地区的银行密集曝出网络安全事件，涉及客户信息泄露、非法转账及支付服务中断，中国内地也出现企业千万级资金损失。AI正大幅降低网络攻击成本，甚至有攻击者仅花30美元便在5天内攻击多家金融机构。金融业安全防御与应急响应升级迫在眉睫，网络安全服务需求同步升温。\",\"display_time\":1798465667,\"hang_down\":{},\"id\":3789060,\"image\":{\"height\":527,\"size\":671230,\"uri\":\"https://wpimg-wscn.awtmt.com/ba5de598-0727-486a-a126-4035aa256e31.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守\",\"uri\":\"https://wallstreetcn.com/articles/3789060\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944\",\"display_name\":\"卜淑情\",\"id\":120000004518,\"uri\":\"https://wallstreetcn.com/authors/120000004518\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"internal\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"面对AI驱动的自动化攻击，传统依赖静态规则和被动告警的安全防御体系正面临失效风险。MiniMax结合内部极限攻防测试，提出融合业务风控与安全遥测的AI安全新范式，通过7×24小时持续威胁狩猎、自主漏洞挖掘、自动化应急处置及零信任隔离，推动防御从被动响应转向主动对抗，并基于上述实践全新推出网络安全解决方案。\",\"display_time\":1798465204,\"hang_down\":{},\"id\":3789062,\"image\":{\"height\":528,\"size\":678947,\"uri\":\"https://wpimg-wscn.awtmt.com/2bea45a4-85fc-4f52-a6ca-f71694b14702.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"MiniMax\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"MiniMax Research：网络安全需要一个新范式\",\"uri\":\"https://wallstreetcn.com/articles/3789062\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944\",\"display_name\":\"卜淑情\",\"id\":120000004518,\"uri\":\"https://wallstreetcn.com/authors/120000004518\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"690\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/a9b7a7ca-6f06-4f61-89af-2e9f4b6fe18b.png\",\"type\":\"image\",\"width\":\"1280\"},{\"class\":\" wscnph\",\"height\":\"699\",\"placeholder\":\"\\u003c!--image#1--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/23379a5e-8ad6-4f92-b237-cf23cc2c92f1.png\",\"type\":\"image\",\"width\":\"1280\"}],\"content_short\":\"2026年美股经历AI投资狂热与年末回报拷问：Anthropic、SpaceX和SK海力士三大IPO合计融资1828亿美元，占全年IPO基础发行规模近八成；摩根士丹利经济学家甚至预计美联储2027年春季可能加息至4.75%—5%。与此同时，Meta等科技巨头的AI资本开支持续吞噬现金，创纪录的IPO供给也将面临解禁考验。2027年，美股不仅要面对加息风险，还得回答AI投资何时兑现回报。\",\"display_time\":1798464757,\"hang_down\":{},\"id\":3789061,\"image\":{\"height\":459,\"size\":530807,\"uri\":\"https://wpimg-wscn.awtmt.com/dc4457ad-ae91-418b-bae3-aebcf145256d.png\",\"width\":689},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关\",\"uri\":\"https://wallstreetcn.com/articles/3789061\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\"],\"content\":\"\\u003cp\\u003e摩尔线程公告，公司拟发布自主研发的 MTT S6000、MTT T1000 及相关 AI 基础设施产品、MTTS180、MTT X500 等产品。目前处于客户技术对接与订单需求沟通阶段。该产品尚未形成销售收入，敬请广大投资者注意投资风险，理性决策\\u003c/p\\u003e\\n\",\"content_more\":\"\\u003cp\\u003eMTT S6000系继公司MTT S5000后的新一代驱动AI基础设施核心算力的旗舰级GPU，主要面向云端大模型训练、推理等AI应用场景。产品覆盖训练和推理，支撑大规模参数模型训练，并满足大模型复杂推理高吞吐需求。\\u003c/p\\u003e\\n\\n\\u003cp\\u003eMTT T1000系公司数据中心级AI推理GPU，主要面向大语言模型、CV模型、视频生成等AI应用场景，可组建承载更大模型参数量的超节点。超节点产品可满足大模型推理、视频生成、数据合成等AI类需求，构建词元生产工厂全场景智算基座。\\u003c/p\\u003e\\n\\n\\u003cp\\u003eMTT S180、MTT X500分别系公司全功能显卡、高性能专业显卡，具备AI推理及渲染仿真等能力。MTT S180主要面向个人智算、创作及娱乐等需求。MTTX500主要面向制造业CAD（计算机辅助设计）/CAE（计算机辅助工程）、BIM（建筑信息模型）、端侧推理等专业需求。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e新产品尚处于市场导入期，十万卡级智算集群技术方案尚待商业化验证落地，存在市场推广及客户采购不及预期的风险。敬请广大投资者理性投资，注意投资风险。\\u003c/p\\u003e\\n\",\"content_text\":\"摩尔线程公告，公司拟发布自主研发的 MTT S6000、MTT T1000 及相关 AI 基础设施产品、MTTS180、MTT X500 等产品。目前处于客户技术对接与订单需求沟通阶段。该产品尚未形成销售收入，敬请广大投资者注意投资风险，理性决策\",\"cover_images\":[],\"display_time\":1798464574,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221881,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"摩尔线程：拟发布MTT S6000等新产品，尚未形成销售收入\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221881\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"contents\":[{\"resource\":{\"content_short\":\"程建辉认为，靠信息差赚钱越来越难，但在形成非共识判断上，AI还没有超越人。随着AI帮个人补足金融知识、开发量化策略，资管机构的部分优势正在缩小。那些深耕一个行业、对生意有独到判断的人，可能从中受益。\",\"id\":3788742,\"image\":{\"height\":682,\"size\":72667,\"uri\":\"https://wpimg-wscn.awtmt.com/b797b371-d7af-426a-9837-571321aa06c0.jpeg\",\"width\":1024},\"images\":[{\"height\":1667,\"size\":915869,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_18.jpg\",\"width\":2500}],\"title\":\"进门CEO程建辉：靠信息差赚钱越来越难，AI将催生更多“超级投资个体”｜Alpha峰会\",\"uri\":\"https://wallstreetcn.com/articles/3788742\"},\"resource_type\":\"article\"},{\"resource\":{\"content_short\":\"赤兔资本刘迪凡认为，AI硬件三年牛市已近尾声，资金正转向应用端；AI目前只提升流程效率，尚未带来超额收益；在信号模糊期，决策更依赖投资人自身的底层能力；严格的仓位控制和能源板块对冲帮助控制回撤；美股或凭401K与资金密度平稳度过调整，关键看明年3月科技大厂对资本开支的明确结论。\",\"id\":3788642,\"image\":{\"height\":684,\"size\":862588,\"uri\":\"https://wpimg-wscn.awtmt.com/3e1e7c3b-02cb-497f-a25d-df303b497dc9.png\",\"width\":925},\"images\":[{\"height\":1364,\"size\":1743925,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_8.jpg\",\"width\":2048}],\"title\":\"赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会\",\"uri\":\"https://wallstreetcn.com/articles/3788642\"},\"resource_type\":\"article\"},{\"resource\":{\"content_short\":\"中欧国际工商学院金融学教授黄生指出，中国资本市场已步入“存量时代”。在IPO通道变窄的当下，创企应摒弃“唯IPO思维”，并购与出售将成核心退出路径。针对二级市场内卷与低ROE现状，黄生强调，中国资本市场未来的高质量发展，核心在于打造“更强”而非“更多”的上市公司。\",\"id\":3788396,\"image\":{\"height\":682,\"size\":59758,\"uri\":\"https://wpimg-wscn.awtmt.com/d1875152-9e29-4016-999d-5be232f92333.jpeg\",\"width\":1024},\"images\":[{\"height\":1683,\"size\":2192759,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_12.jpg\",\"width\":2500}],\"title\":\"黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”｜Alpha峰会\",\"uri\":\"https://wallstreetcn.com/articles/3788396\"},\"resource_type\":\"article\"},{\"resource\":{\"content_short\":\"摩根士丹利中国首席经济学家邢自强表示，美国AI投资正面临政治、社会和金融环境的三重约束。中国AI竞赛的优势在物理世界。机器人、无人机、无人车与制造业场景的结合，将成为中国AI发展的重要方向。中国出口的市场正在变得更加多元，出口增长不再只依赖美国AI产业链，还受到新兴市场能源转型和再工业化需求的带动。\",\"id\":3788607,\"image\":{\"height\":682,\"size\":110380,\"uri\":\"https://wpimg-wscn.awtmt.com/0a319159-e341-4e40-b9a0-98bb63feb55b.jpeg\",\"width\":1024},\"images\":[{\"height\":682,\"size\":98813,\"uri\":\"https://wpimg-wscn.awtmt.com/3438ad85-9e96-4bbd-865f-51ba7620d043.jpeg\",\"width\":1024}],\"title\":\"大摩邢自强：中国“物理AI”决胜AI下半场，A股关键看稳市机制能否制度化，财政支出要“跟着人走” | Alpha峰会\",\"uri\":\"https://wallstreetcn.com/articles/3788607\"},\"resource_type\":\"article\"},{\"resource\":{\"content_short\":\"洪灏表示，全球资本供给充裕的时代正在过去，流动性收紧或持续至2027年二季度后半段。美债与AI近4万亿美元融资需求将推高资金成本、压制风险资产，美元上半年偏强。半导体周期下行且盈利仍存下修压力，物理瓶颈成核心机会；最早见顶的港股有望率先见底。\",\"id\":3788427,\"image\":{\"height\":682,\"size\":93213,\"uri\":\"https://wpimg-wscn.awtmt.com/0a52e4f1-080b-4670-9dc9-7e5f7d599cca.jpeg\",\"width\":1024},\"images\":[{\"height\":1533,\"size\":1502062,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_6.jpg\",\"width\":2300}],\"title\":\"洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会\",\"uri\":\"https://wallstreetcn.com/articles/3788427\"},\"resource_type\":\"article\"}],\"id\":1008392,\"image_uri\":\"https://wpimg-wscn.awtmt.com/6f0ad51a-e79a-4c90-b3c1-b40c2500533c.jpg\",\"is_priced\":false,\"most_recent_content_time\":1798007724,\"title\":\"明年经济、市场与AI将如何演变？大咖齐聚Alpha峰会，解读2027年关键变量\",\"uri\":\"https://wallstreetcn.com/themes/1008392\"},\"resource_owner\":\"\",\"resource_type\":\"theme\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944\",\"display_name\":\"卜淑情\",\"id\":120000004518,\"uri\":\"https://wallstreetcn.com/authors/120000004518\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"internal\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"光模块行业供需紧张推动现货价格上涨，800G产品已出现涨价，1.6T涨幅达25%至30%。上游缺料是核心原因，其中高端DSP受3nm、5nm先进制程产能限制，成为1.6T出货的关键瓶颈，且供应高度集中于迈威尔和博通。尽管厂商加速布局去DSP方案，但LightCounting认为，2027年前仍难以缓解缺料压力。\",\"display_time\":1798463890,\"hang_down\":{},\"id\":3789059,\"image\":{\"height\":781,\"size\":1870992,\"uri\":\"https://wpimg-wscn.awtmt.com/d584f5be-ab52-4500-8587-48855d0fbc9d.png\",\"width\":1024},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"上海证券报\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"光模块涨价了？业内反馈：这种物料一直紧缺\",\"uri\":\"https://wallstreetcn.com/articles/3789059\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\"],\"content\":\"\\u003cp\\u003e近日，有消息显示，因物料紧缺，有厂商光模块涨价了，800G光模块涨价10%，1.6T产品涨价25%至30%。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e记者采访多家厂商及资本市场人士，对于涨价一事，业内反馈不一。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e多家光模块厂商人士确认：800G现货产品确实在涨价。展望2027年，随着国内需求增长提速，800G产品价格处于上涨趋势中。\\u003c/p\\u003e\\n\",\"content_more\":\"\\u003cp\\u003e不过，也有资本市场人士反馈，涨价并非普遍现象。“渠道上现货急单自然价格高，且是不同客户不同的价格。”有受访人士表示。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e对于光模块涨价原因，业内反馈一致：\\u003cstrong\\u003e上游物料紧缺以及下游需求增长。其中，高速数字信号处理器（DSP）更是从年头缺到年尾\\u003c/strong\\u003e。由于缺料，厂商要优先保证对大客户的交付，反馈到渠道上，导致急单的价格出现上涨。同时，尽管部分云厂商的资本开支有所下修，但对光模块的需求依然在增长。（上证报）\\u003c/p\\u003e\\n\",\"content_text\":\"近日，有消息显示，因物料紧缺，有厂商光模块涨价了，800G光模块涨价10%，1.6T产品涨价25%至30%。\\n\\n记者采访多家厂商及资本市场人士，对于涨价一事，业内反馈不一。\\n\\n多家光模块厂商人士确认：800G现货产品确实在涨价。展望2027年，随着国内需求增长提速，800G产品价格处于上涨趋势中。\",\"cover_images\":[],\"display_time\":1798463654,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221876,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"光模块涨价了？多家光模块厂商人士确认：800G现货产品确实在涨价\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221876\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"指令与授权之间：AI时代网安升级需求浮现，企业软件与银行支付系统面临改造德邦证券在最新计算机行业周报...\",\"display_time\":1798463193,\"hang_down\":{},\"id\":3789058,\"image\":{\"height\":1664,\"size\":3998252,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_11.jpg\",\"width\":2500},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"银企直连遇袭，为什么只修补企业端的漏洞还不够？\",\"uri\":\"https://wallstreetcn.com/articles/3789058\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"AI芯片内存竞争正从HBM转向3D堆叠DRAM，SK海力士加入战局，计划明年推出sHBM样品，三星、美光也在加速布局。新架构有望将数据通道提升至7万个以上，2030年前后实现商用。随着GPU与DRAM直接堆叠，产业链分工或重塑，混合键合及先进封装设备厂商有望迎来新机遇。\",\"display_time\":1798462234,\"hang_down\":{},\"id\":3789055,\"image\":{\"height\":1664,\"size\":3998252,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_11.jpg\",\"width\":2500},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"报道：SK海力士拟明年推出sHBM样品，把内存直接叠在GPU上\",\"uri\":\"https://wallstreetcn.com/articles/3789055\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944\",\"display_name\":\"卜淑情\",\"id\":120000004518,\"uri\":\"https://wallstreetcn.com/authors/120000004518\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"日本央行行长植田和男向地方银行发出更严厉的网络安全警告，指出部分金融机构应对风险不够及时，许多安全事件原本可通过加快系统升级避免。随着客户信息泄露、银行服务中断事件接连发生，AI技术又进一步加剧网络攻击威胁，日本央行正敦促银行业加快补齐安全短板，将网络风险防控提升至全公司层面。\",\"display_time\":1798461038,\"hang_down\":{},\"id\":3789054,\"image\":{\"height\":528,\"size\":888407,\"uri\":\"https://wpimg-wscn.awtmt.com/ebf7a601-b457-4157-9871-f7364c6cfe75.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"网络安全事件频发，日本央行行长急了：地方银行必须加快系统升级\",\"uri\":\"https://wallstreetcn.com/articles/3789054\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"日本央行12月会议加息至1.50%，意见摘要仍有多条支持继续加息，理由是日元贬值风险与金融环境宽松。高盛维持2027年3月再次加息预测。通胀上行风险警惕未变，基调通胀与2%目标大体一致，但消费税下调或令通胀放缓。AI需求放缓风险被视为有限。汇率与物价仍是判断利率路径的关键线索。\",\"display_time\":1798459600,\"hang_down\":{},\"id\":3789053,\"image\":{\"height\":1667,\"size\":3806677,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_18.jpg\",\"width\":2500},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息\",\"uri\":\"https://wallstreetcn.com/articles/3789053\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\",\"bond-channel\",\"financing-channel\",\"us-stock-channel\"],\"content\":\"\\u003cp\\u003e《建设方案》提出了未来五年汽车标准化工作目标，到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化汽车标准体系，“十五五”期间计划制修订标准项目超1000项，完成不少于100项强制性国家标准制修订，有序推进涉及安全的推荐性标准转化为强制性标准、行业标准转化为国家标准，国际标准转化率提升至90%以上；构建涵盖通用基础、产品与应用、管理、技术与服务四大板块的标准体系框架，围绕强化安全保障、提升质量水平、引领技术创新、推动绿色转型、布局国际化发展等方面明确系列重点任务。\\u003c/p\\u003e\\n\",\"content_more\":\"\\u003cp\\u003e《建设方案》的发布实施，既是落实《国家标准化发展纲要》、贯彻制造强国和质量强国建设的具体举措，也是当前形势下，加强汽车产品安全监管、强化前沿技术标准供给的重要抓手，有利于进一步优化标准供给结构、提升标准质量水平，以高标准守牢安全底线、规范市场竞争，同时以标准升级促进技术创新、支撑提高国际话语权，为培育新质生产力、推进新型工业化、加快汽车强国建设提供坚实标准支撑。（工信部网站）\\u003c/p\\u003e\\n\",\"content_text\":\"《建设方案》提出了未来五年汽车标准化工作目标，到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化汽车标准体系，“十五五”期间计划制修订标准项目超1000项，完成不少于100项强制性国家标准制修订，有序推进涉及安全的推荐性标准转化为强制性标准、行业标准转化为国家标准，国际标准转化率提升至90%以上；构建涵盖通用基础、产品与应用、管理、技术与服务四大板块的标准体系框架，围绕强化安全保障、提升质量水平、引领技术创新、推动绿色转型、布局国际化发展等方面明确系列重点任务。\",\"cover_images\":[],\"display_time\":1798459493,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221838,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"《汽车行业“十五五”技术标准体系建设方案》发布\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221838\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944\",\"display_name\":\"卜淑情\",\"id\":120000004518,\"uri\":\"https://wallstreetcn.com/authors/120000004518\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"195\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/fb756e6b-c7d5-4c2e-8f3a-3db8656989ae.png\",\"type\":\"image\",\"width\":\"1563\"}],\"content_short\":\"DeepSeek算子研究员刘胜与拒绝“大睡”，选择主动教AI编写算子，推动国产模型追赶顶尖水平。他曾将华为昇腾平台Attention算子的张量单元利用率提升至98%以上，如今AI已深入算子设计与编写核心环节。他预计，递归自我改进将持续加速，AI将在2027年底强大到难以想象，人类或逐渐退出AI进化链条。\",\"display_time\":1798457626,\"hang_down\":{},\"id\":3789052,\"image\":{\"height\":576,\"size\":1008267,\"uri\":\"https://wpimg-wscn.awtmt.com/4c65e455-9ac1-4613-9f7a-6b4f4cec58c2.png\",\"width\":754},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\" DeepSeek技术大神：我还不能“大睡”，明年AI将强到无法想象\",\"uri\":\"https://wallstreetcn.com/articles/3789052\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"shares\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"},{\"property_key\":\"ai\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"966\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/3931f907-966e-4209-a1b6-bb27c6f4152b.png\",\"type\":\"image\",\"width\":\"1024\"},{\"class\":\" wscnph\",\"height\":\"792\",\"placeholder\":\"\\u003c!--image#1--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/43c09f17-0c8c-49df-8620-3448879787d0.png\",\"type\":\"image\",\"width\":\"1147\"}],\"content_short\":\"英伟达重组系统级测试（SLT）部门，由Liang Xue领导产品开发工程团队并扩大职责，旨在改善管理、加强出厂前质量把关。SLT在模拟真实场景下测试芯片，随GPU设计复杂化与年更产品线重要性上升。公司近期还宣布新安全合规措施并加快薪酬评估以留人。\",\"display_time\":1798457272,\"hang_down\":{},\"id\":3789051,\"image\":{\"height\":528,\"size\":582973,\"uri\":\"https://wpimg-wscn.awtmt.com/ad75bb54-5dbc-403e-8f30-8e58a88467b1.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"芯片出厂前“实测大考”升级！英伟达重组AI芯片测试团队，应对GPU复杂度飙升\",\"uri\":\"https://wallstreetcn.com/articles/3789051\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"orgstream\",\"property_name\":\"\"},{\"property_key\":\"commodities\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"701\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/edf8f08c-4555-41a9-aeb8-f7b568822184.png\",\"type\":\"image\",\"width\":\"913\"},{\"class\":\" wscnph\",\"height\":\"703\",\"placeholder\":\"\\u003c!--image#1--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/7ee7416e-00b3-4c78-a01c-372c4da0b12a.png\",\"type\":\"image\",\"width\":\"911\"},{\"class\":\" wscnph\",\"height\":\"754\",\"placeholder\":\"\\u003c!--image#2--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/d7ec192d-da49-4e6b-b3c8-1e730ef0325d.png\",\"type\":\"image\",\"width\":\"849\"}],\"content_short\":\"特朗普称，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目；美军已摧毁哈瓦那港的军事设施和海军造船厂。他称，美军对古巴的打击取得“完全成功”，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。\",\"display_time\":1798457231,\"hang_down\":{},\"id\":3789040,\"image\":{\"height\":528,\"size\":849170,\"uri\":\"https://wpimg-wscn.awtmt.com/50160698-e1b2-4a3a-a4be-764556d0e7dc.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1005683,\"image_uri\":\"https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg\",\"key\":\"quanqiuyaowen\",\"title\":\"突发要闻-Breaking News\",\"uri\":\"https://wallstreetcn.com/themes/1005683\"}],\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”\",\"uri\":\"https://wallstreetcn.com/articles/3789040\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"author\":{\"avatar\":\"\",\"display_name\":\"\",\"is_followed\":false,\"uri\":\"\"},\"comment_count\":0,\"content\":\"\",\"content_text\":\"\",\"cover_images\":null,\"display_time\":1798456483,\"id\":41960459,\"images\":null,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"next\":null,\"previous\":null,\"related_themes\":[{\"description\":\"\",\"id\":1008335,\"image_uri\":\"https://image.wscn.net/518f1480-eb01-4c6c-8cf3-b0c167e7e486.jpg\",\"is_followed\":false,\"is_priced\":false,\"key\":\"yizhangtududong\",\"title\":\"一张图读懂\",\"type\":\"normal\",\"uri\":\"https://wallstreetcn.com/themes/1008335\"}],\"title\":\"黄仁勋： 应届生不会用 AI？ 就像不会用 Excel\",\"type\":\"flash\",\"uri\":\"https://wallstreetcn.com/charts/41960459\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\",\"forex-channel\",\"oil-channel\"],\"content\":\"\\u003cp\\u003e当地时间12月28日，古巴国家主席迪亚斯-卡内尔在社交媒体上发文表示，美国军机当天凌晨偷袭了古巴革命武装力量下属企业的一处设施，造成相关基础设施受损。\\u003c/p\\u003e\\n\",\"content_more\":\"\\u003cp\\u003e迪亚斯-卡内尔表示，此次袭击规模有限，造成1人受伤。古巴消防部门已扑灭袭击引发的小范围火灾。目前，当地民众正及时了解事态进展并保持警惕，古巴党和政府领导人正与当地民众在一起。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e迪亚斯-卡内尔强调，古巴革命武装力量目前处于全面战备状态，随时准备击退任何侵略。（央视）\\u003c/p\\u003e\\n\",\"content_text\":\"当地时间12月28日，古巴国家主席迪亚斯-卡内尔在社交媒体上发文表示，美国军机当天凌晨偷袭了古巴革命武装力量下属企业的一处设施，造成相关基础设施受损。\",\"cover_images\":[],\"display_time\":1798456327,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221799,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221799\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/16c26b4b-2904-4209-b7a6-d6e0a0014432\",\"display_name\":\"高智谋\",\"id\":120000004528,\"uri\":\"https://wallstreetcn.com/authors/120000004528\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"569\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/5e4bdc2f-31e2-4252-8994-31d93f14e21c.jpeg\",\"type\":\"image\",\"width\":\"853\"},{\"class\":\" wscnph\",\"height\":\"569\",\"placeholder\":\"\\u003c!--image#1--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/1802ed59-f5a9-47ba-ab1f-02639dbade19.png\",\"type\":\"image\",\"width\":\"853\"},{\"class\":\" wscnph\",\"height\":\"577\",\"placeholder\":\"\\u003c!--image#2--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/96dfa19b-6054-4063-ba52-e556e92623f7.png\",\"type\":\"image\",\"width\":\"853\"},{\"class\":\" wscnph\",\"height\":\"569\",\"placeholder\":\"\\u003c!--image#3--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/933cbacb-49a9-4e24-9bbd-4397757bff98.png\",\"type\":\"image\",\"width\":\"853\"},{\"class\":\" wscnph\",\"height\":\"569\",\"placeholder\":\"\\u003c!--image#4--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/3ff425f4-4a31-44d1-b84f-d8fe361c4fc1.png\",\"type\":\"image\",\"width\":\"853\"},{\"class\":\" wscnph\",\"height\":\"569\",\"placeholder\":\"\\u003c!--image#5--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/67a11127-dbcc-4fa8-b9b0-e312be99d938.jpeg\",\"type\":\"image\",\"width\":\"853\"},{\"class\":\"wscnph shield-text\",\"height\":\"416\",\"placeholder\":\"\\u003c!--image#6--\\u003e\",\"size\":\"781711\",\"src\":\"https://wpimg-wscn.awtmt.com/a2d73611-121b-4320-b724-153afec77339.png\",\"type\":\"image\",\"width\":\"1024\"}],\"content_short\":\"五年百亿，寻影押注影像自动化。\",\"display_time\":1798455410,\"hang_down\":{},\"id\":3789050,\"image\":{\"height\":682,\"size\":81285,\"uri\":\"https://wpimg-wscn.awtmt.com/8fe98203-42e5-4505-a443-81c638b545d1.jpeg\",\"width\":1024},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"无人掌机｜寻影十年，用AI再造「摄制组」\",\"uri\":\"https://wallstreetcn.com/articles/3789050\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"forex\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"771\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/5e76b300-0e5d-4adb-8e08-2962f91598ed.png\",\"type\":\"image\",\"width\":\"1147\"}],\"content_short\":\"美国空袭古巴军事目标后避险资金流向美元，美元现货指数上涨0.3%，10年期美债收益率小幅下行，日元逼近163关口。此前美元已连涨八周，受经济韧性、通胀高企与加息预期支撑。美银调查显示四分之一基金经理认为做多美元是最拥挤交易，德银与Man Group警告回调风险。\",\"display_time\":1798454916,\"hang_down\":{},\"id\":3789049,\"image\":{\"height\":526,\"size\":129800,\"uri\":\"https://wpimg-wscn.awtmt.com/903f151e-fe37-41a0-9ce4-a8c1aae0e366.jpeg\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"避险买盘撞上“最拥挤交易”，美元再度拉升，八周连涨后再获新推力\",\"uri\":\"https://wallstreetcn.com/articles/3789049\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\",\"forex-channel\",\"oil-channel\"],\"content\":\"\\u003cp\\u003e当地时间28日，古巴外交部发表声明称，美国早些时候对古巴发动的袭击，构成毫无道理的侵略行为，公然违反国际法和《联合国宪章》。此次袭击是对古巴主权、领土完整以及国际和平与安全基本原则不可接受的攻击。\\u003c/p\\u003e\\n\",\"content_more\":\"\\u003cp\\u003e声明表示，古巴对美国或任何其他国家都不构成任何威胁。对一个和平的主权国家发动侵略行为没有任何正当理由。此次袭击也公然违反了2014年1月在哈瓦那签署的《宣布拉美和加勒比为和平区的公告》。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e声明表示，美国人民和国际社会将谴责这一犯罪行为，古巴人民理应享有和平、尊重和正义。（央视）\\u003c/p\\u003e\\n\",\"content_text\":\"当地时间28日，古巴外交部发表声明称，美国早些时候对古巴发动的袭击，构成毫无道理的侵略行为，公然违反国际法和《联合国宪章》。此次袭击是对古巴主权、领土完整以及国际和平与安全基本原则不可接受的攻击。\",\"cover_images\":[],\"display_time\":1798454229,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221749,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"古巴外交部：美国袭击毫无道理 不可接受\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221749\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\",\"bond-channel\"],\"content\":\"\\u003cp\\u003e万科公告，结合当前公司经营现状及存量债券情况，公司正积极研究境内债券整体解决方案。如形成最终方案并确定实施，公司拟通过召开债券持有人会议的方式推进，具体方案以债券持有人会议通知所载议案为准。公司在本次债券解决方案制定过程中，将积极与债券投资者沟通，不存在利益输送及内幕交易行为。后续公司将持续关注上述事项进展情况，并将严格按照法律法规的规定履行信息披露义务。敬请广大债券投资者关注相关公告，理性投资并注意投资风险。\\u003c/p\\u003e\\n\",\"content_more\":\"\",\"content_text\":\"万科公告，结合当前公司经营现状及存量债券情况，公司正积极研究境内债券整体解决方案。如形成最终方案并确定实施，公司拟通过召开债券持有人会议的方式推进，具体方案以债券持有人会议通知所载议案为准。公司在本次债券解决方案制定过程中，将积极与债券投资者沟通，不存在利益输送及内幕交易行为。后续公司将持续关注上述事项进展情况，并将严格按照法律法规的规定履行信息披露义务。敬请广大债券投资者关注相关公告，理性投资并注意投资风险。\",\"cover_images\":[],\"display_time\":1798453917,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221745,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"万科：公司正积极研究境内债券整体解决方案\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221745\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/4dd3ac3d-9774-4a2c-88b1-211efd225046\",\"display_name\":\"刘艺晨\",\"id\":120000004819,\"uri\":\"https://wallstreetcn.com/authors/120000004819\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"consumer\",\"property_name\":\"\"},{\"property_key\":\"ai\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"12月28日，抖音集团短剧版权中心发布《同质化AI剧治理公告》，进一步明确了针对严重同质化AI短剧的...\",\"display_time\":1798452927,\"hang_down\":{},\"id\":3789048,\"image\":{\"height\":1413,\"size\":1121384,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_8.jpg\",\"width\":2121},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"抖音明确同质化AI短剧治理细则，上传额度按月调整\",\"uri\":\"https://wallstreetcn.com/articles/3789048\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/8c92094f-c04e-4ae0-a746-348c1b956aa2\",\"display_name\":\"弋文涛\",\"id\":120000004861,\"uri\":\"https://wallstreetcn.com/authors/120000004861\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_short\":\"CCC利差警报暂属虚惊，真正风险是AI债务洪峰与信用传染会否在2027年推升衰退概率。\",\"display_time\":1798452095,\"hang_down\":{},\"id\":3789046,\"image\":{\"height\":624,\"size\":889439,\"uri\":\"https://wpimg-wscn.awtmt.com/ec06a7fd-8627-4277-bf66-96862789416f.png\",\"width\":1022},\"is_in_vip_privilege\":true,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":true,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1008351,\"image_uri\":\"https://wpimg-wscn.awtmt.com/e476f2d0-0316-4f83-b883-99a03f4b5ab3.png\",\"key\":\"yizhouhuigu\",\"title\":\"数据追踪\",\"uri\":\"https://wallstreetcn.com/themes/1008351\"}],\"related_topics\":[{\"id\":1000023,\"image_uri\":\"https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg\",\"title\":\"见闻主编精选\",\"uri\":\"https://wallstreetcn.com/premium/topics/1000023\"}],\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"美国CCC利差触及衰退区间：虚惊一场还是经济失速前兆？\",\"uri\":\"https://wallstreetcn.com/member/articles/3789046\",\"vip_type\":\"gold\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\"],\"content\":\"\\u003cp\\u003e宇树科技宣布，将UnitreeDex5-S的两项新技能全开源：灵巧手转笔（PenSpin）和视觉遥操（VisionTeleop）。Dex5-S是宇树9月发布的灵巧手，单手22个自由度、真手1：1尺寸，整手重约620克，外壳为铝合金，售价3.99万元起。\\u003c/p\\u003e\\n\",\"content_more\":\"\",\"content_text\":\"宇树科技宣布，将UnitreeDex5-S的两项新技能全开源：灵巧手转笔（PenSpin）和视觉遥操（VisionTeleop）。Dex5-S是宇树9月发布的灵巧手，单手22个自由度、真手1：1尺寸，整手重约620克，外壳为铝合金，售价3.99万元起。\",\"cover_images\":[],\"display_time\":1798452086,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221719,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":1,\"symbols\":[],\"tags\":[],\"title\":\"宇树全开源Dex5-S转笔与视觉遥操技能\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221719\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://dn-wscn-avatar.qbox.me/eb/01/a3/0801-1.jpg\",\"display_name\":\"许超\",\"id\":100000379170,\"uri\":\"https://wallstreetcn.com/authors/100000379170\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"},{\"property_key\":\"ai\",\"property_name\":\"\"},{\"property_key\":\"electronic\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"666\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/03b65a51-9645-41e1-a2de-c09d79a65425.png\",\"type\":\"image\",\"width\":\"1282\"}],\"content_short\":\"SemiAnalysis研究员认为，英伟达GPU在推理端的护城河已经终结，明年软件与算法优化带来的效率提升可能超过硬件迭代，对AI交易形成强烈“通缩效应”；至少4起规模超5亿美元的新云厂商并购案或将发生；CPU在2027年出货量增速有望与英伟达GPU处于同一量级；2028年即使加速器资本开支下行，CPU仍可能继续增长。OpenAI目前落后于Claude的仅仅是日常交互体验，一旦补齐这块短板，明年可能赢回大众口碑，重夺全球最强模型宝座。\",\"display_time\":1798451842,\"hang_down\":{},\"id\":3789043,\"image\":{\"height\":528,\"size\":589453,\"uri\":\"https://wpimg-wscn.awtmt.com/e93253c1-7ef0-4cdf-a78e-61e25b0d977d.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮，CPU增速赶上GPU，OpenAI有望翻盘\",\"uri\":\"https://wallstreetcn.com/articles/3789043\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/656aa9a8-a5fd-4283-83ef-53051197c36a\",\"display_name\":\"刘力萌\",\"id\":120000004961,\"uri\":\"https://wallstreetcn.com/authors/120000004961\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"asset-manage\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\"wscnph\",\"height\":\"808\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"size\":\"100780\",\"src\":\"https://wpimg-wscn.awtmt.com/60d201cf-36f4-4fd8-9d56-b927bad5b0fe.png\",\"type\":\"image\",\"width\":\"759\"},{\"class\":\"wscnph\",\"height\":\"610\",\"placeholder\":\"\\u003c!--image#1--\\u003e\",\"size\":\"97826\",\"src\":\"https://wpimg-wscn.awtmt.com/4d082d0e-8148-4ab1-a0b7-c873f9f23da7.png\",\"type\":\"image\",\"width\":\"694\"},{\"class\":\"wscnph\",\"height\":\"739\",\"placeholder\":\"\\u003c!--image#2--\\u003e\",\"size\":\"99231\",\"src\":\"https://wpimg-wscn.awtmt.com/9e611413-f071-4226-8fbd-762e65f9f0df.png\",\"type\":\"image\",\"width\":\"726\"}],\"content_short\":\"寿险、健康险强劲，车险还在负增长\",\"display_time\":1798451524,\"hang_down\":{},\"id\":3789047,\"image\":{\"height\":1364,\"size\":1743925,\"uri\":\"https://wpimg-wscn.awtmt.com/content_default_8.jpg\",\"width\":2048},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"资事堂·粒籽\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"行业规模站上44万亿元，保险业规模引擎“转速”分化\",\"uri\":\"https://wallstreetcn.com/articles/3789047\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":{\"id\":3789040,\"image\":{\"height\":528,\"size\":849170,\"uri\":\"https://wpimg-wscn.awtmt.com/50160698-e1b2-4a3a-a4be-764556d0e7dc.png\",\"width\":792},\"platforms\":[\"wscn-platform\"],\"title\":\"美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”\",\"uri\":\"https://wallstreetcn.com/articles/3789040\"},\"ban_comment\":false,\"channels\":[\"global-channel\",\"forex-channel\"],\"content\":\"\\u003cp\\u003e据美国福克斯新闻网记者报道，美国总统特朗普表示，美国国务卿鲁比奥正与古巴领导层进行直接对话，以避免局势进一步升级。(CCTV国际时讯)\\u003c/p\\u003e\\n\",\"content_more\":\"\",\"content_text\":\"据美国福克斯新闻网记者报道，美国总统特朗普表示，美国国务卿鲁比奥正与古巴领导层进行直接对话，以避免局势进一步升级。(CCTV国际时讯)\",\"cover_images\":[],\"display_time\":1798449868,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221685,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"特朗普称鲁比奥与古巴领导层直谈\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221685\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/8c92094f-c04e-4ae0-a746-348c1b956aa2\",\"display_name\":\"弋文涛\",\"id\":120000004861,\"uri\":\"https://wallstreetcn.com/authors/120000004861\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"}],\"content_short\":\"全球流动性筑底尚未结束，H1仍脆弱、风险资产承压，Q2关注政策转向与反弹确认。\",\"display_time\":1798447928,\"hang_down\":{},\"id\":3788835,\"image\":{\"height\":565,\"size\":67506,\"uri\":\"https://wpimg-wscn.awtmt.com/54721c6e-c865-4a58-93e3-1e3f5c37d2d7.jpeg\",\"width\":848},\"is_in_vip_privilege\":true,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":true,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1008351,\"image_uri\":\"https://wpimg-wscn.awtmt.com/e476f2d0-0316-4f83-b883-99a03f4b5ab3.png\",\"key\":\"yizhouhuigu\",\"title\":\"数据追踪\",\"uri\":\"https://wallstreetcn.com/themes/1008351\"}],\"related_topics\":[{\"id\":1000023,\"image_uri\":\"https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg\",\"title\":\"见闻主编精选\",\"uri\":\"https://wallstreetcn.com/premium/topics/1000023\"}],\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"全球流动性困局的最后一公里：2027Q2能否迎来反转？\",\"uri\":\"https://wallstreetcn.com/member/articles/3788835\",\"vip_type\":\"gold\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\",\"forex-channel\",\"oil-channel\"],\"content\":\"\\u003cp\\u003e美国国务卿鲁比奥正与古巴领导层沟通，以控制局势。（福克斯新闻）\\u003c/p\\u003e\\n\",\"content_more\":\"\",\"content_text\":\"美国国务卿鲁比奥正与古巴领导层沟通，以控制局势。（福克斯新闻）\",\"cover_images\":[],\"display_time\":1798447924,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221648,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221648\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\",\"forex-channel\"],\"content\":\"\\u003cp\\u003e古巴外交部副部长德科西奥28日在社交媒体上说：“为了祖国，不惜牺牲；我们终将胜利！”（新华社）\\u003c/p\\u003e\\n\",\"content_more\":\"\",\"content_text\":\"古巴外交部副部长德科西奥28日在社交媒体上说：“为了祖国，不惜牺牲；我们终将胜利！”（新华社）\",\"cover_images\":[],\"display_time\":1798447396,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221637,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"古巴副外长：为了祖国，不惜牺牲\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221637\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356\",\"display_name\":\"张雅琦\",\"id\":120000004773,\"uri\":\"https://wallstreetcn.com/authors/120000004773\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"internal\",\"property_name\":\"\"},{\"property_key\":\"estate\",\"property_name\":\"\"},{\"property_key\":\"enterprise\",\"property_name\":\"\"}],\"content_args\":[],\"content_short\":\"中国政法大学财税法研究中心主任施正文说，公告是明确土地使用权出让环节的契税政策，针对的对象主要是土地一级市场中取得土地使用权的房地产企业，对居民购房没有影响。对于房地产企业而言，此次并没有出台新的税收政策，只是对土地出让环节现行契税政策进行了细化和明确，有利于减少税企争议，降低合规成本。\",\"display_time\":1798447336,\"hang_down\":{},\"id\":3789044,\"image\":{\"height\":517,\"size\":933900,\"uri\":\"https://wpimg-wscn.awtmt.com/ae6c00f4-466d-4c0a-b72e-1d10182dbe28.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":[{\"id\":1005683,\"image_uri\":\"https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg\",\"key\":\"quanqiuyaowen\",\"title\":\"突发要闻-Breaking News\",\"uri\":\"https://wallstreetcn.com/themes/1005683\"}],\"source_name\":\"央视新闻、财政部\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"开发商拿地规则又有新变化！配建保障房、公共设施也要缴契税，计税标准明确\",\"uri\":\"https://wallstreetcn.com/articles/3789044\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"},{\"resource\":{\"article\":null,\"ban_comment\":false,\"channels\":[\"global-channel\"],\"content\":\"\\u003cp\\u003e国务院关税税则委员会发布《2027年关税调整方案》。《方案》通过科学调整进口关税税率、优化税目设置，继续实施协定税率、特惠税率，支持加快现代化产业体系建设，切实保障和改善民生，扩大优质商品供给，推进百年变局下高水平对外开放，着力推动高质量发展。《方案》将自2027年1月1日起实施。\\u003c/p\\u003e\\n\",\"content_more\":\"\\u003cp\\u003e2027年对936项商品实施低于最惠国税率的进口暂定税率。一是加快发展新质生产力，助力构建以先进制造业为骨干的现代化产业体系，降低燃料电池用气体扩散层等关键零部件的进口关税。二是推进经济社会绿色低碳转型，提升产业链供应链韧性，降低天青石、含铌铁合金等矿产资源品的进口关税。三是加大保障和改善民生力度，推进健康优先发展，降低特昔维匹肽、非奈利酮、人工晶状体等医疗产品的进口关税。四是加强重要农产品、轻工业品上游原料供给保障，提升相关产品的市场竞争力，降低饲料用虾粉、柠檬油、粗甘油等优质生产原料的进口关税。此外，为增强国内大循环内生动力和可靠性，对国内产业成熟、产能充足，实际进口需求较小或者可替代性较强的高速针刺机、液晶玻璃基板、硝酸钡等商品取消进口暂定税率，恢复实施最惠国税率。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e为服务科技发展和技术进步，支持传统产业提质升级，便于企业进出口申报和相关部门精准施策，2027年增列钠离子蓄电池、抹茶、一体式智能坐便器等本国子目。调整后，税则共包括本国子目8982项。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e为持续推进高水平对外开放，根据我相关对外承诺，2027年继续对25项自由贸易协定或优惠贸易安排下、原产于35个国家或者地区的部分进口货物实施协定税率。\\u003c/p\\u003e\\n\\n\\u003cp\\u003e为加强全球南方团结合作，共享发展机遇，2027年继续对部分国家实施特惠税率。一是继续给予42个与我建交的最不发达国家100%税目产品零关税待遇。二是对21个与我建交的不属于最不发达国家的非洲国家实施税率为零的特惠税率。圣多美和普林西比已从最不发达国家名单毕业且其零关税待遇过渡期即将结束，不再给予其100%税目产品零关税待遇，改为对其实施该项特惠税率。三是根据我与有关东盟成员国政府间换文协议，继续对原产于老挝、柬埔寨、缅甸的部分进口货物实施特惠税率。四是根据亚太贸易协定，继续对原产于孟加拉国的部分进口货物实施特惠税率。老挝已从最不发达国家名单毕业，不再对其进口货物实施亚太贸易协定项下的特惠税率。（新华社）\\u003c/p\\u003e\\n\",\"content_text\":\"国务院关税税则委员会发布《2027年关税调整方案》。《方案》通过科学调整进口关税税率、优化税目设置，继续实施协定税率、特惠税率，支持加快现代化产业体系建设，切实保障和改善民生，扩大优质商品供给，推进百年变局下高水平对外开放，着力推动高质量发展。《方案》将自2027年1月1日起实施。\",\"cover_images\":[],\"display_time\":1798446803,\"global_channel_name\":\"7x24快讯\",\"global_more_uri\":\"wscn://wallstreetcn.com/live\",\"highlight_title\":\"\",\"id\":3221632,\"images\":[],\"is_calendar\":false,\"is_favourite\":false,\"is_priced\":false,\"is_scaling\":false,\"reference\":\"\",\"related_themes\":null,\"score\":2,\"symbols\":[],\"tags\":[],\"title\":\"明年起我国将调整部分商品关税税率税目\",\"type\":\"live\",\"uri\":\"https://wallstreetcn.com/livenews/3221632\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"live\"},{\"resource\":{\"author\":{\"avatar\":\"https://wpimg-wscn.awtmt.com/e6a5af79-24ca-42e8-a006-fbfff2f4a4be\",\"display_name\":\"董静\",\"id\":120000004826,\"uri\":\"https://wallstreetcn.com/authors/120000004826\"},\"categories\":[{\"property_key\":\"global\",\"property_name\":\"\"},{\"property_key\":\"us-shares\",\"property_name\":\"\"},{\"property_key\":\"bonds\",\"property_name\":\"\"},{\"property_key\":\"commodities\",\"property_name\":\"\"},{\"property_key\":\"shares\",\"property_name\":\"\"},{\"property_key\":\"ai\",\"property_name\":\"\"}],\"content_args\":[{\"class\":\" wscnph\",\"height\":\"389\",\"placeholder\":\"\\u003c!--image#0--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/7213408e-14ef-49bf-8c0f-7c879ae5c555.png\",\"type\":\"image\",\"width\":\"708\"},{\"class\":\" wscnph\",\"height\":\"637\",\"placeholder\":\"\\u003c!--image#1--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/b36078e0-1cd3-44cf-9bed-da6c80221587.png\",\"type\":\"image\",\"width\":\"1565\"},{\"class\":\" wscnph\",\"height\":\"120\",\"placeholder\":\"\\u003c!--image#2--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/328981e5-6b53-4bf3-9ead-057b99edd291.png\",\"type\":\"image\",\"width\":\"706\"},{\"class\":\" wscnph\",\"height\":\"928\",\"placeholder\":\"\\u003c!--image#3--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/0c3285b5-08bd-487d-abb8-12007410ccbd.png\",\"type\":\"image\",\"width\":\"703\"},{\"class\":\" wscnph\",\"height\":\"715\",\"placeholder\":\"\\u003c!--image#4--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/4e5dd47d-33e3-4832-9e05-f5a6e9dfd852.png\",\"type\":\"image\",\"width\":\"1480\"},{\"class\":\" wscnph\",\"height\":\"180\",\"placeholder\":\"\\u003c!--image#5--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/515b018d-8e8b-42d3-b4b6-42344adfe4e9.png\",\"type\":\"image\",\"width\":\"706\"},{\"class\":\" wscnph\",\"height\":\"924\",\"placeholder\":\"\\u003c!--image#6--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/969e6577-8057-4ee3-bc6c-f43c5f0c400f.png\",\"type\":\"image\",\"width\":\"711\"},{\"class\":\" wscnph\",\"height\":\"513\",\"placeholder\":\"\\u003c!--image#7--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/b23bcdc4-345c-4851-a5e7-e9a1850d88c5.png\",\"type\":\"image\",\"width\":\"810\"},{\"class\":\" wscnph\",\"height\":\"809\",\"placeholder\":\"\\u003c!--image#8--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/89e4af57-804c-4a9e-9f2a-69ce92a26c8c.png\",\"type\":\"image\",\"width\":\"805\"},{\"class\":\" wscnph\",\"height\":\"808\",\"placeholder\":\"\\u003c!--image#9--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/227fb152-c050-4c7e-a5b6-1a088df04d82.png\",\"type\":\"image\",\"width\":\"800\"},{\"class\":\" wscnph\",\"height\":\"445\",\"placeholder\":\"\\u003c!--image#10--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/ccf77601-4eb6-45e0-93b8-d41c93077450.png\",\"type\":\"image\",\"width\":\"814\"},{\"class\":\" wscnph\",\"height\":\"688\",\"placeholder\":\"\\u003c!--image#11--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/0e8cd608-8ede-411d-893f-e4556a2dad65.png\",\"type\":\"image\",\"width\":\"806\"},{\"class\":\" wscnph\",\"height\":\"658\",\"placeholder\":\"\\u003c!--image#12--\\u003e\",\"src\":\"https://wpimg-wscn.awtmt.com/be8792c2-0a22-4078-9412-3550d9e25628.png\",\"type\":\"image\",\"width\":\"809\"}],\"content_short\":\"盘面上，个股跌多涨少，沪深京三市超3300股飘绿，今日成交1.14万亿。沪深两市成交额1.13万亿，较上一个交易日缩量超900亿。板块方面，养殖概念调整，水产股领跌；教育、贵金属、GPU、物理AI走低；玻璃纤维、光纤、工业母机、核聚变等概念股活跃。\",\"display_time\":1798446519,\"hang_down\":{},\"id\":3789012,\"image\":{\"height\":528,\"size\":772942,\"uri\":\"https://wpimg-wscn.awtmt.com/13486258-b896-4ce6-a72d-aebaa57f673e.png\",\"width\":792},\"is_in_vip_privilege\":false,\"is_istio_api\":true,\"is_paid\":false,\"is_priced\":false,\"is_trial\":false,\"layout\":\"wscn-layout\",\"limited_time\":0,\"related_themes\":null,\"source_name\":\"\",\"source_uri\":\"\",\"subtitle\":\"\",\"title\":\"科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%\",\"uri\":\"https://wallstreetcn.com/articles/3789012\",\"vip_type\":\"\"},\"resource_owner\":\"inhouse\",\"resource_type\":\"article\"}],\"next_cursor\":\"eyJTbG90T2Zmc2V0IjoxLCJUb3RhbENvdW50Ijo0MywiQXJ0aWNsZUxlIjoxNzk4NDQ2NTE4fQ==\",\"next_page_token\":\"\",\"protection\":\"error_protection\"}}\n",
+      "json": {
+        "code": 20000,
+        "message": "OK",
+        "data": {
+          "is_inhouse": false,
+          "item_count": 43,
+          "items": [
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/da78b695-955a-450a-b021-a8cd85b013a3",
+                  "display_name": "李佳",
+                  "id": 120000004873,
+                  "uri": "https://wallstreetcn.com/authors/120000004873"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "bonds",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "commodities",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "forex",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "other-assets",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "934",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/e2736144-dfe5-44e7-8a81-813a94d481c3.png",
+                    "type": "image",
+                    "width": "990"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "650",
+                    "placeholder": "<!--image#1-->",
+                    "src": "https://wpimg-wscn.awtmt.com/bfee652f-9270-4ada-a3eb-393b8f7d3771.png",
+                    "type": "image",
+                    "width": "1028"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "750",
+                    "placeholder": "<!--image#2-->",
+                    "src": "https://wpimg-wscn.awtmt.com/644f85da-62c5-4c8d-8eef-97faf41757f7.png",
+                    "type": "image",
+                    "width": "1282"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "754",
+                    "placeholder": "<!--image#3-->",
+                    "src": "https://wpimg-wscn.awtmt.com/3008bc59-f1f4-4777-af62-ff6631322cc9.png",
+                    "type": "image",
+                    "width": "1282"
+                  }
+                ],
+                "content_short": "存储芯片股领跌，盘中美光跌超3%、闪迪一度跌超4%；供应链担忧升温，盘中稀土股Critical Metals（CRML）涨超20%、USA Rare Earth（USAR）涨近9%；古巴局势冲击加勒比旅游预期，邮轮股齐跌，挪威邮轮盘中跌4%。比特币、黄金齐跌，美元走强，原油未受古巴局势明显提振，盘中美油跌近2%。更新中",
+                "display_time": 1798475479,
+                "hang_down": {},
+                "id": 3789038,
+                "image": {
+                  "height": 528,
+                  "size": 601958,
+                  "uri": "https://wpimg-wscn.awtmt.com/b196783a-e77b-46c8-9454-adb9225eef1d.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1005683,
+                    "image_uri": "https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg",
+                    "key": "quanqiuyaowen",
+                    "title": "突发要闻-Breaking News",
+                    "uri": "https://wallstreetcn.com/themes/1005683"
+                  }
+                ],
+                "source_name": "许超、李佳、张雅琦、李丹",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+                "uri": "https://wallstreetcn.com/articles/3789038",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://dn-wscn-avatar.qbox.me//59/4d/7c/-logo.png",
+                  "display_name": "李丹",
+                  "id": 75,
+                  "uri": "https://wallstreetcn.com/authors/75"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "internal",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "bonds",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "特朗普称，打击目标已达成，不认为有必要采取更多行动，若古巴报复，美方已做准备让对方遭遇“他们从未见过的力量“，”但我们认为没必要走到那一步”；美国愿同古巴谈判，但不会无限期持续，若短期内无进展，就会行动；国务卿鲁比奥已安排周一周二与古巴高层对话，若古方不能给出合适的答复，美方不会收手。特朗普为军事打击辩护，称古巴研发的武器对美国本土构成直接威胁。更新中",
+                "display_time": 1798471151,
+                "hang_down": {},
+                "id": 3789063,
+                "image": {
+                  "height": 507,
+                  "size": 48907,
+                  "uri": "https://wpimg-wscn.awtmt.com/25a46d2d-3410-4e99-a773-20befc5de84c.jpeg",
+                  "width": 858
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1005683,
+                    "image_uri": "https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg",
+                    "key": "quanqiuyaowen",
+                    "title": "突发要闻-Breaking News",
+                    "uri": "https://wallstreetcn.com/themes/1005683"
+                  }
+                ],
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "美军打击古巴后首次记者会：特朗普称行动目标已达成，警告报复将遭“前所未见”回应",
+                "uri": "https://wallstreetcn.com/articles/3789063",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "id": 18447,
+                "is_hidden_in_review": false,
+                "kind": "inline",
+                "name": "12.28富国PC banner3",
+                "position": 3
+              },
+              "resource_owner": "",
+              "resource_type": "ad"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/26b25eac-c662-4ef8-af15-838d4f0a5e28",
+                  "display_name": "高猷嘉",
+                  "id": 120000003854,
+                  "uri": "https://wallstreetcn.com/authors/120000003854"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "shares",
+                    "property_name": ""
+                  }
+                ],
+                "content_short": "AI扩大数据生产规模，也提高了网络攻击对企业经营的潜在影响。数据安全建设正延伸至备份隔离、异地保存和恢复验证。",
+                "display_time": 1798469463,
+                "hang_down": {},
+                "id": 3789018,
+                "image": {
+                  "height": 1667,
+                  "size": 2188263,
+                  "uri": "https://wpimg-wscn.awtmt.com/content_default_14.jpg",
+                  "width": 2500
+                },
+                "is_in_vip_privilege": true,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": true,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1006277,
+                    "image_uri": "https://image.wscn.net/13ebcea1-77dc-480a-90f6-202fa0552221.jpg",
+                    "key": "xinpianyubandaotixingyezhuizong",
+                    "title": "芯片与半导体行业追踪",
+                    "uri": "https://wallstreetcn.com/themes/1006277"
+                  }
+                ],
+                "related_topics": [
+                  {
+                    "id": 1000023,
+                    "image_uri": "https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg",
+                    "title": "见闻主编精选",
+                    "uri": "https://wallstreetcn.com/premium/topics/1000023"
+                  }
+                ],
+                "source_name": "万周",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "网络安全引爆存储文艺复兴，AI时代为何重新拥抱旧技术？",
+                "uri": "https://wallstreetcn.com/member/articles/3789018",
+                "vip_type": "gold"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://dn-wscn-avatar.qbox.me//59/4d/7c/-logo.png",
+                  "display_name": "李丹",
+                  "id": 75,
+                  "uri": "https://wallstreetcn.com/authors/75"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "bonds",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "古巴外长称，古巴革命武装力量已做好充分战斗准备，随时准备击退任何侵略；已请求召开联合国大会和安全理事会紧急会议；在美国袭击古巴期间和前后，均未与美方进行任何谈判。美民主党领袖痛批特朗普政府“鲁莽的军事冒险主义”，要求其立即说明军事打击的情报依据和法律依据。",
+                "display_time": 1798468228,
+                "hang_down": {},
+                "id": 3789045,
+                "image": {
+                  "height": 781,
+                  "size": 1990258,
+                  "uri": "https://wpimg-wscn.awtmt.com/fe241d8e-6be2-42e0-b4a1-06775a6e4620.png",
+                  "width": 1024
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1005683,
+                    "image_uri": "https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg",
+                    "key": "quanqiuyaowen",
+                    "title": "突发要闻-Breaking News",
+                    "uri": "https://wallstreetcn.com/themes/1005683"
+                  }
+                ],
+                "source_name": "李丹、卜淑情",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击",
+                "uri": "https://wallstreetcn.com/articles/3789045",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "author": {
+                  "avatar": "",
+                  "display_name": "",
+                  "is_followed": false,
+                  "uri": ""
+                },
+                "comment_count": 0,
+                "content": "<p>杰弗里·辛顿：2027 年我们可能碰上相当于切尔诺贝利的 AI 事故</p>\n",
+                "content_text": "杰弗里·辛顿：2027 年我们可能碰上相当于切尔诺贝利的 AI 事故\n",
+                "cover_images": null,
+                "display_time": 1798467927,
+                "id": 41960460,
+                "images": null,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "next": null,
+                "previous": null,
+                "related_themes": [
+                  {
+                    "description": "",
+                    "id": 1008335,
+                    "image_uri": "https://image.wscn.net/518f1480-eb01-4c6c-8cf3-b0c167e7e486.jpg",
+                    "is_followed": false,
+                    "is_priced": false,
+                    "key": "yizhangtududong",
+                    "title": "一张图读懂",
+                    "type": "normal",
+                    "uri": "https://wallstreetcn.com/themes/1008335"
+                  }
+                ],
+                "title": "辛顿警告：2027年AI或发生“切尔诺贝利式”事故",
+                "type": "flash",
+                "uri": "https://wallstreetcn.com/charts/41960460"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "forex-channel",
+                  "oil-channel"
+                ],
+                "content": "<p>古巴外长罗德里格斯28日说，在美国袭击古巴之前、期间、之后，古巴没有与美国政府进行任何谈判。美国总统特朗普此前称，美国国务卿鲁比奥“正在与古巴官员进行对话”。（新华社）</p>\n",
+                "content_more": "",
+                "content_text": "古巴外长罗德里格斯28日说，在美国袭击古巴之前、期间、之后，古巴没有与美国政府进行任何谈判。美国总统特朗普此前称，美国国务卿鲁比奥“正在与古巴官员进行对话”。（新华社）",
+                "cover_images": [],
+                "display_time": 1798467720,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221909,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "古巴否认与美国进行任何谈判",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221909"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "article": {
+                  "id": 3789045,
+                  "image": {
+                    "height": 781,
+                    "size": 1990258,
+                    "uri": "https://wpimg-wscn.awtmt.com/fe241d8e-6be2-42e0-b4a1-06775a6e4620.png",
+                    "width": 1024
+                  },
+                  "platforms": [
+                    "wscn-platform"
+                  ],
+                  "title": "美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击",
+                  "uri": "https://wallstreetcn.com/articles/3789045"
+                },
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "forex-channel"
+                ],
+                "content": "<p>当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。（央视）</p>\n",
+                "content_more": "",
+                "content_text": "当地时间28日，古巴外交部在古巴国家饭店举行记者会。古巴外长罗德里格斯宣布与美国断绝外交关系。（央视）",
+                "cover_images": [],
+                "display_time": 1798466612,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221900,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "古巴宣布与美国断交",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221900"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "id": 18448,
+                "is_hidden_in_review": false,
+                "kind": "banner",
+                "name": "12.28CMCF banner9",
+                "position": 9
+              },
+              "resource_owner": "",
+              "resource_type": "ad"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/26b25eac-c662-4ef8-af15-838d4f0a5e28",
+                  "display_name": "高猷嘉",
+                  "id": 120000003854,
+                  "uri": "https://wallstreetcn.com/authors/120000003854"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "shares",
+                    "property_name": ""
+                  }
+                ],
+                "content_short": "部分头部险企拟将银保分红险保证利率降至1.5%，并限制高演示收益产品。负债端重新定价将影响险资的收益目标、股债配置和风险预算。展望2027年，权益总仓位未必继续快速扩张，稳定现金收益在组合中的地位有望提升，红利资产可能成为结构调整的主要受益方向。",
+                "display_time": 1798465947,
+                "hang_down": {},
+                "id": 3788558,
+                "image": {
+                  "height": 698,
+                  "size": 346582,
+                  "uri": "https://wpimg-wscn.awtmt.com/2359c18e-993e-4710-9545-1146e4a94e71.png",
+                  "width": 842
+                },
+                "is_in_vip_privilege": true,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": true,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1005209,
+                    "image_uri": "https://image.wscn.net/d41c34b9-742a-4b78-8d7a-5ab9b83eefa7.png",
+                    "key": "baoxianchanpin",
+                    "title": "保险业动态跟踪",
+                    "uri": "https://wallstreetcn.com/themes/1005209"
+                  }
+                ],
+                "related_topics": [
+                  {
+                    "id": 1000023,
+                    "image_uri": "https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg",
+                    "title": "见闻主编精选",
+                    "uri": "https://wallstreetcn.com/premium/topics/1000023"
+                  }
+                ],
+                "source_name": "万周",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "分红险再降25BP，40万亿险资的配置逻辑将如何改变？",
+                "uri": "https://wallstreetcn.com/member/articles/3788558",
+                "vip_type": "gold"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "ai",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": "wscnph",
+                    "height": "704",
+                    "placeholder": "<!--image#0-->",
+                    "size": "",
+                    "src": "https://wpimg-wscn.awtmt.com/76460fb7-781f-48d9-9f20-a9bd313d902f.png",
+                    "type": "image",
+                    "width": "1147"
+                  }
+                ],
+                "content_short": "圣诞假期前后，全球10个国家和地区的银行密集曝出网络安全事件，涉及客户信息泄露、非法转账及支付服务中断，中国内地也出现企业千万级资金损失。AI正大幅降低网络攻击成本，甚至有攻击者仅花30美元便在5天内攻击多家金融机构。金融业安全防御与应急响应升级迫在眉睫，网络安全服务需求同步升温。",
+                "display_time": 1798465667,
+                "hang_down": {},
+                "id": 3789060,
+                "image": {
+                  "height": 527,
+                  "size": 671230,
+                  "uri": "https://wpimg-wscn.awtmt.com/ba5de598-0727-486a-a126-4035aa256e31.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守",
+                "uri": "https://wallstreetcn.com/articles/3789060",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944",
+                  "display_name": "卜淑情",
+                  "id": 120000004518,
+                  "uri": "https://wallstreetcn.com/authors/120000004518"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "internal",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "面对AI驱动的自动化攻击，传统依赖静态规则和被动告警的安全防御体系正面临失效风险。MiniMax结合内部极限攻防测试，提出融合业务风控与安全遥测的AI安全新范式，通过7×24小时持续威胁狩猎、自主漏洞挖掘、自动化应急处置及零信任隔离，推动防御从被动响应转向主动对抗，并基于上述实践全新推出网络安全解决方案。",
+                "display_time": 1798465204,
+                "hang_down": {},
+                "id": 3789062,
+                "image": {
+                  "height": 528,
+                  "size": 678947,
+                  "uri": "https://wpimg-wscn.awtmt.com/2bea45a4-85fc-4f52-a6ca-f71694b14702.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "MiniMax",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "MiniMax Research：网络安全需要一个新范式",
+                "uri": "https://wallstreetcn.com/articles/3789062",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944",
+                  "display_name": "卜淑情",
+                  "id": 120000004518,
+                  "uri": "https://wallstreetcn.com/authors/120000004518"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "690",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/a9b7a7ca-6f06-4f61-89af-2e9f4b6fe18b.png",
+                    "type": "image",
+                    "width": "1280"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "699",
+                    "placeholder": "<!--image#1-->",
+                    "src": "https://wpimg-wscn.awtmt.com/23379a5e-8ad6-4f92-b237-cf23cc2c92f1.png",
+                    "type": "image",
+                    "width": "1280"
+                  }
+                ],
+                "content_short": "2026年美股经历AI投资狂热与年末回报拷问：Anthropic、SpaceX和SK海力士三大IPO合计融资1828亿美元，占全年IPO基础发行规模近八成；摩根士丹利经济学家甚至预计美联储2027年春季可能加息至4.75%—5%。与此同时，Meta等科技巨头的AI资本开支持续吞噬现金，创纪录的IPO供给也将面临解禁考验。2027年，美股不仅要面对加息风险，还得回答AI投资何时兑现回报。",
+                "display_time": 1798464757,
+                "hang_down": {},
+                "id": 3789061,
+                "image": {
+                  "height": 459,
+                  "size": 530807,
+                  "uri": "https://wpimg-wscn.awtmt.com/dc4457ad-ae91-418b-bae3-aebcf145256d.png",
+                  "width": 689
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关",
+                "uri": "https://wallstreetcn.com/articles/3789061",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel"
+                ],
+                "content": "<p>摩尔线程公告，公司拟发布自主研发的 MTT S6000、MTT T1000 及相关 AI 基础设施产品、MTTS180、MTT X500 等产品。目前处于客户技术对接与订单需求沟通阶段。该产品尚未形成销售收入，敬请广大投资者注意投资风险，理性决策</p>\n",
+                "content_more": "<p>MTT S6000系继公司MTT S5000后的新一代驱动AI基础设施核心算力的旗舰级GPU，主要面向云端大模型训练、推理等AI应用场景。产品覆盖训练和推理，支撑大规模参数模型训练，并满足大模型复杂推理高吞吐需求。</p>\n\n<p>MTT T1000系公司数据中心级AI推理GPU，主要面向大语言模型、CV模型、视频生成等AI应用场景，可组建承载更大模型参数量的超节点。超节点产品可满足大模型推理、视频生成、数据合成等AI类需求，构建词元生产工厂全场景智算基座。</p>\n\n<p>MTT S180、MTT X500分别系公司全功能显卡、高性能专业显卡，具备AI推理及渲染仿真等能力。MTT S180主要面向个人智算、创作及娱乐等需求。MTTX500主要面向制造业CAD（计算机辅助设计）/CAE（计算机辅助工程）、BIM（建筑信息模型）、端侧推理等专业需求。</p>\n\n<p>新产品尚处于市场导入期，十万卡级智算集群技术方案尚待商业化验证落地，存在市场推广及客户采购不及预期的风险。敬请广大投资者理性投资，注意投资风险。</p>\n",
+                "content_text": "摩尔线程公告，公司拟发布自主研发的 MTT S6000、MTT T1000 及相关 AI 基础设施产品、MTTS180、MTT X500 等产品。目前处于客户技术对接与订单需求沟通阶段。该产品尚未形成销售收入，敬请广大投资者注意投资风险，理性决策",
+                "cover_images": [],
+                "display_time": 1798464574,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221881,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "摩尔线程：拟发布MTT S6000等新产品，尚未形成销售收入",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221881"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "contents": [
+                  {
+                    "resource": {
+                      "content_short": "程建辉认为，靠信息差赚钱越来越难，但在形成非共识判断上，AI还没有超越人。随着AI帮个人补足金融知识、开发量化策略，资管机构的部分优势正在缩小。那些深耕一个行业、对生意有独到判断的人，可能从中受益。",
+                      "id": 3788742,
+                      "image": {
+                        "height": 682,
+                        "size": 72667,
+                        "uri": "https://wpimg-wscn.awtmt.com/b797b371-d7af-426a-9837-571321aa06c0.jpeg",
+                        "width": 1024
+                      },
+                      "images": [
+                        {
+                          "height": 1667,
+                          "size": 915869,
+                          "uri": "https://wpimg-wscn.awtmt.com/content_default_18.jpg",
+                          "width": 2500
+                        }
+                      ],
+                      "title": "进门CEO程建辉：靠信息差赚钱越来越难，AI将催生更多“超级投资个体”｜Alpha峰会",
+                      "uri": "https://wallstreetcn.com/articles/3788742"
+                    },
+                    "resource_type": "article"
+                  },
+                  {
+                    "resource": {
+                      "content_short": "赤兔资本刘迪凡认为，AI硬件三年牛市已近尾声，资金正转向应用端；AI目前只提升流程效率，尚未带来超额收益；在信号模糊期，决策更依赖投资人自身的底层能力；严格的仓位控制和能源板块对冲帮助控制回撤；美股或凭401K与资金密度平稳度过调整，关键看明年3月科技大厂对资本开支的明确结论。",
+                      "id": 3788642,
+                      "image": {
+                        "height": 684,
+                        "size": 862588,
+                        "uri": "https://wpimg-wscn.awtmt.com/3e1e7c3b-02cb-497f-a25d-df303b497dc9.png",
+                        "width": 925
+                      },
+                      "images": [
+                        {
+                          "height": 1364,
+                          "size": 1743925,
+                          "uri": "https://wpimg-wscn.awtmt.com/content_default_8.jpg",
+                          "width": 2048
+                        }
+                      ],
+                      "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
+                      "uri": "https://wallstreetcn.com/articles/3788642"
+                    },
+                    "resource_type": "article"
+                  },
+                  {
+                    "resource": {
+                      "content_short": "中欧国际工商学院金融学教授黄生指出，中国资本市场已步入“存量时代”。在IPO通道变窄的当下，创企应摒弃“唯IPO思维”，并购与出售将成核心退出路径。针对二级市场内卷与低ROE现状，黄生强调，中国资本市场未来的高质量发展，核心在于打造“更强”而非“更多”的上市公司。",
+                      "id": 3788396,
+                      "image": {
+                        "height": 682,
+                        "size": 59758,
+                        "uri": "https://wpimg-wscn.awtmt.com/d1875152-9e29-4016-999d-5be232f92333.jpeg",
+                        "width": 1024
+                      },
+                      "images": [
+                        {
+                          "height": 1683,
+                          "size": 2192759,
+                          "uri": "https://wpimg-wscn.awtmt.com/content_default_12.jpg",
+                          "width": 2500
+                        }
+                      ],
+                      "title": "黄生教授：中国资本市场已入存量时代，“我最期待并购重组，而不是IPO”｜Alpha峰会",
+                      "uri": "https://wallstreetcn.com/articles/3788396"
+                    },
+                    "resource_type": "article"
+                  },
+                  {
+                    "resource": {
+                      "content_short": "摩根士丹利中国首席经济学家邢自强表示，美国AI投资正面临政治、社会和金融环境的三重约束。中国AI竞赛的优势在物理世界。机器人、无人机、无人车与制造业场景的结合，将成为中国AI发展的重要方向。中国出口的市场正在变得更加多元，出口增长不再只依赖美国AI产业链，还受到新兴市场能源转型和再工业化需求的带动。",
+                      "id": 3788607,
+                      "image": {
+                        "height": 682,
+                        "size": 110380,
+                        "uri": "https://wpimg-wscn.awtmt.com/0a319159-e341-4e40-b9a0-98bb63feb55b.jpeg",
+                        "width": 1024
+                      },
+                      "images": [
+                        {
+                          "height": 682,
+                          "size": 98813,
+                          "uri": "https://wpimg-wscn.awtmt.com/3438ad85-9e96-4bbd-865f-51ba7620d043.jpeg",
+                          "width": 1024
+                        }
+                      ],
+                      "title": "大摩邢自强：中国“物理AI”决胜AI下半场，A股关键看稳市机制能否制度化，财政支出要“跟着人走” | Alpha峰会",
+                      "uri": "https://wallstreetcn.com/articles/3788607"
+                    },
+                    "resource_type": "article"
+                  },
+                  {
+                    "resource": {
+                      "content_short": "洪灏表示，全球资本供给充裕的时代正在过去，流动性收紧或持续至2027年二季度后半段。美债与AI近4万亿美元融资需求将推高资金成本、压制风险资产，美元上半年偏强。半导体周期下行且盈利仍存下修压力，物理瓶颈成核心机会；最早见顶的港股有望率先见底。",
+                      "id": 3788427,
+                      "image": {
+                        "height": 682,
+                        "size": 93213,
+                        "uri": "https://wpimg-wscn.awtmt.com/0a52e4f1-080b-4670-9dc9-7e5f7d599cca.jpeg",
+                        "width": 1024
+                      },
+                      "images": [
+                        {
+                          "height": 1533,
+                          "size": 1502062,
+                          "uri": "https://wpimg-wscn.awtmt.com/content_default_6.jpg",
+                          "width": 2300
+                        }
+                      ],
+                      "title": "洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会",
+                      "uri": "https://wallstreetcn.com/articles/3788427"
+                    },
+                    "resource_type": "article"
+                  }
+                ],
+                "id": 1008392,
+                "image_uri": "https://wpimg-wscn.awtmt.com/6f0ad51a-e79a-4c90-b3c1-b40c2500533c.jpg",
+                "is_priced": false,
+                "most_recent_content_time": 1798007724,
+                "title": "明年经济、市场与AI将如何演变？大咖齐聚Alpha峰会，解读2027年关键变量",
+                "uri": "https://wallstreetcn.com/themes/1008392"
+              },
+              "resource_owner": "",
+              "resource_type": "theme"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944",
+                  "display_name": "卜淑情",
+                  "id": 120000004518,
+                  "uri": "https://wallstreetcn.com/authors/120000004518"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "internal",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "光模块行业供需紧张推动现货价格上涨，800G产品已出现涨价，1.6T涨幅达25%至30%。上游缺料是核心原因，其中高端DSP受3nm、5nm先进制程产能限制，成为1.6T出货的关键瓶颈，且供应高度集中于迈威尔和博通。尽管厂商加速布局去DSP方案，但LightCounting认为，2027年前仍难以缓解缺料压力。",
+                "display_time": 1798463890,
+                "hang_down": {},
+                "id": 3789059,
+                "image": {
+                  "height": 781,
+                  "size": 1870992,
+                  "uri": "https://wpimg-wscn.awtmt.com/d584f5be-ab52-4500-8587-48855d0fbc9d.png",
+                  "width": 1024
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "上海证券报",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "光模块涨价了？业内反馈：这种物料一直紧缺",
+                "uri": "https://wallstreetcn.com/articles/3789059",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel"
+                ],
+                "content": "<p>近日，有消息显示，因物料紧缺，有厂商光模块涨价了，800G光模块涨价10%，1.6T产品涨价25%至30%。</p>\n\n<p>记者采访多家厂商及资本市场人士，对于涨价一事，业内反馈不一。</p>\n\n<p>多家光模块厂商人士确认：800G现货产品确实在涨价。展望2027年，随着国内需求增长提速，800G产品价格处于上涨趋势中。</p>\n",
+                "content_more": "<p>不过，也有资本市场人士反馈，涨价并非普遍现象。“渠道上现货急单自然价格高，且是不同客户不同的价格。”有受访人士表示。</p>\n\n<p>对于光模块涨价原因，业内反馈一致：<strong>上游物料紧缺以及下游需求增长。其中，高速数字信号处理器（DSP）更是从年头缺到年尾</strong>。由于缺料，厂商要优先保证对大客户的交付，反馈到渠道上，导致急单的价格出现上涨。同时，尽管部分云厂商的资本开支有所下修，但对光模块的需求依然在增长。（上证报）</p>\n",
+                "content_text": "近日，有消息显示，因物料紧缺，有厂商光模块涨价了，800G光模块涨价10%，1.6T产品涨价25%至30%。\n\n记者采访多家厂商及资本市场人士，对于涨价一事，业内反馈不一。\n\n多家光模块厂商人士确认：800G现货产品确实在涨价。展望2027年，随着国内需求增长提速，800G产品价格处于上涨趋势中。",
+                "cover_images": [],
+                "display_time": 1798463654,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221876,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "光模块涨价了？多家光模块厂商人士确认：800G现货产品确实在涨价",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221876"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "指令与授权之间：AI时代网安升级需求浮现，企业软件与银行支付系统面临改造德邦证券在最新计算机行业周报...",
+                "display_time": 1798463193,
+                "hang_down": {},
+                "id": 3789058,
+                "image": {
+                  "height": 1664,
+                  "size": 3998252,
+                  "uri": "https://wpimg-wscn.awtmt.com/content_default_11.jpg",
+                  "width": 2500
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "银企直连遇袭，为什么只修补企业端的漏洞还不够？",
+                "uri": "https://wallstreetcn.com/articles/3789058",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "AI芯片内存竞争正从HBM转向3D堆叠DRAM，SK海力士加入战局，计划明年推出sHBM样品，三星、美光也在加速布局。新架构有望将数据通道提升至7万个以上，2030年前后实现商用。随着GPU与DRAM直接堆叠，产业链分工或重塑，混合键合及先进封装设备厂商有望迎来新机遇。",
+                "display_time": 1798462234,
+                "hang_down": {},
+                "id": 3789055,
+                "image": {
+                  "height": 1664,
+                  "size": 3998252,
+                  "uri": "https://wpimg-wscn.awtmt.com/content_default_11.jpg",
+                  "width": 2500
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "报道：SK海力士拟明年推出sHBM样品，把内存直接叠在GPU上",
+                "uri": "https://wallstreetcn.com/articles/3789055",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944",
+                  "display_name": "卜淑情",
+                  "id": 120000004518,
+                  "uri": "https://wallstreetcn.com/authors/120000004518"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "日本央行行长植田和男向地方银行发出更严厉的网络安全警告，指出部分金融机构应对风险不够及时，许多安全事件原本可通过加快系统升级避免。随着客户信息泄露、银行服务中断事件接连发生，AI技术又进一步加剧网络攻击威胁，日本央行正敦促银行业加快补齐安全短板，将网络风险防控提升至全公司层面。",
+                "display_time": 1798461038,
+                "hang_down": {},
+                "id": 3789054,
+                "image": {
+                  "height": 528,
+                  "size": 888407,
+                  "uri": "https://wpimg-wscn.awtmt.com/ebf7a601-b457-4157-9871-f7364c6cfe75.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "网络安全事件频发，日本央行行长急了：地方银行必须加快系统升级",
+                "uri": "https://wallstreetcn.com/articles/3789054",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "日本央行12月会议加息至1.50%，意见摘要仍有多条支持继续加息，理由是日元贬值风险与金融环境宽松。高盛维持2027年3月再次加息预测。通胀上行风险警惕未变，基调通胀与2%目标大体一致，但消费税下调或令通胀放缓。AI需求放缓风险被视为有限。汇率与物价仍是判断利率路径的关键线索。",
+                "display_time": 1798459600,
+                "hang_down": {},
+                "id": 3789053,
+                "image": {
+                  "height": 1667,
+                  "size": 3806677,
+                  "uri": "https://wpimg-wscn.awtmt.com/content_default_18.jpg",
+                  "width": 2500
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
+                "uri": "https://wallstreetcn.com/articles/3789053",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "bond-channel",
+                  "financing-channel",
+                  "us-stock-channel"
+                ],
+                "content": "<p>《建设方案》提出了未来五年汽车标准化工作目标，到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化汽车标准体系，“十五五”期间计划制修订标准项目超1000项，完成不少于100项强制性国家标准制修订，有序推进涉及安全的推荐性标准转化为强制性标准、行业标准转化为国家标准，国际标准转化率提升至90%以上；构建涵盖通用基础、产品与应用、管理、技术与服务四大板块的标准体系框架，围绕强化安全保障、提升质量水平、引领技术创新、推动绿色转型、布局国际化发展等方面明确系列重点任务。</p>\n",
+                "content_more": "<p>《建设方案》的发布实施，既是落实《国家标准化发展纲要》、贯彻制造强国和质量强国建设的具体举措，也是当前形势下，加强汽车产品安全监管、强化前沿技术标准供给的重要抓手，有利于进一步优化标准供给结构、提升标准质量水平，以高标准守牢安全底线、规范市场竞争，同时以标准升级促进技术创新、支撑提高国际话语权，为培育新质生产力、推进新型工业化、加快汽车强国建设提供坚实标准支撑。（工信部网站）</p>\n",
+                "content_text": "《建设方案》提出了未来五年汽车标准化工作目标，到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化汽车标准体系，“十五五”期间计划制修订标准项目超1000项，完成不少于100项强制性国家标准制修订，有序推进涉及安全的推荐性标准转化为强制性标准、行业标准转化为国家标准，国际标准转化率提升至90%以上；构建涵盖通用基础、产品与应用、管理、技术与服务四大板块的标准体系框架，围绕强化安全保障、提升质量水平、引领技术创新、推动绿色转型、布局国际化发展等方面明确系列重点任务。",
+                "cover_images": [],
+                "display_time": 1798459493,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221838,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "《汽车行业“十五五”技术标准体系建设方案》发布",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221838"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/af8a4f31-63d8-420c-b295-6df67f098944",
+                  "display_name": "卜淑情",
+                  "id": 120000004518,
+                  "uri": "https://wallstreetcn.com/authors/120000004518"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "195",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/fb756e6b-c7d5-4c2e-8f3a-3db8656989ae.png",
+                    "type": "image",
+                    "width": "1563"
+                  }
+                ],
+                "content_short": "DeepSeek算子研究员刘胜与拒绝“大睡”，选择主动教AI编写算子，推动国产模型追赶顶尖水平。他曾将华为昇腾平台Attention算子的张量单元利用率提升至98%以上，如今AI已深入算子设计与编写核心环节。他预计，递归自我改进将持续加速，AI将在2027年底强大到难以想象，人类或逐渐退出AI进化链条。",
+                "display_time": 1798457626,
+                "hang_down": {},
+                "id": 3789052,
+                "image": {
+                  "height": 576,
+                  "size": 1008267,
+                  "uri": "https://wpimg-wscn.awtmt.com/4c65e455-9ac1-4613-9f7a-6b4f4cec58c2.png",
+                  "width": 754
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": " DeepSeek技术大神：我还不能“大睡”，明年AI将强到无法想象",
+                "uri": "https://wallstreetcn.com/articles/3789052",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "ai",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "966",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/3931f907-966e-4209-a1b6-bb27c6f4152b.png",
+                    "type": "image",
+                    "width": "1024"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "792",
+                    "placeholder": "<!--image#1-->",
+                    "src": "https://wpimg-wscn.awtmt.com/43c09f17-0c8c-49df-8620-3448879787d0.png",
+                    "type": "image",
+                    "width": "1147"
+                  }
+                ],
+                "content_short": "英伟达重组系统级测试（SLT）部门，由Liang Xue领导产品开发工程团队并扩大职责，旨在改善管理、加强出厂前质量把关。SLT在模拟真实场景下测试芯片，随GPU设计复杂化与年更产品线重要性上升。公司近期还宣布新安全合规措施并加快薪酬评估以留人。",
+                "display_time": 1798457272,
+                "hang_down": {},
+                "id": 3789051,
+                "image": {
+                  "height": 528,
+                  "size": 582973,
+                  "uri": "https://wpimg-wscn.awtmt.com/ad75bb54-5dbc-403e-8f30-8e58a88467b1.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "芯片出厂前“实测大考”升级！英伟达重组AI芯片测试团队，应对GPU复杂度飙升",
+                "uri": "https://wallstreetcn.com/articles/3789051",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "orgstream",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "commodities",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "701",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/edf8f08c-4555-41a9-aeb8-f7b568822184.png",
+                    "type": "image",
+                    "width": "913"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "703",
+                    "placeholder": "<!--image#1-->",
+                    "src": "https://wpimg-wscn.awtmt.com/7ee7416e-00b3-4c78-a01c-372c4da0b12a.png",
+                    "type": "image",
+                    "width": "911"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "754",
+                    "placeholder": "<!--image#2-->",
+                    "src": "https://wpimg-wscn.awtmt.com/d7ec192d-da49-4e6b-b3c8-1e730ef0325d.png",
+                    "type": "image",
+                    "width": "849"
+                  }
+                ],
+                "content_short": "特朗普称，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目；美军已摧毁哈瓦那港的军事设施和海军造船厂。他称，美军对古巴的打击取得“完全成功”，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。",
+                "display_time": 1798457231,
+                "hang_down": {},
+                "id": 3789040,
+                "image": {
+                  "height": 528,
+                  "size": 849170,
+                  "uri": "https://wpimg-wscn.awtmt.com/50160698-e1b2-4a3a-a4be-764556d0e7dc.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1005683,
+                    "image_uri": "https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg",
+                    "key": "quanqiuyaowen",
+                    "title": "突发要闻-Breaking News",
+                    "uri": "https://wallstreetcn.com/themes/1005683"
+                  }
+                ],
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+                "uri": "https://wallstreetcn.com/articles/3789040",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "author": {
+                  "avatar": "",
+                  "display_name": "",
+                  "is_followed": false,
+                  "uri": ""
+                },
+                "comment_count": 0,
+                "content": "",
+                "content_text": "",
+                "cover_images": null,
+                "display_time": 1798456483,
+                "id": 41960459,
+                "images": null,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "next": null,
+                "previous": null,
+                "related_themes": [
+                  {
+                    "description": "",
+                    "id": 1008335,
+                    "image_uri": "https://image.wscn.net/518f1480-eb01-4c6c-8cf3-b0c167e7e486.jpg",
+                    "is_followed": false,
+                    "is_priced": false,
+                    "key": "yizhangtududong",
+                    "title": "一张图读懂",
+                    "type": "normal",
+                    "uri": "https://wallstreetcn.com/themes/1008335"
+                  }
+                ],
+                "title": "黄仁勋： 应届生不会用 AI？ 就像不会用 Excel",
+                "type": "flash",
+                "uri": "https://wallstreetcn.com/charts/41960459"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "forex-channel",
+                  "oil-channel"
+                ],
+                "content": "<p>当地时间12月28日，古巴国家主席迪亚斯-卡内尔在社交媒体上发文表示，美国军机当天凌晨偷袭了古巴革命武装力量下属企业的一处设施，造成相关基础设施受损。</p>\n",
+                "content_more": "<p>迪亚斯-卡内尔表示，此次袭击规模有限，造成1人受伤。古巴消防部门已扑灭袭击引发的小范围火灾。目前，当地民众正及时了解事态进展并保持警惕，古巴党和政府领导人正与当地民众在一起。</p>\n\n<p>迪亚斯-卡内尔强调，古巴革命武装力量目前处于全面战备状态，随时准备击退任何侵略。（央视）</p>\n",
+                "content_text": "当地时间12月28日，古巴国家主席迪亚斯-卡内尔在社交媒体上发文表示，美国军机当天凌晨偷袭了古巴革命武装力量下属企业的一处设施，造成相关基础设施受损。",
+                "cover_images": [],
+                "display_time": 1798456327,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221799,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221799"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/16c26b4b-2904-4209-b7a6-d6e0a0014432",
+                  "display_name": "高智谋",
+                  "id": 120000004528,
+                  "uri": "https://wallstreetcn.com/authors/120000004528"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "569",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/5e4bdc2f-31e2-4252-8994-31d93f14e21c.jpeg",
+                    "type": "image",
+                    "width": "853"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "569",
+                    "placeholder": "<!--image#1-->",
+                    "src": "https://wpimg-wscn.awtmt.com/1802ed59-f5a9-47ba-ab1f-02639dbade19.png",
+                    "type": "image",
+                    "width": "853"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "577",
+                    "placeholder": "<!--image#2-->",
+                    "src": "https://wpimg-wscn.awtmt.com/96dfa19b-6054-4063-ba52-e556e92623f7.png",
+                    "type": "image",
+                    "width": "853"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "569",
+                    "placeholder": "<!--image#3-->",
+                    "src": "https://wpimg-wscn.awtmt.com/933cbacb-49a9-4e24-9bbd-4397757bff98.png",
+                    "type": "image",
+                    "width": "853"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "569",
+                    "placeholder": "<!--image#4-->",
+                    "src": "https://wpimg-wscn.awtmt.com/3ff425f4-4a31-44d1-b84f-d8fe361c4fc1.png",
+                    "type": "image",
+                    "width": "853"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "569",
+                    "placeholder": "<!--image#5-->",
+                    "src": "https://wpimg-wscn.awtmt.com/67a11127-dbcc-4fa8-b9b0-e312be99d938.jpeg",
+                    "type": "image",
+                    "width": "853"
+                  },
+                  {
+                    "class": "wscnph shield-text",
+                    "height": "416",
+                    "placeholder": "<!--image#6-->",
+                    "size": "781711",
+                    "src": "https://wpimg-wscn.awtmt.com/a2d73611-121b-4320-b724-153afec77339.png",
+                    "type": "image",
+                    "width": "1024"
+                  }
+                ],
+                "content_short": "五年百亿，寻影押注影像自动化。",
+                "display_time": 1798455410,
+                "hang_down": {},
+                "id": 3789050,
+                "image": {
+                  "height": 682,
+                  "size": 81285,
+                  "uri": "https://wpimg-wscn.awtmt.com/8fe98203-42e5-4505-a443-81c638b545d1.jpeg",
+                  "width": 1024
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "无人掌机｜寻影十年，用AI再造「摄制组」",
+                "uri": "https://wallstreetcn.com/articles/3789050",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "forex",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "771",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/5e76b300-0e5d-4adb-8e08-2962f91598ed.png",
+                    "type": "image",
+                    "width": "1147"
+                  }
+                ],
+                "content_short": "美国空袭古巴军事目标后避险资金流向美元，美元现货指数上涨0.3%，10年期美债收益率小幅下行，日元逼近163关口。此前美元已连涨八周，受经济韧性、通胀高企与加息预期支撑。美银调查显示四分之一基金经理认为做多美元是最拥挤交易，德银与Man Group警告回调风险。",
+                "display_time": 1798454916,
+                "hang_down": {},
+                "id": 3789049,
+                "image": {
+                  "height": 526,
+                  "size": 129800,
+                  "uri": "https://wpimg-wscn.awtmt.com/903f151e-fe37-41a0-9ce4-a8c1aae0e366.jpeg",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "避险买盘撞上“最拥挤交易”，美元再度拉升，八周连涨后再获新推力",
+                "uri": "https://wallstreetcn.com/articles/3789049",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "forex-channel",
+                  "oil-channel"
+                ],
+                "content": "<p>当地时间28日，古巴外交部发表声明称，美国早些时候对古巴发动的袭击，构成毫无道理的侵略行为，公然违反国际法和《联合国宪章》。此次袭击是对古巴主权、领土完整以及国际和平与安全基本原则不可接受的攻击。</p>\n",
+                "content_more": "<p>声明表示，古巴对美国或任何其他国家都不构成任何威胁。对一个和平的主权国家发动侵略行为没有任何正当理由。此次袭击也公然违反了2014年1月在哈瓦那签署的《宣布拉美和加勒比为和平区的公告》。</p>\n\n<p>声明表示，美国人民和国际社会将谴责这一犯罪行为，古巴人民理应享有和平、尊重和正义。（央视）</p>\n",
+                "content_text": "当地时间28日，古巴外交部发表声明称，美国早些时候对古巴发动的袭击，构成毫无道理的侵略行为，公然违反国际法和《联合国宪章》。此次袭击是对古巴主权、领土完整以及国际和平与安全基本原则不可接受的攻击。",
+                "cover_images": [],
+                "display_time": 1798454229,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221749,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "古巴外交部：美国袭击毫无道理 不可接受",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221749"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "bond-channel"
+                ],
+                "content": "<p>万科公告，结合当前公司经营现状及存量债券情况，公司正积极研究境内债券整体解决方案。如形成最终方案并确定实施，公司拟通过召开债券持有人会议的方式推进，具体方案以债券持有人会议通知所载议案为准。公司在本次债券解决方案制定过程中，将积极与债券投资者沟通，不存在利益输送及内幕交易行为。后续公司将持续关注上述事项进展情况，并将严格按照法律法规的规定履行信息披露义务。敬请广大债券投资者关注相关公告，理性投资并注意投资风险。</p>\n",
+                "content_more": "",
+                "content_text": "万科公告，结合当前公司经营现状及存量债券情况，公司正积极研究境内债券整体解决方案。如形成最终方案并确定实施，公司拟通过召开债券持有人会议的方式推进，具体方案以债券持有人会议通知所载议案为准。公司在本次债券解决方案制定过程中，将积极与债券投资者沟通，不存在利益输送及内幕交易行为。后续公司将持续关注上述事项进展情况，并将严格按照法律法规的规定履行信息披露义务。敬请广大债券投资者关注相关公告，理性投资并注意投资风险。",
+                "cover_images": [],
+                "display_time": 1798453917,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221745,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "万科：公司正积极研究境内债券整体解决方案",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221745"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/4dd3ac3d-9774-4a2c-88b1-211efd225046",
+                  "display_name": "刘艺晨",
+                  "id": 120000004819,
+                  "uri": "https://wallstreetcn.com/authors/120000004819"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "consumer",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "ai",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "12月28日，抖音集团短剧版权中心发布《同质化AI剧治理公告》，进一步明确了针对严重同质化AI短剧的...",
+                "display_time": 1798452927,
+                "hang_down": {},
+                "id": 3789048,
+                "image": {
+                  "height": 1413,
+                  "size": 1121384,
+                  "uri": "https://wpimg-wscn.awtmt.com/content_default_8.jpg",
+                  "width": 2121
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "抖音明确同质化AI短剧治理细则，上传额度按月调整",
+                "uri": "https://wallstreetcn.com/articles/3789048",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/8c92094f-c04e-4ae0-a746-348c1b956aa2",
+                  "display_name": "弋文涛",
+                  "id": 120000004861,
+                  "uri": "https://wallstreetcn.com/authors/120000004861"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_short": "CCC利差警报暂属虚惊，真正风险是AI债务洪峰与信用传染会否在2027年推升衰退概率。",
+                "display_time": 1798452095,
+                "hang_down": {},
+                "id": 3789046,
+                "image": {
+                  "height": 624,
+                  "size": 889439,
+                  "uri": "https://wpimg-wscn.awtmt.com/ec06a7fd-8627-4277-bf66-96862789416f.png",
+                  "width": 1022
+                },
+                "is_in_vip_privilege": true,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": true,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1008351,
+                    "image_uri": "https://wpimg-wscn.awtmt.com/e476f2d0-0316-4f83-b883-99a03f4b5ab3.png",
+                    "key": "yizhouhuigu",
+                    "title": "数据追踪",
+                    "uri": "https://wallstreetcn.com/themes/1008351"
+                  }
+                ],
+                "related_topics": [
+                  {
+                    "id": 1000023,
+                    "image_uri": "https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg",
+                    "title": "见闻主编精选",
+                    "uri": "https://wallstreetcn.com/premium/topics/1000023"
+                  }
+                ],
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "美国CCC利差触及衰退区间：虚惊一场还是经济失速前兆？",
+                "uri": "https://wallstreetcn.com/member/articles/3789046",
+                "vip_type": "gold"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel"
+                ],
+                "content": "<p>宇树科技宣布，将UnitreeDex5-S的两项新技能全开源：灵巧手转笔（PenSpin）和视觉遥操（VisionTeleop）。Dex5-S是宇树9月发布的灵巧手，单手22个自由度、真手1：1尺寸，整手重约620克，外壳为铝合金，售价3.99万元起。</p>\n",
+                "content_more": "",
+                "content_text": "宇树科技宣布，将UnitreeDex5-S的两项新技能全开源：灵巧手转笔（PenSpin）和视觉遥操（VisionTeleop）。Dex5-S是宇树9月发布的灵巧手，单手22个自由度、真手1：1尺寸，整手重约620克，外壳为铝合金，售价3.99万元起。",
+                "cover_images": [],
+                "display_time": 1798452086,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221719,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 1,
+                "symbols": [],
+                "tags": [],
+                "title": "宇树全开源Dex5-S转笔与视觉遥操技能",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221719"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://dn-wscn-avatar.qbox.me/eb/01/a3/0801-1.jpg",
+                  "display_name": "许超",
+                  "id": 100000379170,
+                  "uri": "https://wallstreetcn.com/authors/100000379170"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "ai",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "electronic",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "666",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/03b65a51-9645-41e1-a2de-c09d79a65425.png",
+                    "type": "image",
+                    "width": "1282"
+                  }
+                ],
+                "content_short": "SemiAnalysis研究员认为，英伟达GPU在推理端的护城河已经终结，明年软件与算法优化带来的效率提升可能超过硬件迭代，对AI交易形成强烈“通缩效应”；至少4起规模超5亿美元的新云厂商并购案或将发生；CPU在2027年出货量增速有望与英伟达GPU处于同一量级；2028年即使加速器资本开支下行，CPU仍可能继续增长。OpenAI目前落后于Claude的仅仅是日常交互体验，一旦补齐这块短板，明年可能赢回大众口碑，重夺全球最强模型宝座。",
+                "display_time": 1798451842,
+                "hang_down": {},
+                "id": 3789043,
+                "image": {
+                  "height": 528,
+                  "size": 589453,
+                  "uri": "https://wpimg-wscn.awtmt.com/e93253c1-7ef0-4cdf-a78e-61e25b0d977d.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮，CPU增速赶上GPU，OpenAI有望翻盘",
+                "uri": "https://wallstreetcn.com/articles/3789043",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/656aa9a8-a5fd-4283-83ef-53051197c36a",
+                  "display_name": "刘力萌",
+                  "id": 120000004961,
+                  "uri": "https://wallstreetcn.com/authors/120000004961"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "asset-manage",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": "wscnph",
+                    "height": "808",
+                    "placeholder": "<!--image#0-->",
+                    "size": "100780",
+                    "src": "https://wpimg-wscn.awtmt.com/60d201cf-36f4-4fd8-9d56-b927bad5b0fe.png",
+                    "type": "image",
+                    "width": "759"
+                  },
+                  {
+                    "class": "wscnph",
+                    "height": "610",
+                    "placeholder": "<!--image#1-->",
+                    "size": "97826",
+                    "src": "https://wpimg-wscn.awtmt.com/4d082d0e-8148-4ab1-a0b7-c873f9f23da7.png",
+                    "type": "image",
+                    "width": "694"
+                  },
+                  {
+                    "class": "wscnph",
+                    "height": "739",
+                    "placeholder": "<!--image#2-->",
+                    "size": "99231",
+                    "src": "https://wpimg-wscn.awtmt.com/9e611413-f071-4226-8fbd-762e65f9f0df.png",
+                    "type": "image",
+                    "width": "726"
+                  }
+                ],
+                "content_short": "寿险、健康险强劲，车险还在负增长",
+                "display_time": 1798451524,
+                "hang_down": {},
+                "id": 3789047,
+                "image": {
+                  "height": 1364,
+                  "size": 1743925,
+                  "uri": "https://wpimg-wscn.awtmt.com/content_default_8.jpg",
+                  "width": 2048
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "资事堂·粒籽",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "行业规模站上44万亿元，保险业规模引擎“转速”分化",
+                "uri": "https://wallstreetcn.com/articles/3789047",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": {
+                  "id": 3789040,
+                  "image": {
+                    "height": 528,
+                    "size": 849170,
+                    "uri": "https://wpimg-wscn.awtmt.com/50160698-e1b2-4a3a-a4be-764556d0e7dc.png",
+                    "width": 792
+                  },
+                  "platforms": [
+                    "wscn-platform"
+                  ],
+                  "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+                  "uri": "https://wallstreetcn.com/articles/3789040"
+                },
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "forex-channel"
+                ],
+                "content": "<p>据美国福克斯新闻网记者报道，美国总统特朗普表示，美国国务卿鲁比奥正与古巴领导层进行直接对话，以避免局势进一步升级。(CCTV国际时讯)</p>\n",
+                "content_more": "",
+                "content_text": "据美国福克斯新闻网记者报道，美国总统特朗普表示，美国国务卿鲁比奥正与古巴领导层进行直接对话，以避免局势进一步升级。(CCTV国际时讯)",
+                "cover_images": [],
+                "display_time": 1798449868,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221685,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "特朗普称鲁比奥与古巴领导层直谈",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221685"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/8c92094f-c04e-4ae0-a746-348c1b956aa2",
+                  "display_name": "弋文涛",
+                  "id": 120000004861,
+                  "uri": "https://wallstreetcn.com/authors/120000004861"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  }
+                ],
+                "content_short": "全球流动性筑底尚未结束，H1仍脆弱、风险资产承压，Q2关注政策转向与反弹确认。",
+                "display_time": 1798447928,
+                "hang_down": {},
+                "id": 3788835,
+                "image": {
+                  "height": 565,
+                  "size": 67506,
+                  "uri": "https://wpimg-wscn.awtmt.com/54721c6e-c865-4a58-93e3-1e3f5c37d2d7.jpeg",
+                  "width": 848
+                },
+                "is_in_vip_privilege": true,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": true,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1008351,
+                    "image_uri": "https://wpimg-wscn.awtmt.com/e476f2d0-0316-4f83-b883-99a03f4b5ab3.png",
+                    "key": "yizhouhuigu",
+                    "title": "数据追踪",
+                    "uri": "https://wallstreetcn.com/themes/1008351"
+                  }
+                ],
+                "related_topics": [
+                  {
+                    "id": 1000023,
+                    "image_uri": "https://wpimg-wscn.awtmt.com/2e229b38-047c-40a3-a1fa-d4f7f0cf0267.jpg",
+                    "title": "见闻主编精选",
+                    "uri": "https://wallstreetcn.com/premium/topics/1000023"
+                  }
+                ],
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "全球流动性困局的最后一公里：2027Q2能否迎来反转？",
+                "uri": "https://wallstreetcn.com/member/articles/3788835",
+                "vip_type": "gold"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "forex-channel",
+                  "oil-channel"
+                ],
+                "content": "<p>美国国务卿鲁比奥正与古巴领导层沟通，以控制局势。（福克斯新闻）</p>\n",
+                "content_more": "",
+                "content_text": "美国国务卿鲁比奥正与古巴领导层沟通，以控制局势。（福克斯新闻）",
+                "cover_images": [],
+                "display_time": 1798447924,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221648,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221648"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel",
+                  "forex-channel"
+                ],
+                "content": "<p>古巴外交部副部长德科西奥28日在社交媒体上说：“为了祖国，不惜牺牲；我们终将胜利！”（新华社）</p>\n",
+                "content_more": "",
+                "content_text": "古巴外交部副部长德科西奥28日在社交媒体上说：“为了祖国，不惜牺牲；我们终将胜利！”（新华社）",
+                "cover_images": [],
+                "display_time": 1798447396,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221637,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "古巴副外长：为了祖国，不惜牺牲",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221637"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/ab5b317e-54ba-4124-af71-7de4cf4b6356",
+                  "display_name": "张雅琦",
+                  "id": 120000004773,
+                  "uri": "https://wallstreetcn.com/authors/120000004773"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "internal",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "estate",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "enterprise",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [],
+                "content_short": "中国政法大学财税法研究中心主任施正文说，公告是明确土地使用权出让环节的契税政策，针对的对象主要是土地一级市场中取得土地使用权的房地产企业，对居民购房没有影响。对于房地产企业而言，此次并没有出台新的税收政策，只是对土地出让环节现行契税政策进行了细化和明确，有利于减少税企争议，降低合规成本。",
+                "display_time": 1798447336,
+                "hang_down": {},
+                "id": 3789044,
+                "image": {
+                  "height": 517,
+                  "size": 933900,
+                  "uri": "https://wpimg-wscn.awtmt.com/ae6c00f4-466d-4c0a-b72e-1d10182dbe28.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": [
+                  {
+                    "id": 1005683,
+                    "image_uri": "https://image.wscn.net/308ec6bc-c808-4b0e-8b83-4c4271ca170e.jpg",
+                    "key": "quanqiuyaowen",
+                    "title": "突发要闻-Breaking News",
+                    "uri": "https://wallstreetcn.com/themes/1005683"
+                  }
+                ],
+                "source_name": "央视新闻、财政部",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "开发商拿地规则又有新变化！配建保障房、公共设施也要缴契税，计税标准明确",
+                "uri": "https://wallstreetcn.com/articles/3789044",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            },
+            {
+              "resource": {
+                "article": null,
+                "ban_comment": false,
+                "channels": [
+                  "global-channel"
+                ],
+                "content": "<p>国务院关税税则委员会发布《2027年关税调整方案》。《方案》通过科学调整进口关税税率、优化税目设置，继续实施协定税率、特惠税率，支持加快现代化产业体系建设，切实保障和改善民生，扩大优质商品供给，推进百年变局下高水平对外开放，着力推动高质量发展。《方案》将自2027年1月1日起实施。</p>\n",
+                "content_more": "<p>2027年对936项商品实施低于最惠国税率的进口暂定税率。一是加快发展新质生产力，助力构建以先进制造业为骨干的现代化产业体系，降低燃料电池用气体扩散层等关键零部件的进口关税。二是推进经济社会绿色低碳转型，提升产业链供应链韧性，降低天青石、含铌铁合金等矿产资源品的进口关税。三是加大保障和改善民生力度，推进健康优先发展，降低特昔维匹肽、非奈利酮、人工晶状体等医疗产品的进口关税。四是加强重要农产品、轻工业品上游原料供给保障，提升相关产品的市场竞争力，降低饲料用虾粉、柠檬油、粗甘油等优质生产原料的进口关税。此外，为增强国内大循环内生动力和可靠性，对国内产业成熟、产能充足，实际进口需求较小或者可替代性较强的高速针刺机、液晶玻璃基板、硝酸钡等商品取消进口暂定税率，恢复实施最惠国税率。</p>\n\n<p>为服务科技发展和技术进步，支持传统产业提质升级，便于企业进出口申报和相关部门精准施策，2027年增列钠离子蓄电池、抹茶、一体式智能坐便器等本国子目。调整后，税则共包括本国子目8982项。</p>\n\n<p>为持续推进高水平对外开放，根据我相关对外承诺，2027年继续对25项自由贸易协定或优惠贸易安排下、原产于35个国家或者地区的部分进口货物实施协定税率。</p>\n\n<p>为加强全球南方团结合作，共享发展机遇，2027年继续对部分国家实施特惠税率。一是继续给予42个与我建交的最不发达国家100%税目产品零关税待遇。二是对21个与我建交的不属于最不发达国家的非洲国家实施税率为零的特惠税率。圣多美和普林西比已从最不发达国家名单毕业且其零关税待遇过渡期即将结束，不再给予其100%税目产品零关税待遇，改为对其实施该项特惠税率。三是根据我与有关东盟成员国政府间换文协议，继续对原产于老挝、柬埔寨、缅甸的部分进口货物实施特惠税率。四是根据亚太贸易协定，继续对原产于孟加拉国的部分进口货物实施特惠税率。老挝已从最不发达国家名单毕业，不再对其进口货物实施亚太贸易协定项下的特惠税率。（新华社）</p>\n",
+                "content_text": "国务院关税税则委员会发布《2027年关税调整方案》。《方案》通过科学调整进口关税税率、优化税目设置，继续实施协定税率、特惠税率，支持加快现代化产业体系建设，切实保障和改善民生，扩大优质商品供给，推进百年变局下高水平对外开放，着力推动高质量发展。《方案》将自2027年1月1日起实施。",
+                "cover_images": [],
+                "display_time": 1798446803,
+                "global_channel_name": "7x24快讯",
+                "global_more_uri": "wscn://wallstreetcn.com/live",
+                "highlight_title": "",
+                "id": 3221632,
+                "images": [],
+                "is_calendar": false,
+                "is_favourite": false,
+                "is_priced": false,
+                "is_scaling": false,
+                "reference": "",
+                "related_themes": null,
+                "score": 2,
+                "symbols": [],
+                "tags": [],
+                "title": "明年起我国将调整部分商品关税税率税目",
+                "type": "live",
+                "uri": "https://wallstreetcn.com/livenews/3221632"
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "live"
+            },
+            {
+              "resource": {
+                "author": {
+                  "avatar": "https://wpimg-wscn.awtmt.com/e6a5af79-24ca-42e8-a006-fbfff2f4a4be",
+                  "display_name": "董静",
+                  "id": 120000004826,
+                  "uri": "https://wallstreetcn.com/authors/120000004826"
+                },
+                "categories": [
+                  {
+                    "property_key": "global",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "us-shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "bonds",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "commodities",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "shares",
+                    "property_name": ""
+                  },
+                  {
+                    "property_key": "ai",
+                    "property_name": ""
+                  }
+                ],
+                "content_args": [
+                  {
+                    "class": " wscnph",
+                    "height": "389",
+                    "placeholder": "<!--image#0-->",
+                    "src": "https://wpimg-wscn.awtmt.com/7213408e-14ef-49bf-8c0f-7c879ae5c555.png",
+                    "type": "image",
+                    "width": "708"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "637",
+                    "placeholder": "<!--image#1-->",
+                    "src": "https://wpimg-wscn.awtmt.com/b36078e0-1cd3-44cf-9bed-da6c80221587.png",
+                    "type": "image",
+                    "width": "1565"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "120",
+                    "placeholder": "<!--image#2-->",
+                    "src": "https://wpimg-wscn.awtmt.com/328981e5-6b53-4bf3-9ead-057b99edd291.png",
+                    "type": "image",
+                    "width": "706"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "928",
+                    "placeholder": "<!--image#3-->",
+                    "src": "https://wpimg-wscn.awtmt.com/0c3285b5-08bd-487d-abb8-12007410ccbd.png",
+                    "type": "image",
+                    "width": "703"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "715",
+                    "placeholder": "<!--image#4-->",
+                    "src": "https://wpimg-wscn.awtmt.com/4e5dd47d-33e3-4832-9e05-f5a6e9dfd852.png",
+                    "type": "image",
+                    "width": "1480"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "180",
+                    "placeholder": "<!--image#5-->",
+                    "src": "https://wpimg-wscn.awtmt.com/515b018d-8e8b-42d3-b4b6-42344adfe4e9.png",
+                    "type": "image",
+                    "width": "706"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "924",
+                    "placeholder": "<!--image#6-->",
+                    "src": "https://wpimg-wscn.awtmt.com/969e6577-8057-4ee3-bc6c-f43c5f0c400f.png",
+                    "type": "image",
+                    "width": "711"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "513",
+                    "placeholder": "<!--image#7-->",
+                    "src": "https://wpimg-wscn.awtmt.com/b23bcdc4-345c-4851-a5e7-e9a1850d88c5.png",
+                    "type": "image",
+                    "width": "810"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "809",
+                    "placeholder": "<!--image#8-->",
+                    "src": "https://wpimg-wscn.awtmt.com/89e4af57-804c-4a9e-9f2a-69ce92a26c8c.png",
+                    "type": "image",
+                    "width": "805"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "808",
+                    "placeholder": "<!--image#9-->",
+                    "src": "https://wpimg-wscn.awtmt.com/227fb152-c050-4c7e-a5b6-1a088df04d82.png",
+                    "type": "image",
+                    "width": "800"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "445",
+                    "placeholder": "<!--image#10-->",
+                    "src": "https://wpimg-wscn.awtmt.com/ccf77601-4eb6-45e0-93b8-d41c93077450.png",
+                    "type": "image",
+                    "width": "814"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "688",
+                    "placeholder": "<!--image#11-->",
+                    "src": "https://wpimg-wscn.awtmt.com/0e8cd608-8ede-411d-893f-e4556a2dad65.png",
+                    "type": "image",
+                    "width": "806"
+                  },
+                  {
+                    "class": " wscnph",
+                    "height": "658",
+                    "placeholder": "<!--image#12-->",
+                    "src": "https://wpimg-wscn.awtmt.com/be8792c2-0a22-4078-9412-3550d9e25628.png",
+                    "type": "image",
+                    "width": "809"
+                  }
+                ],
+                "content_short": "盘面上，个股跌多涨少，沪深京三市超3300股飘绿，今日成交1.14万亿。沪深两市成交额1.13万亿，较上一个交易日缩量超900亿。板块方面，养殖概念调整，水产股领跌；教育、贵金属、GPU、物理AI走低；玻璃纤维、光纤、工业母机、核聚变等概念股活跃。",
+                "display_time": 1798446519,
+                "hang_down": {},
+                "id": 3789012,
+                "image": {
+                  "height": 528,
+                  "size": 772942,
+                  "uri": "https://wpimg-wscn.awtmt.com/13486258-b896-4ce6-a72d-aebaa57f673e.png",
+                  "width": 792
+                },
+                "is_in_vip_privilege": false,
+                "is_istio_api": true,
+                "is_paid": false,
+                "is_priced": false,
+                "is_trial": false,
+                "layout": "wscn-layout",
+                "limited_time": 0,
+                "related_themes": null,
+                "source_name": "",
+                "source_uri": "",
+                "subtitle": "",
+                "title": "科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%",
+                "uri": "https://wallstreetcn.com/articles/3789012",
+                "vip_type": ""
+              },
+              "resource_owner": "inhouse",
+              "resource_type": "article"
+            }
+          ],
+          "next_cursor": "eyJTbG90T2Zmc2V0IjoxLCJUb3RhbENvdW50Ijo0MywiQXJ0aWNsZUxlIjoxNzk4NDQ2NTE4fQ==",
+          "next_page_token": "",
+          "protection": "error_protection"
+        }
+      }
+    }
+  ],
+  "expected": {
+    "count": 27,
+    "rows": 27,
+    "uniqueUrls": 27,
+    "uniqueIds": 27,
+    "first": {
+      "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+      "url": "https://wallstreetcn.com/articles/3789038",
+      "nativeId": "3789038"
+    },
+    "items": [
+      {
+        "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+        "url": "https://wallstreetcn.com/articles/3789038",
+        "kind": "article",
+        "nativeId": "3789038",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:31:19.000Z",
+        "stats": null
+      },
+      {
+        "title": "美军打击古巴后首次记者会：特朗普称行动目标已达成，警告报复将遭“前所未见”回应",
+        "url": "https://wallstreetcn.com/articles/3789063",
+        "kind": "article",
+        "nativeId": "3789063",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:19:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "网络安全引爆存储文艺复兴，AI时代为何重新拥抱旧技术？",
+        "url": "https://wallstreetcn.com/member/articles/3789018",
+        "kind": "article",
+        "nativeId": "3789018",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:51:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "美古关系骤然紧张！古巴宣布与美国断交、誓言军事回击，特朗普威胁追加打击",
+        "url": "https://wallstreetcn.com/articles/3789045",
+        "kind": "article",
+        "nativeId": "3789045",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:30:28.000Z",
+        "stats": null
+      },
+      {
+        "title": "辛顿警告：2027年AI或发生“切尔诺贝利式”事故",
+        "url": "https://wallstreetcn.com/charts/41960460",
+        "kind": "article",
+        "nativeId": "41960460",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:25:27.000Z",
+        "stats": null
+      },
+      {
+        "title": "分红险再降25BP，40万亿险资的配置逻辑将如何改变？",
+        "url": "https://wallstreetcn.com/member/articles/3788558",
+        "kind": "article",
+        "nativeId": "3788558",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:52:27.000Z",
+        "stats": null
+      },
+      {
+        "title": "“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守",
+        "url": "https://wallstreetcn.com/articles/3789060",
+        "kind": "article",
+        "nativeId": "3789060",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:47:47.000Z",
+        "stats": null
+      },
+      {
+        "title": "MiniMax Research：网络安全需要一个新范式",
+        "url": "https://wallstreetcn.com/articles/3789062",
+        "kind": "article",
+        "nativeId": "3789062",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:40:04.000Z",
+        "stats": null
+      },
+      {
+        "title": "从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关",
+        "url": "https://wallstreetcn.com/articles/3789061",
+        "kind": "article",
+        "nativeId": "3789061",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:32:37.000Z",
+        "stats": null
+      },
+      {
+        "title": "光模块涨价了？业内反馈：这种物料一直紧缺",
+        "url": "https://wallstreetcn.com/articles/3789059",
+        "kind": "article",
+        "nativeId": "3789059",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:18:10.000Z",
+        "stats": null
+      },
+      {
+        "title": "银企直连遇袭，为什么只修补企业端的漏洞还不够？",
+        "url": "https://wallstreetcn.com/articles/3789058",
+        "kind": "article",
+        "nativeId": "3789058",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:06:33.000Z",
+        "stats": null
+      },
+      {
+        "title": "报道：SK海力士拟明年推出sHBM样品，把内存直接叠在GPU上",
+        "url": "https://wallstreetcn.com/articles/3789055",
+        "kind": "article",
+        "nativeId": "3789055",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:50:34.000Z",
+        "stats": null
+      },
+      {
+        "title": "网络安全事件频发，日本央行行长急了：地方银行必须加快系统升级",
+        "url": "https://wallstreetcn.com/articles/3789054",
+        "kind": "article",
+        "nativeId": "3789054",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:30:38.000Z",
+        "stats": null
+      },
+      {
+        "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
+        "url": "https://wallstreetcn.com/articles/3789053",
+        "kind": "article",
+        "nativeId": "3789053",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:06:40.000Z",
+        "stats": null
+      },
+      {
+        "title": "DeepSeek技术大神：我还不能“大睡”，明年AI将强到无法想象",
+        "url": "https://wallstreetcn.com/articles/3789052",
+        "kind": "article",
+        "nativeId": "3789052",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:33:46.000Z",
+        "stats": null
+      },
+      {
+        "title": "芯片出厂前“实测大考”升级！英伟达重组AI芯片测试团队，应对GPU复杂度飙升",
+        "url": "https://wallstreetcn.com/articles/3789051",
+        "kind": "article",
+        "nativeId": "3789051",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:27:52.000Z",
+        "stats": null
+      },
+      {
+        "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+        "url": "https://wallstreetcn.com/articles/3789040",
+        "kind": "article",
+        "nativeId": "3789040",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:27:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "黄仁勋： 应届生不会用 AI？ 就像不会用 Excel",
+        "url": "https://wallstreetcn.com/charts/41960459",
+        "kind": "article",
+        "nativeId": "41960459",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:14:43.000Z",
+        "stats": null
+      },
+      {
+        "title": "无人掌机｜寻影十年，用AI再造「摄制组」",
+        "url": "https://wallstreetcn.com/articles/3789050",
+        "kind": "article",
+        "nativeId": "3789050",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:56:50.000Z",
+        "stats": null
+      },
+      {
+        "title": "避险买盘撞上“最拥挤交易”，美元再度拉升，八周连涨后再获新推力",
+        "url": "https://wallstreetcn.com/articles/3789049",
+        "kind": "article",
+        "nativeId": "3789049",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:48:36.000Z",
+        "stats": null
+      },
+      {
+        "title": "抖音明确同质化AI短剧治理细则，上传额度按月调整",
+        "url": "https://wallstreetcn.com/articles/3789048",
+        "kind": "article",
+        "nativeId": "3789048",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:15:27.000Z",
+        "stats": null
+      },
+      {
+        "title": "美国CCC利差触及衰退区间：虚惊一场还是经济失速前兆？",
+        "url": "https://wallstreetcn.com/member/articles/3789046",
+        "kind": "article",
+        "nativeId": "3789046",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:01:35.000Z",
+        "stats": null
+      },
+      {
+        "title": "SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮，CPU增速赶上GPU，OpenAI有望翻盘",
+        "url": "https://wallstreetcn.com/articles/3789043",
+        "kind": "article",
+        "nativeId": "3789043",
+        "summary": "",
+        "publishedAt": "2026-12-28T09:57:22.000Z",
+        "stats": null
+      },
+      {
+        "title": "行业规模站上44万亿元，保险业规模引擎“转速”分化",
+        "url": "https://wallstreetcn.com/articles/3789047",
+        "kind": "article",
+        "nativeId": "3789047",
+        "summary": "",
+        "publishedAt": "2026-12-28T09:52:04.000Z",
+        "stats": null
+      },
+      {
+        "title": "全球流动性困局的最后一公里：2027Q2能否迎来反转？",
+        "url": "https://wallstreetcn.com/member/articles/3788835",
+        "kind": "article",
+        "nativeId": "3788835",
+        "summary": "",
+        "publishedAt": "2026-12-28T08:52:08.000Z",
+        "stats": null
+      },
+      {
+        "title": "开发商拿地规则又有新变化！配建保障房、公共设施也要缴契税，计税标准明确",
+        "url": "https://wallstreetcn.com/articles/3789044",
+        "kind": "article",
+        "nativeId": "3789044",
+        "summary": "",
+        "publishedAt": "2026-12-28T08:42:16.000Z",
+        "stats": null
+      },
+      {
+        "title": "科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%",
+        "url": "https://wallstreetcn.com/articles/3789012",
+        "kind": "article",
+        "nativeId": "3789012",
+        "summary": "",
+        "publishedAt": "2026-12-28T08:28:39.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

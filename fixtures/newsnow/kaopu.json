@@ -1,0 +1,481 @@
+{
+  "upstream": "kaopu",
+  "id": "kaopu.hot",
+  "platform": "kaopu",
+  "recordedAt": "2026-12-28T17:43:05.505Z",
+  "requests": [
+    {
+      "url": "https://kaopunews.com/feed.xml",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/rss+xml; charset=utf-8"
+      },
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\">\n  <channel>\n    <title>靠谱新闻 · 要闻</title>\n    <link>https://kaopu.news/</link>\n    <description>靠谱新闻立足全球视野，为华语读者呈现有深度、有价值的新闻报道</description>\n    <language>zh-cn</language>\n    <atom:link href=\"https://kaopunews.com/feed.xml\" rel=\"self\" type=\"application/rss+xml\" />\n    <ttl>30</ttl>\n    <item>\n      <title>美国多所高校公布校区关停重整安排</title>\n      <link>https://kaopu.news/story/2026-12-28/us-colleges-campus-closures-mergers-927ca5?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/us-colleges-campus-closures-mergers-927ca5</guid>\n      <pubDate>Mon, 28 Dec 2026 17:37:54 GMT</pubDate>\n      <description>美国多所高校因适龄大学生人口减少、教育成本上升及国际学生人数下降，公布关闭校区、停止办学或合并重整计划。</description>\n    </item>\n    <item>\n      <title>华尔街日报称美国雇主因医保涨价收紧用工</title>\n      <link>https://kaopu.news/story/2026-12-28/us-employers-health-costs-rein-in-hiring-1ff3bf?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/us-employers-health-costs-rein-in-hiring-1ff3bf</guid>\n      <pubDate>Mon, 28 Dec 2026 17:36:03 GMT</pubDate>\n      <description>《华尔街日报》报道，美国雇主正通过更换保险公司、调整保障方案、提高员工自付额等方式控制医保开支，部分企业还放慢招聘或削减人员。</description>\n    </item>\n    <item>\n      <title>古巴请求联合国大会和安理会召开紧急会议</title>\n      <link>https://kaopu.news/story/2026-12-28/cuba-requests-emergency-un-meetings-12cd38?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/cuba-requests-emergency-un-meetings-12cd38</guid>\n      <pubDate>Mon, 28 Dec 2026 16:43:09 GMT</pubDate>\n      <description>当地时间12月28日，古巴常驻联合国代表埃内斯托·索韦龙·古斯曼在纽约联合国总部召开记者会，指责美国当天凌晨对古巴采取军事行动。</description>\n    </item>\n    <item>\n      <title>古巴外长宣布与美国断绝外交关系</title>\n      <link>https://kaopu.news/story/2026-12-28/cuba-severs-us-diplomatic-ties-b506fa?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/cuba-severs-us-diplomatic-ties-b506fa</guid>\n      <pubDate>Mon, 28 Dec 2026 14:45:22 GMT</pubDate>\n      <description>古巴外交部长布鲁诺·罗德里格斯宣布，古巴政府与美国断绝外交关系，并要求美国外交人员立即撤离古巴。</description>\n    </item>\n    <item>\n      <title>美国联邦执法部门以传票追查匿名移民执法批评者身份</title>\n      <link>https://kaopu.news/story/2026-12-28/us-federal-subpoenas-target-anonymous-critics-b545ed?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/us-federal-subpoenas-target-anonymous-critics-b545ed</guid>\n      <pubDate>Mon, 28 Dec 2026 14:38:24 GMT</pubDate>\n      <description>据《世界日报》转述CNN报道，美国联邦执法部门正通过大陪审团传票，向社交媒体平台索取账户详细资料，以确认数十名在网上批评美国国土安全部及移民执法行动的用户身份。</description>\n    </item>\n    <item>\n      <title>台湾卫福部将为0至18岁发放成长津贴</title>\n      <link>https://kaopu.news/story/2026-12-28/taiwan-child-growth-allowance-launch-c3a3e2?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/taiwan-child-growth-allowance-launch-c3a3e2</guid>\n      <pubDate>Mon, 28 Dec 2026 13:37:28 GMT</pubDate>\n      <description>台湾卫福部规划自2027年起推出0至18岁儿童及少年成长津贴，预计约306.6万人受惠，且不设收入门槛。</description>\n    </item>\n    <item>\n      <title>银行股市值反超电子行业重回A股第一</title>\n      <link>https://kaopu.news/story/2026-12-28/banks-overtake-electronics-market-cap-5be4cc?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/banks-overtake-electronics-market-cap-5be4cc</guid>\n      <pubDate>Mon, 28 Dec 2026 12:43:29 GMT</pubDate>\n      <description>截至12月28日收盘，申万银行行业总市值达到17.548万亿元，超过申万电子行业的16.5万亿元，重新成为A股市值第一大行业，领先约1.05万亿元。</description>\n    </item>\n    <item>\n      <title>万科宣布研究境内债整体解决方案</title>\n      <link>https://kaopu.news/story/2026-12-28/vanke-studies-domestic-bond-solution-bbbb2f?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/vanke-studies-domestic-bond-solution-bbbb2f</guid>\n      <pubDate>Mon, 28 Dec 2026 12:42:42 GMT</pubDate>\n      <description>万科企业股份有限公司12月28日晚公告称，公司正依据经营状况和存量债券情况研究境内债券整体解决方案；若方案最终确定，拟召集债券持有人会议推进，具体议案以会议通知为准。</description>\n    </item>\n    <item>\n      <title>美国众议员金映玉访台将获颁大绶景星勋章</title>\n      <link>https://kaopu.news/story/2026-12-28/young-kim-visits-taiwan-to-receive-medal-79b2ab?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/young-kim-visits-taiwan-to-receive-medal-79b2ab</guid>\n      <pubDate>Mon, 28 Dec 2026 12:41:15 GMT</pubDate>\n      <description>美国联邦众议员金映玉正在台湾访问，行程为12月28日至31日。</description>\n    </item>\n    <item>\n      <title>泰国最高法院受理选举舞弊案令25名上议员停职</title>\n      <link>https://kaopu.news/story/2026-12-28/thailand-court-accepts-election-case-suspends-senators-00120e?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/thailand-court-accepts-election-case-suspends-senators-00120e</guid>\n      <pubDate>Mon, 28 Dec 2026 10:44:54 GMT</pubDate>\n      <description>泰国最高法院12月28日受理涉嫌操纵2024年上议院选举的案件，并下令25名现任上议员暂停履职，直至法院作出裁决。</description>\n    </item>\n    <item>\n      <title>美民主党及部分共和党议员反对对古巴动武</title>\n      <link>https://kaopu.news/story/2026-12-28/us-democrats-republicans-oppose-cuba-strike-b7f1d8?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/us-democrats-republicans-oppose-cuba-strike-b7f1d8</guid>\n      <pubDate>Mon, 28 Dec 2026 10:43:10 GMT</pubDate>\n      <description>美军对古巴采取军事行动前夕，美国民主党及部分共和党议员公开反对，称未经国会授权发动袭击违法，并警告此举会使美国再陷代价高昂的战争。</description>\n    </item>\n    <item>\n      <title>特朗普与习近平2026年四度会晤美方延长贸易休战</title>\n      <link>https://kaopu.news/story/2026-12-28/trump-xi-four-meetings-us-extends-trade-truce-f50ba7?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/trump-xi-four-meetings-us-extends-trade-truce-f50ba7</guid>\n      <pubDate>Mon, 28 Dec 2026 10:42:24 GMT</pubDate>\n      <description>特朗普与习近平2026年会晤四次，特朗普第二任期内与习近平的会晤累计达到五次；他首任期内也曾与习近平会晤五次。</description>\n    </item>\n    <item>\n      <title>联合国任命波拉德出任代理秘书长</title>\n      <link>https://kaopu.news/story/2026-12-28/un-appoints-pollard-acting-secretary-general-41bf7e?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/un-appoints-pollard-acting-secretary-general-41bf7e</guid>\n      <pubDate>Mon, 28 Dec 2026 10:36:37 GMT</pubDate>\n      <description>联合国安全理事会未能选出安东尼奥·古特雷斯的继任者，联合国任命曾负责联合国管理工作的圭亚那外交官凯瑟琳·波拉德为代理秘书长，任期至2月28日。</description>\n    </item>\n    <item>\n      <title>国务院关税税则委员会发布2027年关税方案下调多项进口税率</title>\n      <link>https://kaopu.news/story/2026-12-28/china-announces-2027-tariff-adjustments-6a89ce?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-announces-2027-tariff-adjustments-6a89ce</guid>\n      <pubDate>Mon, 28 Dec 2026 09:41:28 GMT</pubDate>\n      <description>国务院关税税则委员会发布《2027年关税调整方案》，方案定于2027年1月1日起实施。</description>\n    </item>\n    <item>\n      <title>多起农产品食安事件暴露全链条监管盲区</title>\n      <link>https://kaopu.news/story/2026-12-28/food-safety-incidents-expose-farm-chain-gaps-67307a?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/food-safety-incidents-expose-farm-chain-gaps-67307a</guid>\n      <pubDate>Mon, 28 Dec 2026 09:40:20 GMT</pubDate>\n      <description>2026年，“泡药杨梅”“甲醛白菜”“染色莴笋”“硫磺桂花”以及哈尔滨濒死病猪流入屠宰环节等事件接连曝光。</description>\n    </item>\n    <item>\n      <title>最高法公布六件金融安全专题指导性案例</title>\n      <link>https://kaopu.news/story/2026-12-28/supreme-peoples-court-issues-financial-security-cases-5557a9?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/supreme-peoples-court-issues-financial-security-cases-5557a9</guid>\n      <pubDate>Mon, 28 Dec 2026 08:44:51 GMT</pubDate>\n      <description>最高人民法院公布六件金融安全专题指导性案例，覆盖非法经营犯罪、信托机构破产清算、上市公司终止上市、证券市场操纵行政处罚以及证券虚假陈述赔偿纠纷等问题。</description>\n    </item>\n    <item>\n      <title>央行法修订草案拟明确宏观审慎管理目标</title>\n      <link>https://kaopu.news/story/2026-12-28/china-central-bank-law-clarifies-macroprudential-goal-fd4995?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-central-bank-law-clarifies-macroprudential-goal-fd4995</guid>\n      <pubDate>Mon, 28 Dec 2026 08:41:32 GMT</pubDate>\n      <description>提请十四届全国人大常委会第二十六次会议审议的中国人民银行法修订草案，拟明确宏观审慎管理的目标，包括维护金融体系整体健康与稳定，以及防范、处置系统性金融风险。</description>\n    </item>\n    <item>\n      <title>特朗普称将签署对华高性能芯片限制法案</title>\n      <link>https://kaopu.news/story/2026-12-28/trump-sign-china-chip-restriction-bill-8b63a0?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/trump-sign-china-chip-restriction-bill-8b63a0</guid>\n      <pubDate>Mon, 28 Dec 2026 08:36:18 GMT</pubDate>\n      <description>特朗普表示将签署一项全面立法，进一步限制中国获得高性能计算芯片，并称总统将依据法案授权，决定向哪些芯片供应商出售芯片。</description>\n    </item>\n    <item>\n      <title>纽约时报揭露白宫施工暴露地下避难中心位置</title>\n      <link>https://kaopu.news/story/2026-12-28/new-york-times-white-house-shelter-exposed-f82350?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/new-york-times-white-house-shelter-exposed-f82350</guid>\n      <pubDate>Mon, 28 Dec 2026 07:51:15 GMT</pubDate>\n      <description>纽约时报通过分析白宫宴会厅工地的影像，识别出旧东厢下方总统紧急行动中心（PEOC）的轮廓及其他地下结构，指出施工过程使白宫建筑群的部分安全细节显露出来。</description>\n    </item>\n    <item>\n      <title>乔治亚州个人健保保费2027年继续上涨</title>\n      <link>https://kaopu.news/story/2026-12-28/georgia-health-premiums-rise-2027-fa29d2?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/georgia-health-premiums-rise-2027-fa29d2</guid>\n      <pubDate>Mon, 28 Dec 2026 07:41:49 GMT</pubDate>\n      <description>乔治亚州通过州级交易平台 Georgia Access 销售的个人医疗保险计划，2027年将继续涨价；州内部分医疗补助（Medicaid，俗称白卡）受益人也将受到联邦工作要求影响。</description>\n    </item>\n    <item>\n      <title>PJM服务区13州要求改革电网治理机制</title>\n      <link>https://kaopu.news/story/2026-12-28/pjm-states-demand-governance-reform-aea9fa?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/pjm-states-demand-governance-reform-aea9fa</guid>\n      <pubDate>Mon, 28 Dec 2026 06:46:45 GMT</pubDate>\n      <description>新泽西州等PJM互联电网服务范围内全部13州的州长、华盛顿特区市长，以及代表该区域公用事业监管机构的PJM多州组织，已向美国联邦能源监管委员会（FERC）提交申诉，要求正式获得监督PJM运营的权限，并改革其治理和决策机制。</description>\n    </item>\n    <item>\n      <title>日本经产省拟要求重要技术对外提供前报备</title>\n      <link>https://kaopu.news/story/2026-12-28/japan-plans-tech-transfer-reporting-rules-4e6ce2?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/japan-plans-tech-transfer-reporting-rules-4e6ce2</guid>\n      <pubDate>Mon, 28 Dec 2026 06:39:30 GMT</pubDate>\n      <description>日本经济产业省正研究建立事前报备制度，拟要求民营企业等在向海外企业提供重要技术前向政府申报。</description>\n    </item>\n    <item>\n      <title>古巴将限制关塔那摩美军基地附近空域</title>\n      <link>https://kaopu.news/story/2026-12-28/cuba-restricts-airspace-near-guantanamo-base-414e0d?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/cuba-restricts-airspace-near-guantanamo-base-414e0d</guid>\n      <pubDate>Mon, 28 Dec 2026 05:44:28 GMT</pubDate>\n      <description>古巴航空部门宣布，12月28日将分两个时段限制关塔那摩湾美国海军基地附近部分空域飞行：当地时间7时至11时、13时至17时。</description>\n    </item>\n    <item>\n      <title>新北检调搜索郑正钤国会办公室及新竹服务处</title>\n      <link>https://kaopu.news/story/2026-12-28/new-taipei-prosecutors-search-zheng-zhengqian-office-047049?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/new-taipei-prosecutors-search-zheng-zhengqian-office-047049</guid>\n      <pubDate>Mon, 28 Dec 2026 04:55:25 GMT</pubDate>\n      <description>新北地检署指挥调查局于28日上午搜索台湾国民党立委郑正钤位于台湾立法院青岛一馆的办公室及新竹市服务处。</description>\n    </item>\n    <item>\n      <title>特朗普称台湾属中国引发北京与台北回应</title>\n      <link>https://kaopu.news/story/2026-12-28/taiwan-criticizes-trump-chip-export-remarks-31d2d5?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/taiwan-criticizes-trump-chip-export-remarks-31d2d5</guid>\n      <pubDate>Mon, 28 Dec 2026 04:49:46 GMT</pubDate>\n      <description>美国总统特朗普12月27日在社交媒体批评国会通过的《2026年出口管制现代化法案》，表示不会签署，但会允许法案生效。</description>\n    </item>\n    <item>\n      <title>刑事诉讼法修正草案二审稿提请全国人大常委会审议</title>\n      <link>https://kaopu.news/story/2026-12-28/china-criminal-procedure-amendment-second-review-f7d831?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-criminal-procedure-amendment-second-review-f7d831</guid>\n      <pubDate>Mon, 28 Dec 2026 04:49:24 GMT</pubDate>\n      <description>刑事诉讼法修正草案于12月28日提请十四届全国人大常委会第二十六次会议二次审议。</description>\n    </item>\n    <item>\n      <title>泽连斯基称乌军首次仅用国产导弹袭击俄工厂</title>\n      <link>https://kaopu.news/story/2026-12-28/zelensky-ukraine-domestic-missiles-strike-russian-factory-25a49e?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/zelensky-ukraine-domestic-missiles-strike-russian-factory-25a49e</guid>\n      <pubDate>Mon, 28 Dec 2026 03:51:07 GMT</pubDate>\n      <description>乌克兰总统泽连斯基称，乌军首次完全使用国产巡航导弹和弹道导弹，袭击俄罗斯布良斯克州卡拉齐夫的Elektrodetal工厂。</description>\n    </item>\n    <item>\n      <title>全国人大常委会审议多项法律草案</title>\n      <link>https://kaopu.news/story/2026-12-28/financial-law-draft-submitted-third-review-597f85?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/financial-law-draft-submitted-third-review-597f85</guid>\n      <pubDate>Mon, 28 Dec 2026 03:44:20 GMT</pubDate>\n      <description>十四届全国人大常委会第二十六次会议28日上午在北京人民大会堂召开首次全体会议，赵乐际主持会议，151名常委会组成人员出席。</description>\n    </item>\n    <item>\n      <title>孟加拉前总理哈西娜返国受阻被护送回印度</title>\n      <link>https://kaopu.news/story/2026-12-28/hasina-heads-to-bangladesh-border-7c5931?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/hasina-heads-to-bangladesh-border-7c5931</guid>\n      <pubDate>Mon, 28 Dec 2026 03:42:20 GMT</pubDate>\n      <description>孟加拉前总理谢赫·哈西娜12月28日抵达印度西孟加拉邦佩特拉波尔与孟加拉贝纳波尔之间的陆路口岸，试图返国但未能入境。</description>\n    </item>\n    <item>\n      <title>中国人工智能法草案提请全国人大常委会初审</title>\n      <link>https://kaopu.news/story/2026-12-28/china-ai-law-draft-review-000f7f?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-ai-law-draft-review-000f7f</guid>\n      <pubDate>Mon, 28 Dec 2026 03:41:10 GMT</pubDate>\n      <description>《中华人民共和国人工智能法（草案）》于12月28日提交十四届全国人大常委会第二十六次会议初次审议。</description>\n    </item>\n    <item>\n      <title>河南省科学院院长徐红星涉嫌严重违纪违法被查</title>\n      <link>https://kaopu.news/story/2026-12-28/xu-hongxing-faces-investigation-8cc2bb?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/xu-hongxing-faces-investigation-8cc2bb</guid>\n      <pubDate>Mon, 28 Dec 2026 03:40:31 GMT</pubDate>\n      <description>河南省科学院院长徐红星因涉嫌严重违纪违法，正接受武汉大学纪律检查委员会纪律审查和河南省监察委员会监察调查。</description>\n    </item>\n    <item>\n      <title>中国将港澳人才签注政策扩大至全国</title>\n      <link>https://kaopu.news/story/2026-12-28/china-expands-hong-kong-macau-talent-visas-e82e4b?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-expands-hong-kong-macau-talent-visas-e82e4b</guid>\n      <pubDate>Mon, 28 Dec 2026 03:40:07 GMT</pubDate>\n      <description>中国出入境管理局宣布，自2026年12月28日起，往来香港、澳门的人才签注政策覆盖范围扩至中国大陆全境。</description>\n    </item>\n    <item>\n      <title>日本企业2026年个人信息泄露量创历史新高</title>\n      <link>https://kaopu.news/story/2026-12-28/japan-businesses-data-leaks-hit-record-57ab3d?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/japan-businesses-data-leaks-hit-record-57ab3d</guid>\n      <pubDate>Mon, 28 Dec 2026 03:39:32 GMT</pubDate>\n      <description>日本企业2026年因网络系统遭非法访问而泄露或疑似泄露的个人信息累计约6.3792亿条，创历史新高。</description>\n    </item>\n    <item>\n      <title>南华早报称美AI数据商收缩对华业务</title>\n      <link>https://kaopu.news/story/2026-12-28/scmp-us-ai-data-firms-curb-china-sales-255d69?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/scmp-us-ai-data-firms-curb-china-sales-255d69</guid>\n      <pubDate>Mon, 28 Dec 2026 03:38:08 GMT</pubDate>\n      <description>朝鲜日报援引香港《南华早报》当地时间26日报道称，美国主要AI训练数据供应商正陆续中断或准备停止与中国企业的交易。</description>\n    </item>\n    <item>\n      <title>价格法修正草案提请全国人大常委会初审</title>\n      <link>https://kaopu.news/story/2026-12-28/china-price-law-amendment-review-a49c50?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-price-law-amendment-review-a49c50</guid>\n      <pubDate>Mon, 28 Dec 2026 02:49:44 GMT</pubDate>\n      <description>十四届全国人大常委会第二十六次会议于12月28日对价格法修正草案启动初次审议。</description>\n    </item>\n    <item>\n      <title>日本对植松圣等两名死刑犯执行死刑</title>\n      <link>https://kaopu.news/story/2026-12-28/satoshi-uematsu-executed-japan-death-penalty-f9e167?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/satoshi-uematsu-executed-japan-death-penalty-f9e167</guid>\n      <pubDate>Mon, 28 Dec 2026 02:43:51 GMT</pubDate>\n      <description>日本于12月28日对植松圣和西山省三执行死刑。</description>\n    </item>\n    <item>\n      <title>AI财务担忧推高云巨头违约保护成本</title>\n      <link>https://kaopu.news/story/2026-12-28/ai-fears-drive-cloud-cds-costs-higher-f0806d?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/ai-fears-drive-cloud-cds-costs-higher-f0806d</guid>\n      <pubDate>Mon, 28 Dec 2026 02:38:26 GMT</pubDate>\n      <description>市场对人工智能行业财务状况转弱的担忧，推高了相关信用违约互换（CDS）的避险成本；甲骨文、SpaceX等企业债券的CDS价格刷新纪录，交易也明显增多。</description>\n    </item>\n    <item>\n      <title>黄仁勋称英伟达将开发前沿AI模型</title>\n      <link>https://kaopu.news/story/2026-12-28/jensen-huang-nvidia-develops-frontier-ai-models-08e401?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/jensen-huang-nvidia-develops-frontier-ai-models-08e401</guid>\n      <pubDate>Mon, 28 Dec 2026 02:36:16 GMT</pubDate>\n      <description>英伟达首席执行官黄仁勋称，公司计划成为前沿AI模型开发者，业务覆盖语言模型、实体AI、机器人、生物学和交通运输。</description>\n    </item>\n    <item>\n      <title>法新社调查揭示印度PFAS监管严重缺口</title>\n      <link>https://kaopu.news/story/2026-12-28/afp-india-pfas-regulatory-gaps-f18a22?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/afp-india-pfas-regulatory-gaps-f18a22</guid>\n      <pubDate>Mon, 28 Dec 2026 01:47:29 GMT</pubDate>\n      <description>法新社调查发现，印度PFAS产业扩张之际，专门标准、强制监测和公开数据均不足。</description>\n    </item>\n    <item>\n      <title>特朗普称美联储是美国最大最危险的敌人</title>\n      <link>https://kaopu.news/story/2026-12-28/trump-calls-fed-americas-greatest-enemy-f83469?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/trump-calls-fed-americas-greatest-enemy-f83469</guid>\n      <pubDate>Mon, 28 Dec 2026 01:42:58 GMT</pubDate>\n      <description>美国总统特朗普12月27日在Truth Social发文，将美联储称为美国“最大、最危险的敌人”，并称威胁美国的不是中国、俄罗斯或其他国家。</description>\n    </item>\n    <item>\n      <title>中国2026年反腐调查延伸至军队及地方高层</title>\n      <link>https://kaopu.news/story/2026-12-28/china-anti-corruption-crackdown-hits-military-local-leaders-ada86c?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-anti-corruption-crackdown-hits-military-local-leaders-ada86c</guid>\n      <pubDate>Mon, 28 Dec 2026 01:40:20 GMT</pubDate>\n      <description>2026年，中国反腐调查触及军队与地方高层；出口和高技术制造业为经济提供支撑，房地产、消费及青年就业仍面临压力。</description>\n    </item>\n    <item>\n      <title>香港个人数据外泄通报首11个月增逾五成</title>\n      <link>https://kaopu.news/story/2026-12-28/hong-kong-data-breach-reports-surge-d55932?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/hong-kong-data-breach-reports-surge-d55932</guid>\n      <pubDate>Mon, 28 Dec 2026 01:39:22 GMT</pubDate>\n      <description>香港公私营机构个人数据外泄事故在2026年前11个月明显增加。</description>\n    </item>\n    <item>\n      <title>伊朗否认未回应美方直接会谈邀请</title>\n      <link>https://kaopu.news/story/2026-12-28/reuters-vance-proposes-direct-iran-talks-0a74eb?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/reuters-vance-proposes-direct-iran-talks-0a74eb</guid>\n      <pubDate>Mon, 28 Dec 2026 01:38:03 GMT</pubDate>\n      <description>伊朗外交部发言人巴加埃12月28日在例行记者会上说，伊朗已明确回复美国提出的直接会谈邀请，否认德黑兰一直未作回应。</description>\n    </item>\n    <item>\n      <title>中央经济工作会议部署超强厄尔尼诺应对</title>\n      <link>https://kaopu.news/story/2026-12-28/china-economic-work-meeting-el-nino-response-c896f8?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/china-economic-work-meeting-el-nino-response-c896f8</guid>\n      <pubDate>Mon, 28 Dec 2026 01:36:22 GMT</pubDate>\n      <description>中央经济工作会议近日提出，做好2027年经济工作要防范重大自然灾害风险，做好超强厄尔尼诺应对，并排查、清除基础设施风险隐患。</description>\n    </item>\n    <item>\n      <title>兰德报告称美军对伊作战低估弹药需求</title>\n      <link>https://kaopu.news/story/2026-12-28/zaobao-rand-report-us-iran-war-failures-7cce71?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-28/zaobao-rand-report-us-iran-war-failures-7cce71</guid>\n      <pubDate>Mon, 28 Dec 2026 00:45:07 GMT</pubDate>\n      <description>据《纽约时报》援引知情人士报道，兰德公司受美国空军空中作战司令部委托撰写的报告认为，美军在对伊朗战争爆发后的前40天严重低估弹药需求，作战筹划、目标识别、通信和战损评估等环节也暴露出问题。</description>\n    </item>\n    <item>\n      <title>特朗普称美军空袭摧毁哈瓦那港军事设施</title>\n      <link>https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31</guid>\n      <pubDate>Sun, 27 Dec 2026 23:40:51 GMT</pubDate>\n      <description>美军在特朗普下令后，于当地时间12月28日凌晨空袭古巴首都哈瓦那港的军事设施和海军造船厂。</description>\n    </item>\n    <item>\n      <title>端传媒称克林特·伊斯特伍德已经去世</title>\n      <link>https://kaopu.news/story/2026-12-27/initium-reports-clint-eastwood-death-9cc52b?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-27/initium-reports-clint-eastwood-death-9cc52b</guid>\n      <pubDate>Sun, 27 Dec 2026 23:40:22 GMT</pubDate>\n      <description>端传媒称，克林特·伊斯特伍德已经去世，并以《老爷车》结尾他躺入棺材的画面作为回顾起点。</description>\n    </item>\n    <item>\n      <title>特朗普拟签行政令禁止美国向索马里汇款</title>\n      <link>https://kaopu.news/story/2026-12-27/trump-plans-ban-remittances-somalia-357477?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-27/trump-plans-ban-remittances-somalia-357477</guid>\n      <pubDate>Sun, 27 Dec 2026 21:35:32 GMT</pubDate>\n      <description>美国总统唐纳德·特朗普12月27日在社交媒体表示，他正指示美国政府禁止从美国向索马里汇款，并称将很快通过行政命令全面实施禁令。</description>\n    </item>\n    <item>\n      <title>中国AI公司扩大华为芯片应用以减少英伟达依赖</title>\n      <link>https://kaopu.news/story/2026-12-27/chinese-ai-firms-cut-nvidia-reliance-huawei-chips-c9e080?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-27/chinese-ai-firms-cut-nvidia-reliance-huawei-chips-c9e080</guid>\n      <pubDate>Sun, 27 Dec 2026 20:35:28 GMT</pubDate>\n      <description>DeepSeek、月之暗面等中国人工智能企业正在扩大华为芯片在模型训练和推理中的应用，以降低对英伟达芯片的依赖。</description>\n    </item>\n    <item>\n      <title>以色列央行行长亚龙宣布辞职并留任至2027年3月</title>\n      <link>https://kaopu.news/story/2026-12-27/israel-central-bank-chief-yaron-resigns-8d8342?utm_source=rss&amp;utm_medium=feed</link>\n      <guid isPermaLink=\"true\">https://kaopu.news/story/2026-12-27/israel-central-bank-chief-yaron-resigns-8d8342</guid>\n      <pubDate>Sun, 27 Dec 2026 16:37:57 GMT</pubDate>\n      <description>以色列银行行长阿米尔·亚龙12月27日宣布辞职，并称将按需要留任至2027年3月，为政府任命继任者及完成交接留出时间。</description>\n    </item>\n  </channel>\n</rss>\n",
+      "json": null
+    }
+  ],
+  "expected": {
+    "count": 50,
+    "rows": 50,
+    "uniqueUrls": 50,
+    "uniqueIds": 50,
+    "first": {
+      "title": "美国多所高校公布校区关停重整安排",
+      "url": "https://kaopu.news/story/2026-12-28/us-colleges-campus-closures-mergers-927ca5?utm_source=rss&utm_medium=feed",
+      "nativeId": "https://kaopu.news/story/2026-12-28/us-colleges-campus-closures-mergers-927ca5"
+    },
+    "items": [
+      {
+        "title": "美国多所高校公布校区关停重整安排",
+        "url": "https://kaopu.news/story/2026-12-28/us-colleges-campus-closures-mergers-927ca5?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/us-colleges-campus-closures-mergers-927ca5",
+        "summary": "美国多所高校因适龄大学生人口减少、教育成本上升及国际学生人数下降，公布关闭校区、停止办学或合并重整计划。",
+        "publishedAt": "2026-12-28T17:37:54.000Z",
+        "stats": null
+      },
+      {
+        "title": "华尔街日报称美国雇主因医保涨价收紧用工",
+        "url": "https://kaopu.news/story/2026-12-28/us-employers-health-costs-rein-in-hiring-1ff3bf?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/us-employers-health-costs-rein-in-hiring-1ff3bf",
+        "summary": "《华尔街日报》报道，美国雇主正通过更换保险公司、调整保障方案、提高员工自付额等方式控制医保开支，部分企业还放慢招聘或削减人员。",
+        "publishedAt": "2026-12-28T17:36:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "古巴请求联合国大会和安理会召开紧急会议",
+        "url": "https://kaopu.news/story/2026-12-28/cuba-requests-emergency-un-meetings-12cd38?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/cuba-requests-emergency-un-meetings-12cd38",
+        "summary": "当地时间12月28日，古巴常驻联合国代表埃内斯托·索韦龙·古斯曼在纽约联合国总部召开记者会，指责美国当天凌晨对古巴采取军事行动。",
+        "publishedAt": "2026-12-28T16:43:09.000Z",
+        "stats": null
+      },
+      {
+        "title": "古巴外长宣布与美国断绝外交关系",
+        "url": "https://kaopu.news/story/2026-12-28/cuba-severs-us-diplomatic-ties-b506fa?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/cuba-severs-us-diplomatic-ties-b506fa",
+        "summary": "古巴外交部长布鲁诺·罗德里格斯宣布，古巴政府与美国断绝外交关系，并要求美国外交人员立即撤离古巴。",
+        "publishedAt": "2026-12-28T14:45:22.000Z",
+        "stats": null
+      },
+      {
+        "title": "美国联邦执法部门以传票追查匿名移民执法批评者身份",
+        "url": "https://kaopu.news/story/2026-12-28/us-federal-subpoenas-target-anonymous-critics-b545ed?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/us-federal-subpoenas-target-anonymous-critics-b545ed",
+        "summary": "据《世界日报》转述CNN报道，美国联邦执法部门正通过大陪审团传票，向社交媒体平台索取账户详细资料，以确认数十名在网上批评美国国土安全部及移民执法行动的用户身份。",
+        "publishedAt": "2026-12-28T14:38:24.000Z",
+        "stats": null
+      },
+      {
+        "title": "台湾卫福部将为0至18岁发放成长津贴",
+        "url": "https://kaopu.news/story/2026-12-28/taiwan-child-growth-allowance-launch-c3a3e2?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/taiwan-child-growth-allowance-launch-c3a3e2",
+        "summary": "台湾卫福部规划自2027年起推出0至18岁儿童及少年成长津贴，预计约306.6万人受惠，且不设收入门槛。",
+        "publishedAt": "2026-12-28T13:37:28.000Z",
+        "stats": null
+      },
+      {
+        "title": "银行股市值反超电子行业重回A股第一",
+        "url": "https://kaopu.news/story/2026-12-28/banks-overtake-electronics-market-cap-5be4cc?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/banks-overtake-electronics-market-cap-5be4cc",
+        "summary": "截至12月28日收盘，申万银行行业总市值达到17.548万亿元，超过申万电子行业的16.5万亿元，重新成为A股市值第一大行业，领先约1.05万亿元。",
+        "publishedAt": "2026-12-28T12:43:29.000Z",
+        "stats": null
+      },
+      {
+        "title": "万科宣布研究境内债整体解决方案",
+        "url": "https://kaopu.news/story/2026-12-28/vanke-studies-domestic-bond-solution-bbbb2f?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/vanke-studies-domestic-bond-solution-bbbb2f",
+        "summary": "万科企业股份有限公司12月28日晚公告称，公司正依据经营状况和存量债券情况研究境内债券整体解决方案；若方案最终确定，拟召集债券持有人会议推进，具体议案以会议通知为准。",
+        "publishedAt": "2026-12-28T12:42:42.000Z",
+        "stats": null
+      },
+      {
+        "title": "美国众议员金映玉访台将获颁大绶景星勋章",
+        "url": "https://kaopu.news/story/2026-12-28/young-kim-visits-taiwan-to-receive-medal-79b2ab?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/young-kim-visits-taiwan-to-receive-medal-79b2ab",
+        "summary": "美国联邦众议员金映玉正在台湾访问，行程为12月28日至31日。",
+        "publishedAt": "2026-12-28T12:41:15.000Z",
+        "stats": null
+      },
+      {
+        "title": "泰国最高法院受理选举舞弊案令25名上议员停职",
+        "url": "https://kaopu.news/story/2026-12-28/thailand-court-accepts-election-case-suspends-senators-00120e?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/thailand-court-accepts-election-case-suspends-senators-00120e",
+        "summary": "泰国最高法院12月28日受理涉嫌操纵2024年上议院选举的案件，并下令25名现任上议员暂停履职，直至法院作出裁决。",
+        "publishedAt": "2026-12-28T10:44:54.000Z",
+        "stats": null
+      },
+      {
+        "title": "美民主党及部分共和党议员反对对古巴动武",
+        "url": "https://kaopu.news/story/2026-12-28/us-democrats-republicans-oppose-cuba-strike-b7f1d8?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/us-democrats-republicans-oppose-cuba-strike-b7f1d8",
+        "summary": "美军对古巴采取军事行动前夕，美国民主党及部分共和党议员公开反对，称未经国会授权发动袭击违法，并警告此举会使美国再陷代价高昂的战争。",
+        "publishedAt": "2026-12-28T10:43:10.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普与习近平2026年四度会晤美方延长贸易休战",
+        "url": "https://kaopu.news/story/2026-12-28/trump-xi-four-meetings-us-extends-trade-truce-f50ba7?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/trump-xi-four-meetings-us-extends-trade-truce-f50ba7",
+        "summary": "特朗普与习近平2026年会晤四次，特朗普第二任期内与习近平的会晤累计达到五次；他首任期内也曾与习近平会晤五次。",
+        "publishedAt": "2026-12-28T10:42:24.000Z",
+        "stats": null
+      },
+      {
+        "title": "联合国任命波拉德出任代理秘书长",
+        "url": "https://kaopu.news/story/2026-12-28/un-appoints-pollard-acting-secretary-general-41bf7e?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/un-appoints-pollard-acting-secretary-general-41bf7e",
+        "summary": "联合国安全理事会未能选出安东尼奥·古特雷斯的继任者，联合国任命曾负责联合国管理工作的圭亚那外交官凯瑟琳·波拉德为代理秘书长，任期至2月28日。",
+        "publishedAt": "2026-12-28T10:36:37.000Z",
+        "stats": null
+      },
+      {
+        "title": "国务院关税税则委员会发布2027年关税方案下调多项进口税率",
+        "url": "https://kaopu.news/story/2026-12-28/china-announces-2027-tariff-adjustments-6a89ce?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-announces-2027-tariff-adjustments-6a89ce",
+        "summary": "国务院关税税则委员会发布《2027年关税调整方案》，方案定于2027年1月1日起实施。",
+        "publishedAt": "2026-12-28T09:41:28.000Z",
+        "stats": null
+      },
+      {
+        "title": "多起农产品食安事件暴露全链条监管盲区",
+        "url": "https://kaopu.news/story/2026-12-28/food-safety-incidents-expose-farm-chain-gaps-67307a?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/food-safety-incidents-expose-farm-chain-gaps-67307a",
+        "summary": "2026年，“泡药杨梅”“甲醛白菜”“染色莴笋”“硫磺桂花”以及哈尔滨濒死病猪流入屠宰环节等事件接连曝光。",
+        "publishedAt": "2026-12-28T09:40:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "最高法公布六件金融安全专题指导性案例",
+        "url": "https://kaopu.news/story/2026-12-28/supreme-peoples-court-issues-financial-security-cases-5557a9?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/supreme-peoples-court-issues-financial-security-cases-5557a9",
+        "summary": "最高人民法院公布六件金融安全专题指导性案例，覆盖非法经营犯罪、信托机构破产清算、上市公司终止上市、证券市场操纵行政处罚以及证券虚假陈述赔偿纠纷等问题。",
+        "publishedAt": "2026-12-28T08:44:51.000Z",
+        "stats": null
+      },
+      {
+        "title": "央行法修订草案拟明确宏观审慎管理目标",
+        "url": "https://kaopu.news/story/2026-12-28/china-central-bank-law-clarifies-macroprudential-goal-fd4995?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-central-bank-law-clarifies-macroprudential-goal-fd4995",
+        "summary": "提请十四届全国人大常委会第二十六次会议审议的中国人民银行法修订草案，拟明确宏观审慎管理的目标，包括维护金融体系整体健康与稳定，以及防范、处置系统性金融风险。",
+        "publishedAt": "2026-12-28T08:41:32.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普称将签署对华高性能芯片限制法案",
+        "url": "https://kaopu.news/story/2026-12-28/trump-sign-china-chip-restriction-bill-8b63a0?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/trump-sign-china-chip-restriction-bill-8b63a0",
+        "summary": "特朗普表示将签署一项全面立法，进一步限制中国获得高性能计算芯片，并称总统将依据法案授权，决定向哪些芯片供应商出售芯片。",
+        "publishedAt": "2026-12-28T08:36:18.000Z",
+        "stats": null
+      },
+      {
+        "title": "纽约时报揭露白宫施工暴露地下避难中心位置",
+        "url": "https://kaopu.news/story/2026-12-28/new-york-times-white-house-shelter-exposed-f82350?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/new-york-times-white-house-shelter-exposed-f82350",
+        "summary": "纽约时报通过分析白宫宴会厅工地的影像，识别出旧东厢下方总统紧急行动中心（PEOC）的轮廓及其他地下结构，指出施工过程使白宫建筑群的部分安全细节显露出来。",
+        "publishedAt": "2026-12-28T07:51:15.000Z",
+        "stats": null
+      },
+      {
+        "title": "乔治亚州个人健保保费2027年继续上涨",
+        "url": "https://kaopu.news/story/2026-12-28/georgia-health-premiums-rise-2027-fa29d2?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/georgia-health-premiums-rise-2027-fa29d2",
+        "summary": "乔治亚州通过州级交易平台 Georgia Access 销售的个人医疗保险计划，2027年将继续涨价；州内部分医疗补助（Medicaid，俗称白卡）受益人也将受到联邦工作要求影响。",
+        "publishedAt": "2026-12-28T07:41:49.000Z",
+        "stats": null
+      },
+      {
+        "title": "PJM服务区13州要求改革电网治理机制",
+        "url": "https://kaopu.news/story/2026-12-28/pjm-states-demand-governance-reform-aea9fa?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/pjm-states-demand-governance-reform-aea9fa",
+        "summary": "新泽西州等PJM互联电网服务范围内全部13州的州长、华盛顿特区市长，以及代表该区域公用事业监管机构的PJM多州组织，已向美国联邦能源监管委员会（FERC）提交申诉，要求正式获得监督PJM运营的权限，并改革其治理和决策机制。",
+        "publishedAt": "2026-12-28T06:46:45.000Z",
+        "stats": null
+      },
+      {
+        "title": "日本经产省拟要求重要技术对外提供前报备",
+        "url": "https://kaopu.news/story/2026-12-28/japan-plans-tech-transfer-reporting-rules-4e6ce2?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/japan-plans-tech-transfer-reporting-rules-4e6ce2",
+        "summary": "日本经济产业省正研究建立事前报备制度，拟要求民营企业等在向海外企业提供重要技术前向政府申报。",
+        "publishedAt": "2026-12-28T06:39:30.000Z",
+        "stats": null
+      },
+      {
+        "title": "古巴将限制关塔那摩美军基地附近空域",
+        "url": "https://kaopu.news/story/2026-12-28/cuba-restricts-airspace-near-guantanamo-base-414e0d?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/cuba-restricts-airspace-near-guantanamo-base-414e0d",
+        "summary": "古巴航空部门宣布，12月28日将分两个时段限制关塔那摩湾美国海军基地附近部分空域飞行：当地时间7时至11时、13时至17时。",
+        "publishedAt": "2026-12-28T05:44:28.000Z",
+        "stats": null
+      },
+      {
+        "title": "新北检调搜索郑正钤国会办公室及新竹服务处",
+        "url": "https://kaopu.news/story/2026-12-28/new-taipei-prosecutors-search-zheng-zhengqian-office-047049?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/new-taipei-prosecutors-search-zheng-zhengqian-office-047049",
+        "summary": "新北地检署指挥调查局于28日上午搜索台湾国民党立委郑正钤位于台湾立法院青岛一馆的办公室及新竹市服务处。",
+        "publishedAt": "2026-12-28T04:55:25.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普称台湾属中国引发北京与台北回应",
+        "url": "https://kaopu.news/story/2026-12-28/taiwan-criticizes-trump-chip-export-remarks-31d2d5?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/taiwan-criticizes-trump-chip-export-remarks-31d2d5",
+        "summary": "美国总统特朗普12月27日在社交媒体批评国会通过的《2026年出口管制现代化法案》，表示不会签署，但会允许法案生效。",
+        "publishedAt": "2026-12-28T04:49:46.000Z",
+        "stats": null
+      },
+      {
+        "title": "刑事诉讼法修正草案二审稿提请全国人大常委会审议",
+        "url": "https://kaopu.news/story/2026-12-28/china-criminal-procedure-amendment-second-review-f7d831?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-criminal-procedure-amendment-second-review-f7d831",
+        "summary": "刑事诉讼法修正草案于12月28日提请十四届全国人大常委会第二十六次会议二次审议。",
+        "publishedAt": "2026-12-28T04:49:24.000Z",
+        "stats": null
+      },
+      {
+        "title": "泽连斯基称乌军首次仅用国产导弹袭击俄工厂",
+        "url": "https://kaopu.news/story/2026-12-28/zelensky-ukraine-domestic-missiles-strike-russian-factory-25a49e?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/zelensky-ukraine-domestic-missiles-strike-russian-factory-25a49e",
+        "summary": "乌克兰总统泽连斯基称，乌军首次完全使用国产巡航导弹和弹道导弹，袭击俄罗斯布良斯克州卡拉齐夫的Elektrodetal工厂。",
+        "publishedAt": "2026-12-28T03:51:07.000Z",
+        "stats": null
+      },
+      {
+        "title": "全国人大常委会审议多项法律草案",
+        "url": "https://kaopu.news/story/2026-12-28/financial-law-draft-submitted-third-review-597f85?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/financial-law-draft-submitted-third-review-597f85",
+        "summary": "十四届全国人大常委会第二十六次会议28日上午在北京人民大会堂召开首次全体会议，赵乐际主持会议，151名常委会组成人员出席。",
+        "publishedAt": "2026-12-28T03:44:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "孟加拉前总理哈西娜返国受阻被护送回印度",
+        "url": "https://kaopu.news/story/2026-12-28/hasina-heads-to-bangladesh-border-7c5931?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/hasina-heads-to-bangladesh-border-7c5931",
+        "summary": "孟加拉前总理谢赫·哈西娜12月28日抵达印度西孟加拉邦佩特拉波尔与孟加拉贝纳波尔之间的陆路口岸，试图返国但未能入境。",
+        "publishedAt": "2026-12-28T03:42:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "中国人工智能法草案提请全国人大常委会初审",
+        "url": "https://kaopu.news/story/2026-12-28/china-ai-law-draft-review-000f7f?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-ai-law-draft-review-000f7f",
+        "summary": "《中华人民共和国人工智能法（草案）》于12月28日提交十四届全国人大常委会第二十六次会议初次审议。",
+        "publishedAt": "2026-12-28T03:41:10.000Z",
+        "stats": null
+      },
+      {
+        "title": "河南省科学院院长徐红星涉嫌严重违纪违法被查",
+        "url": "https://kaopu.news/story/2026-12-28/xu-hongxing-faces-investigation-8cc2bb?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/xu-hongxing-faces-investigation-8cc2bb",
+        "summary": "河南省科学院院长徐红星因涉嫌严重违纪违法，正接受武汉大学纪律检查委员会纪律审查和河南省监察委员会监察调查。",
+        "publishedAt": "2026-12-28T03:40:31.000Z",
+        "stats": null
+      },
+      {
+        "title": "中国将港澳人才签注政策扩大至全国",
+        "url": "https://kaopu.news/story/2026-12-28/china-expands-hong-kong-macau-talent-visas-e82e4b?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-expands-hong-kong-macau-talent-visas-e82e4b",
+        "summary": "中国出入境管理局宣布，自2026年12月28日起，往来香港、澳门的人才签注政策覆盖范围扩至中国大陆全境。",
+        "publishedAt": "2026-12-28T03:40:07.000Z",
+        "stats": null
+      },
+      {
+        "title": "日本企业2026年个人信息泄露量创历史新高",
+        "url": "https://kaopu.news/story/2026-12-28/japan-businesses-data-leaks-hit-record-57ab3d?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/japan-businesses-data-leaks-hit-record-57ab3d",
+        "summary": "日本企业2026年因网络系统遭非法访问而泄露或疑似泄露的个人信息累计约6.3792亿条，创历史新高。",
+        "publishedAt": "2026-12-28T03:39:32.000Z",
+        "stats": null
+      },
+      {
+        "title": "南华早报称美AI数据商收缩对华业务",
+        "url": "https://kaopu.news/story/2026-12-28/scmp-us-ai-data-firms-curb-china-sales-255d69?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/scmp-us-ai-data-firms-curb-china-sales-255d69",
+        "summary": "朝鲜日报援引香港《南华早报》当地时间26日报道称，美国主要AI训练数据供应商正陆续中断或准备停止与中国企业的交易。",
+        "publishedAt": "2026-12-28T03:38:08.000Z",
+        "stats": null
+      },
+      {
+        "title": "价格法修正草案提请全国人大常委会初审",
+        "url": "https://kaopu.news/story/2026-12-28/china-price-law-amendment-review-a49c50?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-price-law-amendment-review-a49c50",
+        "summary": "十四届全国人大常委会第二十六次会议于12月28日对价格法修正草案启动初次审议。",
+        "publishedAt": "2026-12-28T02:49:44.000Z",
+        "stats": null
+      },
+      {
+        "title": "日本对植松圣等两名死刑犯执行死刑",
+        "url": "https://kaopu.news/story/2026-12-28/satoshi-uematsu-executed-japan-death-penalty-f9e167?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/satoshi-uematsu-executed-japan-death-penalty-f9e167",
+        "summary": "日本于12月28日对植松圣和西山省三执行死刑。",
+        "publishedAt": "2026-12-28T02:43:51.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI财务担忧推高云巨头违约保护成本",
+        "url": "https://kaopu.news/story/2026-12-28/ai-fears-drive-cloud-cds-costs-higher-f0806d?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/ai-fears-drive-cloud-cds-costs-higher-f0806d",
+        "summary": "市场对人工智能行业财务状况转弱的担忧，推高了相关信用违约互换（CDS）的避险成本；甲骨文、SpaceX等企业债券的CDS价格刷新纪录，交易也明显增多。",
+        "publishedAt": "2026-12-28T02:38:26.000Z",
+        "stats": null
+      },
+      {
+        "title": "黄仁勋称英伟达将开发前沿AI模型",
+        "url": "https://kaopu.news/story/2026-12-28/jensen-huang-nvidia-develops-frontier-ai-models-08e401?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/jensen-huang-nvidia-develops-frontier-ai-models-08e401",
+        "summary": "英伟达首席执行官黄仁勋称，公司计划成为前沿AI模型开发者，业务覆盖语言模型、实体AI、机器人、生物学和交通运输。",
+        "publishedAt": "2026-12-28T02:36:16.000Z",
+        "stats": null
+      },
+      {
+        "title": "法新社调查揭示印度PFAS监管严重缺口",
+        "url": "https://kaopu.news/story/2026-12-28/afp-india-pfas-regulatory-gaps-f18a22?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/afp-india-pfas-regulatory-gaps-f18a22",
+        "summary": "法新社调查发现，印度PFAS产业扩张之际，专门标准、强制监测和公开数据均不足。",
+        "publishedAt": "2026-12-28T01:47:29.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普称美联储是美国最大最危险的敌人",
+        "url": "https://kaopu.news/story/2026-12-28/trump-calls-fed-americas-greatest-enemy-f83469?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/trump-calls-fed-americas-greatest-enemy-f83469",
+        "summary": "美国总统特朗普12月27日在Truth Social发文，将美联储称为美国“最大、最危险的敌人”，并称威胁美国的不是中国、俄罗斯或其他国家。",
+        "publishedAt": "2026-12-28T01:42:58.000Z",
+        "stats": null
+      },
+      {
+        "title": "中国2026年反腐调查延伸至军队及地方高层",
+        "url": "https://kaopu.news/story/2026-12-28/china-anti-corruption-crackdown-hits-military-local-leaders-ada86c?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-anti-corruption-crackdown-hits-military-local-leaders-ada86c",
+        "summary": "2026年，中国反腐调查触及军队与地方高层；出口和高技术制造业为经济提供支撑，房地产、消费及青年就业仍面临压力。",
+        "publishedAt": "2026-12-28T01:40:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "香港个人数据外泄通报首11个月增逾五成",
+        "url": "https://kaopu.news/story/2026-12-28/hong-kong-data-breach-reports-surge-d55932?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/hong-kong-data-breach-reports-surge-d55932",
+        "summary": "香港公私营机构个人数据外泄事故在2026年前11个月明显增加。",
+        "publishedAt": "2026-12-28T01:39:22.000Z",
+        "stats": null
+      },
+      {
+        "title": "伊朗否认未回应美方直接会谈邀请",
+        "url": "https://kaopu.news/story/2026-12-28/reuters-vance-proposes-direct-iran-talks-0a74eb?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/reuters-vance-proposes-direct-iran-talks-0a74eb",
+        "summary": "伊朗外交部发言人巴加埃12月28日在例行记者会上说，伊朗已明确回复美国提出的直接会谈邀请，否认德黑兰一直未作回应。",
+        "publishedAt": "2026-12-28T01:38:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "中央经济工作会议部署超强厄尔尼诺应对",
+        "url": "https://kaopu.news/story/2026-12-28/china-economic-work-meeting-el-nino-response-c896f8?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/china-economic-work-meeting-el-nino-response-c896f8",
+        "summary": "中央经济工作会议近日提出，做好2027年经济工作要防范重大自然灾害风险，做好超强厄尔尼诺应对，并排查、清除基础设施风险隐患。",
+        "publishedAt": "2026-12-28T01:36:22.000Z",
+        "stats": null
+      },
+      {
+        "title": "兰德报告称美军对伊作战低估弹药需求",
+        "url": "https://kaopu.news/story/2026-12-28/zaobao-rand-report-us-iran-war-failures-7cce71?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-28/zaobao-rand-report-us-iran-war-failures-7cce71",
+        "summary": "据《纽约时报》援引知情人士报道，兰德公司受美国空军空中作战司令部委托撰写的报告认为，美军在对伊朗战争爆发后的前40天严重低估弹药需求，作战筹划、目标识别、通信和战损评估等环节也暴露出问题。",
+        "publishedAt": "2026-12-28T00:45:07.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普称美军空袭摧毁哈瓦那港军事设施",
+        "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
+        "summary": "美军在特朗普下令后，于当地时间12月28日凌晨空袭古巴首都哈瓦那港的军事设施和海军造船厂。",
+        "publishedAt": "2026-12-27T23:40:51.000Z",
+        "stats": null
+      },
+      {
+        "title": "端传媒称克林特·伊斯特伍德已经去世",
+        "url": "https://kaopu.news/story/2026-12-27/initium-reports-clint-eastwood-death-9cc52b?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-27/initium-reports-clint-eastwood-death-9cc52b",
+        "summary": "端传媒称，克林特·伊斯特伍德已经去世，并以《老爷车》结尾他躺入棺材的画面作为回顾起点。",
+        "publishedAt": "2026-12-27T23:40:22.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普拟签行政令禁止美国向索马里汇款",
+        "url": "https://kaopu.news/story/2026-12-27/trump-plans-ban-remittances-somalia-357477?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-27/trump-plans-ban-remittances-somalia-357477",
+        "summary": "美国总统唐纳德·特朗普12月27日在社交媒体表示，他正指示美国政府禁止从美国向索马里汇款，并称将很快通过行政命令全面实施禁令。",
+        "publishedAt": "2026-12-27T21:35:32.000Z",
+        "stats": null
+      },
+      {
+        "title": "中国AI公司扩大华为芯片应用以减少英伟达依赖",
+        "url": "https://kaopu.news/story/2026-12-27/chinese-ai-firms-cut-nvidia-reliance-huawei-chips-c9e080?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-27/chinese-ai-firms-cut-nvidia-reliance-huawei-chips-c9e080",
+        "summary": "DeepSeek、月之暗面等中国人工智能企业正在扩大华为芯片在模型训练和推理中的应用，以降低对英伟达芯片的依赖。",
+        "publishedAt": "2026-12-27T20:35:28.000Z",
+        "stats": null
+      },
+      {
+        "title": "以色列央行行长亚龙宣布辞职并留任至2027年3月",
+        "url": "https://kaopu.news/story/2026-12-27/israel-central-bank-chief-yaron-resigns-8d8342?utm_source=rss&utm_medium=feed",
+        "kind": "article",
+        "nativeId": "https://kaopu.news/story/2026-12-27/israel-central-bank-chief-yaron-resigns-8d8342",
+        "summary": "以色列银行行长阿米尔·亚龙12月27日宣布辞职，并称将按需要留任至2027年3月，为政府任命继任者及完成交接留出时间。",
+        "publishedAt": "2026-12-27T16:37:57.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

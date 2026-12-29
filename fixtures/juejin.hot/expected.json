@@ -1,0 +1,32 @@
+[
+  {
+    "id": "juejin:7300000000000000001",
+    "platform": "juejin",
+    "native_id": "7300000000000000001",
+    "kind": "article",
+    "url": "https://juejin.cn/post/7300000000000000001",
+    "canonical_url": "https://juejin.cn/post/7300000000000000001",
+    "title": "掘金热文一",
+    "summary": "掘金摘要一",
+    "author_name": "作者甲",
+    "stats_json": "{\"views\":12345,\"likes\":678,\"comments\":90,\"hot\":100}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "42d87d605a5303257ab5254aaed87469ddf340f578464ede89a6452223e78916"
+  },
+  {
+    "id": "juejin:7300000000000000002",
+    "platform": "juejin",
+    "native_id": "7300000000000000002",
+    "kind": "article",
+    "url": "https://juejin.cn/post/7300000000000000002",
+    "canonical_url": "https://juejin.cn/post/7300000000000000002",
+    "title": "掘金热文二",
+    "summary": "掘金摘要二",
+    "author_name": "作者乙",
+    "stats_json": "{\"views\":54321,\"likes\":876,\"comments\":65,\"hot\":80}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "8ffeda7586734598f12b513b6041e04accd5e47fbaa5def2fd232293062be363"
+  }
+]

@@ -1,0 +1,5 @@
+# dsh-topicbar — DSH 插件声明
+- insert:
+    - id: topicbar
+      name: dsh-topicbar
+      config: {}

@@ -1,0 +1,10 @@
+{
+  "calls": [
+    {
+      "method": "GET",
+      "url": "https://hn.algolia.com/api/v1/items/46000000",
+      "status": 200,
+      "text": "{\"author\":\"airstrike\",\"children\":[{\"author\":\"exploraz\",\"children\":[{\"author\":\"airstrike\",\"children\":[],\"created_at\":\"2025-11-21T17:52:39.000Z\",\"created_at_i\":1763747559,\"id\":46006849,\"options\":[],\"parent_id\":46004734,\"points\":null,\"story_id\":45997099,\"text\":\"That&#x27;s pretty cool! Makes you wonder who all the other millionaires are\",\"title\":null,\"type\":\"comment\",\"url\":null}],\"created_at\":\"2025-11-21T14:05:15.000Z\",\"created_at_i\":1763733915,\"id\":46004734,\"options\":[],\"parent_id\":46000000,\"points\":null,\"story_id\":45997099,\"text\":\"Unrelated, but your comment is the 46 millionth item by the way.<p><a href=\\\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46000000\\\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46000000</a>\",\"title\":null,\"type\":\"comment\",\"url\":null}],\"created_at\":\"2025-11-21T00:57:21.000Z\",\"created_at_i\":1763686641,\"id\":46000000,\"options\":[],\"parent_id\":45998087,\"points\":null,\"story_id\":45997099,\"text\":\"&gt; So OOP is great for user-interface, because there&#x27;s all kinds of state there (not just the model, but the internal state of the UI element, like the scroll position of a list or the selection range of a text edit).<p>OOP is not better suited for user-interfaces than the alternatives.\",\"title\":null,\"type\":\"comment\",\"url\":null}\n"
+    }
+  ]
+}

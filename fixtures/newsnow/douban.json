@@ -1,0 +1,777 @@
+{
+  "upstream": "douban",
+  "id": "douban.hot",
+  "platform": "douban",
+  "recordedAt": "2026-12-28T17:42:10.794Z",
+  "requests": [
+    {
+      "url": "https://m.douban.com/rexxar/api/v2/subject/recent_hot/movie",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "text": "{\"category\": \"\\u70ed\\u95e8\", \"type\": \"\\u5168\\u90e8\", \"total\": 360, \"items\": [{\"id\": \"37854570\", \"title\": \"\\u4ee5\\u4ed6\\u4eba\\u4e4b\\u540d\", \"pic\": {\"large\": \"https://img9.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2938352566.jpg\", \"normal\": \"https://img9.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2938352566.jpg\"}, \"rating\": {\"count\": 48751, \"max\": 10, \"star_count\": 4.0, \"value\": 8.4}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37854570\", \"card_subtitle\": \"2026 \\/ \\u897f\\u73ed\\u7259 \\/ \\u5267\\u60c5 \\u60ac\\u7591 \\u60ca\\u609a \\u72af\\u7f6a \\/ \\u5965\\u91cc\\u5965\\u5c14\\u00b7\\u4fdd\\u7f57 \\/ \\u7231\\u5fb7\\u534e\\u00b7\\u8d39\\u5c14\\u5357\\u5fb7\\u65af \\u9a6c\\u91cc\\u5965\\u00b7\\u5361\\u8428\\u65af\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37296243\", \"title\": \"\\u514b\\u91cc\\u592b\\u00b7\\u5e03\\u65af\\u7684\\u60ca\\u9669\\u518d\\u5192\\u9669\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2937172632.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2937172632.jpg\"}, \"rating\": {\"count\": 10503, \"max\": 10, \"star_count\": 4.0, \"value\": 7.9}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37296243\", \"card_subtitle\": \"2026 \\/ \\u7f8e\\u56fd \\/ \\u5267\\u60c5 \\u559c\\u5267 \\u60ca\\u609a \\u72af\\u7f6a \\/ \\u5927\\u536b\\u00b7\\u82ac\\u5947 \\/ \\u5e03\\u62c9\\u5fb7\\u00b7\\u76ae\\u7279 \\u4f0a\\u4e3d\\u838e\\u767d\\u00b7\\u5fb7\\u6bd4\\u9f50\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37487792\", \"title\": \"\\u58a8\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2936146369.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2936146369.jpg\"}, \"rating\": {\"count\": 379, \"max\": 10, \"star_count\": 3.5, \"value\": 7.4}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37487792\", \"card_subtitle\": \"2026 \\/ \\u82f1\\u56fd \\u6cd5\\u56fd \\u7f8e\\u56fd \\/ \\u5267\\u60c5 \\u60ca\\u609a \\u4f20\\u8bb0 \\/ \\u4e39\\u5c3c\\u00b7\\u535a\\u4f0a\\u5c14 \\/ \\u6770\\u514b\\u00b7\\u5965\\u5eb7\\u5948\\u5c14 \\u76d6\\u00b7\\u76ae\\u5c14\\u65af\", \"is_new\": true, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37816724\", \"title\": \"\\u4eba\\u751f\\u6765\\u70b9\\u751c\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2937797609.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2937797609.jpg\"}, \"rating\": {\"count\": 782, \"max\": 10, \"star_count\": 3.5, \"value\": 7.0}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37816724\", \"card_subtitle\": \"2026 \\/ \\u7f8e\\u56fd \\/ \\u5267\\u60c5 \\/ \\u5854\\u838e\\u00b7\\u53f2\\u5bc6\\u65af \\/ \\u5854\\u62c9\\u5409\\u00b7P\\u00b7\\u6c49\\u68ee \\u5b89\\u6d01\\u7ebd\\u00b7\\u827e\\u8389\\u4e1d-\\u6cf0\\u52d2\", \"is_new\": true, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"36832881\", \"title\": \"\\u6076\\u672a\\u7720\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2933962659.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2933962659.jpg\"}, \"rating\": {\"count\": 452, \"max\": 10, \"star_count\": 3.0, \"value\": 6.4}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/36832881\", \"card_subtitle\": \"2026 \\/ \\u4e39\\u9ea6 \\u51b0\\u5c9b \\u6cd5\\u7f57\\u7fa4\\u5c9b \\/ \\u5267\\u60c5 \\u7231\\u60c5 \\u6050\\u6016 \\/ Kasper Kalle \\/ \\u57c3\\u6208\\u5c14\\u00b7\\u7ef4\\u5185\\u5fb7 \\u76ae\\u9c81\\u00b7\\u57c3\\u65af\\u8d1d\\u514b\", \"is_new\": true, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"36899714\", \"title\": \"\\u7f57\\u6469\\u884d\\u90a3\\uff1a\\u4f20\\u5947\\u5d1b\\u8d77\", \"pic\": {\"large\": \"https://img9.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2937913304.jpg\", \"normal\": \"https://img9.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2937913304.jpg\"}, \"rating\": {\"count\": 7386, \"max\": 10, \"star_count\": 4.0, \"value\": 8.3}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/36899714\", \"card_subtitle\": \"2026 \\/ \\u5370\\u5ea6 \\/ \\u5267\\u60c5 \\u52a8\\u4f5c \\u5947\\u5e7b \\u5192\\u9669 \\/ \\u6d85\\u63d0\\u00b7\\u8482\\u74e6\\u91cc \\/ \\u5170\\u6bd4\\u5c14\\u00b7\\u5361\\u666e\\u5c14 \\u4e9a\\u4ec0\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"36847425\", \"title\": \"\\u53ef\\u80fd\\u7684\\u7231\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2935488630.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2935488630.jpg\"}, \"rating\": {\"count\": 132930, \"max\": 10, \"star_count\": 4.5, \"value\": 8.6}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/36847425\", \"card_subtitle\": \"2026 \\/ \\u97e9\\u56fd \\/ \\u5267\\u60c5 \\/ \\u674e\\u6ca7\\u4e1c \\/ \\u5168\\u5ea6\\u598d \\u859b\\u666f\\u6c42\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37168181\", \"title\": \"\\u5ce1\\u6e7e\", \"pic\": {\"large\": \"https://img9.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2935830446.jpg\", \"normal\": \"https://img9.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2935830446.jpg\"}, \"rating\": {\"count\": 32281, \"max\": 10, \"star_count\": 4.0, \"value\": 8.0}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37168181\", \"card_subtitle\": \"2026 \\/ \\u7f57\\u9a6c\\u5c3c\\u4e9a \\u6cd5\\u56fd \\u632a\\u5a01 \\u4e39\\u9ea6 \\u82ac\\u5170 \\u745e\\u5178 \\/ \\u5267\\u60c5 \\u60ca\\u609a \\/ \\u514b\\u91cc\\u65af\\u8482\\u5b89\\u00b7\\u8499\\u5409 \\/ \\u585e\\u5df4\\u65af\\u8482\\u5b89\\u00b7\\u65af\\u5766 \\u96f7\\u5a1c\\u7279\\u00b7\\u8d56\\u56e0\\u65af\\u592b\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37154591\", \"title\": \"\\u6ce5\\u9762\\u4eba\", \"pic\": {\"large\": \"https://img2.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2937582871.jpg\", \"normal\": \"https://img2.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2937582871.jpg\"}, \"rating\": {\"count\": 133590, \"max\": 10, \"star_count\": 4.0, \"value\": 7.5}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37154591\", \"card_subtitle\": \"2026 \\/ \\u7f8e\\u56fd \\/ \\u79d1\\u5e7b \\u60ca\\u609a \\u6050\\u6016 \\u72af\\u7f6a \\/ \\u8a79\\u59c6\\u65af\\u00b7\\u74e6\\u7279\\u91d1\\u65af \\/ \\u6c64\\u59c6\\u00b7\\u91cc\\u65af\\u00b7\\u54c8\\u91cc\\u65af \\u5a1c\\u5965\\u7c73\\u00b7\\u963f\\u57fa\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37487816\", \"title\": \"\\u6545\\u571f\", \"pic\": {\"large\": \"https://img9.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2935691855.jpg\", \"normal\": \"https://img9.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2935691855.jpg\"}, \"rating\": {\"count\": 13595, \"max\": 10, \"star_count\": 4.0, \"value\": 7.6}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37487816\", \"card_subtitle\": \"2026 \\/ \\u6ce2\\u5170 \\u5fb7\\u56fd \\u610f\\u5927\\u5229 \\u6cd5\\u56fd \\/ \\u5267\\u60c5 \\u4f20\\u8bb0 \\/ \\u5e15\\u7ef4\\u4e4c\\u00b7\\u5e15\\u592b\\u5229\\u79d1\\u592b\\u65af\\u57fa \\/ \\u6851\\u5fb7\\u62c9\\u00b7\\u60e0\\u52d2 \\u6c49\\u65af\\u00b7\\u9f50\\u65bd\\u52d2\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37100986\", \"title\": \"\\u7eb8\\u8001\\u864e\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2936024907.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2936024907.jpg\"}, \"rating\": {\"count\": 6094, \"max\": 10, \"star_count\": 3.5, \"value\": 6.7}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37100986\", \"card_subtitle\": \"2026 \\/ \\u7f8e\\u56fd \\u6ce2\\u5170 \\u610f\\u5927\\u5229 \\u6cd5\\u56fd \\u82f1\\u56fd \\u5361\\u5854\\u5c14 \\u585e\\u6d66\\u8def\\u65af \\/ \\u5267\\u60c5 \\u60ca\\u609a \\u72af\\u7f6a \\/ \\u8a79\\u59c6\\u65af\\u00b7\\u683c\\u96f7 \\/ \\u4e9a\\u5f53\\u00b7\\u5fb7\\u8d56\\u5f17 \\u8fc8\\u5c14\\u65af\\u00b7\\u7279\\u52d2\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"35524329\", \"title\": \"\\u6234\\u9ad8\\u4e50\\u4e4b\\u6218\\uff1a\\u6dec\\u70bc\\u65f6\\u4ee3\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2938023287.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2938023287.jpg\"}, \"rating\": {\"count\": 9054, \"max\": 10, \"star_count\": 4.0, \"value\": 7.7}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/35524329\", \"card_subtitle\": \"2026 \\/ \\u6cd5\\u56fd \\/ \\u5267\\u60c5 \\u4f20\\u8bb0 \\u5386\\u53f2 \\u6218\\u4e89 \\/ \\u5b89\\u4e1c\\u00b7\\u9c8d\\u5fb7\\u91cc \\/ \\u897f\\u8499\\u00b7\\u963f\\u5e03\\u5361\\u745e\\u5b89 \\u897f\\u8499\\u00b7\\u62c9\\u585e\\u5c14\\u00b7\\u6bd4\\u5c14\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"38208000\", \"title\": \"\\u65e0\\u5904\\u5b89\\u653e\\u6211\\u7684\\u53cc\\u773c\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2936863130.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2936863130.jpg\"}, \"rating\": {\"count\": 3915, \"max\": 10, \"star_count\": 4.0, \"value\": 7.7}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/38208000\", \"card_subtitle\": \"2026 \\/ \\u97e9\\u56fd \\/ \\u5267\\u60c5 \\/ \\u6d2a\\u5e38\\u79c0 \\/ \\u91d1\\u654f\\u559c \\u5d14\\u660e\\u5409\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37425898\", \"title\": \"\\u51b7\\u85cf\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2932202422.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2932202422.jpg\"}, \"rating\": {\"count\": 3642, \"max\": 10, \"star_count\": 3.0, \"value\": 6.5}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37425898\", \"card_subtitle\": \"2026 \\/ \\u65e5\\u672c \\/ \\u6050\\u6016 \\/ \\u5ca9\\u5d0e\\u88d5\\u4ecb \\/ \\u67d3\\u8c37\\u5c06\\u592a \\u5510\\u7530\\u82f1\\u91cc\\u4f73\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37342630\", \"title\": \"\\u7a81\\u5982\\u5176\\u6765\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2931445409.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2931445409.jpg\"}, \"rating\": {\"count\": 15767, \"max\": 10, \"star_count\": 4.0, \"value\": 7.7}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37342630\", \"card_subtitle\": \"2026 \\/ \\u6cd5\\u56fd \\u65e5\\u672c \\u5fb7\\u56fd \\u6bd4\\u5229\\u65f6 \\/ \\u5267\\u60c5 \\/ \\u6ee8\\u53e3\\u9f99\\u4ecb \\/ \\u7ef4\\u5c14\\u65e5\\u59ae\\u00b7\\u57c3\\u83f2\\u62c9 \\u5188\\u672c\\u591a\\u7eea\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"36618556\", \"title\": \"\\u7f16\\u4e2a\\u4e08\\u592b\", \"pic\": {\"large\": \"https://img9.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2937802985.jpg\", \"normal\": \"https://img9.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2937802985.jpg\"}, \"rating\": {\"count\": 13855, \"max\": 10, \"star_count\": 3.5, \"value\": 7.4}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/36618556\", \"card_subtitle\": \"2026 \\/ \\u7f8e\\u56fd \\u82f1\\u56fd \\/ \\u5267\\u60c5 \\u7231\\u60c5 \\u5947\\u5e7b \\/ \\u57c3\\u8389\\u8bfa\\u00b7\\u5a01\\u5c14\\u900a \\u4e9a\\u5386\\u514b\\u65af\\u00b7\\u4f11\\u65af\\u987f\\u00b7\\u8d39\\u5e0c\\u5c14 \\/ \\u5965\\u5229\\u7ef4\\u5a05\\u00b7\\u79d1\\u5c14\\u66fc \\u4e9a\\u5386\\u5c71\\u5927\\u00b7\\u65af\\u5361\\u65af\\u52a0\\u5fb7\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"35807331\", \"title\": \"\\u96f7\\u00b7\\u53e4\\u6069\\uff1a\\u9ed1\\u6697\\u661f\\u57ce\", \"pic\": {\"large\": \"https://img9.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2938412184.jpg\", \"normal\": \"https://img9.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2938412184.jpg\"}, \"rating\": {\"count\": 2715, \"max\": 10, \"star_count\": 3.5, \"value\": 7.3}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/35807331\", \"card_subtitle\": \"2026 \\/ \\u7f8e\\u56fd \\u52a0\\u62ff\\u5927 \\u897f\\u73ed\\u7259 \\/ \\u559c\\u5267 \\u52a8\\u4f5c \\u79d1\\u5e7b \\u52a8\\u753b \\u60ac\\u7591 \\u5bb6\\u5ead \\u72af\\u7f6a \\u5192\\u9669 \\/ \\u5e03\\u62c9\\u5fb7\\u00b7\\u4f2f\\u5fb7 \\/ \\u5c71\\u59c6\\u00b7\\u6d1b\\u514b\\u5a01\\u5c14 \\u65af\\u5609\\u4e3d\\u00b7\\u7ea6\\u7ff0\\u900a\", \"is_new\": true, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"37824195\", \"title\": \"\\u75af\\u4e86\\uff01\\u6211\\u5973\\u53cb\\u662f\\u5973\\u6027\\u4e3b\\u4e49\\u8005\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2937986758.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2937986758.jpg\"}, \"rating\": {\"count\": 9304, \"max\": 10, \"star_count\": 3.5, \"value\": 6.8}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/37824195\", \"card_subtitle\": \"2026 \\/ \\u65e5\\u672c \\/ \\u5267\\u60c5 \\/ \\u5c0f\\u6797\\u542f\\u4e00 \\/ \\u6c38\\u91ce\\u82bd\\u90c1 \\u6728\\u6237\\u5927\\u5723\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"23788377\", \"title\": \"\\u529f\\u592b\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2928817567.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2928817567.jpg\"}, \"rating\": {\"count\": 3675, \"max\": 10, \"star_count\": 3.0, \"value\": 5.5}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/23788377\", \"card_subtitle\": \"2026 \\/ \\u4e2d\\u56fd\\u53f0\\u6e7e \\/ \\u559c\\u5267 \\u52a8\\u4f5c \\u5947\\u5e7b \\/ \\u4e5d\\u628a\\u5200 \\/ \\u6234\\u7acb\\u5fcd \\u67ef\\u9707\\u4e1c\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}, {\"id\": \"35322132\", \"title\": \"\\u7f57\\u65af\", \"pic\": {\"large\": \"https://img3.doubanio.com\\/view\\/photo\\/m_ratio_poster\\/public\\/p2935294362.jpg\", \"normal\": \"https://img3.doubanio.com\\/view\\/photo\\/s_ratio_poster\\/public\\/p2935294362.jpg\"}, \"rating\": {\"count\": 33723, \"max\": 10, \"star_count\": 4.0, \"value\": 8.5}, \"uri\": \"douban:\\/\\/douban.com\\/movie\\/35322132\", \"card_subtitle\": \"2026 \\/ \\u5965\\u5730\\u5229 \\u5fb7\\u56fd \\/ \\u5267\\u60c5 \\/ \\u9a6c\\u5e93\\u65af\\u00b7\\u65bd\\u83b1\\u6cfd \\/ \\u6851\\u5fb7\\u62c9\\u00b7\\u60e0\\u52d2 \\u5361\\u6d1b\\u00b7\\u5e03\\u52b3\\u6069\", \"is_new\": false, \"episodes_info\": \"\", \"type\": \"movie\"}], \"tags\": [{\"title\": \"\\u70ed\\u95e8\\u7535\\u5f71\", \"category\": \"\\u70ed\\u95e8\", \"selected\": true, \"types\": [{\"title\": \"\\u5168\\u90e8\", \"type\": \"\\u5168\\u90e8\", \"selected\": true}, {\"title\": \"\\u534e\\u8bed\", \"type\": \"\\u534e\\u8bed\", \"selected\": false}, {\"title\": \"\\u6b27\\u7f8e\", \"type\": \"\\u6b27\\u7f8e\", \"selected\": false}, {\"title\": \"\\u97e9\\u56fd\", \"type\": \"\\u97e9\\u56fd\", \"selected\": false}, {\"title\": \"\\u65e5\\u672c\", \"type\": \"\\u65e5\\u672c\", \"selected\": false}]}, {\"title\": \"\\u6700\\u65b0\\u7535\\u5f71\", \"category\": \"\\u6700\\u65b0\", \"selected\": false, \"types\": [{\"title\": \"\\u5168\\u90e8\", \"type\": \"\\u5168\\u90e8\", \"selected\": false}, {\"title\": \"\\u534e\\u8bed\", \"type\": \"\\u534e\\u8bed\", \"selected\": false}, {\"title\": \"\\u6b27\\u7f8e\", \"type\": \"\\u6b27\\u7f8e\", \"selected\": false}, {\"title\": \"\\u97e9\\u56fd\", \"type\": \"\\u97e9\\u56fd\", \"selected\": false}, {\"title\": \"\\u65e5\\u672c\", \"type\": \"\\u65e5\\u672c\", \"selected\": false}]}, {\"title\": \"\\u8c46\\u74e3\\u9ad8\\u5206\", \"category\": \"\\u8c46\\u74e3\\u9ad8\\u5206\", \"selected\": false, \"types\": [{\"title\": \"\\u5168\\u90e8\", \"type\": \"\\u5168\\u90e8\", \"selected\": false}, {\"title\": \"\\u534e\\u8bed\", \"type\": \"\\u534e\\u8bed\", \"selected\": false}, {\"title\": \"\\u6b27\\u7f8e\", \"type\": \"\\u6b27\\u7f8e\", \"selected\": false}, {\"title\": \"\\u97e9\\u56fd\", \"type\": \"\\u97e9\\u56fd\", \"selected\": false}, {\"title\": \"\\u65e5\\u672c\", \"type\": \"\\u65e5\\u672c\", \"selected\": false}]}, {\"title\": \"\\u51b7\\u95e8\\u4f73\\u7247\", \"category\": \"\\u51b7\\u95e8\\u4f73\\u7247\", \"selected\": false, \"types\": [{\"title\": \"\\u5168\\u90e8\", \"type\": \"\\u5168\\u90e8\", \"selected\": false}, {\"title\": \"\\u534e\\u8bed\", \"type\": \"\\u534e\\u8bed\", \"selected\": false}, {\"title\": \"\\u6b27\\u7f8e\", \"type\": \"\\u6b27\\u7f8e\", \"selected\": false}, {\"title\": \"\\u97e9\\u56fd\", \"type\": \"\\u97e9\\u56fd\", \"selected\": false}, {\"title\": \"\\u65e5\\u672c\", \"type\": \"\\u65e5\\u672c\", \"selected\": false}]}], \"recommend_tags\": [{\"title\": \"\\u70ed\\u95e8\", \"category\": \"\\u70ed\\u95e8\", \"type\": \"\\u5168\\u90e8\", \"selected\": true}, {\"title\": \"\\u6700\\u65b0\", \"category\": \"\\u6700\\u65b0\", \"type\": \"\\u5168\\u90e8\", \"selected\": false}, {\"title\": \"\\u8c46\\u74e3\\u9ad8\\u5206\", \"category\": \"\\u8c46\\u74e3\\u9ad8\\u5206\", \"type\": \"\\u5168\\u90e8\", \"selected\": false}, {\"title\": \"\\u51b7\\u95e8\\u4f73\\u7247\", \"category\": \"\\u51b7\\u95e8\\u4f73\\u7247\", \"type\": \"\\u5168\\u90e8\", \"selected\": false}, {\"title\": \"\\u534e\\u8bed\", \"category\": \"\\u70ed\\u95e8\", \"type\": \"\\u534e\\u8bed\", \"selected\": false}, {\"title\": \"\\u6b27\\u7f8e\", \"category\": \"\\u70ed\\u95e8\", \"type\": \"\\u6b27\\u7f8e\", \"selected\": false}, {\"title\": \"\\u97e9\\u56fd\", \"category\": \"\\u70ed\\u95e8\", \"type\": \"\\u97e9\\u56fd\", \"selected\": false}, {\"title\": \"\\u65e5\\u672c\", \"category\": \"\\u70ed\\u95e8\", \"type\": \"\\u65e5\\u672c\", \"selected\": false}]}",
+      "json": {
+        "category": "热门",
+        "type": "全部",
+        "total": 360,
+        "items": [
+          {
+            "id": "37854570",
+            "title": "以他人之名",
+            "pic": {
+              "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.jpg",
+              "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938352566.jpg"
+            },
+            "rating": {
+              "count": 48751,
+              "max": 10,
+              "star_count": 4,
+              "value": 8.4
+            },
+            "uri": "douban://douban.com/movie/37854570",
+            "card_subtitle": "2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37296243",
+            "title": "克里夫·布斯的惊险再冒险",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937172632.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937172632.jpg"
+            },
+            "rating": {
+              "count": 10503,
+              "max": 10,
+              "star_count": 4,
+              "value": 7.9
+            },
+            "uri": "douban://douban.com/movie/37296243",
+            "card_subtitle": "2026 / 美国 / 剧情 喜剧 惊悚 犯罪 / 大卫·芬奇 / 布拉德·皮特 伊丽莎白·德比齐",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37487792",
+            "title": "墨",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936146369.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936146369.jpg"
+            },
+            "rating": {
+              "count": 379,
+              "max": 10,
+              "star_count": 3.5,
+              "value": 7.4
+            },
+            "uri": "douban://douban.com/movie/37487792",
+            "card_subtitle": "2026 / 英国 法国 美国 / 剧情 惊悚 传记 / 丹尼·博伊尔 / 杰克·奥康奈尔 盖·皮尔斯",
+            "is_new": true,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37816724",
+            "title": "人生来点甜",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937797609.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937797609.jpg"
+            },
+            "rating": {
+              "count": 782,
+              "max": 10,
+              "star_count": 3.5,
+              "value": 7
+            },
+            "uri": "douban://douban.com/movie/37816724",
+            "card_subtitle": "2026 / 美国 / 剧情 / 塔莎·史密斯 / 塔拉吉·P·汉森 安洁纽·艾莉丝-泰勒",
+            "is_new": true,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "36832881",
+            "title": "恶未眠",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2933962659.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933962659.jpg"
+            },
+            "rating": {
+              "count": 452,
+              "max": 10,
+              "star_count": 3,
+              "value": 6.4
+            },
+            "uri": "douban://douban.com/movie/36832881",
+            "card_subtitle": "2026 / 丹麦 冰岛 法罗群岛 / 剧情 爱情 恐怖 / Kasper Kalle / 埃戈尔·维内德 皮鲁·埃斯贝克",
+            "is_new": true,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "36899714",
+            "title": "罗摩衍那：传奇崛起",
+            "pic": {
+              "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937913304.jpg",
+              "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937913304.jpg"
+            },
+            "rating": {
+              "count": 7386,
+              "max": 10,
+              "star_count": 4,
+              "value": 8.3
+            },
+            "uri": "douban://douban.com/movie/36899714",
+            "card_subtitle": "2026 / 印度 / 剧情 动作 奇幻 冒险 / 涅提·蒂瓦里 / 兰比尔·卡普尔 亚什",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "36847425",
+            "title": "可能的爱",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935488630.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.jpg"
+            },
+            "rating": {
+              "count": 132930,
+              "max": 10,
+              "star_count": 4.5,
+              "value": 8.6
+            },
+            "uri": "douban://douban.com/movie/36847425",
+            "card_subtitle": "2026 / 韩国 / 剧情 / 李沧东 / 全度妍 薛景求",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37168181",
+            "title": "峡湾",
+            "pic": {
+              "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.jpg",
+              "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935830446.jpg"
+            },
+            "rating": {
+              "count": 32281,
+              "max": 10,
+              "star_count": 4,
+              "value": 8
+            },
+            "uri": "douban://douban.com/movie/37168181",
+            "card_subtitle": "2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37154591",
+            "title": "泥面人",
+            "pic": {
+              "large": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937582871.jpg",
+              "normal": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937582871.jpg"
+            },
+            "rating": {
+              "count": 133590,
+              "max": 10,
+              "star_count": 4,
+              "value": 7.5
+            },
+            "uri": "douban://douban.com/movie/37154591",
+            "card_subtitle": "2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37487816",
+            "title": "故土",
+            "pic": {
+              "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935691855.jpg",
+              "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935691855.jpg"
+            },
+            "rating": {
+              "count": 13595,
+              "max": 10,
+              "star_count": 4,
+              "value": 7.6
+            },
+            "uri": "douban://douban.com/movie/37487816",
+            "card_subtitle": "2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37100986",
+            "title": "纸老虎",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936024907.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936024907.jpg"
+            },
+            "rating": {
+              "count": 6094,
+              "max": 10,
+              "star_count": 3.5,
+              "value": 6.7
+            },
+            "uri": "douban://douban.com/movie/37100986",
+            "card_subtitle": "2026 / 美国 波兰 意大利 法国 英国 卡塔尔 塞浦路斯 / 剧情 惊悚 犯罪 / 詹姆斯·格雷 / 亚当·德赖弗 迈尔斯·特勒",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "35524329",
+            "title": "戴高乐之战：淬炼时代",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938023287.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938023287.jpg"
+            },
+            "rating": {
+              "count": 9054,
+              "max": 10,
+              "star_count": 4,
+              "value": 7.7
+            },
+            "uri": "douban://douban.com/movie/35524329",
+            "card_subtitle": "2026 / 法国 / 剧情 传记 历史 战争 / 安东·鲍德里 / 西蒙·阿布卡瑞安 西蒙·拉塞尔·比尔",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "38208000",
+            "title": "无处安放我的双眼",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936863130.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936863130.jpg"
+            },
+            "rating": {
+              "count": 3915,
+              "max": 10,
+              "star_count": 4,
+              "value": 7.7
+            },
+            "uri": "douban://douban.com/movie/38208000",
+            "card_subtitle": "2026 / 韩国 / 剧情 / 洪常秀 / 金敏喜 崔明吉",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37425898",
+            "title": "冷藏",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2932202422.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932202422.jpg"
+            },
+            "rating": {
+              "count": 3642,
+              "max": 10,
+              "star_count": 3,
+              "value": 6.5
+            },
+            "uri": "douban://douban.com/movie/37425898",
+            "card_subtitle": "2026 / 日本 / 恐怖 / 岩崎裕介 / 染谷将太 唐田英里佳",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37342630",
+            "title": "突如其来",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2931445409.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931445409.jpg"
+            },
+            "rating": {
+              "count": 15767,
+              "max": 10,
+              "star_count": 4,
+              "value": 7.7
+            },
+            "uri": "douban://douban.com/movie/37342630",
+            "card_subtitle": "2026 / 法国 日本 德国 比利时 / 剧情 / 滨口龙介 / 维尔日妮·埃菲拉 冈本多绪",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "36618556",
+            "title": "编个丈夫",
+            "pic": {
+              "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937802985.jpg",
+              "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937802985.jpg"
+            },
+            "rating": {
+              "count": 13855,
+              "max": 10,
+              "star_count": 3.5,
+              "value": 7.4
+            },
+            "uri": "douban://douban.com/movie/36618556",
+            "card_subtitle": "2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "35807331",
+            "title": "雷·古恩：黑暗星城",
+            "pic": {
+              "large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938412184.jpg",
+              "normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938412184.jpg"
+            },
+            "rating": {
+              "count": 2715,
+              "max": 10,
+              "star_count": 3.5,
+              "value": 7.3
+            },
+            "uri": "douban://douban.com/movie/35807331",
+            "card_subtitle": "2026 / 美国 加拿大 西班牙 / 喜剧 动作 科幻 动画 悬疑 家庭 犯罪 冒险 / 布拉德·伯德 / 山姆·洛克威尔 斯嘉丽·约翰逊",
+            "is_new": true,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "37824195",
+            "title": "疯了！我女友是女性主义者",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937986758.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937986758.jpg"
+            },
+            "rating": {
+              "count": 9304,
+              "max": 10,
+              "star_count": 3.5,
+              "value": 6.8
+            },
+            "uri": "douban://douban.com/movie/37824195",
+            "card_subtitle": "2026 / 日本 / 剧情 / 小林启一 / 永野芽郁 木户大圣",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "23788377",
+            "title": "功夫",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2928817567.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928817567.jpg"
+            },
+            "rating": {
+              "count": 3675,
+              "max": 10,
+              "star_count": 3,
+              "value": 5.5
+            },
+            "uri": "douban://douban.com/movie/23788377",
+            "card_subtitle": "2026 / 中国台湾 / 喜剧 动作 奇幻 / 九把刀 / 戴立忍 柯震东",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          },
+          {
+            "id": "35322132",
+            "title": "罗斯",
+            "pic": {
+              "large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935294362.jpg",
+              "normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935294362.jpg"
+            },
+            "rating": {
+              "count": 33723,
+              "max": 10,
+              "star_count": 4,
+              "value": 8.5
+            },
+            "uri": "douban://douban.com/movie/35322132",
+            "card_subtitle": "2026 / 奥地利 德国 / 剧情 / 马库斯·施莱泽 / 桑德拉·惠勒 卡洛·布劳恩",
+            "is_new": false,
+            "episodes_info": "",
+            "type": "movie"
+          }
+        ],
+        "tags": [
+          {
+            "title": "热门电影",
+            "category": "热门",
+            "selected": true,
+            "types": [
+              {
+                "title": "全部",
+                "type": "全部",
+                "selected": true
+              },
+              {
+                "title": "华语",
+                "type": "华语",
+                "selected": false
+              },
+              {
+                "title": "欧美",
+                "type": "欧美",
+                "selected": false
+              },
+              {
+                "title": "韩国",
+                "type": "韩国",
+                "selected": false
+              },
+              {
+                "title": "日本",
+                "type": "日本",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "title": "最新电影",
+            "category": "最新",
+            "selected": false,
+            "types": [
+              {
+                "title": "全部",
+                "type": "全部",
+                "selected": false
+              },
+              {
+                "title": "华语",
+                "type": "华语",
+                "selected": false
+              },
+              {
+                "title": "欧美",
+                "type": "欧美",
+                "selected": false
+              },
+              {
+                "title": "韩国",
+                "type": "韩国",
+                "selected": false
+              },
+              {
+                "title": "日本",
+                "type": "日本",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "title": "豆瓣高分",
+            "category": "豆瓣高分",
+            "selected": false,
+            "types": [
+              {
+                "title": "全部",
+                "type": "全部",
+                "selected": false
+              },
+              {
+                "title": "华语",
+                "type": "华语",
+                "selected": false
+              },
+              {
+                "title": "欧美",
+                "type": "欧美",
+                "selected": false
+              },
+              {
+                "title": "韩国",
+                "type": "韩国",
+                "selected": false
+              },
+              {
+                "title": "日本",
+                "type": "日本",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "title": "冷门佳片",
+            "category": "冷门佳片",
+            "selected": false,
+            "types": [
+              {
+                "title": "全部",
+                "type": "全部",
+                "selected": false
+              },
+              {
+                "title": "华语",
+                "type": "华语",
+                "selected": false
+              },
+              {
+                "title": "欧美",
+                "type": "欧美",
+                "selected": false
+              },
+              {
+                "title": "韩国",
+                "type": "韩国",
+                "selected": false
+              },
+              {
+                "title": "日本",
+                "type": "日本",
+                "selected": false
+              }
+            ]
+          }
+        ],
+        "recommend_tags": [
+          {
+            "title": "热门",
+            "category": "热门",
+            "type": "全部",
+            "selected": true
+          },
+          {
+            "title": "最新",
+            "category": "最新",
+            "type": "全部",
+            "selected": false
+          },
+          {
+            "title": "豆瓣高分",
+            "category": "豆瓣高分",
+            "type": "全部",
+            "selected": false
+          },
+          {
+            "title": "冷门佳片",
+            "category": "冷门佳片",
+            "type": "全部",
+            "selected": false
+          },
+          {
+            "title": "华语",
+            "category": "热门",
+            "type": "华语",
+            "selected": false
+          },
+          {
+            "title": "欧美",
+            "category": "热门",
+            "type": "欧美",
+            "selected": false
+          },
+          {
+            "title": "韩国",
+            "category": "热门",
+            "type": "韩国",
+            "selected": false
+          },
+          {
+            "title": "日本",
+            "category": "热门",
+            "type": "日本",
+            "selected": false
+          }
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "count": 20,
+    "rows": 20,
+    "uniqueUrls": 20,
+    "uniqueIds": 20,
+    "first": {
+      "title": "以他人之名",
+      "url": "https://movie.douban.com/subject/37854570",
+      "nativeId": "37854570"
+    },
+    "items": [
+      {
+        "title": "以他人之名",
+        "url": "https://movie.douban.com/subject/37854570",
+        "kind": "article",
+        "nativeId": "37854570",
+        "summary": "2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "克里夫·布斯的惊险再冒险",
+        "url": "https://movie.douban.com/subject/37296243",
+        "kind": "article",
+        "nativeId": "37296243",
+        "summary": "2026 / 美国 / 剧情 喜剧 惊悚 犯罪 / 大卫·芬奇 / 布拉德·皮特 伊丽莎白·德比齐",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "墨",
+        "url": "https://movie.douban.com/subject/37487792",
+        "kind": "article",
+        "nativeId": "37487792",
+        "summary": "2026 / 英国 法国 美国 / 剧情 惊悚 传记 / 丹尼·博伊尔 / 杰克·奥康奈尔 盖·皮尔斯",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "人生来点甜",
+        "url": "https://movie.douban.com/subject/37816724",
+        "kind": "article",
+        "nativeId": "37816724",
+        "summary": "2026 / 美国 / 剧情 / 塔莎·史密斯 / 塔拉吉·P·汉森 安洁纽·艾莉丝-泰勒",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "恶未眠",
+        "url": "https://movie.douban.com/subject/36832881",
+        "kind": "article",
+        "nativeId": "36832881",
+        "summary": "2026 / 丹麦 冰岛 法罗群岛 / 剧情 爱情 恐怖 / Kasper Kalle / 埃戈尔·维内德 皮鲁·埃斯贝克",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "罗摩衍那：传奇崛起",
+        "url": "https://movie.douban.com/subject/36899714",
+        "kind": "article",
+        "nativeId": "36899714",
+        "summary": "2026 / 印度 / 剧情 动作 奇幻 冒险 / 涅提·蒂瓦里 / 兰比尔·卡普尔 亚什",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "可能的爱",
+        "url": "https://movie.douban.com/subject/36847425",
+        "kind": "article",
+        "nativeId": "36847425",
+        "summary": "2026 / 韩国 / 剧情 / 李沧东 / 全度妍 薛景求",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "峡湾",
+        "url": "https://movie.douban.com/subject/37168181",
+        "kind": "article",
+        "nativeId": "37168181",
+        "summary": "2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "泥面人",
+        "url": "https://movie.douban.com/subject/37154591",
+        "kind": "article",
+        "nativeId": "37154591",
+        "summary": "2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "故土",
+        "url": "https://movie.douban.com/subject/37487816",
+        "kind": "article",
+        "nativeId": "37487816",
+        "summary": "2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "纸老虎",
+        "url": "https://movie.douban.com/subject/37100986",
+        "kind": "article",
+        "nativeId": "37100986",
+        "summary": "2026 / 美国 波兰 意大利 法国 英国 卡塔尔 塞浦路斯 / 剧情 惊悚 犯罪 / 詹姆斯·格雷 / 亚当·德赖弗 迈尔斯·特勒",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "戴高乐之战：淬炼时代",
+        "url": "https://movie.douban.com/subject/35524329",
+        "kind": "article",
+        "nativeId": "35524329",
+        "summary": "2026 / 法国 / 剧情 传记 历史 战争 / 安东·鲍德里 / 西蒙·阿布卡瑞安 西蒙·拉塞尔·比尔",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "无处安放我的双眼",
+        "url": "https://movie.douban.com/subject/38208000",
+        "kind": "article",
+        "nativeId": "38208000",
+        "summary": "2026 / 韩国 / 剧情 / 洪常秀 / 金敏喜 崔明吉",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "冷藏",
+        "url": "https://movie.douban.com/subject/37425898",
+        "kind": "article",
+        "nativeId": "37425898",
+        "summary": "2026 / 日本 / 恐怖 / 岩崎裕介 / 染谷将太 唐田英里佳",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "突如其来",
+        "url": "https://movie.douban.com/subject/37342630",
+        "kind": "article",
+        "nativeId": "37342630",
+        "summary": "2026 / 法国 日本 德国 比利时 / 剧情 / 滨口龙介 / 维尔日妮·埃菲拉 冈本多绪",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "编个丈夫",
+        "url": "https://movie.douban.com/subject/36618556",
+        "kind": "article",
+        "nativeId": "36618556",
+        "summary": "2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "雷·古恩：黑暗星城",
+        "url": "https://movie.douban.com/subject/35807331",
+        "kind": "article",
+        "nativeId": "35807331",
+        "summary": "2026 / 美国 加拿大 西班牙 / 喜剧 动作 科幻 动画 悬疑 家庭 犯罪 冒险 / 布拉德·伯德 / 山姆·洛克威尔 斯嘉丽·约翰逊",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "疯了！我女友是女性主义者",
+        "url": "https://movie.douban.com/subject/37824195",
+        "kind": "article",
+        "nativeId": "37824195",
+        "summary": "2026 / 日本 / 剧情 / 小林启一 / 永野芽郁 木户大圣",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "功夫",
+        "url": "https://movie.douban.com/subject/23788377",
+        "kind": "article",
+        "nativeId": "23788377",
+        "summary": "2026 / 中国台湾 / 喜剧 动作 奇幻 / 九把刀 / 戴立忍 柯震东",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "罗斯",
+        "url": "https://movie.douban.com/subject/35322132",
+        "kind": "article",
+        "nativeId": "35322132",
+        "summary": "2026 / 奥地利 德国 / 剧情 / 马库斯·施莱泽 / 桑德拉·惠勒 卡洛·布劳恩",
+        "publishedAt": null,
+        "stats": null
+      }
+    ]
+  }
+}

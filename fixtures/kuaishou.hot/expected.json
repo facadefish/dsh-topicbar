@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kuaishou:3xabc123",
+    "platform": "kuaishou",
+    "native_id": "3xabc123",
+    "kind": "video",
+    "url": "https://www.kuaishou.com/short-video/3xabc123",
+    "canonical_url": "https://www.kuaishou.com/short-video/3xabc123",
+    "title": "快手热榜一",
+    "summary": "",
+    "author_name": null,
+    "stats_json": "{\"views\":12345000}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "9f7aa6f115f540172bf17c429ba91d4a3fdce6dea2707c32f5dd0b669a081848"
+  },
+  {
+    "id": "kuaishou:3xdef456",
+    "platform": "kuaishou",
+    "native_id": "3xdef456",
+    "kind": "video",
+    "url": "https://www.kuaishou.com/short-video/3xdef456",
+    "canonical_url": "https://www.kuaishou.com/short-video/3xdef456",
+    "title": "快手热榜二",
+    "summary": "",
+    "author_name": null,
+    "stats_json": "{\"views\":9876000}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "fb298d95c7b667025cf86cae1b37146ffce9cc807e857047b761f4795ed8507e"
+  }
+]

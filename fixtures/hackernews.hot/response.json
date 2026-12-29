@@ -1,0 +1,6 @@
+{
+  "hits": [
+    { "objectID": "39000001", "url": "https://example.com/hn1", "title": "HN Story One", "author": "alice", "created_at_i": 1735689600, "points": 123, "num_comments": 45 },
+    { "objectID": "39000002", "url": "", "title": "HN Story Two", "author": "bob", "created_at_i": 1735776000, "points": 456, "num_comments": 67 }
+  ]
+}

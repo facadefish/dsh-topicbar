@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hackernews:47340079",
+    "platform": "hackernews",
+    "native_id": "47340079",
+    "kind": "article",
+    "url": "https://news.ycombinator.com/newsguidelines.html#generated",
+    "canonical_url": "https://news.ycombinator.com/newsguidelines.html",
+    "title": "Don't post generated/AI-edited comments. HN is for conversation between humans",
+    "summary": null,
+    "author_name": "usefulposter",
+    "stats_json": "{\"views\":4229,\"comments\":1668}",
+    "published_at": "2026-03-11T19:29:29.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "d512330da1e06b690adec6890681093d9cab68874f167863385a638442a2007e"
+  },
+  {
+    "id": "hackernews:39526057",
+    "platform": "hackernews",
+    "native_id": "39526057",
+    "kind": "article",
+    "url": "https://ciechanow.ski/airfoil/",
+    "canonical_url": "https://ciechanow.ski/airfoil",
+    "title": "Airfoil",
+    "summary": null,
+    "author_name": "todsacerdoti",
+    "stats_json": "{\"views\":2544,\"comments\":296}",
+    "published_at": "2024-02-27T16:32:49.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "e872755a3c4c18a658caa27bd7da4c121d96c994ab775af7ab08ff1c6752638f"
+  }
+]

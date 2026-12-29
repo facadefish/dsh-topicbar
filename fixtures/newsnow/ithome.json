@@ -1,0 +1,445 @@
+{
+  "upstream": "ithome",
+  "id": "ithome.hot",
+  "platform": "ithome",
+  "recordedAt": "2026-12-28T17:41:47.841Z",
+  "requests": [
+    {
+      "url": "https://www.ithome.com/list/",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "text": "\r\n<!doctype html>\r\n<html lang=\"zh-cn\" >\r\n<head>\r\n    <meta charset=\"utf-8\" />\r\n    <title>IT之家滚动新闻</title>\r\n    <meta name=\"description\" />\r\n    <meta name=\"keywords\" />\r\n    <meta http-equiv=\"pragma\" content=\"no-cache\">\r\n    <meta http-equiv=\"Cache-Control\" content=\"no-cache, must-revalidate\">\r\n    <meta http-equiv=\"expires\" content=\"0\">\r\n    <meta name=\"format-detection\" content=\"telephone=no\" />\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge,chrome=1\">\r\n    \r\n    <link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS 2.0\" href=\"https://www.ithome.com/rss/\" />\r\n            <link href=\"//www.ithome.com/css/site.min.css?v=2.26.23021315\" rel=\"stylesheet\" type=\"text/css\" />\r\n    <link rel=\"icon\" href=\"//www.ithome.com/favicon.ico\" mce_href=\"//www.ithome.com/favicon.ico\" type=\"image/x-icon\" />\r\n    <link rel=\"shortcut icon\" href=\"//www.ithome.com/favicon.ico\" />\r\n    <link rel=\"apple-touch-icon\" href=\"/img/t.png\" />\r\n    \r\n        <link href=\"/css/list.min.css?v=2.23.200814\" rel=\"stylesheet\" type=\"text/css\" />\r\n    \r\n    <link href=\"//dat.ruanmei.com/lib/login.min.css\" type=\"text/css\" rel=\"stylesheet\">\r\n        <script src=\"//img.ithome.com/file/js/ua.min.js?v=2.2.26091001\" type=\"text/javascript\"></script>\r\n    <script src=\"https://s4.zstatic.net/ajax/libs/jquery/3.4.0/jquery.min.js\"></script>\r\n    <script>(window.jQuery || document.write(\"<script src='https:\\/\\/img.ruanmei.com\\/btd\\/cdn\\/expire-1-w\\/jquery\\/3.4.0\\/jquery.min.js'><\\/script>\"));</script>\r\n\r\n</head>\r\n<body class=\"\">\r\n    <div id=\"top\">\r\n        <div class=\"bb\">\r\n            <a href=\"https://www.ithome.com\" id=\"logo\"></a>\r\n            <a href=\"https://img.ithome.com/app/songs/index.html\" id=\"music\" target=\"_blank\"></a>\r\n            <div class=\"m-menu\"><span></span></div>\r\n            <div class=\"fl\">\r\n                <div class=\"mt sel\">\r\n                    <a href=\"https://www.ithome.com\" class=\"l\">首页</a>\r\n                </div>\r\n                <div class=\"mt\"><a href=\"https://quan.ithome.com\" class=\"l\">IT圈</a></div>\r\n                <div class=\"mt\"><a href=\"https://www.zuihuimai.com\" class=\"l\">最会买</a></div>\r\n           \r\n            </div>\r\n            <div class=\"fr\">\r\n\r\n                \r\n                <div class=\"mt\" id=\"settings\">\r\n                    <a href=\"###\" class=\"s\">设置</a>\r\n                    <ul class=\"mu\">\r\n                        <li>\r\n                            <span>日夜间</span> <div id=\"dark-switcher\">\r\n                                <div data-dark=\"2\">随系统</div>\r\n                                <div data-dark=\"0\">浅色</div>\r\n                                <div data-dark=\"1\">深色</div>\r\n                            </div>\r\n                        </li>\r\n                        <li>\r\n                            <span>主题色</span> <div id=\"nav-color\"><div>黑色</div></div>\r\n                        </li>\r\n                    </ul>\r\n                </div>\r\n                <div class=\"mt\" id=\"menu-con\"><a href=\"https://dyn.ithome.com/tougao/\">投稿</a></div>\r\n                <div class=\"mt\" id=\"menu-sub\">\r\n                    <a href=\"###\" class=\"s\">订阅</a>\r\n                    <ul class=\"mu\">\r\n                        <li><a href=\"//www.ithome.com/rss/\">RSS订阅</a></li>\r\n                        <li><a href=\"#\" title=\"IT之家\" rel=\"sidebar\" onclick=\"addFav();\">收藏IT之家</a></li>\r\n                    </ul>\r\n                </div>\r\n                <div class=\"mt so\" id=\"menu-app\">\r\n                    <a href=\"https://www.ruanmei.com\" class=\"s\">软媒应用</a>\r\n                    <ul class=\"mu\">\r\n                        <li><a href=\"//m.ruanmei.com/\" target=\"_blank\">App客户端</a></li>\r\n                        <li><a href=\"//yaozhi.ruanmei.com/\" target=\"_blank\">要知App</a></li>\r\n                        <li><a href=\"//mofang.ruanmei.com/\" target=\"_blank\">软媒魔方</a></li>\r\n                    </ul>\r\n                </div>\r\n                <div id=\"toplogin\" class=\"mt\">\r\n                    <div class=\"init\"></div>\r\n                </div>\r\n            </div>\r\n        </div>\r\n    </div>\r\n    <script>\r\n        nightModeHelper.init();\r\n        var nightMode = nightModeHelper.isNight();\r\n        var navColor = \"\";\r\n        if (document.cookie.indexOf(\"navColor=red\") >= 0) {\r\n            document.body.className += \" red\";\r\n            navColor = \"red\";\r\n        }\r\n    </script>\r\n\r\n        <div id=\"nav\" class=\"bb\">\r\n            <div class=\"fl\">\r\n                    <div>\r\n                        <a href=\"//it.ithome.com\" target=\"_blank\">业界</a>\r\n                        <a href=\"//mobile.ithome.com/\" target=\"_blank\">手机</a>\r\n                        <a href=\"//www.ithome.com/pc/\" target=\"_blank\">电脑</a>\r\n                        <a href=\"//www.ithome.com/labs/\" target=\"_blank\">测评</a>\r\n                        <a href=\"//www.ithome.com/video/\" target=\"_blank\">视频</a>\r\n                        <a href=\"//next.ithome.com/\" target=\"_blank\">AI</a>\r\n                        <a href=\"//www.ithome.com/apple/\" target=\"_blank\">苹果</a>\r\n                        <a href=\"//iphone.ithome.com/\" target=\"_blank\">iPhone</a>\r\n                        <a href=\"//hmos.ithome.com/\" target=\"_blank\">鸿蒙</a>\r\n                        <a href=\"//soft.ithome.com/\" target=\"_blank\">软件</a>\r\n                    </div>\r\n                    <div>\r\n                        <a href=\"//auto.ithome.com\" target=\"_blank\">智车</a>\r\n                        <a href=\"//digi.ithome.com/\" target=\"_blank\">数码</a>\r\n                        <a href=\"//www.ithome.com/college/\" target=\"_blank\">学院</a>\r\n                        <a href=\"//game.ithome.com/\" target=\"_blank\">游戏</a>\r\n                        <a href=\"//www.ithome.com/live/\" target=\"_blank\">直播</a>\r\n                        <a href=\"//www.ithome.com/5g/\" target=\"_blank\">5G</a>\r\n                        <a href=\"//www.ithome.com/microsoft/\" target=\"_blank\">微软</a>\r\n                        <a href=\"//win10.ithome.com/\" target=\"_blank\">Win10</a>\r\n                        <a href=\"//win11.ithome.com/\" target=\"_blank\">Win11</a>\r\n                        <a href=\"//www.ithome.com/zt/\" target=\"_blank\">专题</a>\r\n                    </div>\r\n            </div>\r\n            <div class=\"fr\">\r\n                <div class=\"search\"><input type=\"search\" placeholder=\"请输入关键词\" name=\"q\" autocomplete=\"off\" style=\"box-sizing: content-box;\"><button name=\"sa\">搜索</button></div>\r\n                <div class=\"hotkeyword\">\r\n                </div>\r\n            </div>\r\n        </div>\r\n            <div id=\"tt\" class=\"bb\">\r\n                \r\n            </div>\r\n\r\n\r\n    \r\n\r\n\r\n\r\n<div id=\"list\" class=\"bb clearfix dn\">\r\n    <div class=\"fl\">\r\n        <div class=\"nav\">\r\n                <h1>IT之家滚动新闻</h1>\r\n        </div>\r\n        <ul class=\"datel\">\r\n            \r\n    <li>\r\n        <a class=\"c\" href=\"//game.ithome.com/\" data-ot=\"2026-12-29T00:05:10.8770000+08:00\" target=\"_blank\">[游戏之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/811.htm\" target=\"_blank\">Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取</a>\r\n        <i>2026-12-29 00:13:39</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T23:21:29.8270000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/810.htm\" target=\"_blank\">索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布</a>\r\n        <i>2026-12-28 23:21:29</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T23:19:47.6230000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/809.htm\" target=\"_blank\">固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre-IPO 轮融资</a>\r\n        <i>2026-12-28 23:19:47</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T23:15:48.4970000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/808.htm\" target=\"_blank\">LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头</a>\r\n        <i>2026-12-28 23:15:48</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T22:57:26.0200000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/788.htm\" target=\"_blank\">东风风行小菱智 / 菱智大 V 开启预售，权益后 7.99 万元起</a>\r\n        <i>2026-12-28 22:57:26</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T22:47:01.3470000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/787.htm\" target=\"_blank\">腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人</a>\r\n        <i>2026-12-28 22:47:01</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T22:38:07.1470000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/786.htm\" target=\"_blank\">松典展出 14-100mm F2.8-4.5 M4/3 卡口大变焦镜头</a>\r\n        <i>2026-12-28 22:38:07</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T22:36:46.7900000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/785.htm\" target=\"_blank\">三星首款头戴耳机 Galaxy Studio 外观曝光，预计与 Galaxy S27 系列一同发布</a>\r\n        <i>2026-12-28 22:36:46</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T22:30:50.9000000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/784.htm\" target=\"_blank\">TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热</a>\r\n        <i>2026-12-28 22:30:50</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T22:25:36.5930000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/782.htm\" target=\"_blank\">OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本</a>\r\n        <i>2026-12-28 22:25:36</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T22:12:48.5700000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/781.htm\" target=\"_blank\">智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界 RX 是完全没问题的！</a>\r\n        <i>2026-12-28 22:12:48</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T22:07:19.8770000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/780.htm\" target=\"_blank\">英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布</a>\r\n        <i>2026-12-28 22:07:19</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T22:00:53.0300000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/779.htm\" target=\"_blank\">TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元</a>\r\n        <i>2026-12-28 22:00:53</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T21:56:39.7970000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/778.htm\" target=\"_blank\">月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度</a>\r\n        <i>2026-12-28 21:56:39</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T21:49:33.5900000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/777.htm\" target=\"_blank\">DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品</a>\r\n        <i>2026-12-28 21:49:33</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T21:49:19.3470000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/776.htm\" target=\"_blank\">华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率</a>\r\n        <i>2026-12-28 21:49:19</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T21:42:36.3330000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/775.htm\" target=\"_blank\">TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区 II，XDR10000</a>\r\n        <i>2026-12-28 21:42:36</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T21:39:31.7270000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/774.htm\" target=\"_blank\">Aptera 三轮太阳能电动车实测：树荫下发电功率直接腰斩</a>\r\n        <i>2026-12-28 21:39:31</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T21:35:38.8630000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/773.htm\" target=\"_blank\">摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等</a>\r\n        <i>2026-12-28 21:35:38</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T21:31:02.3470000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/772.htm\" target=\"_blank\">三星首款耳挂式无线入耳耳机 Galaxy Buds Active 外观曝光</a>\r\n        <i>2026-12-28 21:31:02</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T21:18:43.8300000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/771.htm\" target=\"_blank\">渣打银行亚洲多地网银再度服务中断，官方称“与安全事件无关”</a>\r\n        <i>2026-12-28 21:18:43</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T21:17:53.3770000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/770.htm\" target=\"_blank\">一汽解放首台固态储氢重卡试制下线：系统储氢量达 43kg，计划 2027 年投入示范运营</a>\r\n        <i>2026-12-28 21:17:53</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T21:04:58.6100000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/769.htm\" target=\"_blank\">我国《汽车行业“十五五”技术标准体系建设方案》发布，计划制修订标准项目超 1000 项</a>\r\n        <i>2026-12-28 21:04:58</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//ipad.ithome.com/\" data-ot=\"2026-12-28T20:55:49.2570000+08:00\" target=\"_blank\">[iPad之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/768.htm\" target=\"_blank\">腾讯《王者荣耀》官宣适配苹果 iPhone Duo 手机，S46 新赛季无法支持 iOS 14 及以下系统</a>\r\n        <i>2026-12-28 20:55:49</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T20:50:41.9500000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/767.htm\" target=\"_blank\">比亚迪也要搞车顶帐篷？疑似方程豹钛 7 升降车顶帐篷版谍照曝光</a>\r\n        <i>2026-12-28 20:50:41</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T20:47:34.2600000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/766.htm\" target=\"_blank\">图灵量子 QuSlim 1.0 发布，量子算法助力降低大模型推理成本</a>\r\n        <i>2026-12-28 20:47:34</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T20:39:20.6900000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/765.htm\" target=\"_blank\">奇瑞全新艾瑞泽 7 上市：搭载 1.5T 发动机，诚意惊喜价 6.99 万元起</a>\r\n        <i>2026-12-28 20:39:20</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T20:36:04.4670000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/764.htm\" target=\"_blank\">联想拯救者 200W 氮化镓三 C 口适配器 C200 Pro 开售：单口最高 140W，399 元</a>\r\n        <i>2026-12-28 20:36:04</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T20:32:51.9070000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://lapin.ithome.com/html/digi/1048763.htm\" target=\"_blank\">5~15℃ 可穿：蕉内第 10 代热皮保暖内衣套装 189 → 108 元国补秒杀双补贴</a>\r\n        <i>2026-12-28 18:38:50</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T20:20:54.0100000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/762.htm\" target=\"_blank\">深光发布中画幅镜头 AF 55mm F2.0：富士 GFX 卡口，预售 1980 元</a>\r\n        <i>2026-12-28 20:20:54</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T20:20:09.3970000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/761.htm\" target=\"_blank\">大疆 Osmo Nano 2 旗舰穿戴相机开启预约，提供六款配色</a>\r\n        <i>2026-12-28 20:20:09</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T20:16:07.3700000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/760.htm\" target=\"_blank\">打假网红“铁头”敲诈勒索案二审维持原判，获刑 8 年</a>\r\n        <i>2026-12-28 20:16:07</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T20:13:13.8770000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/759.htm\" target=\"_blank\">历史性突破！我国国产运 12E 飞机实现南极首飞</a>\r\n        <i>2026-12-28 20:13:13</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//android.ithome.com/\" data-ot=\"2026-12-28T19:56:45.8900000+08:00\" target=\"_blank\">[安卓之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/757.htm\" target=\"_blank\">荣耀 X90 Pro Max“7 英寸大阔”手机规格曝光，明年 1 月 4 日发布</a>\r\n        <i>2026-12-28 19:56:45</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T19:55:42.5670000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://lapin.ithome.com/html/digi/1048752.htm\" target=\"_blank\">廊坊补贴全国购：京东自营精选 2J 大果车厘子 5 斤 115.8 元发车，元旦全家一起吃</a>\r\n        <i>2026-12-28 17:28:23</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T19:42:33.8030000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/722.htm\" target=\"_blank\">调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显</a>\r\n        <i>2026-12-28 19:42:33</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T19:37:52.3700000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/721.htm\" target=\"_blank\">2027 款福特 F-150 猛禽上市发布会定档 1 月 8 日，现款 82.88 万元</a>\r\n        <i>2026-12-28 19:37:52</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T19:28:34.9100000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/720.htm\" target=\"_blank\">南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元</a>\r\n        <i>2026-12-28 19:28:34</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//hmos.ithome.com/\" data-ot=\"2026-12-28T19:21:51.0430000+08:00\" target=\"_blank\">[鸿蒙之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/718.htm\" target=\"_blank\">消息称华为 nova 17 标准 / 超能版采用常规比例设计，View 阔直板手机后置 2 亿红枫三摄</a>\r\n        <i>2026-12-28 19:21:51</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//hmos.ithome.com/\" data-ot=\"2026-12-28T19:14:13.4700000+08:00\" target=\"_blank\">[鸿蒙之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/717.htm\" target=\"_blank\">华为 Mate 90 系列手机更新 HarmonyOS 7.0.0.136 版本，标准版 / Pro 补齐四卡三待特性</a>\r\n        <i>2026-12-28 19:14:13</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T19:07:56.2930000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/716.htm\" target=\"_blank\">拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担</a>\r\n        <i>2026-12-28 19:07:56</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T19:02:49.9830000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/715.htm\" target=\"_blank\">绿联 iDX6011 NAS 私有云开售：酷睿 Ultra 5 125H、32/64GB 内存，12999 元起</a>\r\n        <i>2026-12-28 19:02:49</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T18:54:47.6700000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/714.htm\" target=\"_blank\">立讯精密旗下湖州立讯取得摩托车生产资质：定位“摆渡人”，不做自有品牌</a>\r\n        <i>2026-12-28 18:54:47</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//next.ithome.com/\" data-ot=\"2026-12-28T18:48:33.7870000+08:00\" target=\"_blank\">[智能时代]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/713.htm\" target=\"_blank\">曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价</a>\r\n        <i>2026-12-28 18:48:33</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//auto.ithome.com/\" data-ot=\"2026-12-28T18:45:49.6600000+08:00\" target=\"_blank\">[智车之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/712.htm\" target=\"_blank\">布局核能电池汽车？吉利汽车集团急聘核能新型能源专家，负责车用动力系统机理研究等</a>\r\n        <i>2026-12-28 18:45:49</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T18:45:26.3530000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/711.htm\" target=\"_blank\">华擎公布英特尔 Z990 主板首发阵容，超十款产品 CES 2027 亮相</a>\r\n        <i>2026-12-28 18:45:26</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T18:41:07.7130000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://lapin.ithome.com/html/digi/1048710.htm\" target=\"_blank\">防水防滑还保暖：洁丽雅 EVA 一体鞋壳棉拖 26.9 → 16.9 元买贵双倍赔</a>\r\n        <i>2026-12-28 17:02:50</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T18:31:06.9670000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/709.htm\" target=\"_blank\">消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升</a>\r\n        <i>2026-12-28 18:31:06</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//it.ithome.com/\" data-ot=\"2026-12-28T18:15:41.8770000+08:00\" target=\"_blank\">[IT资讯]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/681.htm\" target=\"_blank\">法院：私下录音不等于非法录音，关键要合法、真实、完整，并与其他证据相互印证</a>\r\n        <i>2026-12-28 18:15:41</i>\r\n    </li>\r\n    <li>\r\n        <a class=\"c\" href=\"//digi.ithome.com/\" data-ot=\"2026-12-28T18:10:56.7200000+08:00\" target=\"_blank\">[数码之家]</a>\r\n        <a class=\"t\" href=\"https://www.ithome.com/1/048/668.htm\" target=\"_blank\">VGN 发布蜻蜓 F2 V2 系列鼠标：重约 43g，首发 179 元起</a>\r\n        <i>2026-12-28 18:10:56</i>\r\n    </li>\r\n\r\n\r\n        </ul>\r\n            <a class=\"more\">加载更多...</a>\r\n    </div>\r\n    <div class=\"fr fx\">\r\n        <div id=\"calendar\" class=\"CalendarWrapper\"></div>\r\n        <div id=\"rank\" class=\"tab-list\">\r\n        </div>\r\n    </div>\r\n</div>\r\n\r\n\r\n\r\n\r\n    <div id=\"fls\" class=\"bb\">\r\n\r\n\r\n    <p>\r\n        <strong>软媒旗下网站：</strong>\r\n        <a href=\"//www.ithome.com/\" target=\"_blank\">IT之家</a>\r\n        <a href=\"//www.zuihuimai.com/\" target=\"_blank\">最会买 - 返利返现优惠券</a>\r\n        <a href=\"https://iphone.ithome.com/\" target=\"_blank\">iPhone之家</a>\r\n        <a href=\"//www.win7china.com/\" target=\"_blank\">Win7之家</a>\r\n        <a href=\"//win10.ithome.com/\" target=\"_blank\">Win10之家</a>\r\n        <a href=\"https://win11.ithome.com/\" target=\"_blank\">Win11之家</a>\r\n    </p>\r\n\r\n    <p>\r\n        <strong>软媒旗下软件：</strong>\r\n        <a href=\"//m.ruanmei.com/\" target=\"_blank\">软媒手机APP应用</a>\r\n        <a href=\"//mofang.ruanmei.com/\" target=\"_blank\">魔方</a>\r\n        <a href=\"https://www.zuihuimai.com\" target=\"_blank\">最会买</a>\r\n        <a href=\"https://yaozhi.ruanmei.com/\" target=\"_blank\">要知</a>\r\n    </p>\r\n\r\n\r\n        \r\n    </div>\r\n\r\n\r\n    <footer>\r\n        <div id=\"lns\">\r\n            <a href=\"//www.ithome.com/about.htm\" target=\"_blank\">关于IT之家</a>\r\n            |<a href=\"//www.ruanmei.com/#contact\" target=\"_blank\">联系我们</a>\r\n            |<a href=\"//www.ruanmei.com/joinus/\" target=\"_blank\">加入软媒</a>\r\n            |<a href=\"//m.ithome.com/\" target=\"_blank\">WAP版</a>\r\n            |<a href=\"//www.ithome.com/sitemap/\" target=\"_blank\">网站地图</a>\r\n            |<a href=\"//www.ithome.com/archiver/\" target=\"_blank\">Archiver</a>\r\n        </div>\r\n        <div id=\"fi\">\r\n            <p>IT之家，软媒旗下科技门户网站 - 爱科技，爱这里。</p>\r\n            <p>Copyright &copy; <a href=\"//www.ruanmei.com\" target=\"_blank\">RuanMei.com</a>, All Rights Reserved.</p>\r\n            <p>\r\n                <a href=\"//www.ruanmei.com/\" target=\"_blank\">青岛软媒网络科技有限公司</a>版权所有\r\n                \r\n        </div>\r\n    </footer>\r\n\r\n    <script src=\"//dat.ruanmei.com/lib/login.min.js\"></script>\r\n    <script src=\"https://s4.zstatic.net/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js\"></script>\r\n    <script>(window.jQuery && window.jQuery.fn && window.jQuery.fn.cookie || document.write(\"\\u003Cscript src=\\u0022https:\\/\\/img.ithome.com\\/file\\/js\\/jquery\\/jquery.cookie.js\\u0022\\u003E\\u003C\\/script\\u003E\"));</script>\r\n    <script src=\"https://s4.zstatic.net/ajax/libs/jquery.lazyload/1.9.1/jquery.lazyload.min.js\"></script>\r\n    <script>(window.jQuery && window.jQuery.fn && window.jQuery.fn.lazyload || document.write(\"\\u003Cscript src=\\u0022https:\\/\\/img.ithome.com\\/file\\/js\\/jquery\\/jquery.lazyload.js\\u0022\\u003E\\u003C\\/script\\u003E\"));</script>\r\n    <script src=\"//img.ithome.com/file/js/jquery/popwin.js?v=2.22.200813\"></script>\r\n        <script src=\"//img.ithome.com/file/js/v2.3/common.js?t=20240112\"></script>\r\n    <script src=\"//api.ithome.com/ovs/ovs.js\"></script>\r\n    \r\n        <script src=\"//img.ithome.com/file/js/site.min.js?v=2.25.231124\"></script>\r\n\r\n    \r\n    <script>\r\n        \r\n        $(\"#tt\").load('/block/tt.html?' + new Date().getTime());\r\n        \r\n        $(\"#rank\").load('//www.ithome.com/block/rank.html');\r\n        \r\n        $(function() { $(\"img.lazy\").lazyload(); });\r\n\r\n        var pageIndex = 1;\r\n\r\n        $(\".more\").click(function() {\r\n            var url = \"/category/listpage?page=\" + ++pageIndex;\r\n            $.post({\r\n                url: url,\r\n                success: function(result) {\r\n                    if (result.success) {\r\n                        if (result.content.count === 0) {\r\n                            $(\".more\").hide();\r\n                        } else {\r\n                            $(\"#list .datel\").append(result.content.html);\r\n                            ffix();\r\n                        }\r\n                    }\r\n                }\r\n            });\r\n        });\r\n\r\n        $(function () { \r\n            var url = \"/category/GetNewData?date=2026-12-29\";\r\n            $.post({\r\n                url: url,\r\n                success: function (result) {\r\n                    if (result.success) {\r\n                        $(\"#list .datel\").html(result.content.html);\r\n                        ffix();\r\n                    }\r\n                }\r\n            });\r\n        });\r\n\r\n    </script>\r\n    \r\n    <script language=\"javascript\" type=\"text/javascript\" src=\"//img.ithome.com/file/js/ajax.js\"></script>\r\n    <script language=\"javascript\" type=\"text/javascript\" src=\"//img.ithome.com/file/js/calendar.js\"></script>\r\n    <script>\r\n        var paraSite = \"\";\r\n        var paraDate = \"2026-12-29\";\r\n        var date = \"2026-12-29\";\r\n        var currentdate = paraDate ? paraDate.split(\"-\") : date.split(\"-\");\r\n        var _LISTPAGE_TIME_ = paraDate ? paraDate.split(\"-\") : date.split(\"-\");\r\n        var _SERVER_TIME_FULL_ = [2026, 12, 29, 11, 33, 26];\r\n        var _LISTPAGE_URL_REG_ = \"$Y-$M-$D.html\";\r\n        var _LIMIT_START_DATE_ = [2011, 05, 15];\r\n        //服务器时间\r\n        var serverDate = (typeof _SERVER_TIME_FULL_ != \"undefined\") ? new Date(_SERVER_TIME_FULL_[0], _SERVER_TIME_FULL_[1] - 1, _SERVER_TIME_FULL_[2]) : new Date();\r\n        //页面起始日期\r\n        var currentDate = (typeof _LISTPAGE_TIME_ != \"undefined\") ? new Date(_LISTPAGE_TIME_[0], _LISTPAGE_TIME_[1] - 1, _LISTPAGE_TIME_[2]) : new Date();\r\n        //网站内容起始日期\r\n        var limitStartDate = (typeof _LIMIT_START_DATE_ != \"undefined\") ? new Date(_LIMIT_START_DATE_[0], _LIMIT_START_DATE_[1] - 1, _LIMIT_START_DATE_[2]) : new Date(2004, 12 - 1, 1);\r\n        var _calendar_ = new GCalendar(document.getElementById(\"calendar\"), serverDate, currentDate);\r\n        //日历容器，服务器时间，日历起始时间\r\n        if (limitStartDate)\r\n            _calendar_.limitStartDate = limitStartDate;\r\n\r\n        _calendar_.isStatic = true;\r\n        _calendar_.isStaticPath = _LISTPAGE_URL_REG_; //$Y 4为年 $M 2位月 $D 2位天\r\n        _calendar_.build();\r\n    </script>\r\n\r\n\r\n    <div style=\"display:none\">\r\n        <script>\r\n            var _hmt = _hmt || [];\r\n            (function () {\r\n                var hm = document.createElement(\"script\");\r\n                hm.src = \"https://hm.baidu.com/hm.js?cfebe79b2c367c4b89b285f412bf9867\";\r\n                var s = document.getElementsByTagName(\"script\")[0];\r\n                s.parentNode.insertBefore(hm, s);\r\n            })();\r\n        </script>\r\n    </div>\r\n</body>\r\n</html>\r\n",
+      "json": null
+    }
+  ],
+  "expected": {
+    "count": 46,
+    "rows": 46,
+    "uniqueUrls": 46,
+    "uniqueIds": 46,
+    "first": {
+      "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
+      "url": "https://www.ithome.com/1/048/811.htm",
+      "nativeId": "https://www.ithome.com/1/048/811.htm"
+    },
+    "items": [
+      {
+        "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
+        "url": "https://www.ithome.com/1/048/811.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/811.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:13:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布",
+        "url": "https://www.ithome.com/1/048/810.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/810.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:21:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre-IPO 轮融资",
+        "url": "https://www.ithome.com/1/048/809.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/809.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:19:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+        "url": "https://www.ithome.com/1/048/808.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/808.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:15:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "东风风行小菱智 / 菱智大 V 开启预售，权益后 7.99 万元起",
+        "url": "https://www.ithome.com/1/048/788.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/788.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:57:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+        "url": "https://www.ithome.com/1/048/787.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/787.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:47:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "松典展出 14-100mm F2.8-4.5 M4/3 卡口大变焦镜头",
+        "url": "https://www.ithome.com/1/048/786.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/786.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:38:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计与 Galaxy S27 系列一同发布",
+        "url": "https://www.ithome.com/1/048/785.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/785.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:36:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
+        "url": "https://www.ithome.com/1/048/784.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/784.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:30:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+        "url": "https://www.ithome.com/1/048/782.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/782.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:25:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界 RX 是完全没问题的！",
+        "url": "https://www.ithome.com/1/048/781.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/781.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:12:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+        "url": "https://www.ithome.com/1/048/780.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/780.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:07:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元",
+        "url": "https://www.ithome.com/1/048/779.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/779.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T14:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
+        "url": "https://www.ithome.com/1/048/778.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/778.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:56:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
+        "url": "https://www.ithome.com/1/048/777.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/777.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:49:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
+        "url": "https://www.ithome.com/1/048/776.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/776.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:49:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区 II，XDR10000",
+        "url": "https://www.ithome.com/1/048/775.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/775.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:42:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "Aptera 三轮太阳能电动车实测：树荫下发电功率直接腰斩",
+        "url": "https://www.ithome.com/1/048/774.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/774.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:39:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等",
+        "url": "https://www.ithome.com/1/048/773.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/773.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:35:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "三星首款耳挂式无线入耳耳机 Galaxy Buds Active 外观曝光",
+        "url": "https://www.ithome.com/1/048/772.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/772.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:31:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "渣打银行亚洲多地网银再度服务中断，官方称“与安全事件无关”",
+        "url": "https://www.ithome.com/1/048/771.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/771.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:18:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "一汽解放首台固态储氢重卡试制下线：系统储氢量达 43kg，计划 2027 年投入示范运营",
+        "url": "https://www.ithome.com/1/048/770.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/770.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:17:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "我国《汽车行业“十五五”技术标准体系建设方案》发布，计划制修订标准项目超 1000 项",
+        "url": "https://www.ithome.com/1/048/769.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/769.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T13:04:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "腾讯《王者荣耀》官宣适配苹果 iPhone Duo 手机，S46 新赛季无法支持 iOS 14 及以下系统",
+        "url": "https://www.ithome.com/1/048/768.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/768.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:55:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "比亚迪也要搞车顶帐篷？疑似方程豹钛 7 升降车顶帐篷版谍照曝光",
+        "url": "https://www.ithome.com/1/048/767.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/767.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:50:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "图灵量子 QuSlim 1.0 发布，量子算法助力降低大模型推理成本",
+        "url": "https://www.ithome.com/1/048/766.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/766.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:47:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "奇瑞全新艾瑞泽 7 上市：搭载 1.5T 发动机，诚意惊喜价 6.99 万元起",
+        "url": "https://www.ithome.com/1/048/765.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/765.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:39:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "联想拯救者 200W 氮化镓三 C 口适配器 C200 Pro 开售：单口最高 140W，399 元",
+        "url": "https://www.ithome.com/1/048/764.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/764.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:36:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "深光发布中画幅镜头 AF 55mm F2.0：富士 GFX 卡口，预售 1980 元",
+        "url": "https://www.ithome.com/1/048/762.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/762.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:20:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "大疆 Osmo Nano 2 旗舰穿戴相机开启预约，提供六款配色",
+        "url": "https://www.ithome.com/1/048/761.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/761.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:20:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "打假网红“铁头”敲诈勒索案二审维持原判，获刑 8 年",
+        "url": "https://www.ithome.com/1/048/760.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/760.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:16:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "历史性突破！我国国产运 12E 飞机实现南极首飞",
+        "url": "https://www.ithome.com/1/048/759.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/759.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T12:13:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "荣耀 X90 Pro Max“7 英寸大阔”手机规格曝光，明年 1 月 4 日发布",
+        "url": "https://www.ithome.com/1/048/757.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/757.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:56:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显",
+        "url": "https://www.ithome.com/1/048/722.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/722.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:42:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "2027 款福特 F-150 猛禽上市发布会定档 1 月 8 日，现款 82.88 万元",
+        "url": "https://www.ithome.com/1/048/721.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/721.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:37:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "消息称华为 nova 17 标准 / 超能版采用常规比例设计，View 阔直板手机后置 2 亿红枫三摄",
+        "url": "https://www.ithome.com/1/048/718.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/718.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:21:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "华为 Mate 90 系列手机更新 HarmonyOS 7.0.0.136 版本，标准版 / Pro 补齐四卡三待特性",
+        "url": "https://www.ithome.com/1/048/717.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/717.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:14:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担",
+        "url": "https://www.ithome.com/1/048/716.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/716.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:07:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "绿联 iDX6011 NAS 私有云开售：酷睿 Ultra 5 125H、32/64GB 内存，12999 元起",
+        "url": "https://www.ithome.com/1/048/715.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/715.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T11:02:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "立讯精密旗下湖州立讯取得摩托车生产资质：定位“摆渡人”，不做自有品牌",
+        "url": "https://www.ithome.com/1/048/714.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/714.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:54:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价",
+        "url": "https://www.ithome.com/1/048/713.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/713.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:48:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "布局核能电池汽车？吉利汽车集团急聘核能新型能源专家，负责车用动力系统机理研究等",
+        "url": "https://www.ithome.com/1/048/712.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/712.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:45:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "华擎公布英特尔 Z990 主板首发阵容，超十款产品 CES 2027 亮相",
+        "url": "https://www.ithome.com/1/048/711.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/711.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:45:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
+        "url": "https://www.ithome.com/1/048/709.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/709.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:31:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "法院：私下录音不等于非法录音，关键要合法、真实、完整，并与其他证据相互印证",
+        "url": "https://www.ithome.com/1/048/681.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/681.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:15:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "VGN 发布蜻蜓 F2 V2 系列鼠标：重约 43g，首发 179 元起",
+        "url": "https://www.ithome.com/1/048/668.htm",
+        "kind": "article",
+        "nativeId": "https://www.ithome.com/1/048/668.htm",
+        "summary": "",
+        "publishedAt": "2026-12-28T10:10:00.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "upstream": "sputniknewscn",
+  "id": "sputniknewscn.hot",
+  "platform": "sputniknewscn",
+  "recordedAt": "2026-12-28T17:41:58.932Z",
+  "requests": [
+    {
+      "url": "https://sputniknews.cn/services/widget/lenta/",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "text": "<div class=\"lenta\" id=\"widgetLenta\" data-maxtime=\"1798479131\"><div class=\"container m-relative\"><div class=\"lenta__header\"><a href=\"/news/\"><span class=\"lenta__header-text1\">新闻时间线</span><span class=\"lenta__header-text2\">快报</span></a></div><div class=\"lenta__toggle js__toggle-lenta\"><svg class=\"svg-icon\"><use xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"/i/sprites/package/inline.svg?63#arrowUp\"></use></svg></div><div class=\"lenta__close\"></div></div><div class=\"lenta__content\"><div class=\"container lenta__container\"><div class=\"lenta__loader\"><div class=\"dot-loader\"><span></span></div></div><div class=\"lenta__wrapper\"><div class=\"lenta__list\"><div class=\"lenta__item \"><a href=\"/20261229/1074862465.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798479131\"><span class=\"date\">01:32</span></span><span class=\"lenta__item-text \">普京总统：俄方将就导弹落入芬兰境内一事展开调查 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074862358.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798478838\"><span class=\"date\">01:27</span></span><span class=\"lenta__item-text \">俄常驻联合国代表团：俄罗斯和中国因美国袭击古巴要求联合国安理会召开紧急会议 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074862243.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798478088\"><span class=\"date\">01:14</span></span><span class=\"lenta__item-text \">特朗普称古巴秘密生产武器是美军打击的原因 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074862146.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798477930\"><span class=\"date\">01:12</span></span><span class=\"lenta__item-text \">普京总统：俄罗斯导弹落入芬兰境内 这纯属意外 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074862032.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798477510\"><span class=\"date\">01:05</span></span><span class=\"lenta__item-text \">英国政府对美国打击古巴的行动表示关切 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074861933.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798477505\"><span class=\"date\">01:05</span></span><span class=\"lenta__item-text \">普京总统：与芬兰总统斯图布通电话 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074861484.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798477500\"><span class=\"date\">01:05</span></span><span class=\"lenta__item-text \">法国总统候选人德维尔潘呼吁就美国袭击古巴事件对美实施制裁 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074861607.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798476176\"><span class=\"date\">00:42</span></span><span class=\"lenta__item-text \">普京通报同芬兰总统斯图布进行电话交谈 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074861235.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798476000\"><span class=\"date\">00:40</span></span><span class=\"lenta__item-text \">欧盟尚未就美国对古巴的打击行动作出评价 仅就人道主义情况发表评论 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074861369.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798474902\"><span class=\"date\">00:21</span></span><span class=\"lenta__item-text \">专家：对古巴的袭击符合美国帝国主义侵略的惯常模式 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074860437.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798474800\"><span class=\"date\">00:20</span></span><span class=\"lenta__item-text \">墨西哥总统：墨西哥坚决反对美国对古巴进行军事打击 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074861123.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798473627\"><span class=\"date\">00:00</span></span><span class=\"lenta__item-text \">特朗普：若古巴对美采取报复行动 其将遭到前所未有的打击 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261229/1074859245.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798473600\"><span class=\"date\">00:00</span></span><span class=\"lenta__item-text \">德国防长：欧洲加速军事化背景下全球军工产能不足 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261228/1074860900.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798473216\"><span class=\"date\">昨天</span></span><span class=\"lenta__item-text \">特朗普：乌克兰的经验表明决不能允许在美国附近部署有无人攻击机 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261228/1074860777.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798472805\"><span class=\"date\">昨天</span></span><span class=\"lenta__item-text \">德国政府认为美国针对古巴的行动缺乏法律依据 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261228/1074860083.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798472400\"><span class=\"date\">昨天</span></span><span class=\"lenta__item-text \">哥伦比亚总统：支持美国攻击古巴 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261228/1074860667.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798472107\"><span class=\"date\">昨天</span></span><span class=\"lenta__item-text \">特朗普威胁，若古巴对美国采取回应行动，将对其发动前所未有的打击 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261228/1074860567.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798471810\"><span class=\"date\">昨天</span></span><span class=\"lenta__item-text \">联合国秘书长：谴责美国袭击古巴 </span></span></a></div><div class=\"lenta__item \"><a href=\"/20261228/1074860332.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798471446\"><span class=\"date\">昨天</span></span><span class=\"lenta__item-text \">挪威外交部呼吁美国与古巴对话 </span></span></a></div><div class=\"lenta__item \" data-next=\"/services/archive/widget/more.html?id=1074859862&amp;date=20261228T232000&amp;articlemask=lenta&amp;type=lenta\"><a href=\"/20261228/1074859862.html\" class=\"lenta__item-size\"><span class=\"lenta__item-decription\"><span class=\"lenta__item-date \" data-unixtime=\"1798471200\"><span class=\"date\">昨天</span></span><span class=\"lenta__item-text \">斯洛伐克总理表示将呼吁欧盟伙伴与俄罗斯就乌克兰问题迅速展开谈判 </span></span></a></div></div></div></div></div></div>\n",
+      "json": null
+    }
+  ],
+  "expected": {
+    "count": 20,
+    "rows": 20,
+    "uniqueUrls": 20,
+    "uniqueIds": 20,
+    "first": {
+      "title": "普京总统：俄方将就导弹落入芬兰境内一事展开调查",
+      "url": "https://sputniknews.cn/20261229/1074862465.html",
+      "nativeId": "/20261229/1074862465.html"
+    },
+    "items": [
+      {
+        "title": "普京总统：俄方将就导弹落入芬兰境内一事展开调查",
+        "url": "https://sputniknews.cn/20261229/1074862465.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074862465.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T17:32:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "俄常驻联合国代表团：俄罗斯和中国因美国袭击古巴要求联合国安理会召开紧急会议",
+        "url": "https://sputniknews.cn/20261229/1074862358.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074862358.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T17:27:18.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普称古巴秘密生产武器是美军打击的原因",
+        "url": "https://sputniknews.cn/20261229/1074862243.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074862243.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T17:14:48.000Z",
+        "stats": null
+      },
+      {
+        "title": "普京总统：俄罗斯导弹落入芬兰境内 这纯属意外",
+        "url": "https://sputniknews.cn/20261229/1074862146.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074862146.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T17:12:10.000Z",
+        "stats": null
+      },
+      {
+        "title": "英国政府对美国打击古巴的行动表示关切",
+        "url": "https://sputniknews.cn/20261229/1074862032.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074862032.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T17:05:10.000Z",
+        "stats": null
+      },
+      {
+        "title": "普京总统：与芬兰总统斯图布通电话",
+        "url": "https://sputniknews.cn/20261229/1074861933.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074861933.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T17:05:05.000Z",
+        "stats": null
+      },
+      {
+        "title": "法国总统候选人德维尔潘呼吁就美国袭击古巴事件对美实施制裁",
+        "url": "https://sputniknews.cn/20261229/1074861484.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074861484.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T17:05:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "普京通报同芬兰总统斯图布进行电话交谈",
+        "url": "https://sputniknews.cn/20261229/1074861607.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074861607.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:42:56.000Z",
+        "stats": null
+      },
+      {
+        "title": "欧盟尚未就美国对古巴的打击行动作出评价 仅就人道主义情况发表评论",
+        "url": "https://sputniknews.cn/20261229/1074861235.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074861235.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:40:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "专家：对古巴的袭击符合美国帝国主义侵略的惯常模式",
+        "url": "https://sputniknews.cn/20261229/1074861369.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074861369.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:21:42.000Z",
+        "stats": null
+      },
+      {
+        "title": "墨西哥总统：墨西哥坚决反对美国对古巴进行军事打击",
+        "url": "https://sputniknews.cn/20261229/1074860437.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074860437.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:20:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普：若古巴对美采取报复行动 其将遭到前所未有的打击",
+        "url": "https://sputniknews.cn/20261229/1074861123.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074861123.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:00:27.000Z",
+        "stats": null
+      },
+      {
+        "title": "德国防长：欧洲加速军事化背景下全球军工产能不足",
+        "url": "https://sputniknews.cn/20261229/1074859245.html",
+        "kind": "article",
+        "nativeId": "/20261229/1074859245.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T16:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普：乌克兰的经验表明决不能允许在美国附近部署有无人攻击机",
+        "url": "https://sputniknews.cn/20261228/1074860900.html",
+        "kind": "article",
+        "nativeId": "/20261228/1074860900.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:53:36.000Z",
+        "stats": null
+      },
+      {
+        "title": "德国政府认为美国针对古巴的行动缺乏法律依据",
+        "url": "https://sputniknews.cn/20261228/1074860777.html",
+        "kind": "article",
+        "nativeId": "/20261228/1074860777.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:46:45.000Z",
+        "stats": null
+      },
+      {
+        "title": "哥伦比亚总统：支持美国攻击古巴",
+        "url": "https://sputniknews.cn/20261228/1074860083.html",
+        "kind": "article",
+        "nativeId": "/20261228/1074860083.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:40:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "特朗普威胁，若古巴对美国采取回应行动，将对其发动前所未有的打击",
+        "url": "https://sputniknews.cn/20261228/1074860667.html",
+        "kind": "article",
+        "nativeId": "/20261228/1074860667.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:35:07.000Z",
+        "stats": null
+      },
+      {
+        "title": "联合国秘书长：谴责美国袭击古巴",
+        "url": "https://sputniknews.cn/20261228/1074860567.html",
+        "kind": "article",
+        "nativeId": "/20261228/1074860567.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:30:10.000Z",
+        "stats": null
+      },
+      {
+        "title": "挪威外交部呼吁美国与古巴对话",
+        "url": "https://sputniknews.cn/20261228/1074860332.html",
+        "kind": "article",
+        "nativeId": "/20261228/1074860332.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:24:06.000Z",
+        "stats": null
+      },
+      {
+        "title": "斯洛伐克总理表示将呼吁欧盟伙伴与俄罗斯就乌克兰问题迅速展开谈判",
+        "url": "https://sputniknews.cn/20261228/1074859862.html",
+        "kind": "article",
+        "nativeId": "/20261228/1074859862.html",
+        "summary": "",
+        "publishedAt": "2026-12-28T15:20:00.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

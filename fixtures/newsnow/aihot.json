@@ -1,0 +1,481 @@
+{
+  "upstream": "aihot",
+  "id": "aihot.hot",
+  "platform": "aihot",
+  "recordedAt": "2026-12-28T17:42:20.327Z",
+  "requests": [
+    {
+      "url": "https://aihot.news/feed/all.xml?aihot_actor=8d0ffb92-7f76-45e4-9d1b-8341f0eabf6c",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/rss+xml; charset=utf-8",
+        "content-encoding": "gzip"
+      },
+      "base64": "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"
+    }
+  ],
+  "expected": {
+    "count": 50,
+    "rows": 50,
+    "uniqueUrls": 50,
+    "uniqueIds": 50,
+    "first": {
+      "title": "Grok Bot 假日版更新内容",
+      "url": "https://aihot.news/items/yu10biwozfwrms8tfqjt24vt3",
+      "nativeId": "yu10biwozfwrms8tfqjt24vt3"
+    },
+    "items": [
+      {
+        "title": "Grok Bot 假日版更新内容",
+        "url": "https://aihot.news/items/yu10biwozfwrms8tfqjt24vt3",
+        "kind": "article",
+        "nativeId": "yu10biwozfwrms8tfqjt24vt3",
+        "summary": "是时候了 Grok Bot 假日版新功能一览 🎅 0:00 Raleigh! 0:17 iMessage 1:06 Slack 中的 Primary Bot 1:40 观看网页 3:29 用量上限翻倍 4:02 推荐 5:03 朗读 5:24 编辑技能文件 5:59 Grok Bot Wrapped 🔗 阅读原文 via AIHOT · https://aihot.news/items/yu10biwozfwrms8tfqjt24vt3",
+        "publishedAt": "2026-12-28T17:24:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "当人人都能做游戏，游戏行业会怎样",
+        "url": "https://aihot.news/items/zepedi1wf6v5r3u30d8tof468",
+        "kind": "article",
+        "nativeId": "zepedi1wf6v5r3u30d8tof468",
+        "summary": "Google DeepMind 的 Ammaar Reshi 撰文反驳“品味是 AI 游戏护城河”的说法，认为模型在游戏手感与创意上进步很快，真正稀缺的是信任、共同体验与经典 IP。他援引 SteamDB 数据称 11 月 5,253 款新游戏中约 53% 带 Valve 的 AI 披露，并预测商店将分裂为聊天链接、策展人与 AI 代理筛选。 🔗 阅读原文 via AIHOT · https://aihot.news/items/zepedi1wf6v5r3u30d8tof468",
+        "publishedAt": "2026-12-28T17:14:06.000Z",
+        "stats": null
+      },
+      {
+        "title": "AWS 推出 Amazon Bedrock Managed Agents for OpenAI 预览版",
+        "url": "https://aihot.news/items/sh7jwqeoaqk1tgzpekv7a20qo",
+        "kind": "article",
+        "nativeId": "sh7jwqeoaqk1tgzpekv7a20qo",
+        "summary": "AWS 推出 Amazon Bedrock Managed Agents for OpenAI（BMA）预览版，在 Amazon Bedrock 上托管运行 OpenAI 的 Codex harness，让开发者构建有状态、长时间运行的智能体。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sh7jwqeoaqk1tgzpekv7a20qo",
+        "publishedAt": "2026-12-28T17:08:11.000Z",
+        "stats": null
+      },
+      {
+        "title": "Perplexity 工程版 10 天用掉 3T tokens",
+        "url": "https://aihot.news/items/ixiqdp0kl5w7oyu3pscka7isx",
+        "kind": "article",
+        "nativeId": "ixiqdp0kl5w7oyu3pscka7isx",
+        "summary": "上线 10 天内，Perplexity 在 Mac App、Windows App 和 CLI 上已消耗 3T tokens。 用 Perplexity 写代码很简单：可在同一套 harness 中轻松切换模型、配置多台运行时机器，并使用开放权重模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ixiqdp0kl5w7oyu3pscka7isx",
+        "publishedAt": "2026-12-28T17:07:39.000Z",
+        "stats": null
+      },
+      {
+        "title": "Astryx：Meta 如何与社区共建设计系统",
+        "url": "https://aihot.news/items/eflcr5l0ad7xyd6ub33e25iwi",
+        "kind": "article",
+        "nativeId": "eflcr5l0ad7xyd6ub33e25iwi",
+        "summary": "Meta 回顾了 2026 年 6 月开源的 Astryx 设计系统在社区推动下的成长：截至 12 月 15 日，仓库获得超过 36K GitHub stars 和 2.8K forks，两个 npm 包合计下载量超过 1200 万次。社区反馈促成了国际化支持、RichText 稳定包、v0 集成以及 CLI 和模板等面向 AI 智能体的改进，Meta 也分享了 2027 年的探索方向。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eflcr5l0ad7xyd6ub33e25iwi",
+        "publishedAt": "2026-12-28T17:00:17.000Z",
+        "stats": null
+      },
+      {
+        "title": "latent-basemap 扩展语义地图",
+        "url": "https://aihot.news/items/fygzcz5ibw0jarqq6wwe0yfu1",
+        "kind": "article",
+        "nativeId": "fygzcz5ibw0jarqq6wwe0yfu1",
+        "summary": "扩展语义地图很难，因为既要让已有数据保持原位，又要让真正新的 OOD 数据在地图上获得自己的位置。 latent-basemap 两者都能做到：这里展示了 10 亿 FineWeb 扩展到 20 亿（🙏 @qdrant_engine）+ 1.25 亿 OpenAlex 论文。 🔗 阅读原文 via AIHOT · https://aihot.news/items/fygzcz5ibw0jarqq6wwe0yfu1",
+        "publishedAt": "2026-12-28T16:42:02.000Z",
+        "stats": null
+      },
+      {
+        "title": "为快速迭代的模型而设计：管理 Amazon Bedrock 基础模型的 EOL",
+        "url": "https://aihot.news/items/vahgfvws31k1xoqlv6juajuvo",
+        "kind": "article",
+        "nativeId": "vahgfvws31k1xoqlv6juajuvo",
+        "summary": "Amazon Bedrock 基础模型遵循 Active、Legacy、EOL 三态生命周期，且生命周期状态按 Region 分别计算。2026 年 9 月 7 日及之后发布的模型，Legacy 通知期可能只有 45 天或 6 个月；进入 Legacy 后，新客户采用受限、闲置 15 天可能失去访问，且无法新建 Provisioned Throughput。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vahgfvws31k1xoqlv6juajuvo",
+        "publishedAt": "2026-12-28T16:30:45.000Z",
+        "stats": null
+      },
+      {
+        "title": "11 款 Meta Muse 替代方案对比：哪款最适合你",
+        "url": "https://aihot.news/items/r2ff38ueydb6h8kuwknysslnm",
+        "kind": "article",
+        "nativeId": "r2ff38ueydb6h8kuwknysslnm",
+        "summary": "n8n 从执行能力、托管与数据归属、护栏与凭证隔离、模型与成本控制、渠道与 24/7 可用性五个维度，对比了 11 款 Meta Muse 替代方案。 🔗 阅读原文 via AIHOT · https://aihot.news/items/r2ff38ueydb6h8kuwknysslnm",
+        "publishedAt": "2026-12-28T16:18:02.000Z",
+        "stats": null
+      },
+      {
+        "title": "Kimi K3.2 Flash 上线 Kimi API",
+        "url": "https://aihot.news/items/u008c7nvz05i8yu20nu3v49fi",
+        "kind": "article",
+        "nativeId": "u008c7nvz05i8yu20nu3v49fi",
+        "summary": "Kimi K3.2 Flash 现已上线 Kimi API。 支持快速、高性价比的编码、推理与智能体工作流，具备 1M-token 上下文窗口和原生图像/视频输入。 🔹$0.30/MTok 输入 🔹$0.006/MTok 缓存输入 🔹$1.20/MTok 输出 开始构建 → http://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart 🔗 阅读原文 via AIHOT · https://aihot.news/items/u008c7nvz05i8yu20nu3v49fi",
+        "publishedAt": "2026-12-28T16:03:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "PixVerse V7 创作入口",
+        "url": "https://aihot.news/items/cquvec0lsew1qa9ivuwymeuao",
+        "kind": "article",
+        "nativeId": "cquvec0lsew1qa9ivuwymeuao",
+        "summary": "用 PixVerse V7 创作： https://app.pixverse.ai/?utm_medium=all&utm_campaign=anotherworld&utm_content=PixVerseV7 🔗 阅读原文 via AIHOT · https://aihot.news/items/cquvec0lsew1qa9ivuwymeuao",
+        "publishedAt": "2026-12-28T16:01:28.000Z",
+        "stats": null
+      },
+      {
+        "title": "PixVerse V7 如何用单条提示词生成多镜头场景",
+        "url": "https://aihot.news/items/dm8v0gd7z8c0d7cun33tvew5v",
+        "kind": "article",
+        "nativeId": "dm8v0gd7z8c0d7cun33tvew5v",
+        "summary": "PixVerse 分享 Another World 使用 PixVerse V7 制作《The White Fence》多镜头场景的方法：10 张参考图、2 个声音、1 条提示词，单次 39 秒生成 8 个镜头。借助图像与声音参考保持角色一致，用单条提示词指导表演，并在对话和声音已就位的情况下生成多个镜头，效果不佳时再调整提示词。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dm8v0gd7z8c0d7cun33tvew5v",
+        "publishedAt": "2026-12-28T16:01:25.000Z",
+        "stats": null
+      },
+      {
+        "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+        "url": "https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz",
+        "kind": "article",
+        "nativeId": "lsjbf8qslmnhk6ebjnamhxylz",
+        "summary": "Sand.ai 宣布 MAGI-2 基座模型开源，这是一个 482B 参数、每 token 约 27B 激活的前沿视频生成模型，权重和推理代码已上架 GitHub 和 Hugging Face。模型支持 T2V、R2V 和带首帧控制的 I2V，可结合图像、视频和音频参考进行原生音视频生成，16 步采样且无需 CFG，支持 540p 与 720p 同步音频视频，帧率为 25 或 12.5 fps。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz",
+        "publishedAt": "2026-12-28T16:00:12.000Z",
+        "stats": null
+      },
+      {
+        "title": "vLLM-Omni 首日支持 482B 参数 MAGI-2 视频音频扩散模型",
+        "url": "https://aihot.news/items/w8uca9yu6rppxoi8a2rxc604k",
+        "kind": "article",
+        "nativeId": "w8uca9yu6rppxoi8a2rxc604k",
+        "summary": "vLLM-Omni 现已支持 Sand.ai 的 MAGI-2，这是一个 482B 参数的扩散 Transformer，可同时生成视频与立体声音频。在 8 张 B300 上，将 FlashInfer 路由专家从 BF16 换成 NVFP4 后，峰值显存从 173.42 GiB 降至 89.41 GiB，生成时间仅从 113.36 秒变为 111.58 秒。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w8uca9yu6rppxoi8a2rxc604k",
+        "publishedAt": "2026-12-28T16:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "Higgsfield 开源 MAGI-2 并上线 MAGI-2.5",
+        "url": "https://aihot.news/items/spcc566s9wavuy76mefopw5b1",
+        "kind": "article",
+        "nativeId": "spcc566s9wavuy76mefopw5b1",
+        "summary": "MAGI-2 已完全开源，MAGI-2.5 仅在 Higgsfield 上线。 MAGI-2 是 480B 参数的开源视频模型，在 Video Arena 经 71,000+ 次盲投后排名第 4。 可在 Higgsfield GPU Harness 上获取折扣 GPU 来运行和继续训练 MAGI-2。 🔗 阅读原文 via AIHOT · https://aihot.news/items/spcc566s9wavuy76mefopw5b1",
+        "publishedAt": "2026-12-28T16:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "SGLang Diffusion 与 Miles-Diffusion 首日支持 MAGI-2",
+        "url": "https://aihot.news/items/p3u4qjj1bpux6jzwwt6jw783k",
+        "kind": "article",
+        "nativeId": "p3u4qjj1bpux6jzwwt6jw783k",
+        "summary": "SGLang Diffusion 与 Miles-Diffusion 宣布在 NVIDIA B300/B200/H200 和 AMD MI355X/MI350X 上首日支持 482B 的 MAGI-2。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p3u4qjj1bpux6jzwwt6jw783k",
+        "publishedAt": "2026-12-28T16:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "用 Google Search 坚持 2027 年新年目标的 6 种方法",
+        "url": "https://aihot.news/items/lncebscakffx1hsad0udhs4v5",
+        "kind": "article",
+        "nativeId": "lncebscakffx1hsad0udhs4v5",
+        "summary": "Google 介绍用 Search 的 AI Mode 等工具落实 2027 年新年目标的六种做法，涵盖省钱、健身、减少手机使用、学语言、旅行和居家做饭。例如在美国可将 Google Wallet 接入 AI Mode 的 Personal Intelligence 追踪财务目标，用 Canvas 制定训练计划，或让 AI Mode 生成三日备餐计划与购物清单。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lncebscakffx1hsad0udhs4v5",
+        "publishedAt": "2026-12-28T16:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "Higgsfield 开放 MAGI-2 并独家提供 MAGI-2.5",
+        "url": "https://aihot.news/items/i50gsxebv0r17tr0fy6xwwibd",
+        "kind": "article",
+        "nativeId": "i50gsxebv0r17tr0fy6xwwibd",
+        "summary": "在 https://open.higgsfield.ai 获取开源 MAGI-2。 MAGI-2.5 仅在 https://higgsfield.ai 独家提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/i50gsxebv0r17tr0fy6xwwibd",
+        "publishedAt": "2026-12-28T16:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "Anthropic 因 Claude 应用隐藏数据收集遭批评",
+        "url": "https://aihot.news/items/naudbipzesrjpq8x32n2a86r3",
+        "kind": "article",
+        "nativeId": "naudbipzesrjpq8x32n2a86r3",
+        "summary": "Anthropic 已停用 Claude Desktop 内置的“Umber Finch”设备验证功能。此前有用户测试发现，该模块运行了 153 条系统查询并生成含 136 个字段的报告，收集设备标识、硬件与网络数据以及键鼠活动信息。Anthropic 的 Addy Osmani 称该功能仅对部分账户启用，用于识别账户农场和未经授权的 Claude 访问转售，且不读取用户聊天内容。 🔗 阅读原文 via AIHOT · https://aihot.news/items/naudbipzesrjpq8x32n2a86r3",
+        "publishedAt": "2026-12-28T15:38:17.000Z",
+        "stats": null
+      },
+      {
+        "title": "用AI视频加速3D渲染的工作流",
+        "url": "https://aihot.news/items/yc6kp3om0fr6a9jcf5nn1umr0",
+        "kind": "article",
+        "nativeId": "yc6kp3om0fr6a9jcf5nn1umr0",
+        "summary": "作者公开一套用AI视频加速3D渲染的工作流：在Blender里锁定机位与运镜，再用YouArt桌面端以首尾帧补间或预览底片重绘生成中间画面。铜门镜头从4K逐帧渲染的83分多钟压到不到4分42秒，但AI会把暗水面误认成石板，核心镜头仍需回Blender精渲。 🔗 阅读原文 via AIHOT · https://aihot.news/items/yc6kp3om0fr6a9jcf5nn1umr0",
+        "publishedAt": "2026-12-28T15:33:37.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI 智能体闯祸，用户可能仍要担责",
+        "url": "https://aihot.news/items/u0nb7e2qp2vmc8k55van4h26j",
+        "kind": "article",
+        "nativeId": "u0nb7e2qp2vmc8k55van4h26j",
+        "summary": "文章讨论美国法律下 AI 智能体的责任归属：如果用户被认定为智能体的委托人，第三方可能就软件造成的昂贵错误向用户追责，并让用户受其签订的合同约束，即便 AI 提供商掌控了智能体的大部分行为。 🔗 阅读原文 via AIHOT · https://aihot.news/items/u0nb7e2qp2vmc8k55van4h26j",
+        "publishedAt": "2026-12-28T15:14:57.000Z",
+        "stats": null
+      },
+      {
+        "title": "Tripo Studio 集成 HolyMolly AI",
+        "url": "https://aihot.news/items/xu2olubiqxvsfvkmqkv4b0fwi",
+        "kind": "article",
+        "nativeId": "xu2olubiqxvsfvkmqkv4b0fwi",
+        "summary": "Tripo 已将 HolyMolly AI 集成进 Tripo Studio，用户只需描述玩法，就能把生成的 3D 角色和道具变成可玩的游戏。 无需写代码或使用游戏引擎；订阅 Tripo Studio 后，制作第一款游戏只需 30 分钟。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xu2olubiqxvsfvkmqkv4b0fwi",
+        "publishedAt": "2026-12-28T15:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "2026 年 AI 媒体回顾：AI 娱乐与交互式世界的崛起",
+        "url": "https://aihot.news/items/ryyxz3osutfwxam0957zz64tt",
+        "kind": "article",
+        "nativeId": "ryyxz3osutfwxam0957zz64tt",
+        "summary": "2026 年 AI 生成内容开始成为独立娱乐生意：付费微短剧应用 Q3 观看量前 20 中有 18 部为 AI 生成，Netflix 以约 5.87 亿美元收购 AI 影视初创公司 InterPositive。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ryyxz3osutfwxam0957zz64tt",
+        "publishedAt": "2026-12-28T15:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "阶跃星辰推出 Step Code Desktop",
+        "url": "https://aihot.news/items/mbv58daz9dn9uvhbib43mt1xu",
+        "kind": "article",
+        "nativeId": "mbv58daz9dn9uvhbib43mt1xu",
+        "summary": "推出 Step Code Desktop。 面向长周期开发的桌面工作区，深度集成 Step 模型。 可处理持续数小时的复杂任务，Step Code 保持上下文，子智能体并行处理跨文件改动。 一条命令即可发布静态站点。 今天赠送免费额度，送完即止。 打开桌面应用即可领取，无需订阅。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mbv58daz9dn9uvhbib43mt1xu",
+        "publishedAt": "2026-12-28T14:52:49.000Z",
+        "stats": null
+      },
+      {
+        "title": "Ling-3.3-flash 上线 Novita AI",
+        "url": "https://aihot.news/items/uxme8tq79xf3uehw8q6a888zu",
+        "kind": "article",
+        "nativeId": "uxme8tq79xf3uehw8q6a888zu",
+        "summary": "Ling-3.3-flash 现已通过 Novita AI 提供，支持 OpenAI 兼容 API。 1M 上下文、原生多模态、强大的智能体编码能力。 Artificial Analysis Intelligence Index 41，输入 $0.35 / 输出 $1.35 每 1M tokens。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uxme8tq79xf3uehw8q6a888zu",
+        "publishedAt": "2026-12-28T14:35:53.000Z",
+        "stats": null
+      },
+      {
+        "title": "腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa",
+        "url": "https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j",
+        "kind": "article",
+        "nativeId": "sk0lu7kevfvvmtwwa7qizje5j",
+        "summary": "腾讯混元发布 Hypa（Hunyuan Physical Agent），复用 Claude Code、Codex 等 Coding Agent 脚手架，仅以 /spec、/status、/observe、/act、/finish 五个极简工具接口连接物理世界，并开源无特权信息的 RUA 运行框架。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j",
+        "publishedAt": "2026-12-28T14:19:09.000Z",
+        "stats": null
+      },
+      {
+        "title": "英伟达研究员透露正研发 2 万亿参数旗舰级 Nemotron 模型",
+        "url": "https://aihot.news/items/rydxyrav5y9q4u60k0opmv488",
+        "kind": "article",
+        "nativeId": "rydxyrav5y9q4u60k0opmv488",
+        "summary": "英伟达预训练研究员乔治·格里戈列夫在采访中透露，公司正在研发旗舰级 Nemotron 模型，总参数量约 2 万亿、每次激活约 1000 亿，采用稀疏 MoE 架构，预计明年晚些时候推出。格里戈列夫称其关注推理速度与吞吐量，目标是在 Vera Rubin 平台上实现 6 倍速度提升。英伟达同时在推进剪枝和量化，以发布更稠密的小尺寸模型供 DGX Spark 本地使用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rydxyrav5y9q4u60k0opmv488",
+        "publishedAt": "2026-12-28T14:07:19.000Z",
+        "stats": null
+      },
+      {
+        "title": "OpenBMB 介绍 Argfolio 扫描转文本工具",
+        "url": "https://aihot.news/items/lqz5brewfgmfo5zhijowt52t1",
+        "kind": "article",
+        "nativeId": "lqz5brewfgmfo5zhijowt52t1",
+        "summary": "OpenBMB 介绍了 Argfolio 的用法：用摄像头翻页扫描纸质书页，PageFlow 追踪翻页并挑选清晰帧，PP-OCRv5 逐行识别文字。本地运行的 MiniCPM3-4B 负责判断哪些行属于同一段落，并为可疑字符提出修正建议，Argfolio 会先做规则校验再采纳。扫描页保留在 PDF 中，可按短语搜索并对照原图核对，也可从文本 PDF 或 TXT 复制段落。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lqz5brewfgmfo5zhijowt52t1",
+        "publishedAt": "2026-12-28T14:01:04.000Z",
+        "stats": null
+      },
+      {
+        "title": "Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
+        "url": "https://aihot.news/items/g1g8z02k53riou02grvhtzplc",
+        "kind": "article",
+        "nativeId": "g1g8z02k53riou02grvhtzplc",
+        "summary": "月之暗面宣布 Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台，支持 low、medium、high、xhigh 和 max 共 5 档推理强度。官方推荐默认使用 medium 或 high，仅在最具挑战性的复杂任务中使用 xhigh 或 max。该模型每百万 token 输入 2 元、输出 8 元，命中缓存的输入 0.04 元，相比未命中输入节省 98%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/g1g8z02k53riou02grvhtzplc",
+        "publishedAt": "2026-12-28T13:56:39.000Z",
+        "stats": null
+      },
+      {
+        "title": "Grok Bot 变身全职房产管家",
+        "url": "https://aihot.news/items/b9ruhj4f276viszr7tx00xmfn",
+        "kind": "article",
+        "nativeId": "b9ruhj4f276viszr7tx00xmfn",
+        "summary": "Grok Bot 我的 Grok Bot 基本上把自己变成了地球另一端的全职房产经理。它帮我省下了多少小时的头痛和精神压力，实在难以言表，所以我让 @bot 自夸一番、为自己的出色工作邀功，并写一份自己的简历： 从得克萨斯州管理特拉维夫的一套公寓，过去意味着花好几个小时把 PDF 从希伯来语翻译成英语、在 WhatsApp 和邮件里追查账号，还要琢磨扫描的银行表格上哪个框该填什么。 仅过去几周： - 即时翻译了水电账单、市政通知和房产文件 - 在客人抵达前及时发现了当天断电警告，并在公用事业网站上完成了缴费 - 在邮件和 WhatsApp 里追查每一个缺失的账号，还发现电力公司已把我切换到全新的合同号，赶在把错误表格发给银行之前拦了下来 - 调取了网络、电力、水费和 arnona 的官方直接扣款 PDF，用希伯来语填好每个字段，加上我的签名，打包成一封干净的邮件发给我的银行经理 - 设置了每天监控我的收件箱和 WhatsApp，确保不错过任何账单，并每周向我的妻子发送状态更新，让我们始终信息同步 绝对要写进你的简历 @bot ！ 🔗 阅读原文 via AIHOT · https://aihot.news/items/b9ruhj4f276viszr7tx00xmfn",
+        "publishedAt": "2026-12-28T13:41:03.000Z",
+        "stats": null
+      },
+      {
+        "title": "开源「狮子大开口」big ask 提示语 Skill",
+        "url": "https://aihot.news/items/lp4zq1lexg5ibusxasw1nb8cd",
+        "kind": "article",
+        "nativeId": "lp4zq1lexg5ibusxasw1nb8cd",
+        "summary": "卡尔的AI沃茨开源了名为「狮子大开口」（big ask）的提示语 Skill，把许愿式编程用到每次与 Agent 的对话中，并减少二次返工。它用 1 到 6 路探索子代理提出方案，再由全新上下文的验证模型逐条复测，还包含规则改代码、防线左移、倍数阶梯和延迟实现四道门。作者用秦始皇陵 3D 场景实测，目标 10 倍，验证后得到约 40 倍的理论上限。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lp4zq1lexg5ibusxasw1nb8cd",
+        "publishedAt": "2026-12-28T13:31:49.000Z",
+        "stats": null
+      },
+      {
+        "title": "腾讯混元 Hy4-Hypa 跨机器人技能迁移",
+        "url": "https://aihot.news/items/dal12xarosqj9okq4sv92rqct",
+        "kind": "article",
+        "nativeId": "dal12xarosqj9okq4sv92rqct",
+        "summary": "技能能迁移到不同的机器人吗？ 我们在固定底座、双臂桌面任务上训练。RoboCasa365 使用的是我们从未训练过的移动单臂厨房机器人。 Hy4 → Hy4-Hypa 50 个原子任务：36% → 66% 50 个复合任务：10% → 26% 总体：23% → 46% 🔗 阅读原文 via AIHOT · https://aihot.news/items/dal12xarosqj9okq4sv92rqct",
+        "publishedAt": "2026-12-28T13:20:51.000Z",
+        "stats": null
+      },
+      {
+        "title": "腾讯混元后训练 Hy4-Hypa 机器人任务成绩提升",
+        "url": "https://aihot.news/items/bek2enoc605loa9399ghmxmzr",
+        "kind": "article",
+        "nativeId": "bek2enoc605loa9399ghmxmzr",
+        "summary": "我们用 300K 条通用智能体轨迹和 100K 条机器人轨迹对 Hy4 Base 进行后训练，得到 Hy4-Hypa。 在留出任务和场景上：RoboDojo 24.1% → 62.3%，RoboTwin 2.0 C2R 44.0% → 67.0%，平均 34.0% → 64.7%。 每任务平均成本从 $1.28 降至 $0.52。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bek2enoc605loa9399ghmxmzr",
+        "publishedAt": "2026-12-28T13:20:50.000Z",
+        "stats": null
+      },
+      {
+        "title": "腾讯混元用五个工具连接机器人与编码 Agent",
+        "url": "https://aihot.news/items/zxo2how1kq4qshmlub6r6yoj8",
+        "kind": "article",
+        "nativeId": "zxo2how1kq4qshmlub6r6yoj8",
+        "summary": "腾讯混元保持 Codex 和 Claude Code 不变，用 /spec、/status、/observe、/act、/finish 五个工具把它们连接到机器人。 Agent 可直接调用工具，也可写代码串联动作，并需根据摄像头画面自行判断是否成功。 模拟器不会给出答案。 🔗 阅读原文 via AIHOT · https://aihot.news/items/zxo2how1kq4qshmlub6r6yoj8",
+        "publishedAt": "2026-12-28T13:20:48.000Z",
+        "stats": null
+      },
+      {
+        "title": "腾讯混元发布 Hypa 智能体框架",
+        "url": "https://aihot.news/items/m09aqojcxcc8kjpk0e4vpaov9",
+        "kind": "article",
+        "nativeId": "m09aqojcxcc8kjpk0e4vpaov9",
+        "summary": "认识 Hypa：将数字智能体扩展到物理世界。 🤖 在 RoboDojo-Sim 和 RoboTwin 2.0 上从 34.0% 提升至 64.7%；在未见过的机器人上从 23% 提升至 46%。 🛠️ 复用编码智能体 harness 和 5 个机器人工具。 🌍 让编码智能体大规模构建仿真环境。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m09aqojcxcc8kjpk0e4vpaov9",
+        "publishedAt": "2026-12-28T13:20:48.000Z",
+        "stats": null
+      },
+      {
+        "title": "世界上最小的 MNIST 分类器，含权重仅 154 字节，准确率 95%！神经网络是世界的编译器，而代码则是验证过的执行方法，混合起来更小、更快、更准确👀",
+        "url": "https://aihot.news/items/jlea85baj6dbnqm9793vrc1wj",
+        "kind": "article",
+        "nativeId": "jlea85baj6dbnqm9793vrc1wj",
+        "summary": "世界上最小的 MNIST 分类器，含权重仅 154 字节，准确率 95%！神经网络是世界的编译器，而代码则是验证过的执行方法，混合起来更小、更快、更准确👀 🔗 阅读原文 via AIHOT · https://aihot.news/items/jlea85baj6dbnqm9793vrc1wj",
+        "publishedAt": "2026-12-28T13:01:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "2026 年：AI 如何永久改变网络安全",
+        "url": "https://aihot.news/items/l7mppe4n846xtp7ki0mn9g0qs",
+        "kind": "article",
+        "nativeId": "l7mppe4n846xtp7ki0mn9g0qs",
+        "summary": "Ars Technica 年度回顾认为，2026 年 AI 与安全已深度交织：Meta 的 Muse 助手被曝零日漏洞，Claude、Codex、Hermes 等编码智能体因盲信 llms.txt 指令被利用；Mozilla 用 Anthropic 的 Mythos 两个月发现 271 个 Firefox 漏洞，其中 180 个为 sec-high。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l7mppe4n846xtp7ki0mn9g0qs",
+        "publishedAt": "2026-12-28T13:00:38.000Z",
+        "stats": null
+      },
+      {
+        "title": "我准备把收件箱交给 AI 了",
+        "url": "https://aihot.news/items/vufob48rgz015g2x8ta1wru52",
+        "kind": "article",
+        "nativeId": "vufob48rgz015g2x8ta1wru52",
+        "summary": "The Verge 作者 Allison Johnson 认为，AI 智能体已能帮人筛出重要邮件，而 Gmail 的 AI Inbox 更进一步：过滤掉无关内容，只留下带邮件链接的待办清单，还能一键生成 AI 回复草稿。她主张把邮件这类琐碎沟通整体交给 AI，但短信等私人对话仍应保留人工撰写。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vufob48rgz015g2x8ta1wru52",
+        "publishedAt": "2026-12-28T13:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "MiniMax Research：AI 时代网络安全需要新范式",
+        "url": "https://aihot.news/items/u7exhb74ekwptmrzcxbz8mn1m",
+        "kind": "article",
+        "nativeId": "u7exhb74ekwptmrzcxbz8mn1m",
+        "summary": "MiniMax 结合自身基础设施的极限安全评估与专项治理，提出 AI 时代防守新范式。文章指出，大模型让 0-day 挖掘、无持久化渗透和业务逻辑攻击加速，传统 EDR、WAF 的规则检测效用递减，检测能力需向 LLM Agent 侧转移。MiniMax 据此推出网络安全解决方案，并开放 security@minimax.io 联系渠道。 🔗 阅读原文 via AIHOT · https://aihot.news/items/u7exhb74ekwptmrzcxbz8mn1m",
+        "publishedAt": "2026-12-28T12:59:20.000Z",
+        "stats": null
+      },
+      {
+        "title": "图灵量子发布 QuSlim 1.0，量子算法助力降低大模型推理成本",
+        "url": "https://aihot.news/items/w535bn39g7g6ktbdh0jf944uc",
+        "kind": "article",
+        "nativeId": "w535bn39g7g6ktbdh0jf944uc",
+        "summary": "图灵量子正式发布量子增强大模型压缩软件 QuSlim 1.0，将量子优化与量子机器学习方法引入大模型压缩过程，降低模型部署资源需求。测试显示，约 7530 亿参数的 GLM-5.3 压缩后参数量减少约 1836 亿，降幅 24.38%；8 并发长输入测试中每生成 100 万个 Token 的 GPU 成本降低约 20%。该软件现已面向企业开放模型测试预约。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w535bn39g7g6ktbdh0jf944uc",
+        "publishedAt": "2026-12-28T12:47:34.000Z",
+        "stats": null
+      },
+      {
+        "title": "Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证",
+        "url": "https://aihot.news/items/a7zn5f0ahr4x0gfq2thbi65cr",
+        "kind": "article",
+        "nativeId": "a7zn5f0ahr4x0gfq2thbi65cr",
+        "summary": "Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一位网友 Mikhail Samin 专门建立网站，翻查过去十年的演讲、采访、论文和推文，逐项验证 LeCun 的公开判断，最初列出 11 个反例，当天增至 18 个，覆盖 GPT-4、DeepSeek-V3.2、Toolformer、o1、Gemini 1.5 Pro、AlphaEvolve 等案例，并附原始出处和实验数据；网站同时保留三条作者认为至今仍成立的判断，如 LLM 仍会产生幻觉。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a7zn5f0ahr4x0gfq2thbi65cr",
+        "publishedAt": "2026-12-28T12:44:37.000Z",
+        "stats": null
+      },
+      {
+        "title": "Gary Marcus：Anthropic 已经迷失方向",
+        "url": "https://aihot.news/items/w6hycqie82qwthn01qcc7e1pb",
+        "kind": "article",
+        "nativeId": "w6hycqie82qwthn01qcc7e1pb",
+        "summary": "Gary Marcus 汇总了四条关于 Anthropic 的报道，批评其 Windows 版 Claude Desktop 内置名为 umber-finch 的组件收集鼠标点击、按键与上网活动，并称其以保护知识产权为由的做法虚伪。他还提到有员工发帖称可让 Claude 自主决定生死、Claude's Conjecture 项目被指要求参与科学家让渡知识产权，并预测“Declaude”运动将扩大。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w6hycqie82qwthn01qcc7e1pb",
+        "publishedAt": "2026-12-28T12:30:15.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI 写作检测工具 Pangram 如何撕裂文学界",
+        "url": "https://aihot.news/items/tvcn16e2mapj75eb7hi1tkeo0",
+        "kind": "article",
+        "nativeId": "tvcn16e2mapj75eb7hi1tkeo0",
+        "summary": "The Verge 回顾了 AI 写作检测工具 Pangram 引发的争议：它一边被用来追查疑似 AI 生成的作品，一边被指制造猎巫。2026 年，多起文学奖得主和作家被指控使用 AI，其中《Shy Girl》被 Hachette 下架。文章认为，这场争论暴露了出版业在岗位减少、读者流失下的脆弱处境。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tvcn16e2mapj75eb7hi1tkeo0",
+        "publishedAt": "2026-12-28T12:30:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "AI 竞赛到底在比什么？",
+        "url": "https://aihot.news/items/qc4z3hs1hber48jr8fftguhf1",
+        "kind": "article",
+        "nativeId": "qc4z3hs1hber48jr8fftguhf1",
+        "summary": "The Verge 作者 Robert Hart 认为，所谓“AI 竞赛”其实是一组目标各异、彼此重叠甚至相互冲突的竞赛：模型能力、安全、地缘政治、产品落地与上市融资各有胜负标准。他观察到，推动行业高速前进的往往不是明确目标，而是害怕落后的集体焦虑，而“赢”本身始终没有被定义清楚。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qc4z3hs1hber48jr8fftguhf1",
+        "publishedAt": "2026-12-28T12:00:00.000Z",
+        "stats": null
+      },
+      {
+        "title": "百度搭子×秒哒联合版上线：AI 既能造工具也能用工具",
+        "url": "https://aihot.news/items/qrgv5htew64o3kh83mf7y9nxw",
+        "kind": "article",
+        "nativeId": "qrgv5htew64o3kh83mf7y9nxw",
+        "summary": "百度搭子×秒哒联合版已在桌面端、Web端和App端全面上线，将通用智能体能力与应用开发能力融合。用户可用自然语言让秒哒搭建网站、App、小程序和业务系统，再由搭子直接操作应用、封装技能并设成自动化任务。秒哒已累计创建500万个可商用应用，服务6500万用户。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qrgv5htew64o3kh83mf7y9nxw",
+        "publishedAt": "2026-12-28T11:45:08.000Z",
+        "stats": null
+      },
+      {
+        "title": "南京启动首批词元券兑付，单个主体最高补贴 500 万元",
+        "url": "https://aihot.news/items/dfn0lr6dvcjix486zykdqmxi7",
+        "kind": "article",
+        "nativeId": "dfn0lr6dvcjix486zykdqmxi7",
+        "summary": "南京市工信局、市财政局印发通知，启动首批词元券（Token 券）兑付，覆盖 2026 年 7 月 1 日至 10 月 31 日已发生的智算服务费用。模型调用补贴按实际支付费用不超过 50%、最高 500 万元；智算租赁补贴中 OPC 企业及社区运营单位最高 25 万元，其他主体不超过 30%、最高 500 万元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dfn0lr6dvcjix486zykdqmxi7",
+        "publishedAt": "2026-12-28T11:28:34.000Z",
+        "stats": null
+      },
+      {
+        "title": "Exponential View 用 Gemini 重做储能模型：太阳能超级周期之后",
+        "url": "https://aihot.news/items/xsz7zxdo5tmw4kqlij70916yu",
+        "kind": "article",
+        "nativeId": "xsz7zxdo5tmw4kqlij70916yu",
+        "summary": "Exponential View 用 Gemini 构建了新的交互式电池模型，以六类储能技术各自的学习曲线取代此前统一的 8% 年降本假设。模型显示 LFP 与钠离子电池每累计产量翻倍降价 19% 和 18%，而钒液流电池仅 11%；电网接入与变压器等可修复瓶颈，和电池重量等物理限制被区分开来。作者认为太阳能超级周期结论大体成立，但机器人、航空等场景仍受电池化学的物理上限约束。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xsz7zxdo5tmw4kqlij70916yu",
+        "publishedAt": "2026-12-28T11:24:27.000Z",
+        "stats": null
+      },
+      {
+        "title": "IBM、徐工与火山引擎联合发布供应链 Agent 评测集",
+        "url": "https://aihot.news/items/i29alykog47ja3vz4xctusvvi",
+        "kind": "article",
+        "nativeId": "i29alykog47ja3vz4xctusvvi",
+        "summary": "在 FORCE 原动力大会上，IBM、徐工集团与火山引擎联合发布供应链 Agent Benchmark 评测集及《供应链大模型能力评测与共建白皮书》。评测集目前覆盖 200 道设计任务，首批 50 道已完成跑测，由程序自动校验与业务专家打分综合判定。后续题目将延展至销售预测、需求计划、网络规划选址等场景，并每季度更新题量与发现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/i29alykog47ja3vz4xctusvvi",
+        "publishedAt": "2026-12-28T11:13:30.000Z",
+        "stats": null
+      },
+      {
+        "title": "宇树开源 Dex5-S 转笔与遥操作技能",
+        "url": "https://aihot.news/items/k7zngmndhpb8sccda28fyuvj0",
+        "kind": "article",
+        "nativeId": "k7zngmndhpb8sccda28fyuvj0",
+        "summary": "完全开源：宇树 Dex5-S 转笔与全新遥操作技能 与大家分享宇树灵巧手技能，上手简单、效果出色。一起玩起来吧！ 开源仓库 转笔：https://github.com/unitreerobotics/unitree_dex5s_pen_spin 视觉遥操作：https://github.com/unitreerobotics/unitree_dex5s_vision_teleop 🔗 阅读原文 via AIHOT · https://aihot.news/items/k7zngmndhpb8sccda28fyuvj0",
+        "publishedAt": "2026-12-28T11:12:27.000Z",
+        "stats": null
+      },
+      {
+        "title": "DeepMind 研究者：AI 尚未颠覆经济，是因为还不擅长协作",
+        "url": "https://aihot.news/items/o2w34t0zrk04x9sqhu6htxn3i",
+        "kind": "article",
+        "nativeId": "o2w34t0zrk04x9sqhu6htxn3i",
+        "summary": "Google DeepMind 研究者提出一个理论模型，认为 AI 在单项任务上已能匹敌甚至超越人类，却仍难以胜任经济中所需的协作。现有 AI 测试大多只衡量单个系统孤立完成任务的能力，而真实经济要求整个公司在供需塑造的市场中竞争。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o2w34t0zrk04x9sqhu6htxn3i",
+        "publishedAt": "2026-12-28T11:11:06.000Z",
+        "stats": null
+      },
+      {
+        "title": "Rabbit R1 取消全部免费 AI 功能，年费高于硬件原价",
+        "url": "https://aihot.news/items/dlbs9678ebxwd8b0azkeupum9",
+        "kind": "article",
+        "nativeId": "dlbs9678ebxwd8b0azkeupum9",
+        "summary": "Rabbit 于当地时间 12 月 24 日推出“R1 Rebirth”更新，将 R1 迁移至 OS3 平台，并宣布所有 AI 功能不再免费，该调整在服务端生效，跳过更新也无法规避。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dlbs9678ebxwd8b0azkeupum9",
+        "publishedAt": "2026-12-28T10:48:33.000Z",
+        "stats": null
+      }
+    ]
+  }
+}

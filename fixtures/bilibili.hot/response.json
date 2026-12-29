@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "data": {
+    "list": [
+      {
+        "bvid": "BV1xx411c7mD",
+        "title": "B站热门视频一",
+        "desc": "视频简介",
+        "owner": { "mid": 123, "name": "UP主甲" },
+        "pubdate": 1735689600,
+        "pic": "https://i0.hdslb.com/bfs/archive/cover1.jpg",
+        "stat": { "view": 123456, "like": 2345, "reply": 123, "share": 45, "favorite": 678, "danmaku": 90 }
+      },
+      {
+        "bvid": "BV1yy411c7mE",
+        "title": "B站热门视频二",
+        "desc": "",
+        "owner": { "mid": 456, "name": "UP主乙" },
+        "pubdate": 1735776000,
+        "pic": "https://i0.hdslb.com/bfs/archive/cover2.jpg",
+        "stat": { "view": 1000, "like": 20, "reply": 3, "share": 4, "favorite": 5, "danmaku": 6 }
+      }
+    ]
+  }
+}

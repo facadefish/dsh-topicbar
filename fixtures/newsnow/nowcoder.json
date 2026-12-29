@@ -1,0 +1,439 @@
+{
+  "upstream": "nowcoder",
+  "id": "nowcoder.hot",
+  "platform": "nowcoder",
+  "recordedAt": "2026-12-28T17:42:15.657Z",
+  "requests": [
+    {
+      "url": "https://gw-c.nowcoder.com/api/sparta/hot-search/top-hot-pc?size=20&_=1798479734617&t=",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "text": "{\"success\":true,\"code\":0,\"msg\":\"OK\",\"data\":{\"result\":[{\"type\":0,\"id\":\"966787418789519360\",\"hotValueFromDolphin\":1188,\"title\":\"27年最新Agent技术学习路线，附学习资源！\",\"uuid\":\"d04b6af7568f44f7b7ea57a824746ef8\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952390\",\"hotValueFromDolphin\":449,\"title\":\"身如柳絮随风扬，无论云泥意贯一\",\"uuid\":\"1f993208ddb940fa9428732db24606e5\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":0,\"id\":\"967078868152487936\",\"hotValueFromDolphin\":339,\"title\":\"agent岗面试高频55问\",\"uuid\":\"ad28c2a1a68e4919a8a80205edf8547e\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952353\",\"hotValueFromDolphin\":335,\"title\":\"现在的计算机软件就业还能不能干，网上都是哀嚎一片，还建议未来应届生做软件开发吗\",\"uuid\":\"e32e842b28414d02a5a513eda6ca9bd1\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":0,\"id\":\"967074865712734208\",\"hotValueFromDolphin\":233,\"title\":\"实话很难听，但这就是未来27年面试AI前端岗的现状\",\"uuid\":\"d8aa954d9a494d9593e6cc2f41f52e19\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952345\",\"hotValueFromDolphin\":192,\"title\":\"绿盟筛选简历好慢啊\",\"uuid\":\"805db4d7a75f4770a023b373a1ab019e\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952376\",\"hotValueFromDolphin\":176,\"title\":\"选 go 还是 java ？\",\"uuid\":\"955bc9ae1591406199ab994391bdd651\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":0,\"id\":\"966705950650273792\",\"hotValueFromDolphin\":150,\"title\":\"非科班27秋招测开&Java&测试方向结算\",\"uuid\":\"f6930841477a4064b527f080a602bece\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952498\",\"hotValueFromDolphin\":143,\"title\":\"想找测试实习，求大佬们给给经验\",\"uuid\":\"ec022cdf013444ea9b49dfc880bdb434\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":0,\"id\":\"967004010798391296\",\"hotValueFromDolphin\":133,\"title\":\"2026年下半年游戏技术岗招聘统计\",\"uuid\":\"2c96f75ec41a4acdb61702c364aa9b11\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":0,\"id\":\"967031110519525376\",\"hotValueFromDolphin\":133,\"title\":\"校招入职第一个月：把「我不会」说得让人愿意帮你，比硬扛省事得多\",\"uuid\":\"8b1e7c3cc653459cba1aab3bcf0b2a39\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952393\",\"hotValueFromDolphin\":128,\"title\":\"总觉得选错学校和专业了\\uD83E\\uDD72\",\"uuid\":\"0606c043851f40fc8a77f173e532d0dc\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952552\",\"hotValueFromDolphin\":123,\"title\":\"27届双非本，同校投300+测试实习0回复或者拒绝，求大佬看看简历问题出在哪\",\"uuid\":\"7fc20773015840ecaca69a01ce390a91\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952334\",\"hotValueFromDolphin\":121,\"title\":\"华为开奖\",\"uuid\":\"daf0fe8870474787b5c76b70caa13ead\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":0,\"id\":\"966391991044968448\",\"hotValueFromDolphin\":113,\"title\":\"【猪厂游戏测试一面凉经】\",\"uuid\":\"971466e31d8749d3aacca560d267128c\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952275\",\"hotValueFromDolphin\":113,\"title\":\"百勤能源技术研发管培生\",\"uuid\":\"f03b7c25abf9427ca6de9ffa0b909f96\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952417\",\"hotValueFromDolphin\":110,\"title\":\"CVTE 嵌入式系统软件体验实习通过率大概多少？\",\"uuid\":\"2ecd5ab8cfe64493bd745f4c24579add\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952429\",\"hotValueFromDolphin\":107,\"title\":\"boss上不论大小公司都是已读不回\",\"uuid\":\"0ccbc1aded0c4e48bff45cfd4026d32e\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952538\",\"hotValueFromDolphin\":107,\"title\":\"计算机专业的学弟学妹，今年校招还好吗？\",\"uuid\":\"16bdde3d2717404fb5bff5258fc9ad8c\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null},{\"type\":74,\"id\":\"2952148\",\"hotValueFromDolphin\":105,\"title\":\"百度后端面经\",\"uuid\":\"727a2d7b5c8641ad979ff962ebd52921\",\"router\":null,\"relateContents\":null,\"desc\":null,\"companyId\":null}]}}",
+      "json": {
+        "success": true,
+        "code": 0,
+        "msg": "OK",
+        "data": {
+          "result": [
+            {
+              "type": 0,
+              "id": "966787418789519360",
+              "hotValueFromDolphin": 1188,
+              "title": "27年最新Agent技术学习路线，附学习资源！",
+              "uuid": "d04b6af7568f44f7b7ea57a824746ef8",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952390",
+              "hotValueFromDolphin": 449,
+              "title": "身如柳絮随风扬，无论云泥意贯一",
+              "uuid": "1f993208ddb940fa9428732db24606e5",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 0,
+              "id": "967078868152487936",
+              "hotValueFromDolphin": 339,
+              "title": "agent岗面试高频55问",
+              "uuid": "ad28c2a1a68e4919a8a80205edf8547e",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952353",
+              "hotValueFromDolphin": 335,
+              "title": "现在的计算机软件就业还能不能干，网上都是哀嚎一片，还建议未来应届生做软件开发吗",
+              "uuid": "e32e842b28414d02a5a513eda6ca9bd1",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 0,
+              "id": "967074865712734208",
+              "hotValueFromDolphin": 233,
+              "title": "实话很难听，但这就是未来27年面试AI前端岗的现状",
+              "uuid": "d8aa954d9a494d9593e6cc2f41f52e19",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952345",
+              "hotValueFromDolphin": 192,
+              "title": "绿盟筛选简历好慢啊",
+              "uuid": "805db4d7a75f4770a023b373a1ab019e",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952376",
+              "hotValueFromDolphin": 176,
+              "title": "选 go 还是 java ？",
+              "uuid": "955bc9ae1591406199ab994391bdd651",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 0,
+              "id": "966705950650273792",
+              "hotValueFromDolphin": 150,
+              "title": "非科班27秋招测开&Java&测试方向结算",
+              "uuid": "f6930841477a4064b527f080a602bece",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952498",
+              "hotValueFromDolphin": 143,
+              "title": "想找测试实习，求大佬们给给经验",
+              "uuid": "ec022cdf013444ea9b49dfc880bdb434",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 0,
+              "id": "967004010798391296",
+              "hotValueFromDolphin": 133,
+              "title": "2026年下半年游戏技术岗招聘统计",
+              "uuid": "2c96f75ec41a4acdb61702c364aa9b11",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 0,
+              "id": "967031110519525376",
+              "hotValueFromDolphin": 133,
+              "title": "校招入职第一个月：把「我不会」说得让人愿意帮你，比硬扛省事得多",
+              "uuid": "8b1e7c3cc653459cba1aab3bcf0b2a39",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952393",
+              "hotValueFromDolphin": 128,
+              "title": "总觉得选错学校和专业了🥲",
+              "uuid": "0606c043851f40fc8a77f173e532d0dc",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952552",
+              "hotValueFromDolphin": 123,
+              "title": "27届双非本，同校投300+测试实习0回复或者拒绝，求大佬看看简历问题出在哪",
+              "uuid": "7fc20773015840ecaca69a01ce390a91",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952334",
+              "hotValueFromDolphin": 121,
+              "title": "华为开奖",
+              "uuid": "daf0fe8870474787b5c76b70caa13ead",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 0,
+              "id": "966391991044968448",
+              "hotValueFromDolphin": 113,
+              "title": "【猪厂游戏测试一面凉经】",
+              "uuid": "971466e31d8749d3aacca560d267128c",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952275",
+              "hotValueFromDolphin": 113,
+              "title": "百勤能源技术研发管培生",
+              "uuid": "f03b7c25abf9427ca6de9ffa0b909f96",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952417",
+              "hotValueFromDolphin": 110,
+              "title": "CVTE 嵌入式系统软件体验实习通过率大概多少？",
+              "uuid": "2ecd5ab8cfe64493bd745f4c24579add",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952429",
+              "hotValueFromDolphin": 107,
+              "title": "boss上不论大小公司都是已读不回",
+              "uuid": "0ccbc1aded0c4e48bff45cfd4026d32e",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952538",
+              "hotValueFromDolphin": 107,
+              "title": "计算机专业的学弟学妹，今年校招还好吗？",
+              "uuid": "16bdde3d2717404fb5bff5258fc9ad8c",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            },
+            {
+              "type": 74,
+              "id": "2952148",
+              "hotValueFromDolphin": 105,
+              "title": "百度后端面经",
+              "uuid": "727a2d7b5c8641ad979ff962ebd52921",
+              "router": null,
+              "relateContents": null,
+              "desc": null,
+              "companyId": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "expected": {
+    "count": 20,
+    "rows": 20,
+    "uniqueUrls": 20,
+    "uniqueIds": 20,
+    "first": {
+      "title": "27年最新Agent技术学习路线，附学习资源！",
+      "url": "https://www.nowcoder.com/discuss/966787418789519360",
+      "nativeId": "966787418789519360"
+    },
+    "items": [
+      {
+        "title": "27年最新Agent技术学习路线，附学习资源！",
+        "url": "https://www.nowcoder.com/discuss/966787418789519360",
+        "kind": "article",
+        "nativeId": "966787418789519360",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "身如柳絮随风扬，无论云泥意贯一",
+        "url": "https://www.nowcoder.com/feed/main/detail/1f993208ddb940fa9428732db24606e5",
+        "kind": "article",
+        "nativeId": "1f993208ddb940fa9428732db24606e5",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "agent岗面试高频55问",
+        "url": "https://www.nowcoder.com/discuss/967078868152487936",
+        "kind": "article",
+        "nativeId": "967078868152487936",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "现在的计算机软件就业还能不能干，网上都是哀嚎一片，还建议未来应届生做软件开发吗",
+        "url": "https://www.nowcoder.com/feed/main/detail/e32e842b28414d02a5a513eda6ca9bd1",
+        "kind": "article",
+        "nativeId": "e32e842b28414d02a5a513eda6ca9bd1",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "实话很难听，但这就是未来27年面试AI前端岗的现状",
+        "url": "https://www.nowcoder.com/discuss/967074865712734208",
+        "kind": "article",
+        "nativeId": "967074865712734208",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "绿盟筛选简历好慢啊",
+        "url": "https://www.nowcoder.com/feed/main/detail/805db4d7a75f4770a023b373a1ab019e",
+        "kind": "article",
+        "nativeId": "805db4d7a75f4770a023b373a1ab019e",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "选 go 还是 java ？",
+        "url": "https://www.nowcoder.com/feed/main/detail/955bc9ae1591406199ab994391bdd651",
+        "kind": "article",
+        "nativeId": "955bc9ae1591406199ab994391bdd651",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "非科班27秋招测开&Java&测试方向结算",
+        "url": "https://www.nowcoder.com/discuss/966705950650273792",
+        "kind": "article",
+        "nativeId": "966705950650273792",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "想找测试实习，求大佬们给给经验",
+        "url": "https://www.nowcoder.com/feed/main/detail/ec022cdf013444ea9b49dfc880bdb434",
+        "kind": "article",
+        "nativeId": "ec022cdf013444ea9b49dfc880bdb434",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "2026年下半年游戏技术岗招聘统计",
+        "url": "https://www.nowcoder.com/discuss/967004010798391296",
+        "kind": "article",
+        "nativeId": "967004010798391296",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "校招入职第一个月：把「我不会」说得让人愿意帮你，比硬扛省事得多",
+        "url": "https://www.nowcoder.com/discuss/967031110519525376",
+        "kind": "article",
+        "nativeId": "967031110519525376",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "总觉得选错学校和专业了🥲",
+        "url": "https://www.nowcoder.com/feed/main/detail/0606c043851f40fc8a77f173e532d0dc",
+        "kind": "article",
+        "nativeId": "0606c043851f40fc8a77f173e532d0dc",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "27届双非本，同校投300+测试实习0回复或者拒绝，求大佬看看简历问题出在哪",
+        "url": "https://www.nowcoder.com/feed/main/detail/7fc20773015840ecaca69a01ce390a91",
+        "kind": "article",
+        "nativeId": "7fc20773015840ecaca69a01ce390a91",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "华为开奖",
+        "url": "https://www.nowcoder.com/feed/main/detail/daf0fe8870474787b5c76b70caa13ead",
+        "kind": "article",
+        "nativeId": "daf0fe8870474787b5c76b70caa13ead",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "【猪厂游戏测试一面凉经】",
+        "url": "https://www.nowcoder.com/discuss/966391991044968448",
+        "kind": "article",
+        "nativeId": "966391991044968448",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "百勤能源技术研发管培生",
+        "url": "https://www.nowcoder.com/feed/main/detail/f03b7c25abf9427ca6de9ffa0b909f96",
+        "kind": "article",
+        "nativeId": "f03b7c25abf9427ca6de9ffa0b909f96",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "CVTE 嵌入式系统软件体验实习通过率大概多少？",
+        "url": "https://www.nowcoder.com/feed/main/detail/2ecd5ab8cfe64493bd745f4c24579add",
+        "kind": "article",
+        "nativeId": "2ecd5ab8cfe64493bd745f4c24579add",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "boss上不论大小公司都是已读不回",
+        "url": "https://www.nowcoder.com/feed/main/detail/0ccbc1aded0c4e48bff45cfd4026d32e",
+        "kind": "article",
+        "nativeId": "0ccbc1aded0c4e48bff45cfd4026d32e",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "计算机专业的学弟学妹，今年校招还好吗？",
+        "url": "https://www.nowcoder.com/feed/main/detail/16bdde3d2717404fb5bff5258fc9ad8c",
+        "kind": "article",
+        "nativeId": "16bdde3d2717404fb5bff5258fc9ad8c",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "百度后端面经",
+        "url": "https://www.nowcoder.com/feed/main/detail/727a2d7b5c8641ad979ff962ebd52921",
+        "kind": "article",
+        "nativeId": "727a2d7b5c8641ad979ff962ebd52921",
+        "summary": "",
+        "publishedAt": null,
+        "stats": null
+      }
+    ]
+  }
+}

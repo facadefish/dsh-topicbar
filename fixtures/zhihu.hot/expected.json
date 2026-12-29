@@ -1,0 +1,32 @@
+[
+  {
+    "id": "zhihu:700000000001",
+    "platform": "zhihu",
+    "native_id": "700000000001",
+    "kind": "article",
+    "url": "https://www.zhihu.com/question/700000000001",
+    "canonical_url": "https://www.zhihu.com/question/700000000001",
+    "title": "知乎问题一",
+    "summary": "知乎摘要一",
+    "author_name": null,
+    "stats_json": "{\"heat\":\"123 万热度\",\"views\":1230000}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "14d178257989e756862b6749c066509c7736e5e04eda8d36824f617e87c2b3e1"
+  },
+  {
+    "id": "zhihu:700000000002",
+    "platform": "zhihu",
+    "native_id": "700000000002",
+    "kind": "article",
+    "url": "https://www.zhihu.com/question/700000000002",
+    "canonical_url": "https://www.zhihu.com/question/700000000002",
+    "title": "知乎问题二",
+    "summary": "知乎摘要二",
+    "author_name": null,
+    "stats_json": "{\"heat\":\"456 万热度\",\"views\":4560000}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "d851d62e8b8969188397069f00e578375a4db9e7e369e02f349340d8f8b7377b"
+  }
+]

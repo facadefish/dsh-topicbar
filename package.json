@@ -1,0 +1,80 @@
+{
+  "name": "dsh-topicbar",
+  "version": "1.0.0",
+  "description": "选题吧 TopicBar：装在 DSH 里的本地只读社媒选题工作台。聚合 57 路热榜、公开搜索与阅读，把素材、对标账号和选题证据放进一个 SQLite 文件。",
+  "license": "MIT",
+  "author": "facadefish",
+  "homepage": "https://github.com/facadefish/dsh-topicbar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facadefish/dsh-topicbar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/facadefish/dsh-topicbar/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "topicbar",
+    "选题",
+    "热榜",
+    "内容创作",
+    "自媒体",
+    "social-media",
+    "content-research",
+    "sqlite",
+    "nodejs",
+    "javascript"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./client": "./client/dist/client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "client/dist/",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs/README.md",
+    "docs/DETAIL.md",
+    "docs/DEVELOPMENT.md",
+    "docs/ARCHITECTURE.md",
+    "docs/PRD.md",
+    "docs/assets/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "engines": {
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": ">=0.3.0-rc.5 <0.4.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.mjs",
+    "build:client": "node scripts/build-client.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    },
+    "engines": {
+      "dsh": ">=0.3.0-rc.5 <0.4.0"
+    }
+  }
+}

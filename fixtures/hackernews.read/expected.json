@@ -1,0 +1,18 @@
+[
+  {
+    "id": "hackernews:46000000",
+    "platform": "hackernews",
+    "native_id": "46000000",
+    "kind": "thread",
+    "url": "https://news.ycombinator.com/item?id=46000000",
+    "canonical_url": "https://news.ycombinator.com/item?id=46000000",
+    "title": "HN discussion 46000000",
+    "summary": "> So OOP is great for user-interface, because there's all kinds of state there (not just the model, but the internal state of the UI element, like the scroll position of a list or the selection range of a text edit). OOP is not better suited for user-interfaces than the alternatives.",
+    "author_name": "airstrike",
+    "stats_json": "{\"views\":null,\"comments\":1}",
+    "published_at": "2025-11-21T00:57:21.000Z",
+    "cover_path": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "4f7e861fd863c3cbb3b3d83bdb3711511046af857e57a72f46e060cbc5235dae"
+  }
+]

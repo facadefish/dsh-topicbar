@@ -1,0 +1,931 @@
+{
+  "upstream": "steam",
+  "id": "steam.hot",
+  "platform": "steam",
+  "recordedAt": "2026-12-28T17:42:12.365Z",
+  "requests": [
+    {
+      "url": "https://store.steampowered.com/stats/stats/",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "text": "<!DOCTYPE html>\n<html class=\" responsive DesktopUI\" lang=\"en\"  >\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n\t\t\t<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n\t\t<meta name=\"theme-color\" content=\"#171a21\">\n\t\t<title>Steam: Game and Player Statistics</title>\n\t<link rel=\"shortcut icon\" href=\"/favicon.ico\" type=\"image/x-icon\">\n\n\t\n\t\n\t<link href=\"https://store.akamai.steamstatic.com/public/shared/css/motiva_sans.css?v=4Vj7bvhvv_UL&amp;l=english&amp;_cdn=akamai\" rel=\"stylesheet\" type=\"text/css\">\n<link href=\"https://store.akamai.steamstatic.com/public/shared/css/shared_global.css?v=NDltHWik4Tmc&amp;l=english&amp;_cdn=akamai\" rel=\"stylesheet\" type=\"text/css\">\n<link href=\"https://store.akamai.steamstatic.com/public/shared/css/buttons.css?v=u7ItYmj40jWH&amp;l=english&amp;_cdn=akamai\" rel=\"stylesheet\" type=\"text/css\">\n<link href=\"https://store.akamai.steamstatic.com/public/css/v6/store.css?v=YtcNJm4xl4Wy&amp;l=english&amp;_cdn=akamai\" rel=\"stylesheet\" type=\"text/css\">\n<link href=\"https://store.akamai.steamstatic.com/public/css/styles_stats.css?v=nS8dH5gFDa48&amp;l=english&amp;_cdn=akamai\" rel=\"stylesheet\" type=\"text/css\">\n<link href=\"https://store.akamai.steamstatic.com/public/shared/css/shared_responsive.css?v=iT7Bi6UuKy8W&amp;l=english&amp;_cdn=akamai\" rel=\"stylesheet\" type=\"text/css\">\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/jquery-1.8.3.min.js?v=NXam5zydzNu8&amp;l=english&amp;_cdn=akamai\"></script>\n<script type=\"text/javascript\">$J = jQuery.noConflict();</script><script type=\"text/javascript\">VALVE_PUBLIC_PATH = \"https:\\/\\/store.akamai.steamstatic.com\\/public\\/\";</script><script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/tooltip.js?v=a9q1REOJMDBo&amp;l=english&amp;_cdn=akamai\"></script>\n\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/shared_global.js?v=rqOjH5XXFnvH&amp;l=english&amp;_cdn=akamai\"></script>\n\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/auth_refresh.js?v=3QFYGDZClXNM&amp;l=english&amp;_cdn=akamai\"></script>\n\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/javascript/main.js?v=zBPDf6hYQUAz&amp;l=english&amp;_cdn=akamai\"></script>\n\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/javascript/dynamicstore.js?v=Eu6CPtNeqouo&amp;l=english&amp;_cdn=akamai\"></script>\n\n<script type=\"text/javascript\">\n\tvar __PrototypePreserve=[];\n\t__PrototypePreserve[0] = Array.from;\n\t__PrototypePreserve[1] = Array.prototype.filter;\n\t__PrototypePreserve[2] = Array.prototype.flatMap;\n\t__PrototypePreserve[3] = Array.prototype.find;\n\t__PrototypePreserve[4] = Array.prototype.some;\n\t__PrototypePreserve[5] = Function.prototype.bind;\n\t__PrototypePreserve[6] = HTMLElement.prototype.scrollTo;\n</script>\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/javascript/prototype-1.7.js?v=npJElBnrEO6W&amp;l=english&amp;_cdn=akamai\"></script>\n<script type=\"text/javascript\">\n\tArray.from = __PrototypePreserve[0] || Array.from;\n\tArray.prototype.filter = __PrototypePreserve[1] || Array.prototype.filter;\n\tArray.prototype.flatMap = __PrototypePreserve[2] || Array.prototype.flatMap;\n\tArray.prototype.find = __PrototypePreserve[3] || Array.prototype.find;\n\tArray.prototype.some = __PrototypePreserve[4] || Array.prototype.some;\n\tFunction.prototype.bind = __PrototypePreserve[5] || Function.prototype.bind;\n\tHTMLElement.prototype.scrollTo = __PrototypePreserve[6] || HTMLElement.prototype.scrollTo;\n</script>\n<script type=\"text/javascript\">\n\tvar __ScriptaculousPreserve=[];\n\t__ScriptaculousPreserve[0] = Array.from;\n\t__ScriptaculousPreserve[1] = Function.prototype.bind;\n\t__ScriptaculousPreserve[2] = HTMLElement.prototype.scrollTo;\n</script>\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/javascript/scriptaculous/_combined.js?v=lz_99vci25ux&amp;l=english&amp;_cdn=akamai&amp;load=effects,controls,slider\"></script>\n<script type=\"text/javascript\">\n\tArray.from = __ScriptaculousPreserve[0] || Array.from;\n\tFunction.prototype.bind = __ScriptaculousPreserve[1] || Function.prototype.bind;\n\tHTMLElement.prototype.scrollTo = __ScriptaculousPreserve[2] || HTMLElement.prototype.scrollTo;\ndelete String['__parseStyleElement'];  Prototype.Browser.WebKit = true;</script>\n<script type=\"text/javascript\">Object.seal && [ Object, Array, String, Number ].map( function( builtin ) { Object.seal( builtin.prototype ); } );</script>\n\t\t<script type=\"text/javascript\">\n\t\t\tdocument.addEventListener('DOMContentLoaded', function(event) {\n\t\t\t\t$J.data( document, 'x_readytime', new Date().getTime() );\n\t\t\t\t$J.data( document, 'x_oldref', GetNavCookie() );\n\t\t\t\tSetupTooltips( { tooltipCSSClass: 'store_tooltip'  } );\n\t\t});\n\t\t</script><script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/javascript/hwsurvey.js?v=3xG8fo1vs3kR&amp;l=english&amp;_cdn=akamai\"></script>\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/flot-0.8/jquery.flot.min.js?v=mSfqk1QKKgiz&amp;l=english&amp;_cdn=akamai\"></script>\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/flot-0.8/jquery.flot.resize.min.js?v=MeIf0YViALgL&amp;l=english&amp;_cdn=akamai\"></script>\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/flot-0.8/jquery.flot.time.min.js?v=CIECDYHJjBgN&amp;l=english&amp;_cdn=akamai\"></script>\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/flot-0.8/excanvas.min.js?v=7p4_7hQnC3sn&amp;l=english&amp;_cdn=akamai\"></script>\n<script type=\"text/javascript\" src=\"https://store.akamai.steamstatic.com/public/shared/javascript/shared_responsive_adapter.js?v=asNZNxt9kVQn&amp;l=english&amp;_cdn=akamai\"></script>\n\n\t\t\t\t\t\t<meta name=\"twitter:card\" content=\"summary_large_image\">\n\t\t\t\n\t<meta name=\"twitter:site\" content=\"@steam\" />\n\n\t\t\t\t\t\t<meta property=\"og:title\" content=\"Steam: Game and Player Statistics\">\n\t\t\t\t\t<meta property=\"twitter:title\" content=\"Steam: Game and Player Statistics\">\n\t\t\t\t\t<meta property=\"og:type\" content=\"website\">\n\t\t\t\t\t<meta property=\"fb:app_id\" content=\"105386699540688\">\n\t\t\t\t\t<meta property=\"og:site\" content=\"Steam\">\n\t\t\t\n\t\n\t\t\t<link rel=\"image_src\" href=\"https://store.akamai.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg\">\n\t\t<meta property=\"og:image\" content=\"https://store.akamai.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg\">\n\t\t<meta name=\"twitter:image\" content=\"https://store.akamai.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg\" />\n\t\t\t\t\t<meta property=\"og:image:secure\" content=\"https://store.akamai.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg\">\n\t\t\t\t\n\t\n\t\n\t\n\t\n\t</head>\n<body class=\"v6 widestore v7menu responsive_page \" >\n\n\n<div class=\"responsive_page_frame with_header\">\n\t\t\t\t\t\t<div role=\"navigation\" class=\"responsive_page_menu_ctn mainmenu\" aria-label=\"Mobile Menu\">\n\t\t\t\t<div class=\"responsive_page_menu\"  id=\"responsive_page_menu\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"mainmenu_contents\">\n\t\t\t\t\t\t<div class=\"mainmenu_contents_items\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem\" href=\"https://store.steampowered.com/login/?redir=stats%2Fstats%2F&redir_ssl=1&snr=1_26_26__global-header\">\n\t\t\t\t\t\t\t\t\tSign in\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem supernav supernav_active\" href=\"https://store.steampowered.com/?snr=1_26_26__global-responsive-menu\" data-tooltip-type=\"selector\" data-tooltip-content=\".submenu_Store\">\n\t\t\t\tStore\t\t\t</a>\n\t\t\t<div class=\"submenu_Store\" style=\"display: none;\" data-submenuid=\"Store\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\t\t\tHome\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/explore/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\t\t\tDiscovery Queue\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/wishlist/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\t\t\tWishlist\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/points/shop/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\t\t\tPoints Shop\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/news/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\t\t\tNews\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/stats/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\t\t\tCharts\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem supernav\" href=\"https://steamcommunity.com/\" data-tooltip-type=\"selector\" data-tooltip-content=\".submenu_Community\">\n\t\t\t\tCommunity\t\t\t</a>\n\t\t\t<div class=\"submenu_Community\" style=\"display: none;\" data-submenuid=\"Community\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/\">\n\t\t\t\t\t\tHome\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/discussions/\">\n\t\t\t\t\t\tDiscussions\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/workshop/\">\n\t\t\t\t\t\tWorkshop\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/market/\">\n\t\t\t\t\t\tMarket\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/?subsection=broadcasts\">\n\t\t\t\t\t\tBroadcasts\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem \" href=\"https://store.steampowered.com/about/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\tAbout\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem \" href=\"https://help.steampowered.com/en/\">\n\t\t\t\tSupport\t\t\t</a>\n\t\t\t\n\t\t\t\t\t\t\t<div class=\"minor_menu_items\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"menuitem change_language_action\">\n\t\t\t\t\t\t\t\t\tChange language\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem\" href=\"https://store.steampowered.com/mobile\" target=\"_blank\" rel=\"noreferrer\">Get the Steam Mobile App</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"menuitem\" role=\"link\" onclick=\"Responsive_RequestDesktopView();\">\n\t\t\t\t\t\t\t\t\t\tView desktop website\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"mainmenu_footer_spacer  \"></div>\n\t\t\t\t\t\t<div class=\"mainmenu_footer\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"mainmenu_footer_logo\"><img src=\"https://store.akamai.steamstatic.com/public/shared/images/responsive/footerLogo_valve_new.png\"></div>\n\t\t\t\t\t\t\t\t© Valve Corporation. All rights reserved. All trademarks are property of their respective owners in the US and other countries.\t\t\t\t\t\t\t\t<span class=\"mainmenu_valve_links\">\n\t\t\t\t\t\t\t\t\t<a href=\"https://store.steampowered.com/privacy_agreement/?snr=1_26_26__global-responsive-menu\" target=\"_blank\">Privacy Policy</a>\n\t\t\t\t\t\t\t\t\t&nbsp;| &nbsp;<a href=\"http://www.valvesoftware.com/legal.htm\" target=\"_blank\">Legal</a>\n\t\t\t\t\t\t\t\t\t&nbsp;| &nbsp;<a href=\"https://help.steampowered.com/faqs/view/10BB-D27A-6378-4436\" target=\"_blank\">Accessibility</a>\n\t\t\t\t\t\t\t\t\t&nbsp;| &nbsp;<a href=\"https://store.steampowered.com/subscriber_agreement/?snr=1_26_26__global-responsive-menu\" target=\"_blank\">Steam Subscriber Agreement</a>\n\t\t\t\t\t\t\t\t\t&nbsp;| &nbsp;<a href=\"https://store.steampowered.com/steam_refunds/?snr=1_26_26__global-responsive-menu\" target=\"_blank\">Refunds</a>\n\t\t\t\t\t\t\t\t\t&nbsp;| &nbsp;<a href=\"https://store.steampowered.com/account/cookiepreferences/?snr=1_26_26__global-responsive-menu\" target=\"_blank\">Cookies</a>\n\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t\n\t\t<div class=\"responsive_local_menu_tab\"></div>\n\n\t\t<div class=\"responsive_page_menu_ctn localmenu\">\n\t\t\t<div class=\"responsive_page_menu\"  id=\"responsive_page_local_menu\" data-panel=\"{&quot;onOptionsActionDescription&quot;:&quot;Filter&quot;,&quot;onOptionsButton&quot;:&quot;Responsive_ToggleLocalMenu()&quot;,&quot;onCancelButton&quot;:&quot;Responsive_ToggleLocalMenu()&quot;}\">\n\t\t\t\t<div class=\"localmenu_content\" data-panel=\"{&quot;maintainY&quot;:true,&quot;bFocusRingRoot&quot;:true,&quot;flow-children&quot;:&quot;column&quot;}\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\n\n\n\t\t\t\t\t<div class=\"responsive_header\">\n\t\t\t\t<div class=\"responsive_header_content\">\n\t\t\t\t\t<div id=\"responsive_menu_logo\">\n\t\t\t\t\t\t<img src=\"https://store.akamai.steamstatic.com/public/shared/images/responsive/header_menu_hamburger.png\" height=\"100%\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"responsive_header_logo\">\n\t\t\t\t\t\t<a href=\"https://store.steampowered.com/?snr=1_26_26__global-responsive-menu\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://store.akamai.steamstatic.com/public/shared/images/responsive/header_logo.png\" height=\"36\" border=\"0\" alt=\"STEAM\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"responsive_header_react_target\" data-featuretarget=\"store-menu-responsive-search\"><div class=\"responsive_header_react_placeholder\"></div></div>\t\t\t\t</div>\n\t\t\t</div>\n\t\t\n\t\t<div class=\"responsive_page_content_overlay\">\n\n\t\t</div>\n\t\n\t<div class=\"responsive_page_content\">\n\n\t\t<div role=\"banner\" id=\"global_header\" data-panel=\"{&quot;flow-children&quot;:&quot;row&quot;}\">\n\t<div class=\"content\">\n\t\t<div class=\"logo\">\n\t\t\t<span id=\"logo_holder\">\n\t\t\t\t\t\t\t\t\t<a href=\"https://store.steampowered.com/?snr=1_26_26__global-header\" aria-label=\"Link to the Steam Homepage\">\n\t\t\t\t\t\t<img src=\"https://store.akamai.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016\" width=\"144.5\" height=\"44\" alt=\"Link to the Steam Homepage\">\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t</span>\n\t\t</div>\n\n\t\t\t<div role=\"navigation\" class=\"supernav_container\" aria-label=\"Global Menu\">\n\t\t\t\t\t\t\t\t<a class=\"menuitem supernav supernav_active\" href=\"https://store.steampowered.com/?snr=1_26_26__global-header\" data-tooltip-type=\"selector\" data-tooltip-content=\".submenu_Store\">\n\t\t\t\tSTORE\t\t\t</a>\n\t\t\t<div class=\"submenu_Store\" style=\"display: none;\" data-submenuid=\"Store\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/?snr=1_26_26__global-header\">\n\t\t\t\t\t\tHome\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/explore/?snr=1_26_26__global-header\">\n\t\t\t\t\t\tDiscovery Queue\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/wishlist/?snr=1_26_26__global-header\">\n\t\t\t\t\t\tWishlist\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/points/shop/?snr=1_26_26__global-header\">\n\t\t\t\t\t\tPoints Shop\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/news/?snr=1_26_26__global-header\">\n\t\t\t\t\t\tNews\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://store.steampowered.com/stats/?snr=1_26_26__global-header\">\n\t\t\t\t\t\tCharts\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem supernav\" href=\"https://steamcommunity.com/\" data-tooltip-type=\"selector\" data-tooltip-content=\".submenu_Community\">\n\t\t\t\tCOMMUNITY\t\t\t</a>\n\t\t\t<div class=\"submenu_Community\" style=\"display: none;\" data-submenuid=\"Community\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/\">\n\t\t\t\t\t\tHome\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/discussions/\">\n\t\t\t\t\t\tDiscussions\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/workshop/\">\n\t\t\t\t\t\tWorkshop\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/market/\">\n\t\t\t\t\t\tMarket\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"submenuitem\" href=\"https://steamcommunity.com/?subsection=broadcasts\">\n\t\t\t\t\t\tBroadcasts\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem \" href=\"https://store.steampowered.com/about/?snr=1_26_26__global-header\">\n\t\t\t\tAbout\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t<a class=\"menuitem \" href=\"https://help.steampowered.com/en/\">\n\t\t\t\tSUPPORT\t\t\t</a>\n\t\t\t\t</div>\n\t<script type=\"text/javascript\">\n\t\tjQuery(function($) {\n\t\t\t$('#global_header .supernav').v_tooltip({'location':'bottom', 'destroyWhenDone': false, 'tooltipClass': 'supernav_content', 'offsetY':-6, 'offsetX': 1, 'horizontalSnap': 4, 'tooltipParent': '#global_header .supernav_container', 'correctForScreenSize': false});\n\t\t});\n\t</script>\n\n\t\t<div id=\"global_actions\">\n\t\t\t<div role=\"navigation\" id=\"global_action_menu\" aria-label=\"Account Menu\">\n\t\t\t\t\t\t\t\t\t<a class=\"header_installsteam_btn header_installsteam_btn_green\" href=\"https://store.steampowered.com/about/?snr=1_26_26__global-header\">\n\t\t\t\t\t\t<div class=\"header_installsteam_btn_content\">\n\t\t\t\t\t\t\tInstall Steam\t\t\t\t\t\t</div>\n\t\t\t\t\t</a>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<a class=\"global_action_link\" href=\"https://store.steampowered.com/login/?redir=stats%2Fstats%2F&redir_ssl=1&snr=1_26_26__global-header\">sign in</a>\n\t\t\t\t\t\t\t\t\t\t\t&nbsp;|&nbsp;\n\t\t\t\t\t\t<span class=\"pulldown global_action_link\" id=\"language_pulldown\" onclick=\"ShowMenu( this, 'language_dropdown', 'right' );\">language</span>\n\t\t\t\t\t\t<div class=\"popup_block_new\" id=\"language_dropdown\" style=\"display: none;\">\n\t\t\t\t\t\t\t<div class=\"popup_body popup_menu\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=schinese\" onclick=\"ChangeLanguage( 'schinese' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\t简体中文 (Simplified Chinese)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=tchinese\" onclick=\"ChangeLanguage( 'tchinese' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\t繁體中文 (Traditional Chinese)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=japanese\" onclick=\"ChangeLanguage( 'japanese' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\t日本語 (Japanese)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=koreana\" onclick=\"ChangeLanguage( 'koreana' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\t한국어 (Korean)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=thai\" onclick=\"ChangeLanguage( 'thai' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tไทย (Thai)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=indonesian\" onclick=\"ChangeLanguage( 'indonesian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tBahasa Indonesia (Indonesian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=malay\" onclick=\"ChangeLanguage( 'malay' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tBahasa Melayu (Malay)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"language_beta\">BETA</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=bulgarian\" onclick=\"ChangeLanguage( 'bulgarian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tБългарски (Bulgarian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=czech\" onclick=\"ChangeLanguage( 'czech' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tČeština (Czech)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=danish\" onclick=\"ChangeLanguage( 'danish' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tDansk (Danish)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=german\" onclick=\"ChangeLanguage( 'german' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tDeutsch (German)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=spanish\" onclick=\"ChangeLanguage( 'spanish' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tEspañol - España (Spanish - Spain)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=latam\" onclick=\"ChangeLanguage( 'latam' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tEspañol - Latinoamérica (Spanish - Latin America)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=greek\" onclick=\"ChangeLanguage( 'greek' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tΕλληνικά (Greek)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=french\" onclick=\"ChangeLanguage( 'french' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tFrançais (French)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=italian\" onclick=\"ChangeLanguage( 'italian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tItaliano (Italian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=hungarian\" onclick=\"ChangeLanguage( 'hungarian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tMagyar (Hungarian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=dutch\" onclick=\"ChangeLanguage( 'dutch' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tNederlands (Dutch)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=norwegian\" onclick=\"ChangeLanguage( 'norwegian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tNorsk (Norwegian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=polish\" onclick=\"ChangeLanguage( 'polish' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tPolski (Polish)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=portuguese\" onclick=\"ChangeLanguage( 'portuguese' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tPortuguês (Portuguese - Portugal)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=brazilian\" onclick=\"ChangeLanguage( 'brazilian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tPortuguês - Brasil (Portuguese - Brazil)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=romanian\" onclick=\"ChangeLanguage( 'romanian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tRomână (Romanian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=russian\" onclick=\"ChangeLanguage( 'russian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tРусский (Russian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=finnish\" onclick=\"ChangeLanguage( 'finnish' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tSuomi (Finnish)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=swedish\" onclick=\"ChangeLanguage( 'swedish' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tSvenska (Swedish)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=turkish\" onclick=\"ChangeLanguage( 'turkish' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tTürkçe (Turkish)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=vietnamese\" onclick=\"ChangeLanguage( 'vietnamese' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tTiếng Việt (Vietnamese)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"?l=ukrainian\" onclick=\"ChangeLanguage( 'ukrainian' ); return false;\">\n\t\t\t\t\t\t\t\t\t\t\tУкраїнська (Ukrainian)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a class=\"popup_menu_item tight\" href=\"https://www.valvesoftware.com/contact?contact-person=Translation%20Team%20Feedback\" target=\"_blank\">Report a translation problem</a>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t</div>\n</div>\n<div class=\"StoreMenuLoadingPlaceholder\" data-featuretarget=\"store-menu-v7\"><div class=\"PlaceholderInner\"></div></div><div id=\"responsive_store_nav_ctn\"></div><div id=\"responsive_store_nav_overlay\" style=\"display:none\"><div id=\"responsive_store_nav_overlay_ctn\"></div><div id=\"responsive_store_nav_overlay_bottom\"></div></div><div id=\"responsive_store_search_overlay\" style=\"display:none\"></div><div data-cart-banner-spot=\"1\"></div>\n\t\t<div role=\"main\" class=\"responsive_page_template_content\" id=\"responsive_page_template_content\" data-panel=\"{&quot;autoFocus&quot;:true,&quot;navKey&quot;:&quot;responsive_page_template_content&quot;}\" >\n\n\t\t\t<div id=\"application_config\" style=\"display: none;\"  data-config=\"{&quot;EUNIVERSE&quot;:1,&quot;WEB_UNIVERSE&quot;:&quot;public&quot;,&quot;LANGUAGE&quot;:&quot;english&quot;,&quot;COUNTRY&quot;:&quot;US&quot;,&quot;MEDIA_CDN_COMMUNITY_URL&quot;:&quot;https:\\/\\/shared.akamai.steamstatic.com\\/community_assets\\/&quot;,&quot;MEDIA_CDN_URL&quot;:&quot;https:\\/\\/cdn.akamai.steamstatic.com\\/&quot;,&quot;VIDEO_CDN_URL&quot;:&quot;https:\\/\\/video.akamai.steamstatic.com\\/&quot;,&quot;COMMUNITY_CDN_URL&quot;:&quot;https:\\/\\/community.akamai.steamstatic.com\\/&quot;,&quot;COMMUNITY_CDN_ASSET_URL&quot;:&quot;https:\\/\\/cdn.akamai.steamstatic.com\\/steamcommunity\\/public\\/assets\\/&quot;,&quot;STORE_CDN_URL&quot;:&quot;https:\\/\\/store.akamai.steamstatic.com\\/&quot;,&quot;PUBLIC_SHARED_URL&quot;:&quot;https:\\/\\/store.akamai.steamstatic.com\\/public\\/shared\\/&quot;,&quot;COMMUNITY_BASE_URL&quot;:&quot;https:\\/\\/steamcommunity.com\\/&quot;,&quot;CHAT_BASE_URL&quot;:&quot;https:\\/\\/steamcommunity.com\\/&quot;,&quot;STORE_BASE_URL&quot;:&quot;https:\\/\\/store.steampowered.com\\/&quot;,&quot;STORE_CHECKOUT_BASE_URL&quot;:&quot;https:\\/\\/checkout.steampowered.com\\/&quot;,&quot;IMG_URL&quot;:&quot;https:\\/\\/store.akamai.steamstatic.com\\/public\\/images\\/&quot;,&quot;STEAMTV_BASE_URL&quot;:&quot;https:\\/\\/steam.tv\\/&quot;,&quot;HELP_BASE_URL&quot;:&quot;https:\\/\\/help.steampowered.com\\/&quot;,&quot;PARTNER_BASE_URL&quot;:&quot;https:\\/\\/partner.steamgames.com\\/&quot;,&quot;STATS_BASE_URL&quot;:&quot;https:\\/\\/partner.steampowered.com\\/&quot;,&quot;INTERNAL_STATS_BASE_URL&quot;:&quot;https:\\/\\/steamstats.valve.org\\/&quot;,&quot;IN_CLIENT&quot;:false,&quot;STORE_ITEM_BASE_URL&quot;:&quot;https:\\/\\/shared.akamai.steamstatic.com\\/store_item_assets\\/&quot;,&quot;WEBAPI_BASE_URL&quot;:&quot;https:\\/\\/api.steampowered.com\\/&quot;,&quot;TOKEN_URL&quot;:&quot;https:\\/\\/store.steampowered.com\\/\\/chat\\/clientjstoken&quot;,&quot;BUILD_TIMESTAMP&quot;:1798345073,&quot;PAGE_TIMESTAMP&quot;:1798479731,&quot;IN_MOBILE_WEBVIEW&quot;:false,&quot;PLATFORM&quot;:&quot;windows&quot;,&quot;EREALM&quot;:1,&quot;LOGIN_BASE_URL&quot;:&quot;https:\\/\\/login.steampowered.com\\/&quot;,&quot;AVATAR_BASE_URL&quot;:&quot;https:\\/\\/avatars.akamai.steamstatic.com\\/&quot;,&quot;FROM_WEB&quot;:true,&quot;WEBSITE_ID&quot;:&quot;Store&quot;,&quot;BASE_URL_SHARED_CDN&quot;:&quot;https:\\/\\/shared.akamai.steamstatic.com\\/&quot;,&quot;CLAN_CDN_ASSET_URL&quot;:&quot;https:\\/\\/clan.akamai.steamstatic.com\\/&quot;,&quot;NOW&quot;:1798479731,&quot;SUPPORT_BASE_URL&quot;:&quot;https:\\/\\/steamsupport.valvesoftware.com\\/&quot;,&quot;SNR&quot;:&quot;1_26_26_&quot;}\" data-userinfo=\"{&quot;logged_in&quot;:false,&quot;country_code&quot;:&quot;US&quot;,&quot;excluded_content_descriptors&quot;:[3,4]}\" data-hwinfo=\"{&quot;bSteamOS&quot;:false,&quot;bSteamDeck&quot;:false,&quot;bSteamMachine&quot;:false,&quot;bSteamFrame&quot;:false}\" data-broadcastuser=\"{&quot;success&quot;:1,&quot;bHideStoreBroadcast&quot;:false}\" data-store_user_config=\"{&quot;shoppingcart&quot;:null,&quot;originating_navdata&quot;:{&quot;domain&quot;:&quot;store.steampowered.com&quot;,&quot;controller&quot;:&quot;direct-navigation&quot;,&quot;method&quot;:&quot;&quot;,&quot;submethod&quot;:&quot;&quot;,&quot;feature&quot;:&quot;&quot;,&quot;depth&quot;:0,&quot;countrycode&quot;:&quot;&quot;,&quot;webkey&quot;:null,&quot;is_client&quot;:false,&quot;curator_data&quot;:null,&quot;is_likely_bot&quot;:false,&quot;is_utm&quot;:false},&quot;wishlist_item_count&quot;:0}\"></div><div id=\"application_root\"></div><link href=\"https://store.akamai.steamstatic.com/public/css/applications/store/chunk~bcf59b1f6b.css?v=4QoKyfoeLTIv&amp;l=english&amp;_cdn=akamai\" rel=\"stylesheet\" type=\"text/css\">\n<script type=\"text/javascript\">globalThis.CLSTAMP = \"11369528\";</script>\n<script type=\"module\" src=\"https://store.akamai.steamstatic.com/public/javascript/applications/store/main.js?contenthash=_nr9o7Rq\"></script>\n<script type=\"text/javascript\">\n\tvar g_AccountID = 0;\n\tvar g_Languages = [\"english\"];\n\tvar g_sessionID = \"02c9a925f3b52bbdbc38b3bc\";\n\tvar g_ServerTime = 1798479731;\n\tvar g_bUseNewCartAPI = true;\n\n\t\t\t$J( InitMiniprofileHovers( 'https%3A%2F%2Fstore.steampowered.com%2F' ) );\n\t\n\t\n\tif ( typeof GStoreItemData != 'undefined' )\n\t{\n\t\tGStoreItemData.AddNavParams({\n\t\t\t__page_default: \"1_26_26_\",\n\t\t\t__page_default_obj: {\"domain\":\"store.steampowered.com\",\"controller\":\"stats\",\"method\":\"stats\",\"submethod\":\"\",\"feature\":null,\"depth\":null,\"countrycode\":\"US\",\"webkey\":null,\"is_client\":false,\"curator_data\":null,\"is_likely_bot\":false,\"is_utm\":null},\n\t\t\t__originating_obj: {\"domain\":\"store.steampowered.com\",\"controller\":\"direct-navigation\",\"method\":\"\",\"submethod\":\"\",\"feature\":\"\",\"depth\":0,\"countrycode\":\"\",\"webkey\":null,\"is_client\":false,\"curator_data\":null,\"is_likely_bot\":false,\"is_utm\":false},\n\t\t\tstoremenu_recommendedtags: \"1_26_26__17\"\t\t});\n\t}\n\n\tif ( typeof GDynamicStore != 'undefined' )\n\t{\n\t\tGDynamicStore.Init(0, false, \"\", {\"primary_language\":null,\"secondary_languages\":null,\"platform_windows\":null,\"platform_mac\":null,\"platform_linux\":null,\"timestamp_updated\":null,\"hide_store_broadcast\":null,\"review_score_preference\":null,\"timestamp_content_descriptor_preferences_updated\":null,\"provide_deck_feedback\":null,\"additional_languages\":null,\"game_frame_rate_reporting\":null,\"disable_microtrailers\":null,\"disable_animated_marketing\":null}, 'US',\n\t\t\t{\"bNoDefaultDescriptors\":false});\n\t\tGStoreItemData.SetCurrencyFormatter(function( nValueInCents, bWholeUnitsOnly ) { var fmt = function( nValueInCents, bWholeUnitsOnly ) {\tvar format = v_numberformat( nValueInCents / 100, bWholeUnitsOnly ? 0 : 2, \".\", \",\"); return format; };var strNegativeSymbol = '';\tif ( nValueInCents < 0 ) { strNegativeSymbol = '-'; nValueInCents = -nValueInCents; }return strNegativeSymbol + \"$\" + fmt( nValueInCents, bWholeUnitsOnly );});\n\t\tGStoreItemData.SetCurrencyMinPriceIncrement(1);\n\t}\n</script>\n<script type=\"text/javascript\">\n\tjQuery(function()\n\t{\n\t\tjQuery(\"<div class='chartooltip' id='charttooltip'></div>\").css({\n\t\t\tposition: \"absolute\",\n\t\t\tborder: \"1px solid #ffdddd\",\n\t\t\tdisplay: \"none\",\n\t\t\tpadding: \"2px\",\n\t\t\t\"background-color\": \"white\",\n\t\t\tcolor: \"black\",\n\t\t\t\"font-size\": \"10px\",\n\t\t\topacity: \"1.0\",\n\t\t}).appendTo(\"body\");\n\t});\n</script>\n\n<div class=\"page_header_ctn search\">\n\n\t\n\t<div class=\"page_content\">\n\n\t\t<div class=\"breadcrumbs\">\n\t\t\t<a href=\"https://store.steampowered.com/stats/?snr=1_26_26_\">Steam Stats</a>\n\t\t</div>\n\t\t<h2 class=\"pageheader\">Steam &amp; Game Stats <span class=\"statsTopSmall secondary_text\">Updated: December 28, 2026 @ 9:37am</span></h2>\n\n\t\t<div class=\"\">\n\t\t\t<p class=\"body_text\"> Our on-going goal with Steam is to improve the service we offer customers. We believe that by sharing this\n\t\t\t\t\t\t\t\t\t\t\t\t\tdata, we'll be able to spot problems earlier, improve the Steam service more efficiently, and ultimately build\n\t\t\t\t\t\t\t\t\t\t\t\t\tbetter products and experiences. <a href=\"https://steamcommunity.com/discussions/?snr=1_26_26_\">Let us know</a> what you think. </p>\n\t\t\t<br>\n\t\t\t<div class=\"block\">\n\t\t\t\t<div class=\"block_header\"><div>Concurrent Steam Users <span id=\"community_activity_note\" class=\"header_inline\">(most recent 48 hours)</span></div></div>\n\t\t\t\t<div class=\"block_content block_content_inner dark\">\n\t\t\t\t\t<div class=\"chart_center\">\n\t\t\t\t\t\t<div id=\"chartlegendUsers\" class=\"chartLegend\" ></div>\n\t\t\t\t\t\t<div id=\"chartdivUsers\" class=\"chartdiv\" ></div>\n\t\t\t\t\t\t<script type=\"text/javascript\">\n\t\t\t\t\t\t\tUsersChartPlot( '#chartdivUsers', '#chartlegendUsers', 'https://store.steampowered.com/stats/userdata.json' );\n\t\t\t\t\t\t</script>\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"statsTop\">\n\t\t\t\t\t\t<table class=\"users_count_table\" border=\"0\" cellspacing=\"0\" cellpadding=\"5\">\n\t\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t\t<td align=\"left\">&nbsp;</td>\n\t\t\t\t\t\t\t\t<td align=\"right\">current</td>\n\t\t\t\t\t\t\t\t<td align=\"right\">peak</td>\n\t\t\t\t\t\t\t\t<td>&nbsp;</td>\n\t\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t\t<td class=\"users_label\" align=\"left\">Concurrent Steam Users:</td>\n\t\t\t\t\t\t\t\t<td class=\"users_count\" align=\"right\"><span class=\"statsTopHi\">35,973,896</span></td>\n\t\t\t\t\t\t\t\t<td class=\"users_count\" align=\"right\"><span class=\"statsTopHi\">42,004,637</span></td>\n\t\t\t\t\t\t\t\t<td>&nbsp;</td>\n\t\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t</table>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</div>\n\n\n<div class=\"page_content\">\n\n\t<div class=\"rightcol stats_links\">\n\t\t<div class=\"block\">\n\t\t\t<div class=\"block_header\"><div>Steam Hardware & Software Survey</div></div>\n\t\t\t<div class=\"block_content block_content_inner\">\n\t\t\t\t<a class=\"linkbar\" href=\"https://store.steampowered.com/hwsurvey\">Steam Hardware & Software Survey</a>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"block\">\n\t\t\t<div class=\"block_header\"><div>Steam Stats</div></div>\n\t\t\t<div class=\"block_content block_content_inner\">\n\t\t\t\t<a class=\"linkbar\" href=\"https://store.steampowered.com/stats/content/\">Steam Download Stats</a>\n\t\t\t</div>\n\t\t\t<div class=\"block_content block_content_inner\">\n\t\t\t\t<a class=\"linkbar\" href=\"https://store.steampowered.com/charts/support\">Steam Support Stats</a>\n\t\t\t</div>\n\t\t\t\t\t</div>\n\t</div>\n\t<div class=\"topgames_col\">\n\t\t<div class=\"block\">\n\t\t\t<div class=\"block_header\"><div>Top games by current player count</div></div>\n\t\t\t<div class=\"block_content block_content_inner\">\n\n\t\t\t\t<div id=\"detailStats\">\n\t\t\t\t\t<table>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td align=\"right\"><b>Current Players</b></td>\n\t\t\t\t\t\t\t<td align=\"right\" style=\"padding-left: 12px\"><b>Peak Today</b></td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td align=\"left\"><b>Game</b></td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td colspan=\"5\">&nbsp;</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">1,122,090</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">1,238,338</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:730,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/730/CounterStrike_2/\">Counter-Strike 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">713,773</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">780,322</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:570,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/570/Dota_2/\">Dota 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">474,465</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">527,219</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2694490,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2694490/Path_of_Exile_2/\">Path of Exile 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">360,701</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">403,087</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:4262460,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/4262460/ROB_RUN/\">ROB RUN</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">330,416</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">896,419</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:578080,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/\">PUBG: BATTLEGROUNDS</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">185,614</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">203,147</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3419430,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3419430/Bongo_Cat/\">Bongo Cat</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">133,102</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">133,102</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:252490,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/252490/Rust/\">Rust</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">121,753</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">124,597</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:440,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/440/Team_Fortress_2/\">Team Fortress 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">89,511</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">199,918</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1172470,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1172470/Apex_Legends/\">Apex Legends</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">86,465</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">106,294</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:236390,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/236390/War_Thunder/\">War Thunder</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">84,553</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">84,553</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1782210,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1782210/Crab_Game/\">Crab Game</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">75,616</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">81,707</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3393110,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3393110/AION_2/\">AION 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">74,801</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">110,805</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:431960,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/431960/Wallpaper_Engine/\">Wallpaper Engine</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">70,224</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">100,320</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:359550,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/\">Tom Clancy's Rainbow Six Siege</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">69,131</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">87,594</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1938090,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1938090/Call_of_Duty/\">Call of Duty®</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">68,765</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">124,651</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2868840,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2868840/Slay_the_Spire_2/\">Slay the Spire 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">65,011</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">81,752</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:230410,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/230410/Warframe/\">Warframe</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">63,899</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">66,651</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:4530370,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/4530370/Football_Manager_27/\">Football Manager 27</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">63,579</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">66,033</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:271590,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/\">Grand Theft Auto V Legacy</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">61,787</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">73,889</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:4080220,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/4080220/EA_SPORTS_FC_27/\">EA SPORTS FC™ 27</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">61,154</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">68,718</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3678970,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3678970/TBH_Task_Bar_Hero/\">TBH: Task Bar Hero</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">60,811</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">88,081</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2767030,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2767030/Marvel_Rivals/\">Marvel Rivals</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">56,233</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">107,791</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:413150,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/413150/Stardew_Valley/\">Stardew Valley</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">56,036</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">63,562</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1091500,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1091500/Cyberpunk_2077/\">Cyberpunk 2077</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">53,646</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">60,020</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1174180,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/\">Red Dead Redemption 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">52,764</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">60,033</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:438100,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/438100/VRChat/\">VRChat</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">52,541</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">54,174</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:322170,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/322170/Geometry_Dash/\">Geometry Dash</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">52,160</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">58,855</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:381210,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/381210/Dead_by_Daylight/\">Dead by Daylight</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">50,998</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">58,009</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:221100,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/221100/DayZ/\">DayZ</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">50,712</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">56,795</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:227300,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/\">Euro Truck Simulator 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">50,171</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">70,375</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1623730,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1623730/Palworld/\">Palworld</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">49,798</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">73,962</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3240220,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/\">Grand Theft Auto V Enhanced</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">49,441</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">55,290</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:108600,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/108600/Project_Zomboid/\">Project Zomboid</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">49,390</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">64,053</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1086940,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1086940/Baldurs_Gate_3/\">Baldur's Gate 3</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">48,670</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">53,192</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\"  href=\"https://steamcommunity.com/app/480\">Spacewar</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">46,078</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">55,504</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2357570,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2357570/Overwatch/\">Overwatch®</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">43,715</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">48,543</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1366800,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1366800/Crosshair_X/\">Crosshair X</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">41,385</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">46,955</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2300320,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2300320/Farming_Simulator_25/\">Farming Simulator 25</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">41,325</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">57,528</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3932890,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3932890/Escape_from_Tarkov/\">Escape from Tarkov</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">40,994</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">46,120</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:394360,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/\">Hearts of Iron IV</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">40,364</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">44,863</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2399830,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/\">ARK: Survival Ascended</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">39,104</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">303,682</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:5734740,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/5734740/ALL_PASSENGERS_BUCKLE_UP_Demo/\">ALL PASSENGERS BUCKLE UP Demo</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">38,587</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">52,065</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1808500,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1808500/ARC_Raiders/\">ARC Raiders</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">37,939</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">78,540</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2507950,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2507950/Delta_Force/\">Delta Force</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">36,613</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">46,629</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1245620,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1245620/ELDEN_RING/\">ELDEN RING</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">36,112</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">49,987</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:105600,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/105600/Terraria/\">Terraria</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">35,220</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">35,748</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:4000,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/4000/Garrys_Mod/\">Garry's Mod</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">33,488</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">46,591</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:261550,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/261550/Mount_Blade_II_Bannerlord/\">Mount &amp; Blade II: Bannerlord</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">33,137</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">43,307</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:892970,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/892970/Valheim/\">Valheim</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">33,133</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">40,493</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:289070,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/\">Sid Meier's Civilization VI</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">33,001</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">38,573</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:250900,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth/\">The Binding of Isaac: Rebirth</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">32,844</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">38,192</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1222670,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1222670/The_Sims_4/\">The Sims™ 4</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">32,302</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">43,109</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1281930,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1281930/tModLoader/\">tModLoader</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">32,175</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">45,197</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1867240,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1867240/WARDOGS/\">WARDOGS</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">31,661</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">35,051</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:294100,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/294100/RimWorld/\">RimWorld</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">31,207</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">38,330</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:489830,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/\">The Elder Scrolls V: Skyrim Special Edition</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">31,137</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">34,322</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:284160,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/284160/BeamNGdrive/\">BeamNG.drive</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">31,102</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">37,524</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1030300,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/\">Hollow Knight: Silksong</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">30,519</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">40,853</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:553850,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/553850/HELLDIVERS_2/\">HELLDIVERS™ 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,951</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">30,926</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1142710,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/\">Total War: WARHAMMER III</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,848</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">50,142</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:550,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/550/Left_4_Dead_2/\">Left 4 Dead 2</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,089</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">33,777</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2807960,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2807960/Battlefield_6/\">Battlefield™ 6</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">27,831</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">32,552</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:292030,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered/\">The Witcher 3: Wild Hunt — Remastered</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">27,275</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,747</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1818450,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1818450/STALZONE/\">STALZONE</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">27,188</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">35,821</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1203620,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1203620/Enshrouded/\">Enshrouded</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">27,096</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">44,956</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1973530,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1973530/Limbus_Company/\">Limbus Company</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">26,792</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">30,928</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1905180,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1905180/OBS_Studio/\">OBS Studio</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">26,397</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">29,392</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:990080,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/990080/Hogwarts_Legacy/\">Hogwarts Legacy</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">25,763</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">31,766</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3241660,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3241660/REPO/\">R.E.P.O.</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">25,519</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">42,669</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:4348910,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/4348910/Probably_Stolen_Cyberpunk_Shopkeeper_Sim/\">Probably Stolen</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">24,988</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,293</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:376210,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/376210/The_Isle/\">The Isle</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">24,645</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,721</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:526870,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/526870/Satisfactory/\">Satisfactory</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">24,234</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,374</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:251570,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/251570/7_Days_to_Die/\">7 Days to Die</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">23,955</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">32,234</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:5335510,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/5335510/Moon_Sweepers/\">Moon Sweepers</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">23,800</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">24,053</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3218350,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/\">Melvor Idle 2: A RuneScape Adventure</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">23,088</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">30,707</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1326470,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/\">Sons Of The Forest</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">22,874</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">40,183</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2246340,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/\">Monster Hunter Wilds</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">22,866</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">27,795</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:813780,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/\">Age of Empires II: Definitive Edition</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">22,847</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">53,502</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:322330,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/322330/Dont_Starve_Together/\">Don't Starve Together</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">22,572</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">25,254</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:2073620,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/2073620/Arena_Breakout_Infinite/\">Arena Breakout: Infinite</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">22,186</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">28,395</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1771300,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/\">Kingdom Come: Deliverance II</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">21,835</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">29,199</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:252950,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/252950/Rocket_League/\">Rocket League</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">20,532</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">21,154</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1665460,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1665460/eFootball/\">eFootball™</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,673</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">25,090</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1149460,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1149460/ICARUS/\">Icarus</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,354</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">23,615</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:346110,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/346110/ARK_Survival_Evolved/\">ARK: Survival Evolved</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,091</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">20,655</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1158310,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1158310/Crusader_Kings_III/\">Crusader Kings III</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,078</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">27,863</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:5099290,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/5099290/Dub_Night_Live/\">Dub Night Live</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,060</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">21,177</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:427520,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/427520/Factorio/\">Factorio</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,027</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,030</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:365670,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/365670/Blender/\">Blender</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">18,906</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">26,914</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:5275590,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/5275590/Dirt_Town/\">Dirt Town</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">18,378</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,916</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:582660,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/582660/Black_Desert/\">Black Desert</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">17,975</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">19,219</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3405690,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3405690/EA_SPORTS_FC_26/\">EA SPORTS FC™ 26</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">17,934</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">67,397</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1203220,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1203220/NARAKA_BLADEPOINT/\">NARAKA: BLADEPOINT</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">17,670</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">24,386</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:3164500,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/3164500/Schedule_I/\">Schedule I</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">17,622</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">21,837</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:39210,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/39210/FINAL_FANTASY_XIV_Online/\">FINAL FANTASY XIV Online</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">17,453</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">18,905</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:8930,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/8930/Sid_Meiers_Civilization_V/\">Sid Meier's Civilization V</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">17,318</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">24,166</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:534380,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/\">Dying Light 2: Reloaded Edition</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">16,977</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">18,041</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:1407200,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/1407200/World_of_Tanks/\">World of Tanks</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">16,596</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">21,264</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:367520,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/367520/Hollow_Knight/\">Hollow Knight</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t\t<tr class=\"player_count_row\" style=\"display: none;\">\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">16,576</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td align=\"right\">\n\t\t\t\t\t\t\t\t<span class=\"currentServers\">17,104</span>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t\t<td width=\"20\">&nbsp;</td>\n\t\t\t\t\t\t\t<td>\n\t\t\t\t\t\t\t\t<a class=\"gameLink\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:304930,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" href=\"https://store.steampowered.com/app/304930/Unturned/\">Unturned</a>\n\t\t\t\t\t\t\t</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t\t\t\t\t</table>\n\t\t\t\t\t<br>\n\t\t\t\t<div id=\"more_player_count_link\">\n\t\t\t\t\t<img src=\"https://store.akamai.steamstatic.com/public/images/ico/ico_arrow_blue_old.gif\" />&nbsp;<a id=\"detailLink\" href=\"javascript:void(0)\" onclick=\"$$('tr.player_count_row').invoke('show'); $('more_player_count_link').hide();\">View all of the top 100 most-played games</a>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n\t<div style=\"clear: both;\"></div>\n</div>\n<!-- Footer -->\n\t\t</div>\t<!-- responsive_page_legacy_content -->\n\n\t\t<div  data-featuretarget=\"footer\"></div>\n\t</div>\t<!-- responsive_page_content -->\n\n</div>\t<!-- responsive_page_frame -->\n</body>\n</html>",
+      "json": null
+    }
+  ],
+  "expected": {
+    "count": 100,
+    "rows": 100,
+    "uniqueUrls": 100,
+    "uniqueIds": 100,
+    "first": {
+      "title": "Counter-Strike 2",
+      "url": "https://store.steampowered.com/app/730/CounterStrike_2/",
+      "nativeId": "https://store.steampowered.com/app/730/CounterStrike_2/"
+    },
+    "items": [
+      {
+        "title": "Counter-Strike 2",
+        "url": "https://store.steampowered.com/app/730/CounterStrike_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/730/CounterStrike_2/",
+        "summary": "1,122,090",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Dota 2",
+        "url": "https://store.steampowered.com/app/570/Dota_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/570/Dota_2/",
+        "summary": "713,773",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Path of Exile 2",
+        "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+        "summary": "474,465",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "ROB RUN",
+        "url": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/4262460/ROB_RUN/",
+        "summary": "360,701",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "PUBG: BATTLEGROUNDS",
+        "url": "https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/",
+        "summary": "330,416",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Bongo Cat",
+        "url": "https://store.steampowered.com/app/3419430/Bongo_Cat/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3419430/Bongo_Cat/",
+        "summary": "185,614",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Rust",
+        "url": "https://store.steampowered.com/app/252490/Rust/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/252490/Rust/",
+        "summary": "133,102",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Team Fortress 2",
+        "url": "https://store.steampowered.com/app/440/Team_Fortress_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/440/Team_Fortress_2/",
+        "summary": "121,753",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Apex Legends",
+        "url": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+        "summary": "89,511",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "War Thunder",
+        "url": "https://store.steampowered.com/app/236390/War_Thunder/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/236390/War_Thunder/",
+        "summary": "86,465",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Crab Game",
+        "url": "https://store.steampowered.com/app/1782210/Crab_Game/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1782210/Crab_Game/",
+        "summary": "84,553",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "AION 2",
+        "url": "https://store.steampowered.com/app/3393110/AION_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3393110/AION_2/",
+        "summary": "75,616",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Wallpaper Engine",
+        "url": "https://store.steampowered.com/app/431960/Wallpaper_Engine/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/431960/Wallpaper_Engine/",
+        "summary": "74,801",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Tom Clancy's Rainbow Six Siege",
+        "url": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/",
+        "summary": "70,224",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Call of Duty®",
+        "url": "https://store.steampowered.com/app/1938090/Call_of_Duty/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1938090/Call_of_Duty/",
+        "summary": "69,131",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Slay the Spire 2",
+        "url": "https://store.steampowered.com/app/2868840/Slay_the_Spire_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2868840/Slay_the_Spire_2/",
+        "summary": "68,765",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Warframe",
+        "url": "https://store.steampowered.com/app/230410/Warframe/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/230410/Warframe/",
+        "summary": "65,011",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Football Manager 27",
+        "url": "https://store.steampowered.com/app/4530370/Football_Manager_27/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/4530370/Football_Manager_27/",
+        "summary": "63,899",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Grand Theft Auto V Legacy",
+        "url": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/",
+        "summary": "63,579",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "EA SPORTS FC™ 27",
+        "url": "https://store.steampowered.com/app/4080220/EA_SPORTS_FC_27/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/4080220/EA_SPORTS_FC_27/",
+        "summary": "61,787",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "TBH: Task Bar Hero",
+        "url": "https://store.steampowered.com/app/3678970/TBH_Task_Bar_Hero/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3678970/TBH_Task_Bar_Hero/",
+        "summary": "61,154",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Marvel Rivals",
+        "url": "https://store.steampowered.com/app/2767030/Marvel_Rivals/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2767030/Marvel_Rivals/",
+        "summary": "60,811",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Stardew Valley",
+        "url": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+        "summary": "56,233",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Cyberpunk 2077",
+        "url": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+        "summary": "56,036",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Red Dead Redemption 2",
+        "url": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+        "summary": "53,646",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "VRChat",
+        "url": "https://store.steampowered.com/app/438100/VRChat/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/438100/VRChat/",
+        "summary": "52,764",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Geometry Dash",
+        "url": "https://store.steampowered.com/app/322170/Geometry_Dash/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/322170/Geometry_Dash/",
+        "summary": "52,541",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Dead by Daylight",
+        "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+        "summary": "52,160",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "DayZ",
+        "url": "https://store.steampowered.com/app/221100/DayZ/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/221100/DayZ/",
+        "summary": "50,998",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Euro Truck Simulator 2",
+        "url": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/",
+        "summary": "50,712",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Palworld",
+        "url": "https://store.steampowered.com/app/1623730/Palworld/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1623730/Palworld/",
+        "summary": "50,171",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Grand Theft Auto V Enhanced",
+        "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/",
+        "summary": "49,798",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Project Zomboid",
+        "url": "https://store.steampowered.com/app/108600/Project_Zomboid/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/108600/Project_Zomboid/",
+        "summary": "49,441",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Baldur's Gate 3",
+        "url": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/",
+        "summary": "49,390",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Spacewar",
+        "url": "https://steamcommunity.com/app/480",
+        "kind": "article",
+        "nativeId": "https://steamcommunity.com/app/480",
+        "summary": "48,670",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Overwatch®",
+        "url": "https://store.steampowered.com/app/2357570/Overwatch/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2357570/Overwatch/",
+        "summary": "46,078",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Crosshair X",
+        "url": "https://store.steampowered.com/app/1366800/Crosshair_X/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1366800/Crosshair_X/",
+        "summary": "43,715",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Farming Simulator 25",
+        "url": "https://store.steampowered.com/app/2300320/Farming_Simulator_25/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2300320/Farming_Simulator_25/",
+        "summary": "41,385",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Escape from Tarkov",
+        "url": "https://store.steampowered.com/app/3932890/Escape_from_Tarkov/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3932890/Escape_from_Tarkov/",
+        "summary": "41,325",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Hearts of Iron IV",
+        "url": "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
+        "summary": "40,994",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "ARK: Survival Ascended",
+        "url": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+        "summary": "40,364",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "ALL PASSENGERS BUCKLE UP Demo",
+        "url": "https://store.steampowered.com/app/5734740/ALL_PASSENGERS_BUCKLE_UP_Demo/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/5734740/ALL_PASSENGERS_BUCKLE_UP_Demo/",
+        "summary": "39,104",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "ARC Raiders",
+        "url": "https://store.steampowered.com/app/1808500/ARC_Raiders/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1808500/ARC_Raiders/",
+        "summary": "38,587",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Delta Force",
+        "url": "https://store.steampowered.com/app/2507950/Delta_Force/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2507950/Delta_Force/",
+        "summary": "37,939",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "ELDEN RING",
+        "url": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+        "summary": "36,613",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Terraria",
+        "url": "https://store.steampowered.com/app/105600/Terraria/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/105600/Terraria/",
+        "summary": "36,112",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Garry's Mod",
+        "url": "https://store.steampowered.com/app/4000/Garrys_Mod/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/4000/Garrys_Mod/",
+        "summary": "35,220",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Mount & Blade II: Bannerlord",
+        "url": "https://store.steampowered.com/app/261550/Mount_Blade_II_Bannerlord/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/261550/Mount_Blade_II_Bannerlord/",
+        "summary": "33,488",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Valheim",
+        "url": "https://store.steampowered.com/app/892970/Valheim/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/892970/Valheim/",
+        "summary": "33,137",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Sid Meier's Civilization VI",
+        "url": "https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/",
+        "summary": "33,133",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "The Binding of Isaac: Rebirth",
+        "url": "https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth/",
+        "summary": "33,001",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "The Sims™ 4",
+        "url": "https://store.steampowered.com/app/1222670/The_Sims_4/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1222670/The_Sims_4/",
+        "summary": "32,844",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "tModLoader",
+        "url": "https://store.steampowered.com/app/1281930/tModLoader/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1281930/tModLoader/",
+        "summary": "32,302",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "WARDOGS",
+        "url": "https://store.steampowered.com/app/1867240/WARDOGS/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1867240/WARDOGS/",
+        "summary": "32,175",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "RimWorld",
+        "url": "https://store.steampowered.com/app/294100/RimWorld/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/294100/RimWorld/",
+        "summary": "31,661",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "The Elder Scrolls V: Skyrim Special Edition",
+        "url": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/",
+        "summary": "31,207",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "BeamNG.drive",
+        "url": "https://store.steampowered.com/app/284160/BeamNGdrive/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/284160/BeamNGdrive/",
+        "summary": "31,137",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Hollow Knight: Silksong",
+        "url": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
+        "summary": "31,102",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "HELLDIVERS™ 2",
+        "url": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+        "summary": "30,519",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Total War: WARHAMMER III",
+        "url": "https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/",
+        "summary": "28,951",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Left 4 Dead 2",
+        "url": "https://store.steampowered.com/app/550/Left_4_Dead_2/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/550/Left_4_Dead_2/",
+        "summary": "28,848",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Battlefield™ 6",
+        "url": "https://store.steampowered.com/app/2807960/Battlefield_6/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2807960/Battlefield_6/",
+        "summary": "28,089",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "The Witcher 3: Wild Hunt — Remastered",
+        "url": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered/",
+        "summary": "27,831",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "STALZONE",
+        "url": "https://store.steampowered.com/app/1818450/STALZONE/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1818450/STALZONE/",
+        "summary": "27,275",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Enshrouded",
+        "url": "https://store.steampowered.com/app/1203620/Enshrouded/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1203620/Enshrouded/",
+        "summary": "27,188",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Limbus Company",
+        "url": "https://store.steampowered.com/app/1973530/Limbus_Company/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1973530/Limbus_Company/",
+        "summary": "27,096",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "OBS Studio",
+        "url": "https://store.steampowered.com/app/1905180/OBS_Studio/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1905180/OBS_Studio/",
+        "summary": "26,792",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Hogwarts Legacy",
+        "url": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+        "summary": "26,397",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "R.E.P.O.",
+        "url": "https://store.steampowered.com/app/3241660/REPO/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3241660/REPO/",
+        "summary": "25,763",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Probably Stolen",
+        "url": "https://store.steampowered.com/app/4348910/Probably_Stolen_Cyberpunk_Shopkeeper_Sim/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/4348910/Probably_Stolen_Cyberpunk_Shopkeeper_Sim/",
+        "summary": "25,519",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "The Isle",
+        "url": "https://store.steampowered.com/app/376210/The_Isle/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/376210/The_Isle/",
+        "summary": "24,988",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Satisfactory",
+        "url": "https://store.steampowered.com/app/526870/Satisfactory/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/526870/Satisfactory/",
+        "summary": "24,645",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "7 Days to Die",
+        "url": "https://store.steampowered.com/app/251570/7_Days_to_Die/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/251570/7_Days_to_Die/",
+        "summary": "24,234",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Moon Sweepers",
+        "url": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/5335510/Moon_Sweepers/",
+        "summary": "23,955",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Melvor Idle 2: A RuneScape Adventure",
+        "url": "https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/",
+        "summary": "23,800",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Sons Of The Forest",
+        "url": "https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/",
+        "summary": "23,088",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Monster Hunter Wilds",
+        "url": "https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/",
+        "summary": "22,874",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Age of Empires II: Definitive Edition",
+        "url": "https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/",
+        "summary": "22,866",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Don't Starve Together",
+        "url": "https://store.steampowered.com/app/322330/Dont_Starve_Together/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/322330/Dont_Starve_Together/",
+        "summary": "22,847",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Arena Breakout: Infinite",
+        "url": "https://store.steampowered.com/app/2073620/Arena_Breakout_Infinite/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/2073620/Arena_Breakout_Infinite/",
+        "summary": "22,572",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Kingdom Come: Deliverance II",
+        "url": "https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/",
+        "summary": "22,186",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Rocket League",
+        "url": "https://store.steampowered.com/app/252950/Rocket_League/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/252950/Rocket_League/",
+        "summary": "21,835",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "eFootball™",
+        "url": "https://store.steampowered.com/app/1665460/eFootball/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1665460/eFootball/",
+        "summary": "20,532",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Icarus",
+        "url": "https://store.steampowered.com/app/1149460/ICARUS/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1149460/ICARUS/",
+        "summary": "19,673",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "ARK: Survival Evolved",
+        "url": "https://store.steampowered.com/app/346110/ARK_Survival_Evolved/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/346110/ARK_Survival_Evolved/",
+        "summary": "19,354",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Crusader Kings III",
+        "url": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1158310/Crusader_Kings_III/",
+        "summary": "19,091",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Dub Night Live",
+        "url": "https://store.steampowered.com/app/5099290/Dub_Night_Live/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/5099290/Dub_Night_Live/",
+        "summary": "19,078",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Factorio",
+        "url": "https://store.steampowered.com/app/427520/Factorio/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/427520/Factorio/",
+        "summary": "19,060",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Blender",
+        "url": "https://store.steampowered.com/app/365670/Blender/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/365670/Blender/",
+        "summary": "19,027",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Dirt Town",
+        "url": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/5275590/Dirt_Town/",
+        "summary": "18,906",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Black Desert",
+        "url": "https://store.steampowered.com/app/582660/Black_Desert/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/582660/Black_Desert/",
+        "summary": "18,378",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "EA SPORTS FC™ 26",
+        "url": "https://store.steampowered.com/app/3405690/EA_SPORTS_FC_26/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3405690/EA_SPORTS_FC_26/",
+        "summary": "17,975",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "NARAKA: BLADEPOINT",
+        "url": "https://store.steampowered.com/app/1203220/NARAKA_BLADEPOINT/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1203220/NARAKA_BLADEPOINT/",
+        "summary": "17,934",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Schedule I",
+        "url": "https://store.steampowered.com/app/3164500/Schedule_I/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/3164500/Schedule_I/",
+        "summary": "17,670",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "FINAL FANTASY XIV Online",
+        "url": "https://store.steampowered.com/app/39210/FINAL_FANTASY_XIV_Online/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/39210/FINAL_FANTASY_XIV_Online/",
+        "summary": "17,622",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Sid Meier's Civilization V",
+        "url": "https://store.steampowered.com/app/8930/Sid_Meiers_Civilization_V/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/8930/Sid_Meiers_Civilization_V/",
+        "summary": "17,453",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Dying Light 2: Reloaded Edition",
+        "url": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/",
+        "summary": "17,318",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "World of Tanks",
+        "url": "https://store.steampowered.com/app/1407200/World_of_Tanks/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/1407200/World_of_Tanks/",
+        "summary": "16,977",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Hollow Knight",
+        "url": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+        "summary": "16,596",
+        "publishedAt": null,
+        "stats": null
+      },
+      {
+        "title": "Unturned",
+        "url": "https://store.steampowered.com/app/304930/Unturned/",
+        "kind": "article",
+        "nativeId": "https://store.steampowered.com/app/304930/Unturned/",
+        "summary": "16,576",
+        "publishedAt": null,
+        "stats": null
+      }
+    ]
+  }
+}

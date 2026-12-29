@@ -1,0 +1,22 @@
+{
+  "calls": [
+    {
+      "method": "GET",
+      "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DTST12345678&format=json",
+      "status": 200,
+      "text": "{\"title\":\"Fixture YouTube Video\",\"author_name\":\"Fixture Author\",\"thumbnail_url\":\"https://i.test/thumb.jpg\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://www.youtube.com/watch?v=TST12345678",
+      "status": 200,
+      "text": "<!doctype html><html><head><title>Fixture YouTube Video - YouTube</title></head><body><script>var ytInitialPlayerResponse = {\"videoDetails\":{\"title\":\"Fixture YouTube Video\",\"author\":\"Fixture Author\",\"viewCount\":\"123450\",\"shortDescription\":\"Fixture video description.\",\"publishDate\":\"2025-01-02\",\"commentCount\":\"7\"},\"captions\":{\"playerCaptionsTracklistRenderer\":{\"captionTracks\":[{\"baseUrl\":\"https://captions.test/api/timedtext?v=TST12345678&lang=en\",\"languageCode\":\"en\"}]}}};</script></body></html>"
+    },
+    {
+      "method": "GET",
+      "url": "https://captions.test/api/timedtext?v=TST12345678&lang=en&fmt=json3",
+      "status": 200,
+      "text": "{\"events\":[{\"segs\":[{\"utf8\":\"Hello \"},{\"utf8\":\"YouTube\"}]},{\"segs\":[{\"utf8\":\" captions.\"}]}]}"
+    }
+  ]
+}

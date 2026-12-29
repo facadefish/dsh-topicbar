@@ -1,0 +1,32 @@
+[
+  {
+    "id": "tieba:1001",
+    "platform": "tieba",
+    "native_id": "1001",
+    "kind": "article",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=1001",
+    "canonical_url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=1001",
+    "title": "贴吧话题一",
+    "summary": "话题简介一",
+    "author_name": null,
+    "stats_json": "{\"views\":4567}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "59b017da054eae340d6953d2d9d5b5e8669e0e61a8a9e6ed55bcd4eb5aab242c"
+  },
+  {
+    "id": "tieba:1002",
+    "platform": "tieba",
+    "native_id": "1002",
+    "kind": "article",
+    "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=1002",
+    "canonical_url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=1002",
+    "title": "贴吧话题二",
+    "summary": "",
+    "author_name": null,
+    "stats_json": "{\"views\":1234}",
+    "published_at": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "8caf7e2bf7119ae04fad4f4363ac80a8bd57a2fc8b510f309b5f809b94056c2a"
+  }
+]

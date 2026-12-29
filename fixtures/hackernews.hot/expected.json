@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hackernews:39000001",
+    "platform": "hackernews",
+    "native_id": "39000001",
+    "kind": "article",
+    "url": "https://example.com/hn1",
+    "canonical_url": "https://example.com/hn1",
+    "title": "HN Story One",
+    "summary": "",
+    "author_name": "alice",
+    "stats_json": "{\"views\":123,\"comments\":45}",
+    "published_at": "2025-01-01T00:00:00.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "9c68ee7edf39e45f884272c35760fb2e4ba321dbb65e3d6653c15af0d81601a0"
+  },
+  {
+    "id": "hackernews:39000002",
+    "platform": "hackernews",
+    "native_id": "39000002",
+    "kind": "article",
+    "url": "https://news.ycombinator.com/item?id=39000002",
+    "canonical_url": "https://news.ycombinator.com/item?id=39000002",
+    "title": "HN Story Two",
+    "summary": "",
+    "author_name": "bob",
+    "stats_json": "{\"views\":456,\"comments\":67}",
+    "published_at": "2025-01-02T00:00:00.000Z",
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "52beeaa46da246d1a3f4cd25783de1084a0a3e1004c23fb98e4131cff3478d6f"
+  }
+]

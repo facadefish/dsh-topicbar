@@ -1,0 +1,18 @@
+[
+  {
+    "id": "bluesky:at://did:plc:6ubgzmygpjopiphbdti2r3ef/app.bsky.feed.post/3n5mp4wet3c2b",
+    "platform": "bluesky",
+    "native_id": "at://did:plc:6ubgzmygpjopiphbdti2r3ef/app.bsky.feed.post/3n5mp4wet3c2b",
+    "kind": "post",
+    "url": "https://bsky.app/profile/cjrat.bsky.social/post/3n5mp4wet3c2b",
+    "canonical_url": "https://bsky.app/profile/cjrat.bsky.social/post/3n5mp4wet3c2b",
+    "title": "They look like a first draft of an AI-generated prompt that was pixie manic purple",
+    "summary": "They look like a first draft of an AI-generated prompt that was pixie manic purple",
+    "author_name": "",
+    "stats_json": "{\"likes\":0,\"comments\":0,\"shares\":0}",
+    "published_at": "2026-12-27T03:37:12.105Z",
+    "cover_path": null,
+    "fetched_at": "2026-01-01T00:00:00.000Z",
+    "content_hash": "89936c923f0b733bb3e1ccf5ae571434625e5d84a7582d14e4ed403d4537a82c"
+  }
+]

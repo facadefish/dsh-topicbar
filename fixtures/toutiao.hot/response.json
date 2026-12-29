@@ -1,0 +1,6 @@
+{
+  "data": [
+    { "ClusterId": 2001, "ClusterIdStr": "2001", "Title": "头条热榜一", "QueryWord": "搜索词一", "Url": "https://www.toutiao.com/trending/2001/", "HotValue": "12345678" },
+    { "ClusterId": 2002, "ClusterIdStr": "2002", "Title": "头条热榜二", "QueryWord": "搜索词二", "Url": "https://www.toutiao.com/trending/2002/", "HotValue": "8765432" }
+  ]
+}

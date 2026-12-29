@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "content": { "content_id": "7300000000000000001", "title": "掘金热文一", "brief": "掘金摘要一" },
+      "author": { "user_id": "1001", "name": "作者甲" },
+      "content_counter": { "view": 12345, "like": 678, "comment_count": 90, "hot_rank": 100 }
+    },
+    {
+      "content": { "content_id": "7300000000000000002", "title": "掘金热文二", "brief": "掘金摘要二" },
+      "author": { "user_id": "1002", "name": "作者乙" },
+      "content_counter": { "view": 54321, "like": 876, "comment_count": 65, "hot_rank": 80 }
+    }
+  ]
+}

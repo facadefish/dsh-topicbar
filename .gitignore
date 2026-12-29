@@ -1,0 +1,13 @@
+node_modules/
+data/
+*.db
+*.db-wal
+*.db-shm
+backups/
+files/
+exports/
+logs/
+/dist/
+.DS_Store
+.tmp/
+.agents/
