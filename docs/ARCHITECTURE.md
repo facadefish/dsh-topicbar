@@ -3,7 +3,7 @@
 - 版本：v1.0（实现基线）
 - 日期：2026-12-27（最后更新 2026-12-29）
 - 对应 PRD：[PRD.md](PRD.md)
-- 状态：v1.0.0 实现（326 项测试，`scripts/check.mjs` 退出 0）。本文只描述当前实现与约束。
+- 状态：v1.0.0 实现（347 项测试，`scripts/check.mjs` 退出 0）。本文只描述当前实现与约束。
 
 ---
 
@@ -70,17 +70,21 @@ lib/
 │   ├── ids.js             # 稳定 ID、canonicalUrl、contentHash
 │   ├── dedupe.js          # 平台内/跨平台去重策略
 │   ├── scoring.js         # 热点分、爆款分、选题分
-│   ├── evidence.js        # 选题证据规则
+│   ├── evidence.js        # 选题证据规则与统一 DTO（buildEvidenceView）
+│   ├── normalize.js       # 纯函数内容归一化（显式 ISO 时间）
+│   ├── settings.js        # 运行期设置键与默认值
 │   └── errors.js          # 领域错误（可映射到 HTTP/Tool 错误码）
 ├── ports/
 │   ├── source-port.js     # SourceAdapter 接口（仅校验 meta 与 hot/search/read 方法存在）
 │   └── account-port.js    # AccountAdapter 接口（登录态适配器测试使用）
 ├── app/
+│   ├── async-utils.js     # 纯 JS 超时辅助（无 node: 依赖）
 │   ├── hot-service.js
 │   ├── search-service.js
 │   ├── read-service.js
 │   ├── library-service.js
-│   ├── account-service.js # AccountService + BenchmarkService
+│   ├── account-service.js # 薄门面，组合 accounts/ 子模块
+│   ├── accounts/          # dto / self-sync / benchmark-sync / session-manager
 │   ├── topic-service.js
 │   ├── export-service.js
 │   └── settings-service.js
@@ -116,24 +120,26 @@ lib/
 │   ├── sqlite/
 │   │   ├── db.js
 │   │   ├── migrate.js
+│   │   ├── sql-utils.js       # escapeLike / quoteFtsMatch / chunkArray
 │   │   ├── migrations/
 │   │   │   ├── 0001_init.sql
-│   │   │   └── ...
+│   │   │   └── ...            # 当前至 0005_topic_keywords.sql
 │   │   └── repositories/
 │   ├── http/
 │   │   ├── client.js      # 超时/重试/UA/代理隔离/错误映射
 │   │   └── rate-limiter.js
-│   ├── files/store.js     # 内容寻址文件库
+│   ├── files/store.js     # 内容寻址文件库（含 zip.js / text-extract.js）
 │   ├── browser/
 │   │   ├── runtime.js     # 系统 Chrome/Edge + CDP
 │   │   ├── egress-proxy.js # 本地受控出口代理（公网 IP 固定、防 SSRF/回环绕过）
 │   │   └── page.js        # 页面会话封装
 │   ├── scheduler/
-│   ├── logging/
-│   └── config.js
+│   │   └── interval-scheduler.js # 单飞周期调度（backup/retention/autoSync 共用）
+│   └── logger.js
+├── config.js              # 运行期配置规范化与默认值再导出
 ├── api/                   # /topicbar/api 路由
 ├── tools/                 # 7 个 Agent 工具
-└── index.js               # host 入口
+└── index.js               # 组合根（装配仓储/适配器/服务/路由/工具/调度）
 ```
 
 ---
@@ -242,7 +248,7 @@ interface AccountAdapter {
 
 ### 3.2B AccountService 与 BenchmarkService
 
-- `lib/app/account-service.js` 同时提供账号与对标能力；`createRuntime` 注入 `{ repos, browser, http }`，API 路由与 `topicbar_accounts` 共用同一 `services.accounts`，数据变更写 event 并保持 UI/工具一致。
+- `lib/app/account-service.js` 为薄门面，组合 `lib/app/accounts/{dto,self-sync,benchmark-sync,session-manager}.js` 同时提供账号与对标能力；由 `lib/index.js` 组合根显式注入 `accountRegistry`、`accountPlatforms`、`benchmarkPlatforms`、`fetchPublicBenchmark`、`parsePublicTarget`、`installRequestGuard`、`guardNavigationUrl`、`enqueue` 等依赖（守卫缺失 fail-closed）。API 路由与 `topicbar_accounts` 共用同一 `services.accounts`，数据变更写 event 并保持 UI/工具一致。
 - 登录会话：`login` 与 `sessionStatus`/`logout` 共用平台串行队列；`login` 先停止该平台无头实例，启动有头窗口，安装受控出口与 `Fetch` 请求守卫后打开平台登录页，返回 `pending`；`sessionStatus` 在本平台有头实例存在时调用适配器 `status()`，仅 `logged_in` 才同步资料/作品/按能力声明的收藏并创建或更新「我的账号」，随后关闭有头窗口；状态 `unknown` 对外映射 `failed`，已登录账号失效统一转 `expired`；`logout` 停止该平台并删除该平台与 `<platform>__public` 匿名 profile，账号行置 `logged_out`，不删除内容。未声明/未安装浏览器运行时统一 `BROWSER_UNAVAILABLE`。
 - 我的账号：仅能由登录流程创建；`sync` 按适配器能力同步资料/作品/收藏并归一化/入库，作品按 `normalizeRawItem` + 爆款计算；收藏仅当 `capabilities.favorites === true` 且实现 `favorites()` 时调用，不支持或失败时写 `limitations`/`partialErrors`/`favoritesError`，不吞资料/作品结果；整体失败按 `markAccountError` 写冷却/错误；登录失效写 `expired`，限流按 30 分钟起指数退避（上限 360 分钟、等级封顶 5）写冷却时间，冷却期返回 `RATE_LIMITED`；已登录我的账号不可直接移除（`CONFLICT`）。
 - 对标账号：`add` / `benchmark` / `refresh` 仅走公开无登录读取（`fetchPublicBenchmark`），不调用 `status()`、不读取 Cookie；公开读取使用独立的 `<platform>__public` 匿名 profile，不与会话 profile 共用；平台必须存在于公开对标白名单，实际作品数与 `limitations` / `worksStopReason` 由当次读取驱动；`add` 在队列内对已存在账号落 `meta.target`/分组/备注并刷新；`remove` 只删账号记录与关联，不删除已入库内容。
@@ -480,6 +486,7 @@ CREATE TABLE IF NOT EXISTS topics (
   audience TEXT,
   platform TEXT,
   score_json TEXT,
+  keywords_json TEXT,
   status TEXT NOT NULL DEFAULT 'idea'
     CHECK (status IN ('idea','researching','ready','used','archived')),
   rationale TEXT,
@@ -573,7 +580,8 @@ CREATE VIRTUAL TABLE IF NOT EXISTS material_fts USING fts5(
 - 导入/恢复采用 staging：解包限额 → staging 还原 DB → 对 staging DB 迁移 → `integrity_check` + `foreign_key_check` + 行数与文件哈希校验 → 停写并原子替换；DB 快照是恢复真源，JSONL 仅用于开放读取与校验。
 - 备份实现：`lib/infra/backup/data-manager.js`；`createBackup` 生成 `topicbar-YYYYMMDD-HHMMSS.db`（同日去重）并写 `manifest`/ZIP；`createDailyBackup` 使用 `VACUUM INTO` 当日快照，启动后 60 秒检查、之后每 24h；retention 按 mtime 保留最近 N 份（默认 7，含手动/每日）；`listBackups` 返回名称、时间、大小、kind。
 - 设置/清理实现：`lib/infra/logger.js` 以 JSONL 写 `<dataDir>/logs/topicbar-*.log`，按天切割并保留 30 天，字段级脱敏不落 token/cookie/密码；`lib/app/data-service.js` 的 `cleanupCache` 只删除过期缓存内容/关联，不删素材、选题、账号；`cleanupLogs` 清空日志文件；`retentionDays` 每日任务同时执行日志保留。
-- 全量导出 ZIP：`manifest.json`（format/version/createdAt/schemaVersion/app/tables/db/data/files/checksums）+ `db/topicbar.db` + `data/<table>.jsonl` + `files/**`；所有条目在 manifest 声明且 SHA-256 校验，ZIP 限额校验（路径穿越、压缩比、文件数）。
+- 全量导出 ZIP：`manifest.json`（format/version/createdAt/schemaVersion/app/tables/db/data/files/checksums）+ `db/topicbar.db` + `data/<table>.jsonl` + `files/**`；所有条目在 manifest 声明且 SHA-256 校验，导出/导入/恢复均交叉校验 `material_assets` 路径/哈希/字节数（`bytes IS NULL` 视为未知）；拒绝 `filesDir` 与 `browserProfileDir` 双向重叠；导出与导入统一受 `maxImportBytes`（默认 512 MiB）约束。ZIP 写时高压缩比自动回退 STORE，读时区分 DB/JSONL（2 GiB）与普通媒体（100 MiB）限额并对 `inflateRawSync` 施加 `maxOutputLength` 与剩余总预算保护。
+- Schema 当前为 v5：新增迁移 `0005_topic_keywords.sql` 为 `topics` 添加 `keywords_json TEXT`，`score_json` 保持固定五维结构；历史迁移只增不改。
 - 导入/恢复：`restoreBackup(name)` 需确认；`importArchive(buffer)` 仅允许空库（空业务表/空文件目录），先校验当前空库，再在 staging 上校验并迁移，最后原子替换；任一阶段失败保留原库，备份替换失败从 staging 前备份恢复。旧 schema 版本在 staging 升级后写入；`sourceSchemaVersion` 与最终 `schemaVersion` 分别返回。
 - 去重展示：`normalizer` 将 `dedupe_group` 设为 `content_hash`；迁移 `0004_backfill_dedupe.sql` 回填历史 `content_hash`；`items-repository` 热榜列表按组折叠、组内取最早主条目并返回 `duplicate_count`；`SearchService` 合并跨源同组结果；`ReadService.getItem` 返回 `mergedItems`/`duplicateCount`；`LibraryService.list/favoriteItem` 折叠处理并返回 `mergedMaterials`/`duplicateCount`。
 - 离线：客户端 `App` 监听 `online/offline` 显示全局离线条；Discover/Search 离线时禁用联网操作并提示；素材库、选题、导出与本地搜索不依赖网络。`OFFLINE` 为统一错误码，服务端不产生该错误。

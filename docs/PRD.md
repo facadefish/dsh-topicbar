@@ -2,7 +2,7 @@
 
 - 文档版本：v1.0（实现基线）
 - 日期：2026-12-26（最后更新 2026-12-29）
-- 状态：v1.0.0 已实现（326 项测试）
+- 状态：v1.0.0 已实现（347 项测试，含重构回归）
 - 插件包名：`dsh-topicbar`
 - 插件显示名：选题吧
 - 项目目录：本仓库根目录
@@ -201,6 +201,7 @@
 | `audience` | 目标读者 |
 | `platform` | 主投平台（可空=全平台） |
 | `score` | 评分对象：`{relevance,freshness,heat,competition,total}` |
+| `keywords` | 持久化关键词数组（存储于 `topics.keywords_json`，独立于 `score_json`；缺省或空数组时按标题回退） |
 | `rationale` | 推荐理由（可解释） |
 | `status` | `idea` / `researching` / `ready` / `used` / `archived` |
 | `created_at` / `updated_at` | 时间 |
@@ -433,7 +434,8 @@ dsh-topicbar/
 │   │   ├── search-service.js
 │   │   ├── read-service.js
 │   │   ├── library-service.js
-│   │   ├── account-service.js    # AccountService + BenchmarkService
+│   │   ├── account-service.js    # 薄门面，组合 accounts/ 子模块
+│   │   ├── accounts/             # dto / self-sync / benchmark-sync / session-manager
 │   │   ├── topic-service.js
 │   │   └── export-service.js
 │   ├── adapters/
@@ -470,7 +472,7 @@ dsh-topicbar/
 ├── client/                  # React 源码
 ├── dist/client.js           # 构建产物
 ├── docs/                    # PRD/ARCHITECTURE/DEVELOPMENT/DETAIL
-├── research/                # 参考资料
+├── docs/                    # PRD / ARCHITECTURE / DETAIL / DEVELOPMENT
 └── scripts/                 # 冒烟、迁移检查、导出校验
 ```
 
@@ -700,7 +702,7 @@ export default {
 
 ## 13. 交付状态
 
-当前版本 `1.0.0` 已交付：插件骨架与数据层、57 路热榜、公开/登录态搜索与阅读、素材库、选题看板、账号与公开对标、备份/恢复/导出、设置与诊断、离线与去重展示，覆盖 326 项自动化测试。
+当前版本 `1.0.0` 已交付：插件骨架与数据层、57 路热榜、公开/登录态搜索与阅读、素材库、选题看板、账号与公开对标、备份/恢复/导出、设置与诊断、离线与去重展示，覆盖 347 项自动化测试。
 
 ---
 
@@ -734,7 +736,7 @@ export default {
 - [ARCHITECTURE.md](ARCHITECTURE.md)：完整分层、DDL、适配器契约、测试策略、ADR。
 - [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md)：开源归属与许可。
 - [DEVELOPMENT.md](DEVELOPMENT.md)：环境、安装/重载、开发顺序、验证命令、已知坑。
-- [research/](../research/)：22 份开源项目 README 快照与专题记录索引。
+- 参考资料索引：详见本仓库 `docs/ARCHITECTURE.md` 与 `docs/DEVELOPMENT.md`（原 `research/` 快照目录已不在当前仓库中）。
 
 ---
 

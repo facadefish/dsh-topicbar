@@ -149,7 +149,7 @@ exports/         导出临时文件
 
 ## 5. 数据格式与迁移
 
-- 数据库 schema 当前为 v4；迁移文件位于 `lib/infra/sqlite/migrations/`，只增不改。
+- 数据库 schema 当前为 v5（`0005_topic_keywords.sql` 新增 `topics.keywords_json`）；迁移文件位于 `lib/infra/sqlite/migrations/`，只增不改。
 - 内容统一为 `ContentItem`，素材为 `Material`，选题为 `TopicCard`，账号为 `Account`。
 - `content_hash` 是内容指纹，`dedupe_group` 默认等于它；同内容跨来源会合并展示。
 - 开放导出：JSONL、Markdown、ZIP；数据库为 SQLite，可用任意 SQLite 工具打开。

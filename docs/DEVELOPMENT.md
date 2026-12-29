@@ -13,7 +13,7 @@
 7. 数据目录默认 `{DSH_HOME}/topicbar`；卸载插件不删数据。
 8. 改 schema 必须新增迁移，旧迁移只增不改；同时更新 `docs/ARCHITECTURE.md` 与 `docs/PRD.md` 数据字典。
 9. 提交前至少跑：`node --test`、`node scripts/check.mjs`；改客户端还要 `node scripts/build-client.mjs`。
-10. 当前基线：326/326 测试通过，`check.mjs` 退出 0。
+10. 当前基线：347/347 测试通过，`check.mjs` 与 `export-verify.mjs` 退出 0。
 
 ## 1. 它解决什么问题
 
@@ -34,7 +34,8 @@ lib/app/                    应用服务
   read-service.js           公开阅读、条目详情、读后收藏
   library-service.js        素材库、标签/备注、批量、收藏、导出配合
   topic-service.js          选题、证据、四维评分、状态流转
-  account-service.js        登录会话、我的账号同步、公开对标、爆款/趋势
+  async-utils.js            纯 JS 超时辅助（无 node: 依赖）
+  account-service.js        账号与对标薄门面，组合 accounts/（dto / self-sync / benchmark-sync / session-manager）
   data-service.js           备份/恢复/导入/导出/清理
   export-service.js         素材/选题 Markdown/JSON/ZIP
   settings-service.js       运行期设置、来源开关、冷却、诊断入口
@@ -48,17 +49,18 @@ lib/adapters/
 lib/accounts/               8 平台账号适配器 + public-benchmark.js
 lib/browser/                Chrome 发现、CDP、独立 profile、受控出口代理、进程清理
 lib/infra/
-  sqlite/                   DB、迁移、FTS、repositories
+  sqlite/                   DB、迁移（至 0005）、FTS、sql-utils.js、repositories
   http/client.js            SSRF 防护、固定 IP、重定向逐跳校验、代理
   backup/data-manager.js    VACUUM INTO、ZIP、staging、原子替换/回滚
   files/                    内容寻址文件库、ZIP、文本提取
+  scheduler/interval-scheduler.js 单飞周期调度（backup/retention/autoSync 共用）
   logger.js / fs-permissions.js / redact 相关
 lib/api/router.js           /topicbar/api，owner 校验，envelope
 lib/tools/index.js          7 个 Agent 工具
 client/src/index.js         React UI（单文件组件函数 + 少量 hooks）
 client/dist/client.js       构建产物，必须与源码同步
 scripts/                    构建、门禁、冒烟、性能、导出 CLI
-tests/                      node:test（30 个文件，326 项）
+tests/                      node:test（31 个文件，347 项）
 fixtures/                   离线契约样本
 docs/                       PRD、架构、使用指南、开发指南
 ```
@@ -191,7 +193,7 @@ node scripts/build-client.mjs
 node scripts/export-verify.mjs --help
 ```
 
-- 326 项测试覆盖领域、仓储、迁移、适配器、HTTP/SSRF、浏览器、账号、备份、设置、去重/离线、客户端源码。
+- 347 项测试覆盖领域、仓储、迁移、适配器、HTTP/SSRF、浏览器、账号、备份、设置、去重/离线、客户端源码与重构回归。
 - `check-layers` 检查依赖方向；`check-structure` 检查插件清单、零依赖、禁止 Cookie 读取/平台写操作、必需文件；`migrate-check` 验证迁移；`smoke` 用临时目录离线启动。
 - 新增源必须有 fixture 与离线契约测试；新 UI 必须有源码/行为测试；新增 API 必须同时有 HTTP 与工具测试。
 - 真实 UI 走查不跑在 `node --test` 里，但发版前必须按 `README` 的截图/页面流程实际走一遍；不要用「本地看了一眼」代替自动化门禁。
@@ -201,7 +203,7 @@ node scripts/export-verify.mjs --help
 | 任务 | 步骤 |
 |---|---|
 | 新增热榜源 | 建 `lib/adapters/sources/<platform>/index.js` → 导出 descriptor → 在 `lib/adapters/sources/index.js` 注册 → 加 fixture/契约测试 → 在 `docs/PRD.md` 附录补源清单 |
-| 新增公开搜索/阅读 | 不是新建目录：在 `lib/adapters/search/index.js`（11 个对象）或 `lib/adapters/read/index.js`（12 个对象）里加适配器对象与数组项，实现 `meta` + `search/read`（阅读适配器另需 `canHandle`）→ 加 fixture + 状态/错误测试。`canHandle` 与 ctx 字段目前不在 `source-port.js` 强制校验，以 `lib/app/read-service.js`、`lib/app/search-service.js` 的真实调用为准（见 `docs/ARCHITECTURE.md` §3.2C） |
+| 新增公开搜索/阅读 | 不是新建目录：在 `lib/adapters/sources/search/index.js` 或 `lib/adapters/sources/read/index.js` 里加适配器对象与数组项，实现 `meta` + `search/read`（阅读适配器另需 `canHandle`）→ 加 fixture + 状态/错误测试。`canHandle` 与 ctx 字段目前不在 `source-port.js` 强制校验，以 `lib/app/read-service.js`、`lib/app/search-service.js` 的真实调用为准（见 `docs/ARCHITECTURE.md` §3.2C） |
 | 新增登录态能力 | 参考 `lib/adapters/sources/login/*`，只用 `PageSession` 只读能力；未登录返回 `NOT_LOGGED_IN`；补 fail-closed 守卫测试 |
 | 改 API | `lib/api/router.js` 加路由 → 服务方法 + 参数校验 → `lib/tools/index.js` 对应 action → 前端 `tbApi` → 测试 |
 | 改 UI | `client/src/index.js` → `node scripts/build-client.mjs` → `node --test tests/client-*.test.mjs` → 手动 1024/1440、明暗、空态/错误态 |
