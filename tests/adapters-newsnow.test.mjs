@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { normalizeRawItems } from '../lib/adapters/normalizer.js'
 import { NEWS_SOURCES } from '../lib/adapters/sources/newsnow/sources.js'
 import { newsnowAdapters } from '../lib/adapters/sources/newsnow/index.js'
-import { relativeDate, toRaw } from '../lib/adapters/sources/newsnow/helpers.js'
+import { dateIso, relativeDate, toRaw } from '../lib/adapters/sources/newsnow/helpers.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const fixtureDir = path.join(root, 'fixtures', 'newsnow')
@@ -132,7 +132,9 @@ test('newsnow 空结果与失败语义：表现为 PARSE_ERROR/SOURCE_DOWN', asy
 
 test('newsnow 时间解析与雪球 stats 契约', () => {
   assert.equal(relativeDate('5分钟前', Date.parse('2026-01-01T12:00:00Z')), '2026-01-01T11:55:00.000Z')
-  assert.equal(relativeDate('昨天 08:30', Date.parse('2026-01-01T12:00:00Z')), new Date(2025, 11, 31, 8, 30).toISOString())
+  assert.equal(relativeDate('昨天 08:30', Date.parse('2026-01-01T12:00:00Z')), '2025-12-31T00:30:00.000Z')
+  assert.equal(dateIso('2026-01-02 03:04:05'), '2026-01-01T19:04:05.000Z')
+  assert.equal(dateIso('2026-12-9'), '2026-12-08T16:00:00.000Z')
   const xueqiu = adapterById.get('xueqiu.hot.stock')
   const file = path.join(fixtureDir, 'xueqiu-hotstock.json')
   const fixture = JSON.parse(fs.readFileSync(file, 'utf8'))
