@@ -147,7 +147,8 @@ test('M4 复核：批量改类型、默认保留文件、显式级联删除与 Z
   const finalDelete = rt.services.library.remove(f2.id, { cascade: true })
   assert.equal(finalDelete.removedFiles.includes(p), true)
   const bomb = createZip([{ name: 'bomb.txt', data: Buffer.alloc(200000, 0) }])
-  assert.throws(() => readZip(bomb), /ratio|large/i)
+  // 自产 ZIP 对高压缩比已改用 STORE 避免自拒；此处用严格压缩比上限验证 readZip 仍会拒收超限包。
+  assert.throws(() => readZip(bomb, { limits: { maxFiles: 20000, maxFileSize: 100000, maxTotalSize: 100000, maxCompressionRatio: 100 } }), /ratio|large/i)
   await rt.dispose(); fs.rmSync(dir, { recursive: true, force: true })
 })
 

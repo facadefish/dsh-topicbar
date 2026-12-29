@@ -219,7 +219,7 @@ test('M6.2 导出：全量 zip 含 manifest/db/JSONL/files，且校验和一致'
     const manifest = JSON.parse(entries.find((e) => e.name === 'manifest.json').data.toString('utf8'))
     assert.equal(manifest.format, 'topicbar-export')
     assert.equal(manifest.version, 1)
-    assert.equal(manifest.schemaVersion, 4)
+    assert.equal(manifest.schemaVersion, 5)
     assert.equal(manifest.tables.materials, rt.repos.materials.list({ limit: 100 }).length)
     assert.equal(manifest.tables.topics, 1)
     assert.ok(manifest.tables.topic_evidence >= 1)
@@ -252,7 +252,7 @@ test('M6.2 导入：新 dataDir 回环恢复素材/证据/设置/文件，且可
     const imported = b.services.data.importArchive(zip)
     assert.equal(imported.ok, true)
     assert.equal(imported.files, 1)
-    assert.equal(imported.schemaVersion, 4)
+    assert.equal(imported.schemaVersion, 5)
     assert.equal(imported.tables.materials, 2) // 文本素材 + 上传文件素材
     assert.equal(b.services.library.get(material.id).title, '导出素材')
     assert.equal(b.services.library.get(file.id).title, 'verify.txt')
@@ -303,9 +303,9 @@ test('M6.2 导入：旧 schema v2 在 staging 迁移到 v3，然后才替换运�
     const out = rt.services.data.importArchive(zip)
     assert.equal(out.ok, true)
     assert.equal(out.sourceSchemaVersion, 2)
-    assert.equal(out.schemaVersion, 4)
+    assert.equal(out.schemaVersion, 5)
     assert.equal(rt.services.settings.health().ok, true)
-    assert.equal(rt.services.settings.health().db.migrations, 4)
+    assert.equal(rt.services.settings.health().db.migrations, 5)
     // 迁移后 schema 可用（v3 的 topic_evidence RESTRICT 与新业务写入）
     const m = rt.services.library.createText({ title: '旧库导入后素材', text: 'after-legacy' })
     const t = rt.services.topics.create({ title: '旧库导入后选题', evidence: [{ materialId: m.id, quote: 'after-legacy' }] })
@@ -508,7 +508,7 @@ test('M6.2 ZIP 限额：路径穿越、压缩比、文件数被拒绝', () => {
   assert.throws(() => assertZipLimits([{ name: 'bomb', size: 100000, compressedSize: 1 }]), (e) => e.code === 'PAYLOAD_TOO_LARGE')
   assert.throws(() => assertZipLimits(Array.from({ length: 20001 }, (_, i) => ({ name: `f${i}`, size: 0, compressedSize: 0 }))), (e) => e.code === 'PAYLOAD_TOO_LARGE')
   const bomb = createZip([{ name: 'bomb.txt', data: Buffer.alloc(200000, 0) }])
-  assert.throws(() => readZip(bomb), (e) => e.code === 'PAYLOAD_TOO_LARGE')
+  assert.throws(() => readZip(bomb, { limits: { maxFiles: 20000, maxFileSize: 100000, maxTotalSize: 100000, maxCompressionRatio: 100 } }), (e) => e.code === 'PAYLOAD_TOO_LARGE')
 })
 
 test('M6.2 备份调度：初始延迟触发、重复 tick 不重叠、stop 后停止', async () => {

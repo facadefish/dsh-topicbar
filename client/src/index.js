@@ -2365,6 +2365,7 @@ function SearchPage(props) {
   }
 
   const totalPages = state.data ? Math.max(1, Math.ceil(state.data.total / (state.data.pageSize || limit))) : 1
+  const hasNextPage = Boolean(state.data && (state.data.hasMore ?? (page < totalPages)))
   const statuses = state.data?.statuses || []
   const failedStatuses = statuses.filter((s) => !s.ok)
   let content
@@ -2447,10 +2448,10 @@ function SearchPage(props) {
           : null)),
     ) : null,
     content,
-    state.data && state.data.total > (state.data.pageSize || limit) ? React.createElement('div', { className: 'tb-pager' },
+    state.data && (state.data.total > (state.data.pageSize || limit) || state.data.hasMore || page > 1) ? React.createElement('div', { className: 'tb-pager' },
       React.createElement('button', { className: 'tb-btn', disabled: page <= 1, onClick: () => setPage((p) => Math.max(1, p - 1)) }, t('search.prev')),
-      React.createElement('span', { className: 'tb-muted' }, formatText(t('search.page'), { p: page }) + ' / ' + totalPages),
-      React.createElement('button', { className: 'tb-btn', disabled: page >= totalPages, onClick: () => setPage((p) => p + 1) }, t('search.next')),
+      React.createElement('span', { className: 'tb-muted' }, formatText(t('search.page'), { p: page }) + ' / ' + totalPages + (state.data.hasMore && page >= totalPages ? '+' : '')),
+      React.createElement('button', { className: 'tb-btn', disabled: !hasNextPage, onClick: () => setPage((p) => p + 1) }, t('search.next')),
     ) : null,
     readerTarget ? React.createElement(ReadDrawer, { t, target: readerTarget, onClose: () => setReaderTarget(null) }) : null,
   )
@@ -2550,7 +2551,11 @@ function LibraryPage(props) {
   const [state, setState] = React.useState({ loading: true, error: null, data: null, stats: null })
   const [selected, setSelected] = React.useState([])
   const [detail, setDetail] = React.useState(null)
-  const detailRef = useDialogFocus(Boolean(detail), () => setDetail(null))
+  function closeDetail() {
+    detailSeqRef.current += 1
+    setDetail(null); setDetailLoading(false); setDetailDeleteOpen(false)
+  }
+  const detailRef = useDialogFocus(Boolean(detail), closeDetail)
   const [draftNote, setDraftNote] = React.useState('')
   const [draftTags, setDraftTags] = React.useState('')
   const [draftType, setDraftType] = React.useState('text')
@@ -2568,6 +2573,8 @@ function LibraryPage(props) {
   const [detailDeleteOpen, setDetailDeleteOpen] = React.useState(false)
   const uploadRef = React.useRef(null)
   const detailUploadRef = React.useRef(null)
+  const detailSeqRef = React.useRef(0)
+  const [detailLoading, setDetailLoading] = React.useState(false)
 
   React.useEffect(() => {
     let alive = true
@@ -2597,9 +2604,26 @@ function LibraryPage(props) {
 
   function submitSearch(e) { if (e && e.preventDefault) e.preventDefault(); setReload((x) => x + 1) }
   function toggle(id) { setSelected((xs) => xs.includes(id) ? xs.filter((x) => x !== id) : [...xs, id]) }
-  function openDetail(m) {
-    setDetail(m); setDraftNote(m.note || ''); setDraftTags((m.tags || []).join(', ')); setDraftType(m.type || 'text')
+  async function openDetail(m) {
+    const seq = ++detailSeqRef.current
+    setDetail(m); setDetailLoading(true)
+    setDraftNote(m.note || ''); setDraftTags((m.tags || []).join(', ')); setDraftType(m.type || 'text')
     setActionError(null); setNotice(null); setDetailCascade(false); setDetailDeleteOpen(false)
+    try {
+      const full = await tbApi('/library/' + encodeURIComponent(m.id))
+      if (detailSeqRef.current !== seq) return
+      if (full) {
+        setDetail(full)
+        setDraftNote(full.note || '')
+        setDraftTags((full.tags || []).join(', '))
+        setDraftType(full.type || 'text')
+      }
+      setDetailLoading(false)
+    } catch (e) {
+      if (detailSeqRef.current !== seq) return
+      setDetailLoading(false)
+      setActionError(e)
+    }
   }
 
   async function bulkAction(action, options) {
@@ -2621,7 +2645,11 @@ function LibraryPage(props) {
     try {
       const data = await postJson('/topicbar/api/library/bulk', body)
       setSelected([]); setBulkDeleteOpen(false); setReload((x) => x + 1)
-      if (data && typeof data.affected === 'number') setNotice(formatText(t('library.bulkDone'), { n: data.affected }))
+      if (data && typeof data.affected === 'number') {
+        const skippedCount = Array.isArray(data.skipped) ? data.skipped.length : 0
+        const msg = formatText(t('library.bulkDone'), { n: data.affected })
+        setNotice(skippedCount > 0 ? msg + '（跳过 ' + skippedCount + ' 条）' : msg)
+      }
     } catch (e) { setActionError(e) } finally { setBusy(false) }
   }
 
@@ -2658,31 +2686,40 @@ function LibraryPage(props) {
 
   async function saveDetail() {
     if (!detail) return
+    const targetId = detail.id
+    const seq = detailSeqRef.current
     setBusy(true); setActionError(null); setNotice(null)
     try {
-      await postJson('/topicbar/api/library/' + encodeURIComponent(detail.id), { note: draftNote, type: draftType, tags: draftTags.split(/[,，]/).map((x) => x.trim()).filter(Boolean) }, 'PATCH')
-      const updated = await tbApi('/library/' + encodeURIComponent(detail.id))
-      if (updated) setDetail(updated)
+      await postJson('/topicbar/api/library/' + encodeURIComponent(targetId), { note: draftNote, type: draftType, tags: draftTags.split(/[,，]/).map((x) => x.trim()).filter(Boolean) }, 'PATCH')
+      const updated = await tbApi('/library/' + encodeURIComponent(targetId))
+      if (updated && detailSeqRef.current === seq) setDetail(updated)
       setNotice(t('library.saved')); setReload((x) => x + 1)
     } catch (e) { setActionError(e) } finally { setBusy(false) }
   }
 
   async function deleteDetail() {
     if (!detail) return
+    const targetId = detail.id
+    const seq = detailSeqRef.current
     setBusy(true); setActionError(null); setNotice(null)
     try {
-      await postJson('/topicbar/api/library/' + encodeURIComponent(detail.id) + (detailCascade ? '?cascade=true' : ''), {}, 'DELETE')
-      setDetail(null); setDetailDeleteOpen(false); setNotice(t('library.deleteDone')); setReload((x) => x + 1)
+      await postJson('/topicbar/api/library/' + encodeURIComponent(targetId) + (detailCascade ? '?cascade=true' : ''), {}, 'DELETE')
+      if (detailSeqRef.current === seq) closeDetail()
+      setNotice(t('library.deleteDone')); setReload((x) => x + 1)
     } catch (e) { setActionError(e) } finally { setBusy(false) }
   }
 
   async function attachDetailFile(e) {
     const f = e.target.files && e.target.files[0]; if (!f || !detail) return
+    const targetId = detail.id
+    const seq = detailSeqRef.current
     setBusy(true); setActionError(null)
     try {
       const reader = new FileReader()
       const b64 = await new Promise((resolve, reject) => { reader.onload = () => resolve(String(reader.result).split(',')[1] || ''); reader.onerror = reject; reader.readAsDataURL(f) })
-      await postJson('/topicbar/api/library/' + encodeURIComponent(detail.id) + '/asset', { name: f.name, mime: f.type || '', dataBase64: b64 })
+      await postJson('/topicbar/api/library/' + encodeURIComponent(targetId) + '/asset', { name: f.name, mime: f.type || '', dataBase64: b64 })
+      const updated = await tbApi('/library/' + encodeURIComponent(targetId))
+      if (updated && detailSeqRef.current === seq) setDetail(updated)
       setReload((x) => x + 1)
     } catch (err) { setActionError(err) } finally { setBusy(false); e.target.value = '' }
   }
@@ -2723,6 +2760,7 @@ function LibraryPage(props) {
       React.createElement('input', { ref: uploadRef, type: 'file', style: { display: 'none' }, tabIndex: -1, 'aria-hidden': 'true', onChange: uploadFile }),
       React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setShowPaste((x) => !x), 'aria-expanded': showPaste }, t('library.pasteUrl')),
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/library/export?format=json' }, t('library.export')),
+      React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/library/export?format=md' }, '导出 MD'),
     ),
     showPaste ? React.createElement('div', { className: 'tb-lib-form' },
       React.createElement('input', { className: 'tb-input tb-search-input', 'aria-label': t('library.pastePlaceholder'), placeholder: t('library.pastePlaceholder'), value: pasteDraft, onChange: (e) => setPasteDraft(e.target.value), onKeyDown: (e) => { if (e.key === 'Enter') { e.preventDefault(); pasteLink() } } }),
@@ -2764,13 +2802,14 @@ function LibraryPage(props) {
           React.createElement('div', { className: 'tb-muted', style: { marginTop: 8 } }, formatText(t('library.total'), { n: state.data?.total ?? items.length })),
           cards,
         ),
-    detail ? React.createElement('div', { className: 'tb-drawer-overlay', onClick: (e) => { if (e.target === e.currentTarget) setDetail(null) } },
+    detail ? React.createElement('div', { className: 'tb-drawer-overlay', onClick: (e) => { if (e.target === e.currentTarget) closeDetail() } },
       React.createElement('aside', { className: 'tb-drawer', role: 'dialog', 'aria-modal': 'true', 'aria-label': detail.title || t('library.detail'), ref: detailRef },
         React.createElement('div', { className: 'tb-drawer-head' },
           React.createElement('h2', null, detail.title),
-          React.createElement('button', { className: 'tb-btn', onClick: () => setDetail(null), 'aria-label': t('common.close') }, '✕'),
+          React.createElement('button', { className: 'tb-btn', onClick: closeDetail, 'aria-label': t('common.close') }, '✕'),
         ),
         React.createElement('div', { className: 'tb-drawer-meta' }, React.createElement('span', null, t('library.typeField') + '：' + t('library.type.' + detail.type)), React.createElement('span', null, detail.created_at || '')),
+        detailLoading ? React.createElement('div', { className: 'tb-muted', role: 'status' }, t('library.loading')) : null,
         (detail.mergedMaterials || []).length ? React.createElement('div', { className: 'tb-notice', 'data-topicbar-merged': 'true' },
           formatText(t('library.merged'), { n: detail.mergedMaterials.length }) + '：' + detail.mergedMaterials.map((x) => x.title).join('、')) : null,
         actionError ? React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, actionError)) : null,
@@ -2779,12 +2818,12 @@ function LibraryPage(props) {
         detail.text_content ? React.createElement(MarkdownView, { text: detail.text_content }) : null,
         (detail.assets || []).length ? React.createElement('div', { className: 'tb-muted' }, t('library.assets') + '：' + detail.assets.map((a) => a.path).join('、')) : null,
         React.createElement('div', { className: 'tb-card' },
-          React.createElement('select', { className: 'tb-select', 'aria-label': t('library.typeField'), value: draftType, onChange: (e) => setDraftType(e.target.value) }, ['text', 'link', 'file'].map((x) => React.createElement('option', { key: x, value: x }, t('library.type.' + x)))),
-          React.createElement('input', { className: 'tb-input', 'aria-label': t('library.note'), placeholder: t('library.note'), value: draftNote, onChange: (e) => setDraftNote(e.target.value) }),
-          React.createElement('input', { className: 'tb-input', 'aria-label': t('library.tagsField'), placeholder: t('library.tagsField'), value: draftTags, onChange: (e) => setDraftTags(e.target.value) }),
-          React.createElement('button', { className: 'tb-btn', disabled: busy, onClick: saveDetail }, t('library.save')),
+          React.createElement('select', { className: 'tb-select', 'aria-label': t('library.typeField'), value: draftType, disabled: busy || detailLoading, onChange: (e) => setDraftType(e.target.value) }, ['text', 'link', 'file'].map((x) => React.createElement('option', { key: x, value: x }, t('library.type.' + x)))),
+          React.createElement('input', { className: 'tb-input', 'aria-label': t('library.note'), placeholder: t('library.note'), value: draftNote, disabled: busy || detailLoading, onChange: (e) => setDraftNote(e.target.value) }),
+          React.createElement('input', { className: 'tb-input', 'aria-label': t('library.tagsField'), placeholder: t('library.tagsField'), value: draftTags, disabled: busy || detailLoading, onChange: (e) => setDraftTags(e.target.value) }),
+          React.createElement('button', { className: 'tb-btn', disabled: busy || detailLoading, onClick: saveDetail }, t('library.save')),
           React.createElement('button', { className: 'tb-btn', disabled: busy, onClick: () => setDetailDeleteOpen(true) }, t('library.delete')),
-          React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => { if (detailUploadRef.current) detailUploadRef.current.click() } }, t('library.uploadDetail')),
+          React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy || detailLoading, onClick: () => { if (detailUploadRef.current) detailUploadRef.current.click() } }, t('library.uploadDetail')),
           React.createElement('input', { ref: detailUploadRef, type: 'file', style: { display: 'none' }, tabIndex: -1, 'aria-hidden': 'true', onChange: attachDetailFile }),
         ),
         detailDeleteOpen ? React.createElement('div', { className: 'tb-notice tb-error', role: 'alertdialog', 'aria-label': t('library.delete') },
@@ -2822,7 +2861,7 @@ function TopicsPage(props) {
     if (filters.from) qs.set('from', filters.from)
     if (filters.to) qs.set('to', filters.to)
     Promise.all([
-      tbApi('/topics?' + qs.toString() + '&limit=1000'),
+      tbApi('/topics?' + qs.toString() + '&limit=500'),
       tbApi('/topics/stats?' + qs.toString()).catch(() => null),
     ]).then(([data, stats]) => { if (alive) setState({ loading: false, error: null, data, stats: stats || null }) })
       .catch((e) => { if (alive) setState({ loading: false, error: e, data: null, stats: null }) })
@@ -2833,7 +2872,7 @@ function TopicsPage(props) {
     let alive = true
     tbApi('/library?limit=200&sort=updated')
       .then((data) => { if (alive) setMaterials(data.items || []) })
-      .catch(() => {})
+      .catch((e) => { if (alive) setActError(e) })
     return () => { alive = false }
   }, [reload])
 
@@ -2846,7 +2885,7 @@ function TopicsPage(props) {
       if (titleRef.current) titleRef.current.focus()
       return
     }
-    if (!form.materialIds.length) { setActError(t('topics.needEvidence')); return }
+    if (!form.materialIds.length) { setActError(new Error(t('topics.needEvidence'))); return }
     const quoteFor = (id) => String(form.quote || '').trim() || String(materials.find((m) => m.id === id)?.title || id)
     setBusy(true); setActError(null); setNotice(null)
     try {
@@ -2901,13 +2940,13 @@ function TopicsPage(props) {
   }
   async function addEvidence(topic) {
     const d = evidenceDrafts[topic.id] || {}
-    if (!d.materialId) { setActError(t('topics.needEvidence')); return }
+    if (!d.materialId) { setActError(new Error(t('topics.needEvidence'))); return }
     const quote = String(d.quote || '').trim() || String(materials.find((m) => m.id === d.materialId)?.title || d.materialId)
     setBusy(true); setActError(null); setNotice(null)
     try {
-      await postJson('/topicbar/api/topics/' + encodeURIComponent(topic.id), {
-        evidence: [{ materialId: d.materialId, quote }],
-      }, 'PATCH')
+      await postJson('/topicbar/api/topics/' + encodeURIComponent(topic.id) + '/evidence', {
+        materialId: d.materialId, quote,
+      }, 'POST')
       setNotice(t('topics.evidenceAdded'))
       setEvidenceDrafts((x) => ({ ...x, [topic.id]: { materialId: '', quote: '' } }))
       setReload((x) => x + 1)

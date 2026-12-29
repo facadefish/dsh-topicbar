@@ -39,3 +39,22 @@ test('check-layers: 捕获绝对路径/file URL 与其他插件路径', () => {
   assert.ok(v.some((s) => s.includes('引用其他插件路径')))
   fs.rmSync(root, { recursive: true, force: true })
 })
+
+test('check-layers: 捕获多行 import/re-export/副作用与 lib/app 跨层引用，放行 lib/app/accounts', () => {
+  const root = fixture({
+    'lib/app/ok.js': "import { dto } from './accounts/dto.js'\nexport { dto }\n",
+    'lib/app/multiline.js': "import {\n  enqueue,\n  installRequestGuard,\n} from '../adapters/sources/login/shared.js'\n",
+    'lib/app/reexport.js': "export { accountAdapters } from '../accounts/index.js'\n",
+    'lib/app/sideeffect.js': "import '../config.js'\n",
+    'lib/app/sideeffect-followed.js': "import '../infra/side.js'\nimport { ok } from '../domain/ok.js'\nexport const v = ok\n",
+    'lib/app/browser.js': "import { x } from '../browser/runtime.js'\n",
+  })
+  const v = checkLayers(root)
+  assert.ok(!v.some((s) => s.startsWith('lib/app/ok.js')), `lib/app/accounts should be allowed, got: ${v}`)
+  assert.ok(v.some((s) => s.startsWith('lib/app/multiline.js')))
+  assert.ok(v.some((s) => s.startsWith('lib/app/reexport.js')))
+  assert.ok(v.some((s) => s.startsWith('lib/app/sideeffect.js')))
+  assert.ok(v.some((s) => s.startsWith('lib/app/sideeffect-followed.js')), `side-effect import followed by normal import must be caught, got: ${v}`)
+  assert.ok(v.some((s) => s.startsWith('lib/app/browser.js')))
+  fs.rmSync(root, { recursive: true, force: true })
+})

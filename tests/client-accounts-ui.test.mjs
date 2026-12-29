@@ -84,7 +84,7 @@ test('client source: 账号/对标请求取消、轮询失败停止与隐藏暂�
   assert.match(source, /limit=20/)
   assert.match(source, /snapshots\?limit=20/)
   assert.match(source, /result\.benchmark\.worksCount/)
-  assert.ok(!source.includes('limit=50'), '作品列表应使用后端支持的默认上限')
+  assert.ok(!/limit=50\b/.test(source), '作品列表应使用后端支持的默认上限')
   assert.ok(!source.includes('body: { limit: 30 }'), '刷新接口不应请求超过上限的作品数')
 })
 

@@ -17,7 +17,7 @@ try {
   check('migration applied', rt.migration.applied.includes(1) && rt.migration.applied.includes(2), JSON.stringify(rt.migration))
   const health = rt.services.settings.health()
   check('health.ok', health.ok === true)
-  check('db schemaVersion=4', health.db.schemaVersion === 4)
+  check('db schemaVersion=5', health.db.schemaVersion === 5)
   check('fts trigram', health.fts.available === true && health.fts.trigram === true)
 
   const res = { statusCode: 0, body: null, writeHead(s) { this.statusCode = s }, end(s) { this.body = JSON.parse(s) } }

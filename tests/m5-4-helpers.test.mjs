@@ -8,7 +8,8 @@ import { migrate } from '../lib/infra/sqlite/migrate.js'
 import { createRepositories } from '../lib/infra/sqlite/repositories/index.js'
 import { createAccountService } from '../lib/app/account-service.js'
 import { TopicBarError } from '../lib/domain/errors.js'
-import { parsePublicTarget } from '../lib/accounts/index.js'
+import { accountPlatforms, benchmarkPlatforms, parsePublicTarget } from '../lib/accounts/index.js'
+import { enqueue } from '../lib/adapters/sources/login/shared.js'
 import { createApiRouter } from '../lib/api/router.js'
 import { createToolDefinitions } from '../lib/tools/index.js'
 
@@ -24,6 +25,8 @@ function setupServices({ adapter = null, fetchPublic = null, browser = null, now
     repos,
     browser: fakeBrowser,
     adapters: adapter ? { [adapter.meta.id]: adapter } : {},
+    accountPlatforms,
+    benchmarkPlatforms,
     fetchPublic: fetchPublic ?? (async () => { throw new Error('fetchPublic not stubbed') }),
     parsePublic: parsePublicTarget,
     guardFactory: async () => {
@@ -32,6 +35,7 @@ function setupServices({ adapter = null, fetchPublic = null, browser = null, now
       return guard
     },
     guardUrl: async (url) => new URL(url),
+    enqueue,
     clock: { nowIso: () => current },
     nowMs: () => Date.parse(current),
   })

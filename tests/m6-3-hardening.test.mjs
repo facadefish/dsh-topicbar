@@ -82,7 +82,12 @@ test('M6.3 硬收口：停用源 trim、PATCH 路由与自动同步跳过冷却�
     rt.repos.accounts.create({ platform: 'zhihu', nativeId: 'ok', isSelf: true, loginState: 'logged_in', meta: {} })
     const synced = []
     const originalSync = rt.services.accounts.sync
-    rt.services.accounts.sync = async (id) => { synced.push(id); return { account: { id } } }
+    rt.services.accounts.sync = async (arg) => {
+      assert.equal(typeof arg, 'object', 'autoSync must pass { id } object to accounts.sync')
+      assert.equal(typeof arg.id, 'string')
+      synced.push(arg.id)
+      return { account: { id: arg.id } }
+    }
     try {
       const tick = await rt.autoSyncScheduler.tick()
       assert.equal(tick.skipped, false)

@@ -3,9 +3,31 @@
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
+import zlib from 'node:zlib'
 import assert from 'node:assert/strict'
 import { createRuntime } from '../lib/index.js'
-import { readZip, createZip } from '../lib/infra/files/zip.js'
+import { readZip, createZip, crc32 } from '../lib/infra/files/zip.js'
+
+function buildDeflatedBombZip(name, raw) {
+  const nameBuf = Buffer.from(name, 'utf8')
+  const crc = crc32(raw)
+  const payload = zlib.deflateRawSync(raw, { level: 9 })
+  const lh = Buffer.alloc(30)
+  lh.writeUInt32LE(0x04034b50, 0); lh.writeUInt16LE(20, 4); lh.writeUInt16LE(0x800, 6)
+  lh.writeUInt16LE(8, 8)
+  lh.writeUInt32LE(crc, 14); lh.writeUInt32LE(payload.length, 18); lh.writeUInt32LE(raw.length, 22)
+  lh.writeUInt16LE(nameBuf.length, 26)
+  const ch = Buffer.alloc(46)
+  ch.writeUInt32LE(0x02014b50, 0); ch.writeUInt16LE(20, 4); ch.writeUInt16LE(20, 6); ch.writeUInt16LE(0x800, 8)
+  ch.writeUInt16LE(8, 10)
+  ch.writeUInt32LE(crc, 16); ch.writeUInt32LE(payload.length, 20); ch.writeUInt32LE(raw.length, 24)
+  ch.writeUInt16LE(nameBuf.length, 28); ch.writeUInt32LE(0, 42)
+  const cd = Buffer.concat([ch, nameBuf])
+  const eocd = Buffer.alloc(22)
+  eocd.writeUInt32LE(0x06054b50, 0); eocd.writeUInt16LE(1, 8); eocd.writeUInt16LE(1, 10)
+  eocd.writeUInt32LE(cd.length, 12); eocd.writeUInt32LE(lh.length + nameBuf.length + payload.length, 16)
+  return Buffer.concat([lh, nameBuf, payload, cd, eocd])
+}
 
 function argValue(argv, name) {
   const i = argv.indexOf(name)
@@ -89,8 +111,11 @@ async function selfTest() {
       fs.rmSync(c, { recursive: true, force: true })
     }
 
-    // ZIP 解压限额（高压缩比）必须被拒绝。
-    assert.throws(() => readZip(createZip([{ name: 'bomb.txt', data: Buffer.alloc(200000, 0) }])), /ratio|large/i)
+    // 自产高压缩比内容应自动回退 STORE 并可回读；外部 deflated ZIP 炸弹必须被拒绝。
+    const zeros = Buffer.alloc(200000, 0)
+    const selfZip = createZip([{ name: 'zeros.bin', data: zeros }])
+    assert.deepEqual(readZip(selfZip)[0].data, zeros)
+    assert.throws(() => readZip(buildDeflatedBombZip('bomb.txt', zeros)), /ratio|large/i)
     console.log('export-verify self-test OK')
     console.log(`  export entries: ${entries.length}, size: ${exported.data.length} bytes`)
     console.log(`  import: tables=${Object.keys(imported.tables).length}, files=${imported.files}`)
