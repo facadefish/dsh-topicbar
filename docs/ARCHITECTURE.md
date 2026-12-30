@@ -3,7 +3,7 @@
 - 版本：v1.0（实现基线）
 - 日期：2026-12-27（最后更新 2026-12-29）
 - 对应 PRD：[PRD.md](PRD.md)
-- 状态：v1.0.0 + v2.1 实现（schema v6 / 21 表 / 8 工具 / 354 项测试，`scripts/check.mjs` 退出 0）。本文只描述当前实现与约束。
+- 状态：v1.0.0 + v2.1 实现（schema v6 / 21 表 / 8 工具 / 355 项测试，`scripts/check.mjs` 退出 0）。本文只描述当前实现与约束。
 
 ---
 
@@ -91,31 +91,14 @@ lib/
 ├── adapters/
 │   ├── registry.js        # 自动发现 + 元数据清单
 │   ├── sources/
-│   │   ├── newsnow/       # 41 路热榜
-│   │   ├── bilibili/
-│   │   ├── zhihu/
-│   │   ├── weibo/
-│   │   ├── xiaohongshu/
-│   │   ├── wechat/
-│   │   ├── douyin/
-│   │   ├── x/
-│   │   ├── v2ex/
-│   │   ├── juejin/
-│   │   ├── sspai/
-│   │   ├── youtube/
-│   │   ├── github/
-│   │   ├── hackernews/
-│   │   ├── bluesky/
-│   │   ├── mastodon/
-│   │   └── telegram/
-│   └── accounts/
-│       ├── bilibili/
-│       ├── zhihu/
-│       ├── weibo/
-│       ├── xiaohongshu/
-│       ├── wechat/
-│       ├── douyin/
-│       └── x/
+│   │   ├── newsnow/       # 41 路 NewsNow 热榜源（MIT）
+│   │   ├── bilibili/      # 原生热榜源（另有 zhihu/weibo/douyin/kuaishou/tieba/toutiao/
+│   │   ├── ...            # juejin/v2ex/hackernews/sspai/github/bluesky/mastodon/xueqiu/rsshub）
+│   │   ├── search/        # 公开搜索源
+│   │   ├── read/          # 公开阅读源
+│   │   └── login/         # 登录态搜索/阅读源
+├── accounts/                # 8 平台账号适配器 + public-benchmark.js（注册见 lib/accounts/index.js）
+├── browser/                 # 系统 Chrome/Edge 发现、CDP、egress-proxy.js、page.js
 ├── infra/
 │   ├── sqlite/
 │   │   ├── db.js
@@ -123,16 +106,13 @@ lib/
 │   │   ├── sql-utils.js       # escapeLike / quoteFtsMatch / chunkArray
 │   │   ├── migrations/
 │   │   │   ├── 0001_init.sql
-│   │   │   └── ...            # 当前至 0005_topic_keywords.sql
+│   │   │   └── ...            # 当前至 0006_subscriptions_and_feedback.sql
 │   │   └── repositories/
 │   ├── http/
 │   │   ├── client.js      # 超时/重试/UA/代理隔离/错误映射
 │   │   └── rate-limiter.js
 │   ├── files/store.js     # 内容寻址文件库（含 zip.js / text-extract.js）
-│   ├── browser/
-│   │   ├── runtime.js     # 系统 Chrome/Edge + CDP
-│   │   ├── egress-proxy.js # 本地受控出口代理（公网 IP 固定、防 SSRF/回环绕过）
-│   │   └── page.js        # 页面会话封装
+│   ├── backup/data-manager.js # VACUUM INTO、ZIP、staging 校验与原子替换
 │   ├── scheduler/
 │   │   └── interval-scheduler.js # 单飞周期调度（backup/retention/autoSync 共用）
 │   └── logger.js
@@ -329,7 +309,7 @@ Application Service（Hot/Search/Read）──► HTTP API / Agent Tool / UI
 ### 5.2 完整 DDL（SQLite，STRICT）
 
 > 所有时间用 ISO8601 UTC 文本；JSON 字段用 TEXT 存 `json_object`；金额/计数用 INTEGER。
-> 共 **17 张普通表 + 2 张 FTS 虚表**（`content_fts`、`material_fts`）；本文件 §5.2 是 DDL 唯一真源。
+> 共 **21 张普通表 + 2 张 FTS 虚表**（`content_fts`、`material_fts`）；以 `lib/infra/sqlite/migrations/0001_init.sql`–`0006_subscriptions_and_feedback.sql` 为唯一执行真源，本节汇总表结构。
 
 ```sql
 PRAGMA journal_mode = WAL;
@@ -544,6 +524,66 @@ CREATE TABLE IF NOT EXISTS events (
 ) STRICT;
 
 CREATE INDEX IF NOT EXISTS idx_events_entity ON events(entity_type, entity_id, created_at);
+
+-- 0006_subscriptions_and_feedback.sql（普通表 17 -> 21）
+CREATE TABLE IF NOT EXISTS keyword_subscriptions (
+  id TEXT PRIMARY KEY CHECK (length(trim(id)) > 0),
+  name TEXT,
+  rule TEXT NOT NULL CHECK (length(trim(rule)) > 0),
+  platforms_json TEXT,
+  enabled INTEGER NOT NULL DEFAULT 1 CHECK (enabled IN (0,1)),
+  max_hits_per_run INTEGER CHECK (max_hits_per_run IS NULL OR max_hits_per_run > 0),
+  last_matched_at TEXT,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+) STRICT;
+
+CREATE INDEX IF NOT EXISTS idx_subscriptions_enabled ON keyword_subscriptions(enabled, updated_at DESC);
+
+CREATE TABLE IF NOT EXISTS subscription_hits (
+  subscription_id TEXT NOT NULL REFERENCES keyword_subscriptions(id) ON DELETE CASCADE,
+  item_id TEXT NOT NULL REFERENCES content_items(id) ON DELETE CASCADE,
+  matched_at TEXT NOT NULL,
+  matched_terms_json TEXT,
+  state TEXT NOT NULL DEFAULT 'unread' CHECK (state IN ('unread','read','saved','dismissed')),
+  PRIMARY KEY (subscription_id, item_id)
+) STRICT;
+
+CREATE INDEX IF NOT EXISTS idx_sub_hits_item ON subscription_hits(item_id);
+CREATE INDEX IF NOT EXISTS idx_sub_hits_sub_state ON subscription_hits(subscription_id, state, matched_at DESC, item_id);
+CREATE INDEX IF NOT EXISTS idx_sub_hits_state ON subscription_hits(state, matched_at DESC, subscription_id, item_id);
+
+CREATE TABLE IF NOT EXISTS creator_signals (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  dedupe_key TEXT,
+  item_id TEXT REFERENCES content_items(id) ON DELETE SET NULL,
+  material_id TEXT REFERENCES materials(id) ON DELETE SET NULL,
+  topic_id TEXT REFERENCES topics(id) ON DELETE SET NULL,
+  action TEXT NOT NULL CHECK (action IN ('save','adopt','edit','tag','dismiss','mark_used')),
+  terms_json TEXT,
+  note TEXT,
+  created_at TEXT NOT NULL
+) STRICT;
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_creator_signals_dedupe ON creator_signals(dedupe_key) WHERE dedupe_key IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_creator_signals_item ON creator_signals(item_id) WHERE item_id IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_creator_signals_material ON creator_signals(material_id) WHERE material_id IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_creator_signals_topic ON creator_signals(topic_id) WHERE topic_id IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_creator_signals_created ON creator_signals(created_at DESC, id DESC);
+
+CREATE TABLE IF NOT EXISTS preference_rules (
+  id TEXT PRIMARY KEY CHECK (length(trim(id)) > 0),
+  facet TEXT NOT NULL CHECK (facet IN ('keyword','author','tag','platform')),
+  value TEXT NOT NULL CHECK (length(trim(value)) > 0),
+  scope TEXT NOT NULL DEFAULT '*' CHECK (length(trim(scope)) > 0),
+  stance TEXT NOT NULL CHECK (stance IN ('boost','demote','hide')),
+  note TEXT,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  UNIQUE (facet, value, scope)
+) STRICT;
+
+CREATE INDEX IF NOT EXISTS idx_preference_rules_scope ON preference_rules(scope, stance, facet);
 ```
 
 ### 5.3 全文检索
@@ -629,16 +669,16 @@ CREATE VIRTUAL TABLE IF NOT EXISTS material_fts USING fts5(
 5. **隔离与退出**：独立每平台 `user-data-dir`；不读取日常浏览器；退出登录先关该平台进程再只删除 `<browserProfileDir>/<platform>/`；Windows 用进程树清理（`taskkill /T /F`）避免残留锁。
 6. **兜底**：若 CDP 不可用，平台适配器降级为公开 HTTP（仅公开内容）并提示。
 
-### 7.3 平台适配器写法
+### 7.3 平台账号适配器布局
 
-每个平台目录包含：
+账号适配器位于 `lib/accounts/`，统一在 `lib/accounts/index.js` 注册：
 
 ```
-accounts/bilibili/
-├── index.js        # 实现 AccountPort
-├── selectors.js    # DOM/接口选择器，集中管理
-├── normalize.js    # 平台字段 → RawItem
-└── fixtures/       # 录制页面/响应（测试）
+lib/accounts/
+├── index.js             # 注册 8 平台账号适配器
+├── common.js            # 通用辅助与登录态降级
+├── public-benchmark.js  # 匿名公开对标入口
+└── <platform>.js        # bilibili/zhihu/weibo/xiaohongshu/douyin/x；wechat 与 kuaishou（loginOnly）经 generic.js 注册
 ```
 
 登录态搜索/读取只允许调用**页面内只读接口或 DOM 提取**；不点击发布/评论/点赞按钮。

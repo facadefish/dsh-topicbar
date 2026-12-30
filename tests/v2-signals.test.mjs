@@ -212,7 +212,7 @@ test('v2 schema/services/API/tool: subscriptions inbox, cleanupCache guard, expl
   }
 })
 
-test('v2 acceptance regressions: blockers 1-5 from GPT report atrnk0bf5xk4zk1l0nzdqqtf', async () => {
+test('v2 signals regressions: validation, hide precedence, single-emit save, clustering, rank momentum, and rule bounds', async () => {
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
   try {
@@ -360,7 +360,7 @@ test('v2 acceptance regressions: blockers 1-5 from GPT report atrnk0bf5xk4zk1l0n
   }
 })
 
-test('v2 acceptance regression: long phrase/author/tag signal compatibility (GPT report lcm246c2wle3r5ncdkw6fry8)', async () => {
+test('v2 signals regressions: long phrase, author, tag compatibility and 404 on missing FK', async () => {
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
   try {
@@ -449,6 +449,129 @@ test('v2 acceptance regression: long phrase/author/tag signal compatibility (GPT
       body: { action: 'save', itemId: 'web:does-not-exist' },
     }, r404, OWNER)
     assert.equal(r404.statusCode, 404)
+  } finally {
+    await rt.dispose()
+    cleanup(dir)
+  }
+})
+
+test('v2 audit events: tool mutations emit privacy-safe events and skip no-ops', async () => {
+  const dir = tmpDir()
+  const rt = createRuntime({ dataDir: dir })
+  try {
+    const sigTool = rt.tools.find((t) => t.name === 'topicbar_signals')
+    assert.ok(sigTool)
+    const secretWord = 'TOPSECRETWORD99'
+    const secretNote = 'TOPSECRETNOTE99'
+
+    // subscribe -> 1 subscription.create event, no raw rule in payload
+    const subRes = await sigTool.execute({ action: 'subscribe', rule: secretWord, backfill: false }, {})
+    assert.equal(subRes.ok, true)
+    const subId = subRes.data.id
+    // no-op update -> 0 extra events
+    const countBeforeNoop = rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n
+    rt.services.subscriptions.update(subId, { rule: secretWord })
+    assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n, countBeforeNoop)
+
+    // set_rule -> 1 preference_rule.create event; identical upsert -> 0 extra events
+    const ruleRes = await sigTool.execute({ action: 'set_rule', facet: 'keyword', value: secretWord, stance: 'hide', note: secretNote }, {})
+    assert.equal(ruleRes.ok, true)
+    const countAfterRule = rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n
+    await sigTool.execute({ action: 'set_rule', facet: 'keyword', value: secretWord, stance: 'hide', note: secretNote }, {})
+    assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n, countAfterRule)
+
+    // feedback -> creator_signal.record; clear_feedback -> creator_signal.clear; second clear -> 0 extra events
+    const fbRes = await sigTool.execute({ action: 'feedback', signalAction: 'save', terms: { keywords: [secretWord] }, note: secretNote }, {})
+    assert.equal(fbRes.ok, true)
+    const clr1 = await sigTool.execute({ action: 'clear_feedback' }, {})
+    assert.equal(clr1.ok, true)
+    const countAfterClear = rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n
+    const clr2 = await sigTool.execute({ action: 'clear_feedback' }, {})
+    assert.equal(clr2.ok, true)
+    assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n, countAfterClear)
+
+    // Verify all expected event types exist and zero sensitive raw strings leaked into any column of events
+    const rows = rt.db.prepare('SELECT id, type, entity_type, entity_id, payload_json FROM events ORDER BY id').all()
+    const types = rows.map((r) => r.type)
+    assert.ok(types.includes('subscription.create'))
+    assert.ok(types.includes('preference_rule.create'))
+    assert.ok(types.includes('creator_signal.record'))
+    assert.ok(types.includes('creator_signal.clear'))
+    for (const r of rows) {
+      const full = JSON.stringify(r)
+      assert.ok(!full.includes(secretWord), `event row must not leak raw rule/term: ${r.type}`)
+      assert.ok(!full.includes(secretNote), `event row must not leak note: ${r.type}`)
+    }
+
+    // No-op update must NOT bump updated_at
+    const beforeUpd = rt.repos.subscriptions.getById(subId).updated_at
+    const noopChanges = rt.repos.subscriptions.update(subId, { rule: secretWord }, '2099-01-01T00:00:00.000Z')
+    assert.equal(noopChanges, 0)
+    assert.equal(rt.repos.subscriptions.getById(subId).updated_at, beforeUpd)
+
+    // Hit event privacy: weibo-style nativeId keyword must NEVER appear in any column of events after match/read/dismiss/unsubscribe
+    const canary = 'canarysourcekeyword'
+    const weiboId = `weibo:${canary}`
+    rt.repos.items.upsert({
+      id: weiboId, platform: 'weibo', native_id: canary, kind: 'post',
+      url: 'https://s.weibo.com/weibo?q=' + canary, canonical_url: 'https://s.weibo.com/weibo?q=' + canary,
+      title: canary, fetched_at: new Date().toISOString(),
+      content_hash: contentHash({ title: canary, bodyMd: '', authorName: '' }),
+    })
+    const canarySub = await sigTool.execute({ action: 'subscribe', rule: canary, backfill: true }, {})
+    assert.equal(canarySub.ok, true)
+    assert.equal(canarySub.data.backfill.matched, 1)
+    await sigTool.execute({ action: 'mark_hit', subscriptionId: canarySub.data.id, itemId: weiboId, state: 'read' }, {})
+    await sigTool.execute({ action: 'mark_hit', subscriptionId: canarySub.data.id, itemId: weiboId, state: 'dismissed' }, {})
+    await sigTool.execute({ action: 'unsubscribe', id: canarySub.data.id }, {})
+    const allEventsAfterCanary = rt.db.prepare('SELECT id, type, entity_type, entity_id, payload_json FROM events').all()
+    for (const r of allEventsAfterCanary) {
+      if (r.type.startsWith('subscription')) {
+        assert.ok(!JSON.stringify(r).includes(canary), `subscription event row must not leak weibo keyword itemId: ${r.type}`)
+      }
+    }
+
+    // Atomicity: TEMP TRIGGER aborting INSERT INTO events must roll back business writes + mark_hit(saved)
+    const saveItemId = 'web:audit-rollback-save'
+    rt.repos.items.upsert({
+      id: saveItemId, platform: 'web', kind: 'article',
+      url: 'https://example.com/audit-rb', canonical_url: 'https://example.com/audit-rb',
+      title: 'AtomicAuditCheck', fetched_at: new Date().toISOString(),
+      content_hash: contentHash({ title: 'AtomicAuditCheck', bodyMd: '', authorName: '' }),
+    })
+    const rbSub = rt.services.subscriptions.create({ rule: 'AtomicAuditCheck', backfill: true })
+    assert.equal(rbSub.backfill.matched, 1)
+    const subsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM keyword_subscriptions').get().n
+    const rulesBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM preference_rules').get().n
+    const sigsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM creator_signals').get().n
+    const matsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM materials').get().n
+    const eventsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n
+
+    rt.db.exec(`CREATE TEMP TRIGGER block_audit_events BEFORE INSERT ON events BEGIN SELECT RAISE(ABORT, 'audit unavailable'); END`)
+    try {
+      assert.equal((await sigTool.execute({ action: 'subscribe', rule: 'WillRollback', backfill: false }, {})).ok, false)
+      assert.equal((await sigTool.execute({ action: 'set_rule', facet: 'keyword', value: 'WillRollback', stance: 'hide' }, {})).ok, false)
+      assert.equal((await sigTool.execute({ action: 'feedback', signalAction: 'save', terms: { keywords: ['WillRollback'] } }, {})).ok, false)
+      assert.equal((await sigTool.execute({ action: 'mark_hit', subscriptionId: rbSub.id, itemId: saveItemId, state: 'saved' }, {})).ok, false)
+      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM keyword_subscriptions').get().n, subsBefore)
+      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM preference_rules').get().n, rulesBefore)
+      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM creator_signals').get().n, sigsBefore)
+      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM materials').get().n, matsBefore)
+      assert.equal(rt.repos.subscriptions.getHit(rbSub.id, saveItemId).state, 'unread')
+      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n, eventsBefore)
+    } finally {
+      rt.db.exec('DROP TRIGGER IF EXISTS temp.block_audit_events')
+    }
+    // Verify clear_feedback also rolls back when events insert fails
+    rt.services.signals.recordSignal({ action: 'save', terms: { keywords: ['KeepMe'] } })
+    const sigsWithOne = rt.db.prepare('SELECT COUNT(*) AS n FROM creator_signals').get().n
+    rt.db.exec(`CREATE TEMP TRIGGER block_audit_events2 BEFORE INSERT ON events BEGIN SELECT RAISE(ABORT, 'audit unavailable'); END`)
+    try {
+      assert.equal((await sigTool.execute({ action: 'clear_feedback' }, {})).ok, false)
+      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM creator_signals').get().n, sigsWithOne)
+    } finally {
+      rt.db.exec('DROP TRIGGER IF EXISTS temp.block_audit_events2')
+    }
   } finally {
     await rt.dispose()
     cleanup(dir)

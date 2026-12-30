@@ -12,13 +12,13 @@
 [![CI](https://github.com/facadefish/dsh-topicbar/actions/workflows/ci.yml/badge.svg)](https://github.com/facadefish/dsh-topicbar/actions/workflows/ci.yml)
 [![DSH plugin](https://img.shields.io/badge/DSH-plugin-4d6bfe)](https://github.com/facadefish/dsh-topicbar)
 [![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Node](https://img.shields.io/badge/node-%E2%89%A524.22.3-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Node](https://img.shields.io/badge/node-%5E24.22.3%20%7C%20%E2%89%A526.13.1-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555)](README.md#平台与权限)
-[![57 sources](https://img.shields.io/badge/%E7%83%AD%E6%A6%9C-57%20%E8%B7%AF-ff7a45)](docs/DETAIL.md#2-热榜与来源)
+[![57 sources](https://img.shields.io/badge/%E7%83%AD%E6%A6%9C-57%20%E8%B7%AF-ff7a45)](docs/DETAIL.md#21-发现)
 
 <br clear="left" />
 
-选题吧把「找选题 → 留素材 → 建选题 → 记证据」放进 DSH 的侧边栏。数据默认只存在本机一个 SQLite 文件里：**不注册、不分云端、不统计、不替你发布或互动**。
+选题吧把「找选题 → 留素材 → 建选题 → 记证据」放进 DSH 的侧边栏。数据默认只存在本机 `{DSH_HOME}/topicbar`（SQLite 数据库、附件与备份目录）：**不注册、不上云、不统计、不替你发布或互动**。
 
 ## 为什么它不一样
 
@@ -41,14 +41,14 @@
 
 ## 快速开始
 
-1. 用下面的命令从 GitHub 安装并启用（需要 DSH 0.3.0-rc.5+ 与 Node 24.22.3+）。
+1. 用下面的命令从 GitHub 安装并启用（需要 DSH `0.3.0-rc.5` 至 `<0.4.0` 与 Node `^24.22.3` 或 `>=26.13.1`）。
 2. 重启 DSH，打开左侧栏的「选题吧」。
 3. 在「热榜」挑一条内容，点「存为素材」，再到「选题」写下你的角度。
 
 命令行安装（与插件管理等价）：
 
 ```bash
-# 前置：已安装 DSH 0.3.0-rc.5+ 与 Node 24.22.3+
+# 前置：已安装 DSH 0.3.0-rc.5+（<0.4.0）与 Node ^24.22.3 或 >=26.13.1
 dsh plugin --profile web add github:facadefish/dsh-topicbar
 ```
 
@@ -77,13 +77,13 @@ node scripts/check.mjs
 
 ## 平台与权限
 
-支持 Windows、macOS 和 Linux。所有功能只读取你主动打开或导入的内容；联网采集走系统代理，不发送遥测，不上传本地数据。隐私与安全问题请走 [SECURITY.md](SECURITY.md)。
+支持 Windows、macOS 和 Linux。启动后默认约 5 秒会首次自动拉取公开热榜并按周期刷新（设置 `refreshIntervalMin=0` 可关闭），其余搜索、阅读和对标仅在你主动发起时联网；联网采集走系统代理，不发送遥测，不上传本地数据。隐私与安全问题请走 [SECURITY.md](SECURITY.md)。
 
 ## 已知限制
 
 - 只读：不提供发帖、评论、点赞或私信。
 - 登录态搜索/阅读依赖本机已安装的 Chrome 或 Edge 和有效登录；没有登录时会明确提示，不绕过验证码。
-- 数据只存在当前机器、当前用户的 SQLite 文件里，不支持多人协作或云同步。
+- 数据只存在当前机器、当前用户的 `{DSH_HOME}/topicbar`（SQLite 数据库、附件与备份目录），不支持多人协作或云同步。
 - 热榜来源可能被限流或失效，可在设置中停用或调整。
 
 <a id="faq"></a>

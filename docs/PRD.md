@@ -2,7 +2,7 @@
 
 - 文档版本：v1.0（实现基线）
 - 日期：2026-12-26（最后更新 2026-12-29）
-- 状态：v1.0.0 + v2.1 方向修正已实现（schema v6 / 21 表 / 8 工具 / 354 项测试）
+- 状态：v1.0.0 + v2.1 方向修正已实现（schema v6 / 21 表 / 8 工具 / 355 项测试）
 - 插件包名：`dsh-topicbar`
 - 插件显示名：选题吧
 - 项目目录：本仓库根目录
@@ -238,6 +238,11 @@
 - **原始数据保真**：每条内容保留 `raw`，未来解析规则升级可重放。
 - **快照与当前值分离**：`stats` 是当前值，`MetricsSnapshot` 是历史；趋势/爆款用快照算，列表用当前值。
 - **只追加的关键事实**：指标、事件、抓取记录只增不改；内容主表允许更新（正文补全、标题修正），但每次更新写 Event。
+- **v2.1 订阅与创作者偏好实体**（迁移 `0006_subscriptions_and_feedback.sql`，完整 DDL 见 `docs/ARCHITECTURE.md` §5.2）：
+  - `KeywordSubscription`（`keyword_subscriptions`）：关键词词组规则、限定平台、启用状态、单轮命中上限。
+  - `SubscriptionHit`（`subscription_hits`）：幂等命中记录与收件箱状态（`unread`/`read`/`saved`/`dismissed`），受 `cleanupCache` 保护。
+  - `CreatorSignal`（`creator_signals`）：创作者显式行为账本（`save`/`adopt`/`edit`/`tag`/`dismiss`/`mark_used`），带 `dedupe_key` 部分唯一索引，不纳入自动 `generate()` 草稿。
+  - `PreferenceRule`（`preference_rules`）：三态显式偏好规则（`facet`：`keyword`/`author`/`tag`/`platform`；`stance`：`boost`/`demote`/`hide`；`scope`：`*` 或平台），`hide` 永远硬优先压过 `boost`。
 
 ### 4.4 数据关系图
 
@@ -248,6 +253,8 @@ ContentItem 1 ──< Material >──< MaterialAsset
 Account 1 ──< AccountSnapshot
 Account 1 ──< AccountWork >── ContentItem
 TopicCard 1 ──< TopicEvidence >── ContentItem / Material
+KeywordSubscription 1 ──< SubscriptionHit >── ContentItem
+ContentItem / Material / TopicCard 1 ──< CreatorSignal
 ```
 
 ---
@@ -319,7 +326,7 @@ TopicCard 1 ──< TopicEvidence >── ContentItem / Material
 
 - **P0（MVP）**：热点、搜索/阅读、素材库、我的账号（基础）、设置、Agent 工具、SQLite 存储、侧边栏页面。
 - **P1**：对标账号与爆款、选题看板、账号池、定时刷新、导出增强。
-- **P2**：剪藏/书签导入、全文检索高级语法、跨平台同题聚合、通知/日报。
+- **P2**：剪藏/书签导入、全文检索高级语法、外部通知/日报（注：本地跨平台事件聚簇、同口径升温信号、关键词订阅收件箱、显式偏好规则已于 v2.1 落地）。
 
 ---
 
@@ -329,16 +336,17 @@ TopicCard 1 ──< TopicEvidence >── ContentItem / Material
 
 - 侧边栏新增「选题吧」入口（图标 + 名称），点击打开主页面。
 - 主页面顶部：产品名、全局搜索、刷新、设置。
-- 左侧导航：发现 / 素材库 / 选题 / 对标 / 账号 / 设置。
+- 左侧导航：发现 / 搜索 / 素材库 / 选题 / 对标 / 账号 / 设置。
 - 深浅色自动跟随 DSH 主题；1024 与 1440 宽无横向滚动。
 
 ### 6.2 关键页面
 
 | 页面 | 核心内容 |
 |---|---|
-| 发现 | 今日热点流、平台筛选、领域关键词、收藏按钮、刷新状态 |
+| 发现 | 热榜列表 / 跨平台共振 / 升温信号 / 关键词推送（未读计数）四页签、采集质量栏、平台筛选、收藏按钮 |
+| 搜索 | 跨平台公开/登录态搜索、逐平台状态、同内容折叠、阅读抽屉 |
 | 素材库 | 搜索栏、筛选器、卡片/列表切换、批量操作、详情抽屉 |
-| 选题 | 五列看板、评分标签、证据数、新建选题、导出 |
+| 选题 | 可折叠「灵感参考」面板、三态偏好规则管理、五列看板、评分标签、证据数、新建选题、导出 |
 | 对标 | 账号分组、账号卡片、作品列表、爆款标记、粉丝曲线 |
 | 账号 | 我的账号列表、登录状态、同步按钮、登录引导 |
 | 设置 | 存储/采集/账号/界面/诊断分区 |
@@ -365,6 +373,7 @@ TopicCard 1 ──< TopicEvidence >── ContentItem / Material
 | `topicbar_topics` | 选题 | `action`（list/create/update/generate/evidence/export） | 选题卡 |
 | `topicbar_accounts` | 账号/对标 | `action`（list/get/add/update/sync/status/login/logout/remove/benchmark/refresh/works/snapshots）, 其他按 action | 账号 DTO / 会话状态 / 对标分组 / 作品 / 快照 |
 | `topicbar_settings` | 设置 | `action`（get/set/health/export） | 设置/诊断 |
+| `topicbar_signals` | 情报信号/订阅/偏好 | `action`（subscriptions/subscribe/update_subscription/unsubscribe/backfill/inbox/unread/mark_hit/clusters/rising/quality/suggestions/profile/feedback/feedback_list/delete_feedback/clear_feedback/rules/set_rule/delete_rule） | 聚簇、升温、质量报告、灵感参考、订阅与规则 |
 
 约定：
 
@@ -444,39 +453,27 @@ dsh-topicbar/
 │   │   ├── topic-service.js
 │   │   └── export-service.js
 │   ├── adapters/
-│   │   ├── sources/         # 57 路热榜 + 19 搜索 + 21 读取
-│   │   │   ├── bilibili/
-│   │   │   ├── zhihu/
-│   │   │   ├── weibo/
-│   │   │   ├── xiaohongshu/
-│   │   │   ├── wechat/
-│   │   │   ├── douyin/
-│   │   │   ├── x/
-│   │   │   ├── v2ex/
-│   │   │   ├── juejin/
-│   │   │   ├── sspai/
-│   │   │   ├── youtube/
-│   │   │   ├── github/
-│   │   │   ├── hackernews/
-│   │   │   ├── bluesky/
-│   │   │   ├── mastodon/
-│   │   │   ├── telegram/
+│   │   ├── sources/         # 57 路热榜 + 17 已注册搜索（另 2 预留）+ 21 读取
+│   │   │   ├── search/      # 公开搜索源
+│   │   │   ├── read/        # 公开阅读源
+│   │   │   ├── login/       # 登录态搜索/阅读源
 │   │   │   └── newsnow/     # 41 路热榜源（移植 MIT）
-│   │   ├── accounts/        # 8 平台登录态（7 对标 + 快手 login-only，内置浏览器引擎）
 │   │   └── registry.js      # 自动发现 + 元数据
+│   ├── accounts/            # 8 平台登录态（7 对标 + 快手 login-only，注册见 lib/accounts/index.js）
+│   ├── browser/             # 内置 CDP 浏览器运行时（系统 Chrome/Edge、egress-proxy.js）
 │   ├── infra/
-│   │   ├── sqlite/          # db.js, migrations/, repositories/
+│   │   ├── sqlite/          # db.js, migrations/ (0001–0006), repositories/
 │   │   ├── http/            # fetch 封装、超时、重试、代理隔离
 │   │   ├── files/           # 内容寻址文件库
-│   │   ├── browser/         # 内置 CDP 浏览器运行时（系统 Chrome/Edge）
+│   │   ├── backup/          # VACUUM INTO、ZIP、staging 校验与原子替换
 │   │   ├── scheduler/       # 定时、并发、限速
-│   │   └── logging/
+│   │   └── logger.js
 │   ├── api/                 # HTTP 路由（/topicbar/api）
 │   ├── tools/               # 8 个 Agent 工具定义
 │   └── config.js
-├── client/                  # React 源码
-├── dist/client.js           # 构建产物
-├── docs/                    # PRD/ARCHITECTURE/DEVELOPMENT/DETAIL
+├── client/
+│   ├── src/index.js         # React 源码
+│   └── dist/client.js       # 构建产物
 ├── docs/                    # PRD / ARCHITECTURE / DETAIL / DEVELOPMENT
 └── scripts/                 # 冒烟、迁移检查、导出校验
 ```
@@ -544,6 +541,23 @@ export default {
 | POST | `/benchmark/:id/refresh` | 刷新对标账号（公开无登录读取） |
 | GET/PUT | `/settings` | 设置读写（运行期：限速档、来源开关、自动同步、UI 偏好） |
 | POST | `/export` | 导出（markdown/json/zip） |
+| GET/POST | `/subscriptions` | 关键词订阅列表/创建（默认回填历史） |
+| PATCH/DELETE | `/subscriptions/:id` | 更新/删除订阅（级联删命中） |
+| POST | `/subscriptions/:id/backfill` | 手动回填订阅历史命中 |
+| GET | `/subscriptions/inbox` | 订阅命中收件箱（`subscriptionId`/`state`/分页） |
+| GET | `/subscriptions/unread` | 订阅未读命中计数 |
+| POST | `/subscriptions/hits` | 更新命中状态（`unread`/`read`/`saved`/`dismissed`） |
+| GET | `/signals/clusters` | 跨平台事件聚簇（先过滤 `hide`） |
+| GET | `/signals/rising` | 同口径计数速率与名次跃升分榜 |
+| GET | `/signals/quality` | 采集质量报告（健康源、`first_seen_at` 24h 新增、覆盖率） |
+| GET | `/signals/suggestions` | 附带灵感参考（不自动建选题卡） |
+| GET | `/signals/profile` | 创作者偏好画像汇总与显式规则 |
+| GET/POST/DELETE | `/signals/feedback` | 查询/记录/清空创作者行为账本 |
+| DELETE | `/signals/feedback/:id` | 删除单条创作者行为信号 |
+| GET/POST | `/signals/rules` | 查询/新增或更新三态偏好规则 |
+| DELETE | `/signals/rules/:id` | 删除单条偏好规则 |
+
+> 其余备份/导出/导入/诊断/清理/来源/批量路由见 `lib/api/router.js`。
 
 ### 8.7 调度、限速与风控
 
@@ -604,6 +618,9 @@ export default {
   - OpenCLI（Apache-2.0）：登录态只读命令协议与风控参数参考，重写为内置浏览器执行器。
   - CloakBrowser（MIT）：独立浏览器 profile 的思路参考（不直接依赖 Python 运行时）。
   - social-account-doctor（MIT）、viral-topic-distill（MIT）、TrendScope（MIT）、adong-media-desk（MIT）：账号体检、选题蒸馏、评分、选题早报的流程参考。
+  - TrendRadar（`sansan0/TrendRadar`）：v2.1 词组规则语法（普通词 / `+` 必须 / `!` 排除，本项目扩展 `-` 别名与双引号短语）与未读收件箱语义借鉴。
+  - NewsBlur Intelligence Trainer：v2.1 透明多维规则与集中管理理念借鉴（官方为 like/dislike/neutral，本项目扩展为 `boost`/`demote`/`hide` 且 `hide` 硬优先）。
+  - Celerum / RadarRSS：v2.1 有界倒排词桶 + 代表项加权相似度的事件聚簇思路借鉴（与精确 `content_hash` 去重严格分离）。
 - 第三方来源与许可见 [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md)。
 
 ---
@@ -707,7 +724,7 @@ export default {
 
 ## 13. 交付状态
 
-当前版本 `1.0.0`（含 v2.1 方向修正）已交付：插件骨架与数据层（schema v6 / 21 表）、57 路热榜、关键词订阅推送收件箱、跨平台事件聚合与同口径升温信号、采集质量报告、公开/登录态搜索与阅读、素材库、选题看板、创作者行为账本与三态偏好规则（`hide` 硬优先）、附带灵感参考、账号与公开对标、备份/恢复/导出、设置与诊断、离线与去重展示，8 个 Agent 工具，覆盖 354 项自动化测试。
+当前版本 `1.0.0`（含 v2.1 方向修正）已交付：插件骨架与数据层（schema v6 / 21 表）、57 路热榜、关键词订阅推送收件箱、跨平台事件聚合与同口径升温信号、采集质量报告、公开/登录态搜索与阅读、素材库、选题看板、创作者行为账本与三态偏好规则（`hide` 硬优先）、附带灵感参考、账号与公开对标、备份/恢复/导出、设置与诊断、离线与去重展示，8 个 Agent 工具，覆盖 355 项自动化测试。
 
 ---
 

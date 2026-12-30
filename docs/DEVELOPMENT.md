@@ -13,7 +13,7 @@
 7. 数据目录默认 `{DSH_HOME}/topicbar`；卸载插件不删数据。
 8. 改 schema 必须新增迁移，旧迁移只增不改；同时更新 `docs/ARCHITECTURE.md` 与 `docs/PRD.md` 数据字典。
 9. 提交前至少跑：`node --test`、`node scripts/check.mjs`；改客户端还要 `node scripts/build-client.mjs`。
-10. 当前基线：354/354 测试通过（32 个文件），schema v6（21 表），8 个 Agent 工具，`check.mjs` 与 `export-verify.mjs` 退出 0。
+10. 当前基线：355/355 测试通过（32 个文件），schema v6（21 表），8 个 Agent 工具，`check.mjs` 与 `export-verify.mjs` 退出 0。
 
 ## 1. 它解决什么问题
 
@@ -49,7 +49,7 @@ lib/adapters/
 lib/accounts/               8 平台账号适配器 + public-benchmark.js
 lib/browser/                Chrome 发现、CDP、独立 profile、受控出口代理、进程清理
 lib/infra/
-  sqlite/                   DB、迁移（至 0005）、FTS、sql-utils.js、repositories
+  sqlite/                   DB、迁移（至 0006）、FTS、sql-utils.js、repositories
   http/client.js            SSRF 防护、固定 IP、重定向逐跳校验、代理
   backup/data-manager.js    VACUUM INTO、ZIP、staging、原子替换/回滚
   files/                    内容寻址文件库、ZIP、文本提取
@@ -60,7 +60,7 @@ lib/tools/index.js          8 个 Agent 工具（末尾追加 topicbar_signals�
 client/src/index.js         React UI（单文件组件函数 + 少量 hooks）
 client/dist/client.js       构建产物，必须与源码同步
 scripts/                    构建、门禁、冒烟、性能、导出 CLI
-tests/                      node:test（32 个文件，354 项）
+tests/                      node:test（32 个文件，355 项）
 fixtures/                   离线契约样本
 docs/                       PRD、架构、使用指南、开发指南
 ```
@@ -162,9 +162,11 @@ scheduler → runner
 - `topics` / `topic_evidence`：每条选题至少一条证据，`item_id` 或 `material_id` 恰一。
 - `accounts` / `account_works` / `account_snapshots`：账号资料、作品、按天快照。
 - `fetch_runs` / `metrics_snapshots` / `events`：抓取留痕、指标、事件；只追加。
+- `keyword_subscriptions` / `subscription_hits`：关键词订阅规则与幂等命中收件箱（受 `cleanupCache` 保护）。
+- `creator_signals` / `preference_rules`：创作者显式行为账本与三态偏好规则（`boost`/`demote`/`hide`，`hide` 硬优先）。
 - `settings`：运行期设置与冷却状态。
 
-完整 DDL 在 `docs/ARCHITECTURE.md` §5，产品语义在 `docs/PRD.md` §4/§5。
+完整 DDL 以 `lib/infra/sqlite/migrations/0001_init.sql`–`0006_subscriptions_and_feedback.sql` 为准，汇总见 `docs/ARCHITECTURE.md` §5，产品语义见 `docs/PRD.md` §4/§5。
 
 ## 6. 迁移与备份
 
@@ -193,7 +195,7 @@ node scripts/build-client.mjs
 node scripts/export-verify.mjs --help
 ```
 
-- 354 项测试覆盖领域、信号聚合/趋势/订阅、三态偏好、仓储、迁移（v6 / 21 表）、适配器、HTTP/SSRF、浏览器、账号、备份、设置、去重/离线、客户端源码与重构回归。
+- 355 项测试覆盖领域、信号聚合/趋势/订阅、三态偏好、仓储、迁移（v6 / 21 表）、适配器、HTTP/SSRF、浏览器、账号、备份、设置、去重/离线、客户端源码与重构回归。
 - `check-layers` 检查依赖方向；`check-structure` 检查插件清单、零依赖、禁止 Cookie 读取/平台写操作、必需文件；`migrate-check` 验证迁移；`smoke` 用临时目录离线启动。
 - 新增源必须有 fixture 与离线契约测试；新 UI 必须有源码/行为测试；新增 API 必须同时有 HTTP 与工具测试。
 - 真实 UI 走查不跑在 `node --test` 里，但发版前必须按 `README` 的截图/页面流程实际走一遍；不要用「本地看了一眼」代替自动化门禁。
