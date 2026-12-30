@@ -2092,6 +2092,8 @@ function DiscoverSignalsPanel(props) {
   const [data, setData] = React.useState({ loading: true, error: null, payload: null, quality: null })
   const [subs, setSubs] = React.useState({ items: [], unreadTotal: 0 })
   const [hitState, setHitState] = React.useState('unread')
+  const [minPlatforms, setMinPlatforms] = React.useState(2)
+  const [loadingMore, setLoadingMore] = React.useState(false)
   const [ruleDraft, setRuleDraft] = React.useState({ name: '', rule: '', platforms: '' })
   const [busy, setBusy] = React.useState(false)
   const [actError, setActError] = React.useState(null)
@@ -2103,7 +2105,7 @@ function DiscoverSignalsPanel(props) {
     setData((s) => ({ ...s, loading: true, error: null }))
     if (mode === 'clusters') {
       Promise.all([
-        tbApi('/signals/clusters?windowHours=72&minPlatforms=1&limit=40'),
+        tbApi('/signals/clusters?windowHours=72&minPlatforms=' + encodeURIComponent(minPlatforms) + '&limit=40'),
         tbApi('/signals/quality').catch(() => null),
       ]).then(([payload, quality]) => {
         if (alive) setData({ loading: false, error: null, payload, quality })
@@ -2116,7 +2118,7 @@ function DiscoverSignalsPanel(props) {
         if (alive) setData({ loading: false, error: null, payload, quality })
       }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
     } else if (mode === 'push') {
-      const qs = new URLSearchParams({ limit: '50' })
+      const qs = new URLSearchParams({ limit: '50', offset: '0' })
       if (hitState) qs.set('state', hitState)
       Promise.all([
         tbApi('/subscriptions'),
@@ -2129,7 +2131,30 @@ function DiscoverSignalsPanel(props) {
       }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
     }
     return () => { alive = false }
-  }, [mode, hitState, refreshKey, tick])
+  }, [mode, hitState, minPlatforms, refreshKey, tick])
+
+  async function loadMoreHits() {
+    const cur = data.payload
+    if (!cur || !cur.hasMore || loadingMore) return
+    const curItems = cur.items || []
+    setLoadingMore(true); setActError(null)
+    try {
+      const qs = new URLSearchParams({ limit: '50', offset: String(curItems.length) })
+      if (hitState) qs.set('state', hitState)
+      const next = await tbApi('/subscriptions/inbox?' + qs.toString())
+      const seen = new Set(curItems.map((h) => h.subscriptionId + ':' + h.itemId))
+      const merged = curItems.slice()
+      for (const h of (next?.items || [])) {
+        const k = h.subscriptionId + ':' + h.itemId
+        if (!seen.has(k)) { seen.add(k); merged.push(h) }
+      }
+      if (onUnreadChange && next?.unreadTotal !== undefined) onUnreadChange(next.unreadTotal)
+      setData((s) => ({
+        ...s,
+        payload: { ...(next || cur), items: merged },
+      }))
+    } catch (err) { setActError(err) } finally { setLoadingMore(false) }
+  }
 
   async function addSubscription(e) {
     if (e && e.preventDefault) e.preventDefault()
@@ -2205,7 +2230,19 @@ function DiscoverSignalsPanel(props) {
     const items = data.payload?.items || []
     return React.createElement('div', { 'data-topicbar-panel': 'clusters' },
       qualityBar,
-      !items.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '当前时间窗内暂无事件簇，先刷新热榜积累情报。')
+      React.createElement('div', { className: 'tb-toolbar', style: { marginBottom: '8px' } },
+        [[2, '仅跨平台 (≥2)'], [1, '全部事件 (≥1)']].map(([val, label]) =>
+          React.createElement('button', {
+            key: String(val), type: 'button',
+            className: 'tb-btn', 'data-active': String(minPlatforms === val),
+            'aria-pressed': minPlatforms === val,
+            onClick: () => setMinPlatforms(val),
+          }, label))),
+      !items.length ? React.createElement('div', { className: 'tb-card tb-muted' },
+        minPlatforms >= 2
+          ? React.createElement('span', null, '当前时间窗内暂无跨平台共振簇。 ',
+            React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setMinPlatforms(1) }, '查看全部事件 (≥1)'))
+          : '当前时间窗内暂无事件簇，先刷新热榜积累情报。')
         : React.createElement('div', { className: 'tb-list' }, items.map((cl) => React.createElement('div', { className: 'tb-card', key: cl.clusterKey },
           React.createElement('div', { className: 'tb-item-head' },
             React.createElement('span', { className: 'tb-badge' }, cl.platformCount + ' 平台 · ' + cl.itemCount + ' 条'),
@@ -2298,6 +2335,9 @@ function DiscoverSignalsPanel(props) {
           h.state !== 'dismissed' ? React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => markHit(h, 'dismissed') }, '忽略') : null,
         ),
       ))),
+    data.payload?.hasMore ? React.createElement('div', { className: 'tb-toolbar', style: { marginTop: '8px', justifyContent: 'center' } },
+      React.createElement('button', { className: 'tb-btn', type: 'button', disabled: loadingMore || busy, onClick: loadMoreHits },
+        loadingMore ? '加载中…' : ('加载更多（已显示 ' + hits.length + ' / ' + (data.payload.total ?? hits.length) + '）'))) : null,
   )
 }
 
@@ -3083,6 +3123,7 @@ function TopicsInspirationPanel(props) {
   const [data, setData] = React.useState({ loading: false, error: null, suggestions: [], profile: null })
   const [ruleDraft, setRuleDraft] = React.useState({ facet: 'keyword', value: '', stance: 'hide', scope: '*' })
   const [busy, setBusy] = React.useState(false)
+  const [savedMap, setSavedMap] = React.useState({})
   const [notice, setNotice] = React.useState(null)
   const [actError, setActError] = React.useState(null)
   const [tick, setTick] = React.useState(0)
@@ -3099,6 +3140,16 @@ function TopicsInspirationPanel(props) {
     }).catch((e) => { if (alive) setData((s) => ({ ...s, loading: false, error: e })) })
     return () => { alive = false }
   }, [open, refreshKey, tick])
+
+  async function favoriteSuggestion(item) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/materials/favorite', { method: 'POST', body: { itemId: item.itemId } })
+      setSavedMap((m) => ({ ...m, [item.itemId]: true }))
+      setNotice('已收藏到素材库并记录偏好')
+      setTick((x) => x + 1)
+    } catch (e) { setActError(e) } finally { setBusy(false) }
+  }
 
   async function dismiss(item) {
     setBusy(true); setActError(null); setNotice(null)
@@ -3166,6 +3217,7 @@ function TopicsInspirationPanel(props) {
                   ...(s.reasons || []).map((r, idx) => React.createElement('span', { className: 'tb-lib-tag', key: idx }, r))),
                 React.createElement('div', { className: 'tb-result-actions' },
                   React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => onUseDraft(s) }, '填入草稿'),
+                  React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy || savedMap[s.itemId], onClick: () => favoriteSuggestion(s) }, savedMap[s.itemId] ? '已收藏' : '收藏'),
                   React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => dismiss(s) }, '不感兴趣'),
                 ),
               ))),
