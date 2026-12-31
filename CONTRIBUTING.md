@@ -4,8 +4,8 @@ Thanks for helping. TopicBar is a local, read-only DSH plugin.
 
 ## Before you start
 
-1. Use Node.js `^24.22.3` or `>=26.13.1` and install DSH `0.3.0-rc.5` to `<0.4.0`.
-2. From a checkout, run `node scripts/check.mjs`. It runs the module and test checks plus the client build check. All 355 tests should pass with exit code 0.
+1. Use Node.js `^24.22.3` or `>=26.13.1` and install DSH `0.3.0-rc.5` to `<0.5.0-0` (0.4.0-rc.2 is audited).
+2. From a checkout, run `node scripts/check.mjs`. It runs the module and test checks plus the client build check. All 358 tests should pass with exit code 0.
 3. If you change `client/`, run `node scripts/build-client.mjs` and commit the generated `client/dist/client.js`.
 
 ## Where to change what

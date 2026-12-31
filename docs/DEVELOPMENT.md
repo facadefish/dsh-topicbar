@@ -4,7 +4,7 @@
 
 ## 0. 先读这 10 条
 
-1. 这是一个 DSH 单插件，包名 `dsh-topicbar`，版本 `1.0.0`。
+1. 这是一个 DSH 单插件，包名 `dsh-topicbar`，版本 `1.0.1`。
 2. 它只做**本地、只读**的社媒选题工作台；不发布、不评论、不点赞。
 3. 运行时零第三方依赖：只用 Node 24 内置模块，SQLite 用 `node:sqlite`，浏览器用系统 Chrome/Edge + CDP。
 4. 所有平台内容统一为 `ContentItem`，单库 SQLite + 内容寻址文件库。
@@ -13,7 +13,7 @@
 7. 数据目录默认 `{DSH_HOME}/topicbar`；卸载插件不删数据。
 8. 改 schema 必须新增迁移，旧迁移只增不改；同时更新 `docs/ARCHITECTURE.md` 与 `docs/PRD.md` 数据字典。
 9. 提交前至少跑：`node --test`、`node scripts/check.mjs`；改客户端还要 `node scripts/build-client.mjs`。
-10. 当前基线：355/355 测试通过（32 个文件），schema v6（21 表），8 个 Agent 工具，`check.mjs` 与 `export-verify.mjs` 退出 0。
+10. 当前基线：358/358 测试通过（32 个文件），schema v6（21 表），8 个 Agent 工具，`check.mjs` 与 `export-verify.mjs` 退出 0。
 
 ## 1. 它解决什么问题
 
@@ -60,14 +60,21 @@ lib/tools/index.js          8 个 Agent 工具（末尾追加 topicbar_signals�
 client/src/index.js         React UI（单文件组件函数 + 少量 hooks）
 client/dist/client.js       构建产物，必须与源码同步
 scripts/                    构建、门禁、冒烟、性能、导出 CLI
-tests/                      node:test（32 个文件，355 项）
+tests/                      node:test（32 个文件，358 项）
 fixtures/                   离线契约样本
 docs/                       PRD、架构、使用指南、开发指南
 ```
 
 ## 3. 本地运行
 
-环境：支持 Windows、macOS 与 Linux；Node `^24.22.3 || >=26.13.1`，DSH `>=0.3.0-rc.5 <0.4.0`；登录态需要系统 Chrome/Edge。
+环境：支持 Windows、macOS 与 Linux；Node `^24.22.3 || >=26.13.1`，DSH `>=0.3.0-rc.5 <0.5.0-0`；登录态需要系统 Chrome/Edge。
+
+### 3.0 DSH 0.4 兼容性（1.0.1）
+
+- 审计目标：DSH **0.4.0-rc.2**（提交 `29eacede`）。`engines.dsh` 与 `dsh.engines.dsh` 均为 `>=0.3.0-rc.5 <0.5.0-0`，兼容性预检只读取 `engines.dsh`，0.4.0-rc.2 放行、0.5.0-rc.1 拒绝。
+- 使用的 DSH API：`ctx.webServer.register({ kind: 'prefix', path: '/topicbar/api', auth: 'required', handler(req, res, peer) })`、`ctx.tools.register(...)`（8 个工具均含 `parameters` 与 `output.schema/render`）、`ctx.effect()`、`ctx.inject`、`ctx.slots` / `ctx.locale` 客户端注册、`window.__ModuleLoader__.load`。这些在 0.4.0-rc.2 中均保留。
+- 0.4 破坏性变更（`cordis-associate-colon`、`input-trigger`、`client-commands`、`cordis-std-timer`、`workspace-environment`、`tool-registry-selector`、`agent-request-finish-event`、`subagent-results` 等）本插件均未使用或已有等价写法，详见升级指南逐项核对；未发现需要改运行代码的项。
+- 验证：`npm test` 358/358 通过；DSH 0.4.0-rc.2 隔离 profile 加载无告警、8 个工具注册、`/topicbar/api` 无凭据 401 / 带会话 Cookie 合法只读端点 200、客户端脚本经 combo URL 下载并通过 `node --check`、真实浏览器侧栏面板与主视图正常。
 
 ### 3.1 安装与刷新
 

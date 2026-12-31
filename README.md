@@ -41,14 +41,14 @@
 
 ## 快速开始
 
-1. 用下面的命令从 GitHub 安装并启用（需要 DSH `0.3.0-rc.5` 至 `<0.4.0` 与 Node `^24.22.3` 或 `>=26.13.1`）。
+1. 用下面的命令从 GitHub 安装并启用（需要 DSH `0.3.0-rc.5` 至 `<0.5.0-0` 与 Node `^24.22.3` 或 `>=26.13.1`）。
 2. 重启 DSH，打开左侧栏的「选题吧」。
 3. 在「热榜」挑一条内容，点「存为素材」，再到「选题」写下你的角度。
 
 命令行安装（与插件管理等价）：
 
 ```bash
-# 前置：已安装 DSH 0.3.0-rc.5+（<0.4.0）与 Node ^24.22.3 或 >=26.13.1
+# 前置：已安装 DSH 0.3.0-rc.5+（<0.5.0-0）与 Node ^24.22.3 或 >=26.13.1
 dsh plugin --profile web add github:facadefish/dsh-topicbar
 ```
 
@@ -65,12 +65,12 @@ node scripts/check.mjs
 
 升级：在插件管理里点击更新，重启 DSH 即可。卸载不会删除 `{DSH_HOME}/topicbar` 里的数据，重装后仍在。
 
-> 需要 DSH `0.3.0-rc.5` 至 `<0.4.0`，Node `^24.22.3` 或 `>=26.13.1`。登录态搜索/阅读使用系统已安装的 Chrome 或 Edge。
+> 需要 DSH `0.3.0-rc.5` 至 `<0.5.0-0`（含 0.4.0-rc.2），Node `^24.22.3` 或 `>=26.13.1`。登录态搜索/阅读使用系统已安装的 Chrome 或 Edge。
 
 ## 安装渠道
 
 - GitHub 仓库（当前）：`dsh plugin --profile web add github:facadefish/dsh-topicbar`
-- GitHub Release：[v1.0.0 · dsh-topicbar-1.0.0.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.0)
+- GitHub Release：[v1.0.1 · dsh-topicbar-1.0.1.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.1)
 - DSH 插件市场：收录申请待提交（awesome-dsh-plugin 要求仓库创建满 1 天）。
 - npm：暂未发布。
 - 源码与问题：<https://github.com/facadefish/dsh-topicbar>

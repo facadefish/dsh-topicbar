@@ -41,14 +41,14 @@ TopicBar puts the whole loop — find a lead, save material, shape a topic, keep
 
 ## Quick start
 
-1. Install it from GitHub with the command below (DSH 0.3.0-rc.5+ and Node 24.22.3+ required).
+1. Install it from GitHub with the command below (DSH 0.3.0-rc.5 to <0.5.0-0 and Node 24.22.3+ required).
 2. Restart DSH and open **TopicBar** in the left sidebar.
 3. Pick an item from a hot list, save it as material, then write an angle on the topic board.
 
 Command-line install (equivalent to the plugin manager):
 
 ```bash
-# Prerequisites: DSH 0.3.0-rc.5+ and Node 24.22.3+
+# Prerequisites: DSH 0.3.0-rc.5 to <0.5.0-0 and Node 24.22.3+
 dsh plugin --profile web add github:facadefish/dsh-topicbar
 ```
 
@@ -65,12 +65,12 @@ node scripts/check.mjs
 
 Upgrading uses the same plugin manager. Uninstalling leaves `{DSH_HOME}/topicbar` intact, so reinstalling keeps your data.
 
-> Requires DSH `0.3.0-rc.5` to `<0.4.0` and Node `^24.22.3` or `>=26.13.1`. Logged-in search and reading use an installed Chrome or Edge.
+> Requires DSH `0.3.0-rc.5` to `<0.5.0-0` (including 0.4.0-rc.2) and Node `^24.22.3` or `>=26.13.1`. Logged-in search and reading use an installed Chrome or Edge.
 
 ## Install channels
 
 - GitHub repository (now): `dsh plugin --profile web add github:facadefish/dsh-topicbar`
-- GitHub Release: [v1.0.0 · dsh-topicbar-1.0.0.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.0)
+- GitHub Release: [v1.0.1 · dsh-topicbar-1.0.1.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.1)
 - DSH plugin market: submission pending (awesome-dsh-plugin requires a repository to be at least 1 day old).
 - npm: not published yet.
 - Source and issues: <https://github.com/facadefish/dsh-topicbar>
