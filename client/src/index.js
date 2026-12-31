@@ -11,13 +11,13 @@ const zh = {
   'topbar.settings': '设置',
   'nav.discover': '发现',
   'nav.search': '搜索',
-  'nav.library': '素材库',
+  'nav.library': '素材',
   'nav.topics': '选题',
   'nav.benchmarks': '对标',
   'nav.accounts': '账号',
   'page.discover': '发现热点',
   'page.search': '搜索与阅读',
-  'page.library': '素材库',
+  'page.library': '素材',
   'page.topics': '选题',
   'page.benchmarks': '对标账号',
   'page.accounts': '我的账号',
@@ -120,10 +120,10 @@ const zh = {
   'topics.subtitle': '素材 → 选题候选 → 证据与评分 → 状态流转',
   'topics.newPlaceholder': '输入选题标题，回车新建',
   'topics.new': '新建选题',
-  'topics.generate': '从素材生成',
+  'topics.generate': '从素材整理选题',
   'topics.generatePrompt': '素材 ID（逗号分隔；留空用最新素材）',
-  'topics.generateDone': '已生成 {n} 条选题',
-  'topics.empty': '暂无选题。先新建，或从素材库生成。',
+  'topics.generateDone': '已创建 {n} 条选题',
+  'topics.empty': '暂无选题。可先新建，或从素材库整理。',
   'topics.loading': '正在加载选题…',
   'topics.error': '加载失败：',
   'topics.evidence': '证据',
@@ -421,7 +421,7 @@ const zh = {
   'guide.title': '三步开始用选题吧',
   'guide.step1': '在「发现」看公开热榜，或在「搜索」按关键词找素材。',
   'guide.step2': '把感兴趣的内容收藏到「素材库」，补标签和备注。',
-  'guide.step3': '在「选题」从素材生成候选，补证据、评分并推进状态。',
+  'guide.step3': '在「选题」从素材整理候选，补证据、评分并推进状态。',
   'guide.dismiss': '知道了',
   'search.emptyAction': '重新搜索',
   'search.failedTitle': '失败原因',
@@ -439,7 +439,488 @@ const zh = {
   'topics.needTitle': '请输入选题标题。',
   'topics.created': '选题已创建',
   'topics.moved': '状态已更新',
-  'topics.generateHint': '勾选素材作为生成来源（可多选）；不选则使用最新素材。',
+  'topics.generateHint': '勾选素材作为选题来源（可多选）；不选则使用最新素材。',
+  'nav.positioning': '定位',
+  'page.positioning': '定位',
+  'common.copy': '复制',
+  'common.copied': '已复制',
+  'common.copyFailed': '复制失败',
+  'signals.rising.byMetric': '增速榜',
+  'signals.rising.byRank': '排名跃升',
+  'signals.rising.rise': '跃升 ',
+  'signals.q.total': '来源总数',
+  'signals.q.enabled': '已启用',
+  'signals.q.healthy': '健康',
+  'signals.q.failing': '失败',
+  'signals.q.cooling': '冷却中',
+  'signals.q.unrun': '未运行',
+  'signals.q.fetched24h': '24 小时抓取',
+  'signals.q.items': '条目',
+  'signals.q.bodyRate': '正文覆盖率',
+  'signals.q.multiRate': '多平台覆盖率',
+  'signals.q.topFailing': '主要失败来源',
+  'discover.signals.minPlatforms1': '单平台共振',
+  'discover.signals.minPlatforms2': '跨平台共振',
+  'common.cancel': '取消',
+  'common.loading': '加载中…',
+  'common.retry': '重试',
+  'topics.materials': '素材',
+
+  'discover.tab.domains': '领域',
+  'discover.tab.hot': '热榜',
+  'discover.tab.search': '搜索',
+  'discover.tab.signals': '信号',
+  'discover.signals.clusters': '共振',
+  'discover.signals.rising': '升温',
+  'discover.signals.quality': '采集质量',
+  'signals.subtitle': '跨平台共振、升温话题与采集质量。',
+  'signals.empty': '暂无信号',
+  'signals.qualityTitle': '采集质量',
+  'signals.qualityEmpty': '暂无运行记录',
+  'signals.quality.errorRate': '错误率',
+  'signals.quality.avgDuration': '平均耗时',
+  'signals.quality.runs': '运行次数',
+  'signals.quality.errors': '错误次数',
+  'domains.title': '我的领域',
+  'domains.subtitle': '按领域规则持续筛选内容，未读命中汇总到收件箱。',
+  'domains.empty': '还没有领域，可从下方模板快速创建。',
+  'domains.loading': '正在加载领域…',
+  'domains.error': '领域加载失败',
+  'domains.retry': '重试',
+  'domains.createTitle': '新建领域',
+  'domains.templatesTitle': '快捷模板',
+  'domains.templatesEmpty': '暂无模板，可直接填写名称与规则创建。',
+  'domains.name': '领域名称',
+  'domains.namePh': '例如：AI 与科技',
+  'domains.rule': '匹配规则',
+  'domains.rulePh': '空格分隔关键词，! 前缀排除',
+  'domains.platforms': '平台',
+  'domains.platformsPh': '逗号分隔，留空表示全部平台',
+  'domains.autoSearch': '自动搜索',
+  'domains.enabled': '启用',
+  'domains.enabledOff': '已停用',
+  'domains.unread': '未读 {n}',
+  'domains.unreadTotal': '未读合计：{n}',
+  'domains.totalHits': '总命中 {n}',
+  'domains.lastSearchedAt': '最近搜索',
+  'domains.lastAttemptAt': '最近尝试',
+  'domains.lastSearchStatus': '搜索状态',
+  'domains.neverSearched': '尚未搜索',
+  'domains.create': '创建领域',
+  'domains.creating': '创建中…',
+  'domains.created': '领域已创建',
+  'domains.createError': '创建领域失败',
+  'domains.edit': '编辑',
+  'domains.editTitle': '编辑领域',
+  'domains.save': '保存',
+  'domains.saving': '保存中…',
+  'domains.saved': '领域已保存',
+  'domains.saveError': '保存领域失败',
+  'domains.cancel': '取消',
+  'domains.remove': '删除',
+  'domains.removeConfirm': '删除领域「{name}」？领域内条目将不再展示，素材本身保留。',
+  'domains.removed': '领域已删除',
+  'domains.removeError': '删除领域失败',
+  'domains.refresh': '立即搜索',
+  'domains.refreshing': '搜索中…',
+  'domains.refreshResult': '搜索完成：新增 {n} 条',
+  'domains.refreshError': '立即搜索失败',
+  'domains.backfill': '手动补扫',
+  'domains.backfilling': '补扫中…',
+  'domains.backfillResult': '补扫完成：扫描 {scanned}，命中 {matched}',
+  'domains.backfillError': '补扫失败',
+  'domains.feed': '收件箱',
+  'domains.feedTitle': '领域收件箱',
+  'domains.feedAll': '全部领域',
+  'domains.feedEmpty': '暂无内容',
+  'domains.feedLoading': '加载中…',
+  'domains.feedError': '收件箱加载失败',
+  'domains.filter.all': '全部',
+  'domains.filter.unread': '未读',
+  'domains.filter.read': '已读',
+  'domains.filter.favorite': '已收藏',
+  'domains.filter.ignored': '已忽略',
+  'domains.state.unread': '未读',
+  'domains.state.read': '已读',
+  'domains.state.favorite': '已收藏',
+  'domains.state.ignored': '已忽略',
+  'domains.mark.read': '标记已读',
+  'domains.mark.favorite': '收藏',
+  'domains.mark.ignore': '忽略',
+  'domains.mark.done': '已更新',
+  'domains.markError': '更新状态失败',
+  'domains.favorited': '已收藏为素材 · 素材 ID：{id}',
+  'domains.favoritedNoId': '已收藏为素材',
+  'domains.loadMore': '加载更多',
+  'domains.feedDomain': '领域',
+  'domains.status.ok': '正常',
+  'domains.status.error': '失败',
+  'domains.status.cooling': '冷却中',
+  'domains.status.never': '未搜索',
+
+  'library.origin': '来源类型',
+  'library.origin.all': '全部',
+  'library.origin.general': '一般素材',
+  'library.origin.own': '我的历史文章',
+  'library.origin.competitor': '竞品素材',
+  'library.publishedAt': '发布时间',
+  'library.platformPh': '如 bilibili、xiaohongshu、wechat',
+  'library.bulk.origin': '设置来源',
+  'library.bulk.setOrigin': '应用',
+  'library.bulk.originDone': '已更新 {n} 条的来源',
+  'library.bulk.originError': '设置来源失败',
+
+  'topics.tab.candidates': '候选',
+  'topics.tab.board': '看板',
+  'topics.tab.methods': '方法',
+  'topics.cand.title': '候选题',
+  'topics.cand.loading': '正在加载候选…',
+  'topics.cand.error': '候选加载失败',
+  'topics.cand.empty': '暂无候选，可放宽时间窗或先在「发现」创建领域。',
+  'topics.cand.retry': '重试',
+  'topics.cand.window': '时间窗',
+  'topics.cand.windowHours': '最近 {n} 小时',
+  'topics.cand.domain': '领域',
+  'topics.cand.platform': '平台',
+  'topics.cand.allDomains': '全部领域',
+  'topics.cand.allPlatforms': '全部平台',
+  'topics.cand.includeUsed': '包含已用',
+  'topics.cand.total': '共 {n} 条候选',
+  'topics.cand.score': '评分',
+  'topics.cand.sourceBonus': '来源加成',
+  'topics.cand.reasons': '理由',
+  'topics.cand.brief': '简报',
+  'topics.cand.key': '关联 Key',
+  'topics.cand.duplicate': '疑似重复：{title}',
+  'topics.cand.add': '加入选题',
+  'topics.cand.adding': '加入中…',
+  'topics.cand.added': '已加入 {n} 条选题',
+  'topics.cand.addError': '加入选题失败',
+  'topics.cand.copyTitle': '复制标题',
+  'topics.cand.ignore': '忽略',
+  'topics.cand.ignored': '已忽略该候选',
+  'topics.cand.ignoreError': '忽略失败',
+  'topics.cand.pref.scoped': '范围偏好',
+  'topics.cand.pref.boost': '偏好加权',
+  'topics.cand.pref.demote': '偏好降权',
+  'topics.cand.pref.hidden': '已隐藏',
+  'topics.cand.evidenceCount': '证据 {n} 条',
+  'topics.cand.platformCount': '平台 {n}',
+  'topics.cand.itemCount': '条目 {n}',
+  'topics.cand.bestRank': '最高排名 #{n}',
+  'topics.kind.domain': '领域',
+  'topics.kind.rising': '升温',
+  'topics.kind.cluster': '共振',
+  'topics.kind.benchmark': '对标',
+  'topics.kind.material': '素材',
+  'topics.ideation.title': '选题思考',
+  'topics.ideation.open': '打开选题思考提示词',
+  'topics.ideation.summary': '候选取样 {candidates} 条 · 历史选题 {history} 条 · 我的历史文章 {own} 条 · 领域空白 {gaps} 个',
+  'topics.ideation.limits': '时间窗 {windowHours} 小时 · 候选上限 {candidateCap} 条 · 历史上限 {historyCap} 条 · 作品上限 {workCap} 篇',
+  'topics.ideation.copy': '复制提示词',
+  'topics.ideation.copied': '已复制提示词',
+  'topics.ideation.copyFailed': '复制失败，请手动复制',
+  'topics.ideation.raw': '查看原始上下文 JSON',
+  'topics.ideation.hideRaw': '收起原始上下文 JSON',
+  'topics.ideation.loading': '正在准备上下文…',
+  'topics.ideation.error': '上下文加载失败',
+  'topics.ideation.promptBody': '请使用选题技能 topicbar-topic-ideation 的方法：只能基于下列插件数据（热点与历史选题、我的历史文章）梳理候选题，不得编造或补写数据中没有的内容；逐条给出选题名、来源依据（热点/素材/对标作品）、领域/平台与评分理由，并标注重复或已用风险；只提出候选题建议，不得撰写正文，不自动建卡——经用户确认后由你调用 topicbar_topics 落卡。',
+  'topics.ideation.gaps': '领域空白：{names}',
+  'topics.ideation.noGaps': '各领域均有候选覆盖',
+  'topics.ideation.overlaps': '重复/已用提醒 {n} 条',
+  'topics.ideation.dataLabel': '上下文数据',
+  'topics.board.explain': '查看拆解',
+  'topics.board.hideExplain': '收起拆解',
+  'topics.board.explainLoading': '正在计算拆解…',
+  'topics.board.explainError': '拆解加载失败',
+  'topics.board.stored': '已存评分 {score}',
+  'topics.board.fresh': '当前重算 {score}',
+  'topics.board.stale': '评分已过期，建议重算',
+  'topics.board.version': '评分版本',
+  'topics.board.briefSnapshot': '简报快照',
+  'topics.board.reasons': '理由',
+  'topics.board.recalc': '重算',
+  'topics.board.recalcAll': '全部重算',
+  'topics.board.recalcDone': '已重算 {n} 条',
+  'topics.board.recalcError': '重算失败',
+  'topics.board.delete': '删除',
+  'topics.board.deleteConfirm': '删除选题「{title}」？',
+  'topics.board.deleted': '选题已删除',
+  'topics.board.deleteError': '删除选题失败',
+  'topics.board.origin': '来源',
+  'topics.board.usedAt': '已用于 {date}',
+  'topics.board.domains': '领域',
+  'topics.board.domainSource.domain': '领域命中',
+  'topics.board.domainSource.profile': '画像平台',
+  'topics.methods.title': '思考方法',
+  'topics.methods.subtitle': '三个内置方法来沉淀候选、评审与对标分析。',
+  'topics.methods.loading': '正在加载方法…',
+  'topics.methods.error': '方法加载失败',
+  'topics.methods.empty': '暂无方法',
+  'topics.methods.back': '返回方法列表',
+  'topics.methods.copyPrompt': '复制技能提示词',
+  'topics.methods.copied': '已复制技能提示词',
+  'topics.methods.copyFailed': '复制失败，请手动复制',
+  'topics.methods.detailLoading': '正在加载方法正文…',
+  'topics.methods.detailError': '方法正文加载失败',
+
+  'benchmarks.tab.following': '已关注',
+  'benchmarks.tab.discover': '找对标',
+  'benchmarks.discover.title': '找对标',
+  'benchmarks.discover.subtitle': '从作品数据中发现值得关注的作者，一键加入对标。',
+  'benchmarks.discover.loading': '正在寻找对标…',
+  'benchmarks.discover.error': '找对标失败',
+  'benchmarks.discover.empty': '暂未发现合适作者，可调整关键词或平台。',
+  'benchmarks.discover.retry': '重试',
+  'benchmarks.discover.keywords': '关键词（可选）',
+  'benchmarks.discover.limit': '数量',
+  'benchmarks.discover.search': '开始寻找',
+  'benchmarks.discover.add': '添加对标',
+  'benchmarks.discover.adding': '添加中…',
+  'benchmarks.discover.added': '已添加为对标',
+  'benchmarks.discover.addError': '添加对标失败',
+  'benchmarks.discover.needsUrl': '需补充主页链接',
+  'benchmarks.discover.notAddable': '暂不可添加',
+  'benchmarks.discover.works': '作品 {n} 篇',
+  'benchmarks.discover.avg': '平均互动 {n}',
+  'benchmarks.discover.reasons': '推荐理由',
+  'benchmarks.discover.samples': '样例作品',
+  'benchmarks.discover.status.ok': '正常',
+  'benchmarks.discover.status.empty': '暂无数据',
+  'benchmarks.discover.status.failed': '失败',
+  'benchmarks.discover.status.not_logged_in': '未登录',
+  'benchmarks.discover.status.cooling': '冷却中',
+  'benchmarks.discover.status.unsupported': '不支持',
+  'benchmarks.discover.platformStatus': '平台状态',
+  'benchmarks.analyze.open': '分析',
+  'benchmarks.analyze.refresh': '重新分析',
+  'benchmarks.analyze.title': '账号分析',
+  'benchmarks.analyze.loading': '正在分析…',
+  'benchmarks.analyze.error': '账号分析失败',
+  'benchmarks.analyze.cached': '缓存结果',
+  'benchmarks.analyze.fresh': '最新分析',
+  'benchmarks.analyze.sampleSize': '样本量 {n}',
+  'benchmarks.analyze.sampleInsufficient': '样本量不足（{n} 篇），结论仅供参考',
+  'benchmarks.analyze.avgMean': '平均互动 {n}',
+  'benchmarks.analyze.avgMedian': '互动中位数 {n}',
+  'benchmarks.analyze.viral': '爆款分布',
+  'benchmarks.analyze.viralList': '爆款清单',
+  'benchmarks.analyze.topTerms': '高频词',
+  'benchmarks.analyze.clusters': '主题簇',
+  'benchmarks.analyze.cadence': '更新节奏',
+  'benchmarks.analyze.cadenceDetail': '平均间隔 {days} 天 · 共 {n} 篇',
+  'benchmarks.analyze.cadenceNone': '更新节奏：暂无足够数据',
+  'benchmarks.analyze.insights': '洞察',
+  'benchmarks.analyze.none': '暂无可展示的分析结果',
+  'benchmarks.analyze.works': '作品',
+  'benchmarks.analyze.generatedAt': '分析时间',
+  'benchmarks.baseline.title': '方向基线',
+  'benchmarks.baseline.loading': '正在加载基线…',
+  'benchmarks.baseline.empty': '暂无基线样本',
+  'benchmarks.baseline.sample': '样本 {n} 篇',
+  'benchmarks.baseline.avg': '平均互动 {n}',
+  'benchmarks.baseline.terms': '高频词',
+  'benchmarks.baseline.cadence': '更新节奏',
+  'benchmarks.baseline.cadenceDays': '平均间隔 {days} 天',
+  'benchmarks.baseline.cadenceNone': '更新节奏暂不可用',
+  'benchmarks.baseline.accounts': '账号列表',
+  'benchmarks.baseline.loadError': '基线加载失败',
+
+  'accounts.baseline.title': '方向基线',
+  'accounts.baseline.subtitle': '汇总已同步作品的互动与主题基线。',
+  'accounts.baseline.sample': '样本量',
+  'accounts.baseline.avg': '平均互动',
+  'accounts.baseline.median': '互动中位数',
+  'accounts.baseline.terms': '高频词',
+  'accounts.baseline.cadence': '更新节奏',
+  'accounts.baseline.cadenceDays': '平均间隔 {days} 天',
+  'accounts.baseline.accounts': '纳入账号',
+  'accounts.baseline.ownCount': '我的历史文章 {n} 篇',
+  'accounts.baseline.empty': '暂无基线数据，先同步对标或导入我的历史文章。',
+  'accounts.baseline.loading': '正在加载方向基线…',
+  'accounts.baseline.error': '方向基线加载失败',
+
+  'positioning.subtitle': '画像、领域、偏好规则与行为账本共同决定选题口径。',
+  'positioning.profile.title': '账号画像',
+  'positioning.profile.positioning': '定位',
+  'positioning.profile.positioningPh': '一句话说明账号方向',
+  'positioning.profile.audience': '受众',
+  'positioning.profile.audiencePh': '目标读者或用户',
+  'positioning.profile.platforms': '平台',
+  'positioning.profile.platformsPh': '逗号分隔，如 bilibili, xiaohongshu',
+  'positioning.profile.notes': '备注',
+  'positioning.profile.notesPh': '禁忌、风格或其它说明',
+  'positioning.profile.save': '保存画像',
+  'positioning.profile.saving': '保存中…',
+  'positioning.profile.saved': '画像已保存',
+  'positioning.profile.error': '画像加载失败',
+  'positioning.profile.saveError': '保存画像失败',
+  'positioning.profile.loading': '正在加载画像…',
+  'positioning.domains.title': '领域管理',
+  'positioning.rules.title': '偏好规则',
+  'positioning.rules.subtitle': '加权、降权或屏蔽特定作者、话题与关键词。',
+  'positioning.rules.facet': '维度',
+  'positioning.rules.facet.keyword': '关键词',
+  'positioning.rules.facet.author': '作者',
+  'positioning.rules.facet.tag': '标签',
+  'positioning.rules.facet.platform': '平台',
+  'positioning.rules.stance.boost': '加权',
+  'positioning.rules.stance.demote': '降权',
+  'positioning.rules.stance.hide': '屏蔽',
+  'positioning.rules.rule': '规则词',
+  'positioning.rules.rulePh': '如 +AI 或 -广告',
+  'positioning.rules.scope': '范围（可选）',
+  'positioning.rules.scopePh': '领域或平台，可留空',
+  'positioning.rules.add': '新增规则',
+  'positioning.rules.adding': '添加中…',
+  'positioning.rules.added': '规则已添加',
+  'positioning.rules.addError': '添加规则失败',
+  'positioning.rules.remove': '删除',
+  'positioning.rules.removed': '规则已删除',
+  'positioning.rules.removeError': '删除规则失败',
+  'positioning.rules.loadError': '规则加载失败',
+  'positioning.rules.empty': '暂无偏好规则',
+  'positioning.rules.loading': '正在加载规则…',
+  'positioning.feedback.title': '行为账本',
+  'positioning.feedback.subtitle': '记录你的喜欢、忽略与采纳动作，作为偏好依据。',
+  'positioning.feedback.empty': '暂无行为记录',
+  'positioning.feedback.loading': '正在加载行为记录…',
+  'positioning.feedback.loadError': '行为记录加载失败',
+  'positioning.feedback.clear': '清空记录',
+  'positioning.feedback.clearConfirm': '清空全部行为记录？',
+  'positioning.feedback.cleared': '已清空 {n} 条记录',
+  'positioning.feedback.clearError': '清空失败',
+  'positioning.feedback.item': '素材 {id}',
+  'positioning.feedback.topic': '选题 {id}',
+  'positioning.onboarding.open': '重新引导',
+  'positioning.onboarding.title': '重新引导',
+  'positioning.onboarding.desc': '三步重新设定画像并选择领域。',
+  'positioning.onboarding.step.profile': '画像',
+  'positioning.onboarding.step.platforms': '平台',
+  'positioning.onboarding.step.domains': '领域',
+  'positioning.onboarding.platformsPh': '逗号分隔平台 id',
+  'positioning.onboarding.domains': '选择领域模板',
+  'positioning.onboarding.noTemplates': '暂无模板，可直接创建领域。',
+  'positioning.onboarding.next': '下一步',
+  'positioning.onboarding.prev': '上一步',
+  'positioning.onboarding.submit': '完成引导',
+  'positioning.onboarding.submitting': '提交中…',
+  'positioning.onboarding.done': '引导已保存',
+  'positioning.onboarding.error': '提交引导失败',
+  'positioning.onboarding.cancel': '取消',
+
+  'settings.capabilities.title': '来源与能力',
+  'settings.capabilities.loading': '正在加载能力视图…',
+  'settings.capabilities.error': '能力视图加载失败',
+  'settings.capabilities.sources': '来源列表',
+  'settings.capabilities.platforms': '平台能力矩阵',
+  'settings.capabilities.empty': '暂无来源',
+  'settings.capabilities.source': '来源',
+  'settings.capabilities.kind': '类型',
+  'settings.capabilities.platform': '平台',
+  'settings.capabilities.enabled': '启用',
+  'settings.capabilities.health': '健康',
+  'settings.capabilities.status.ok': '正常',
+  'settings.capabilities.status.disabled': '已停用',
+  'settings.capabilities.status.degraded': '降级',
+  'settings.capabilities.status.cooling': '冷却中',
+  'settings.capabilities.status.error': '异常',
+  'settings.capabilities.cap.search': '搜索',
+  'settings.capabilities.cap.read': '阅读',
+  'settings.capabilities.cap.account': '账号',
+  'settings.capabilities.cap.hot': '热榜',
+  'settings.capabilities.cap.benchmark': '对标',
+  'settings.capabilities.yes': '支持',
+  'settings.capabilities.no': '不支持',
+  'settings.capabilities.errCount': '错误 {n} 次',
+  'settings.capabilities.lastError': '最近错误 {time}',
+  'settings.capabilities.lastSuccess': '最近成功 {time}',
+  'settings.capabilities.coolingUntil': '冷却至 {time}',
+  'settings.capabilities.kind.hot': '热榜',
+  'settings.capabilities.kind.search': '搜索',
+  'settings.capabilities.kind.read': '阅读',
+  'settings.capabilities.kind.account': '账号',
+  'settings.capabilities.kind.benchmark': '对标',
+  'settings.capabilities.auth.public': '公开',
+  'settings.capabilities.auth.login': '需登录',
+  'settings.capabilities.auth.none': '免登录',
+  'settings.capabilities.cap.login': '登录',
+  'settings.capabilities.cap.status': '状态',
+  'settings.capabilities.cap.profile': '资料',
+  'settings.capabilities.cap.works': '作品',
+  'settings.capabilities.cap.favorites': '收藏',
+  'library.origin.own_article': '我的历史文章',
+  'library.originField': '来源类型',
+  'library.originFilter': '全部来源',
+  'library.platformField': '平台（可选）',
+  'library.publishedAtField': '发布时间（可选，ISO）',
+  'library.bulkOwn': '设为我的历史文章',
+  'library.bulkGeneral': '设为一般素材',
+  'settings.domainBudget': '领域搜索每日预算',
+  'settings.domainBudgetHint': '1–200 的整数，限制领域自动搜索每天可执行次数。',
+  'settings.domainBudgetInvalid': '每日预算需为 1–200 的整数',
+  'settings.domainBudgetSaveError': '每日预算保存失败',
+  'settings.domainBudgetSave': '保存预算',
+  'settings.saveError': '设置保存失败',
+
+  'accounts.tab.followed': '已关注',
+  'accounts.tab.discover': '找对标',
+  'accounts.baseline.retry': '重试',
+  'accounts.analysis.analyze': '分析',
+  'accounts.analysis.analyzing': '分析中…',
+  'accounts.analysis.refresh': '强制刷新',
+  'accounts.analysis.cached': '缓存',
+  'accounts.analysis.fresh': '刚刚更新',
+  'accounts.analysis.generatedAt': '分析时间',
+  'accounts.analysis.sampleSize': '样本量',
+  'accounts.analysis.insufficient': '样本不足（{n} 条），分析结果仅供参考',
+  'accounts.analysis.workCount': '作品数 {n}',
+  'accounts.analysis.median': '互动中位数',
+  'accounts.analysis.mean': '互动均值',
+  'accounts.analysis.max': '最高互动',
+  'accounts.analysis.cadence': '更新节奏',
+  'accounts.analysis.cadenceDays': '约 {days} 天一件',
+  'accounts.analysis.cadenceNone': '样本不足，暂无节奏',
+  'accounts.analysis.viral': '爆款分布',
+  'accounts.analysis.topWorks': '爆款清单',
+  'accounts.analysis.topTerms': '高频词',
+  'accounts.analysis.topicClusters': '选题聚类',
+  'accounts.analysis.insights': '洞察',
+  'accounts.analysis.interactions': '互动',
+  'accounts.analysis.error': '分析失败',
+  'accounts.discover.subtitle': '按平台与关键词发现候选作者，确认后添加到对标',
+  'accounts.discover.platforms': '平台',
+  'accounts.discover.platformsPh': '如 xiaohongshu,bilibili（留空为全部）',
+  'accounts.discover.keywords': '关键词',
+  'accounts.discover.keywordsPh': '领域或题材关键词',
+  'accounts.discover.limit': '数量',
+  'accounts.discover.search': '搜索候选',
+  'accounts.discover.searching': '搜索中…',
+  'accounts.discover.loading': '加载中…',
+  'accounts.discover.hint': '候选作者需公开可读，可一键添加为对标',
+  'accounts.discover.status': '平台状态',
+  'accounts.discover.status.cached': '缓存',
+  'accounts.discover.status.ok': '正常',
+  'accounts.discover.status.empty': '无结果',
+  'accounts.discover.status.cooling': '冷却中',
+  'accounts.discover.status.not_logged_in': '未登录',
+  'accounts.discover.status.failed': '失败',
+  'accounts.discover.status.unsupported': '不支持',
+  'accounts.discover.empty': '暂无候选作者',
+  'accounts.discover.error': '发现失败',
+  'accounts.discover.reason': '推荐理由',
+  'accounts.discover.sampleWorks': '样例作品',
+  'accounts.discover.worksCount': '{n} 篇作品',
+  'accounts.discover.add': '添加对标',
+  'accounts.discover.adding': '添加中…',
+  'accounts.discover.added': '已添加 {n} 个',
+  'accounts.discover.addedOne': '已添加',
+  'accounts.discover.addError': '添加失败',
+  'accounts.discover.needsProfileUrl': '缺少主页链接，请手动补充',
+  'accounts.discover.cannotAdd': '暂不支持一键添加',
+  'accounts.discover.total': '共 {n} 个候选',
+  'positioning.rules.stance': '立场',
+
   'footer.hint': '选题吧 · 本地优先',
 }
 
@@ -560,10 +1041,10 @@ const en = {
   'topics.subtitle': 'Materials → topic candidates → evidence and scores → status flow',
   'topics.newPlaceholder': 'Enter a topic title and press Enter',
   'topics.new': 'New topic',
-  'topics.generate': 'Generate from materials',
+  'topics.generate': 'Organize topics from materials',
   'topics.generatePrompt': 'Material IDs (comma separated; blank = latest materials)',
-  'topics.generateDone': 'Generated {n} topics',
-  'topics.empty': 'No topics yet. Create one or generate from materials.',
+  'topics.generateDone': 'Created {n} topics',
+  'topics.empty': 'No topics yet. Create one or organize from materials.',
   'topics.loading': 'Loading topics…',
   'topics.error': 'Load failed: ',
   'topics.evidence': 'Evidence',
@@ -861,7 +1342,7 @@ const en = {
   'guide.title': 'Three steps to start',
   'guide.step1': 'Browse public hot lists in Discover, or search by keyword in Search.',
   'guide.step2': 'Save interesting items to Library with tags and notes.',
-  'guide.step3': 'Generate topic ideas from materials in Topics, add evidence and scores, then move status.',
+  'guide.step3': 'Organize topic candidates from materials in Topics, add evidence and scores, then move status.',
   'guide.dismiss': 'Got it',
   'search.emptyAction': 'Search again',
   'search.failedTitle': 'Failure reasons',
@@ -879,7 +1360,488 @@ const en = {
   'topics.needTitle': 'Enter a topic title.',
   'topics.created': 'Topic created',
   'topics.moved': 'Status updated',
-  'topics.generateHint': 'Select materials as sources (multi-select); leave empty to use the latest materials.',
+  'topics.generateHint': 'Select materials as topic sources (multi-select); leave empty to use the latest materials.',
+  'nav.positioning': 'Positioning',
+  'page.positioning': 'Positioning',
+  'common.copy': 'Copy',
+  'common.copied': 'Copied',
+  'common.copyFailed': 'Copy failed',
+  'signals.rising.byMetric': 'Fastest rising',
+  'signals.rising.byRank': 'Rank jump',
+  'signals.rising.rise': 'Jump ',
+  'signals.q.total': 'Total sources',
+  'signals.q.enabled': 'Enabled',
+  'signals.q.healthy': 'Healthy',
+  'signals.q.failing': 'Failing',
+  'signals.q.cooling': 'Cooling',
+  'signals.q.unrun': 'Not run',
+  'signals.q.fetched24h': 'Fetched (24h)',
+  'signals.q.items': 'items',
+  'signals.q.bodyRate': 'Body coverage',
+  'signals.q.multiRate': 'Multi-platform coverage',
+  'signals.q.topFailing': 'Top failing sources',
+  'discover.signals.minPlatforms1': 'Single-platform cluster',
+  'discover.signals.minPlatforms2': 'Cross-platform cluster',
+  'common.cancel': 'Cancel',
+  'common.loading': 'Loading…',
+  'common.retry': 'Retry',
+  'topics.materials': 'Materials',
+
+  'discover.tab.domains': 'Domains',
+  'discover.tab.hot': 'Hot',
+  'discover.tab.search': 'Search',
+  'discover.tab.signals': 'Signals',
+  'discover.signals.clusters': 'Resonance',
+  'discover.signals.rising': 'Rising',
+  'discover.signals.quality': 'Collection quality',
+  'signals.subtitle': 'Cross-platform resonance, rising topics and collection quality.',
+  'signals.empty': 'No signals yet',
+  'signals.qualityTitle': 'Collection quality',
+  'signals.qualityEmpty': 'No runs recorded',
+  'signals.quality.errorRate': 'Error rate',
+  'signals.quality.avgDuration': 'Avg duration',
+  'signals.quality.runs': 'Runs',
+  'signals.quality.errors': 'Errors',
+  'domains.title': 'My domains',
+  'domains.subtitle': 'Keep filtering by domain rules; unread hits roll up into the inbox.',
+  'domains.empty': 'No domains yet. Create one from a template below.',
+  'domains.loading': 'Loading domains…',
+  'domains.error': 'Failed to load domains',
+  'domains.retry': 'Retry',
+  'domains.createTitle': 'New domain',
+  'domains.templatesTitle': 'Quick templates',
+  'domains.templatesEmpty': 'No templates. Fill in a name and rule to create one.',
+  'domains.name': 'Domain name',
+  'domains.namePh': 'e.g. AI & Tech',
+  'domains.rule': 'Match rule',
+  'domains.rulePh': 'Space-separated terms, ! prefix excludes',
+  'domains.platforms': 'Platforms',
+  'domains.platformsPh': 'Comma separated, empty means all',
+  'domains.autoSearch': 'Auto search',
+  'domains.enabled': 'Enabled',
+  'domains.enabledOff': 'Disabled',
+  'domains.unread': 'Unread {n}',
+  'domains.unreadTotal': 'Unread total: {n}',
+  'domains.totalHits': 'Hits {n}',
+  'domains.lastSearchedAt': 'Last searched',
+  'domains.lastAttemptAt': 'Last attempt',
+  'domains.lastSearchStatus': 'Search status',
+  'domains.neverSearched': 'Never searched',
+  'domains.create': 'Create domain',
+  'domains.creating': 'Creating…',
+  'domains.created': 'Domain created',
+  'domains.createError': 'Failed to create domain',
+  'domains.edit': 'Edit',
+  'domains.editTitle': 'Edit domain',
+  'domains.save': 'Save',
+  'domains.saving': 'Saving…',
+  'domains.saved': 'Domain saved',
+  'domains.saveError': 'Failed to save domain',
+  'domains.cancel': 'Cancel',
+  'domains.remove': 'Delete',
+  'domains.removeConfirm': 'Delete domain “{name}”? Hits stop showing, materials stay.',
+  'domains.removed': 'Domain deleted',
+  'domains.removeError': 'Failed to delete domain',
+  'domains.refresh': 'Search now',
+  'domains.refreshing': 'Searching…',
+  'domains.refreshResult': 'Search done: {n} new hits',
+  'domains.refreshError': 'Search now failed',
+  'domains.backfill': 'Manual backfill',
+  'domains.backfilling': 'Backfilling…',
+  'domains.backfillResult': 'Backfill done: scanned {scanned}, matched {matched}',
+  'domains.backfillError': 'Backfill failed',
+  'domains.feed': 'Inbox',
+  'domains.feedTitle': 'Domain inbox',
+  'domains.feedAll': 'All domains',
+  'domains.feedEmpty': 'Nothing here',
+  'domains.feedLoading': 'Loading…',
+  'domains.feedError': 'Failed to load inbox',
+  'domains.filter.all': 'All',
+  'domains.filter.unread': 'Unread',
+  'domains.filter.read': 'Read',
+  'domains.filter.favorite': 'Favorited',
+  'domains.filter.ignored': 'Ignored',
+  'domains.state.unread': 'Unread',
+  'domains.state.read': 'Read',
+  'domains.state.favorite': 'Favorited',
+  'domains.state.ignored': 'Ignored',
+  'domains.mark.read': 'Mark read',
+  'domains.mark.favorite': 'Favorite',
+  'domains.mark.ignore': 'Ignore',
+  'domains.mark.done': 'Updated',
+  'domains.markError': 'Failed to update state',
+  'domains.favorited': 'Saved to materials · ID: {id}',
+  'domains.favoritedNoId': 'Saved to materials',
+  'domains.loadMore': 'Load more',
+  'domains.feedDomain': 'Domain',
+  'domains.status.ok': 'OK',
+  'domains.status.error': 'Failed',
+  'domains.status.cooling': 'Cooling',
+  'domains.status.never': 'Not searched',
+
+  'library.origin': 'Origin',
+  'library.origin.all': 'All',
+  'library.origin.general': 'General material',
+  'library.origin.own': 'My past articles',
+  'library.origin.competitor': 'Competitor material',
+  'library.publishedAt': 'Published at',
+  'library.platformPh': 'e.g. bilibili, xiaohongshu, wechat',
+  'library.bulk.origin': 'Set origin',
+  'library.bulk.setOrigin': 'Apply',
+  'library.bulk.originDone': 'Updated origin for {n} items',
+  'library.bulk.originError': 'Failed to set origin',
+
+  'topics.tab.candidates': 'Candidates',
+  'topics.tab.board': 'Board',
+  'topics.tab.methods': 'Methods',
+  'topics.cand.title': 'Candidate topics',
+  'topics.cand.loading': 'Loading candidates…',
+  'topics.cand.error': 'Failed to load candidates',
+  'topics.cand.empty': 'No candidates. Widen the window or create a domain in Discover.',
+  'topics.cand.retry': 'Retry',
+  'topics.cand.window': 'Window',
+  'topics.cand.windowHours': 'Last {n}h',
+  'topics.cand.domain': 'Domain',
+  'topics.cand.platform': 'Platform',
+  'topics.cand.allDomains': 'All domains',
+  'topics.cand.allPlatforms': 'All platforms',
+  'topics.cand.includeUsed': 'Include used',
+  'topics.cand.total': '{n} candidates',
+  'topics.cand.score': 'Score',
+  'topics.cand.sourceBonus': 'Source bonus',
+  'topics.cand.reasons': 'Reasons',
+  'topics.cand.brief': 'Brief',
+  'topics.cand.key': 'Key',
+  'topics.cand.duplicate': 'Possible duplicate: {title}',
+  'topics.cand.add': 'Add to topics',
+  'topics.cand.adding': 'Adding…',
+  'topics.cand.added': 'Added {n} topic(s)',
+  'topics.cand.addError': 'Failed to add topic',
+  'topics.cand.copyTitle': 'Copy title',
+  'topics.cand.ignore': 'Ignore',
+  'topics.cand.ignored': 'Candidate ignored',
+  'topics.cand.ignoreError': 'Failed to ignore',
+  'topics.cand.pref.scoped': 'Scoped preference',
+  'topics.cand.pref.boost': 'Preference boost',
+  'topics.cand.pref.demote': 'Preference demotion',
+  'topics.cand.pref.hidden': 'Hidden',
+  'topics.cand.evidenceCount': '{n} evidence',
+  'topics.cand.platformCount': 'Platforms {n}',
+  'topics.cand.itemCount': 'Items {n}',
+  'topics.cand.bestRank': 'Best rank #{n}',
+  'topics.kind.domain': 'Domain',
+  'topics.kind.rising': 'Rising',
+  'topics.kind.cluster': 'Cluster',
+  'topics.kind.benchmark': 'Benchmark',
+  'topics.kind.material': 'Material',
+  'topics.ideation.title': 'Topic ideation',
+  'topics.ideation.open': 'Open ideation prompt',
+  'topics.ideation.summary': 'Candidate sample {candidates} · past topics {history} · own articles {own} · domain gaps {gaps}',
+  'topics.ideation.limits': 'Window {windowHours}h · candidate cap {candidateCap} · history cap {historyCap} · work cap {workCap}',
+  'topics.ideation.copy': 'Copy prompt',
+  'topics.ideation.copied': 'Prompt copied',
+  'topics.ideation.copyFailed': 'Copy failed, copy manually',
+  'topics.ideation.raw': 'Show raw context JSON',
+  'topics.ideation.hideRaw': 'Hide raw context JSON',
+  'topics.ideation.loading': 'Preparing context…',
+  'topics.ideation.error': 'Failed to load context',
+  'topics.ideation.promptBody': 'Use the topicbar-topic-ideation skill: organize candidate topics strictly from the plugin data below (hot items, history topics, and my own past articles); do not invent or pad facts beyond the data. For each, give a topic title, source evidence (hot item/material/benchmark work), domain/platform and score rationale, and flag duplicates or already-used risks. Only propose candidate topics — do not draft article bodies and do not create cards automatically; after the user confirms, call topicbar_topics to create them.',
+  'topics.ideation.gaps': 'Domain gaps: {names}',
+  'topics.ideation.noGaps': 'Every domain has candidate coverage',
+  'topics.ideation.overlaps': '{n} duplicate/used warnings',
+  'topics.ideation.dataLabel': 'Context data',
+  'topics.board.explain': 'View breakdown',
+  'topics.board.hideExplain': 'Hide breakdown',
+  'topics.board.explainLoading': 'Computing breakdown…',
+  'topics.board.explainError': 'Failed to load breakdown',
+  'topics.board.stored': 'Stored score {score}',
+  'topics.board.fresh': 'Fresh score {score}',
+  'topics.board.stale': 'Score is stale, rescore recommended',
+  'topics.board.version': 'Score version',
+  'topics.board.briefSnapshot': 'Brief snapshot',
+  'topics.board.reasons': 'Reasons',
+  'topics.board.recalc': 'Rescore',
+  'topics.board.recalcAll': 'Rescore all',
+  'topics.board.recalcDone': 'Rescored {n} topic(s)',
+  'topics.board.recalcError': 'Rescore failed',
+  'topics.board.delete': 'Delete',
+  'topics.board.deleteConfirm': 'Delete topic “{title}”?',
+  'topics.board.deleted': 'Topic deleted',
+  'topics.board.deleteError': 'Failed to delete topic',
+  'topics.board.origin': 'Origin',
+  'topics.board.usedAt': 'Used on {date}',
+  'topics.board.domains': 'Domains',
+  'topics.board.domainSource.domain': 'Domain hit',
+  'topics.board.domainSource.profile': 'Profile platform',
+  'topics.methods.title': 'Methods',
+  'topics.methods.subtitle': 'Three built-in methods for candidates, review and benchmark analysis.',
+  'topics.methods.loading': 'Loading methods…',
+  'topics.methods.error': 'Failed to load methods',
+  'topics.methods.empty': 'No methods',
+  'topics.methods.back': 'Back to methods',
+  'topics.methods.copyPrompt': 'Copy skill prompt',
+  'topics.methods.copied': 'Skill prompt copied',
+  'topics.methods.copyFailed': 'Copy failed, copy manually',
+  'topics.methods.detailLoading': 'Loading method…',
+  'topics.methods.detailError': 'Failed to load method',
+
+  'benchmarks.tab.following': 'Following',
+  'benchmarks.tab.discover': 'Find benchmarks',
+  'benchmarks.discover.title': 'Find benchmarks',
+  'benchmarks.discover.subtitle': 'Discover authors worth following from work data and add them in one click.',
+  'benchmarks.discover.loading': 'Looking for benchmarks…',
+  'benchmarks.discover.error': 'Failed to find benchmarks',
+  'benchmarks.discover.empty': 'No suitable authors found. Adjust keywords or platforms.',
+  'benchmarks.discover.retry': 'Retry',
+  'benchmarks.discover.keywords': 'Keywords (optional)',
+  'benchmarks.discover.limit': 'Limit',
+  'benchmarks.discover.search': 'Search',
+  'benchmarks.discover.add': 'Add benchmark',
+  'benchmarks.discover.adding': 'Adding…',
+  'benchmarks.discover.added': 'Added as benchmark',
+  'benchmarks.discover.addError': 'Failed to add benchmark',
+  'benchmarks.discover.needsUrl': 'Needs profile URL',
+  'benchmarks.discover.notAddable': 'Not addable yet',
+  'benchmarks.discover.works': '{n} works',
+  'benchmarks.discover.avg': 'Avg interactions {n}',
+  'benchmarks.discover.reasons': 'Why',
+  'benchmarks.discover.samples': 'Sample works',
+  'benchmarks.discover.status.ok': 'OK',
+  'benchmarks.discover.status.empty': 'No data',
+  'benchmarks.discover.status.failed': 'Failed',
+  'benchmarks.discover.status.not_logged_in': 'Not logged in',
+  'benchmarks.discover.status.cooling': 'Cooling',
+  'benchmarks.discover.status.unsupported': 'Unsupported',
+  'benchmarks.discover.platformStatus': 'Platform status',
+  'benchmarks.analyze.open': 'Analyze',
+  'benchmarks.analyze.refresh': 'Re-analyze',
+  'benchmarks.analyze.title': 'Account analysis',
+  'benchmarks.analyze.loading': 'Analyzing…',
+  'benchmarks.analyze.error': 'Account analysis failed',
+  'benchmarks.analyze.cached': 'Cached result',
+  'benchmarks.analyze.fresh': 'Fresh analysis',
+  'benchmarks.analyze.sampleSize': 'Sample size {n}',
+  'benchmarks.analyze.sampleInsufficient': 'Small sample ({n} works); treat as indicative',
+  'benchmarks.analyze.avgMean': 'Mean interactions {n}',
+  'benchmarks.analyze.avgMedian': 'Median interactions {n}',
+  'benchmarks.analyze.viral': 'Viral distribution',
+  'benchmarks.analyze.viralList': 'Viral works',
+  'benchmarks.analyze.topTerms': 'Top terms',
+  'benchmarks.analyze.clusters': 'Topic clusters',
+  'benchmarks.analyze.cadence': 'Cadence',
+  'benchmarks.analyze.cadenceDetail': 'Avg interval {days}d · {n} works',
+  'benchmarks.analyze.cadenceNone': 'Cadence: not enough data',
+  'benchmarks.analyze.insights': 'Insights',
+  'benchmarks.analyze.none': 'No analysis to show',
+  'benchmarks.analyze.works': 'Works',
+  'benchmarks.analyze.generatedAt': 'Analyzed at',
+  'benchmarks.baseline.title': 'Direction baseline',
+  'benchmarks.baseline.loading': 'Loading baseline…',
+  'benchmarks.baseline.empty': 'No baseline sample',
+  'benchmarks.baseline.sample': '{n} works',
+  'benchmarks.baseline.avg': 'Avg interactions {n}',
+  'benchmarks.baseline.terms': 'Top terms',
+  'benchmarks.baseline.cadence': 'Cadence',
+  'benchmarks.baseline.cadenceDays': 'Avg interval {days}d',
+  'benchmarks.baseline.cadenceNone': 'Cadence unavailable',
+  'benchmarks.baseline.accounts': 'Accounts',
+  'benchmarks.baseline.loadError': 'Failed to load baseline',
+
+  'accounts.baseline.title': 'Direction baseline',
+  'accounts.baseline.subtitle': 'Aggregated interactions and themes from synced works.',
+  'accounts.baseline.sample': 'Sample size',
+  'accounts.baseline.avg': 'Avg interactions',
+  'accounts.baseline.median': 'Median interactions',
+  'accounts.baseline.terms': 'Top terms',
+  'accounts.baseline.cadence': 'Cadence',
+  'accounts.baseline.cadenceDays': 'Avg interval {days}d',
+  'accounts.baseline.accounts': 'Accounts',
+  'accounts.baseline.ownCount': 'My past articles: {n}',
+  'accounts.baseline.empty': 'No baseline yet. Sync benchmarks or import past articles.',
+  'accounts.baseline.loading': 'Loading direction baseline…',
+  'accounts.baseline.error': 'Failed to load direction baseline',
+
+  'positioning.subtitle': 'Profile, domains, preference rules and behavior ledger shape your topics.',
+  'positioning.profile.title': 'Profile',
+  'positioning.profile.positioning': 'Positioning',
+  'positioning.profile.positioningPh': 'One sentence on your account direction',
+  'positioning.profile.audience': 'Audience',
+  'positioning.profile.audiencePh': 'Target readers or users',
+  'positioning.profile.platforms': 'Platforms',
+  'positioning.profile.platformsPh': 'Comma separated, e.g. bilibili, xiaohongshu',
+  'positioning.profile.notes': 'Notes',
+  'positioning.profile.notesPh': 'Taboos, style or other notes',
+  'positioning.profile.save': 'Save profile',
+  'positioning.profile.saving': 'Saving…',
+  'positioning.profile.saved': 'Profile saved',
+  'positioning.profile.error': 'Failed to load profile',
+  'positioning.profile.saveError': 'Failed to save profile',
+  'positioning.profile.loading': 'Loading profile…',
+  'positioning.domains.title': 'Domains',
+  'positioning.rules.title': 'Preference rules',
+  'positioning.rules.subtitle': 'Boost, demote or hide specific authors, tags and keywords.',
+  'positioning.rules.facet': 'Facet',
+  'positioning.rules.facet.keyword': 'Keyword',
+  'positioning.rules.facet.author': 'Author',
+  'positioning.rules.facet.tag': 'Tag',
+  'positioning.rules.facet.platform': 'Platform',
+  'positioning.rules.stance.boost': 'Boost',
+  'positioning.rules.stance.demote': 'Demote',
+  'positioning.rules.stance.hide': 'Hide',
+  'positioning.rules.rule': 'Rule terms',
+  'positioning.rules.rulePh': 'e.g. +AI or -ads',
+  'positioning.rules.scope': 'Scope (optional)',
+  'positioning.rules.scopePh': 'Domain or platform, optional',
+  'positioning.rules.add': 'Add rule',
+  'positioning.rules.adding': 'Adding…',
+  'positioning.rules.added': 'Rule added',
+  'positioning.rules.addError': 'Failed to add rule',
+  'positioning.rules.remove': 'Delete',
+  'positioning.rules.removed': 'Rule deleted',
+  'positioning.rules.removeError': 'Failed to delete rule',
+  'positioning.rules.loadError': 'Failed to load rules',
+  'positioning.rules.empty': 'No preference rules',
+  'positioning.rules.loading': 'Loading rules…',
+  'positioning.feedback.title': 'Behavior ledger',
+  'positioning.feedback.subtitle': 'Your likes, ignores and adoptions feed preference signals.',
+  'positioning.feedback.empty': 'No feedback yet',
+  'positioning.feedback.loading': 'Loading feedback…',
+  'positioning.feedback.loadError': 'Failed to load feedback',
+  'positioning.feedback.clear': 'Clear ledger',
+  'positioning.feedback.clearConfirm': 'Clear all feedback records?',
+  'positioning.feedback.cleared': 'Cleared {n} record(s)',
+  'positioning.feedback.clearError': 'Failed to clear',
+  'positioning.feedback.item': 'Material {id}',
+  'positioning.feedback.topic': 'Topic {id}',
+  'positioning.onboarding.open': 'Re-onboard',
+  'positioning.onboarding.title': 'Re-onboard',
+  'positioning.onboarding.desc': 'Three steps to reset your profile and domains.',
+  'positioning.onboarding.step.profile': 'Profile',
+  'positioning.onboarding.step.platforms': 'Platforms',
+  'positioning.onboarding.step.domains': 'Domains',
+  'positioning.onboarding.platformsPh': 'Comma separated platform ids',
+  'positioning.onboarding.domains': 'Pick domain templates',
+  'positioning.onboarding.noTemplates': 'No templates; you can still create domains.',
+  'positioning.onboarding.next': 'Next',
+  'positioning.onboarding.prev': 'Back',
+  'positioning.onboarding.submit': 'Finish onboarding',
+  'positioning.onboarding.submitting': 'Submitting…',
+  'positioning.onboarding.done': 'Onboarding saved',
+  'positioning.onboarding.error': 'Failed to submit onboarding',
+  'positioning.onboarding.cancel': 'Cancel',
+
+  'settings.capabilities.title': 'Sources & capabilities',
+  'settings.capabilities.loading': 'Loading capabilities…',
+  'settings.capabilities.error': 'Failed to load capabilities',
+  'settings.capabilities.sources': 'Sources',
+  'settings.capabilities.platforms': 'Platform capability matrix',
+  'settings.capabilities.empty': 'No sources',
+  'settings.capabilities.source': 'Source',
+  'settings.capabilities.kind': 'Kind',
+  'settings.capabilities.platform': 'Platform',
+  'settings.capabilities.enabled': 'Enabled',
+  'settings.capabilities.health': 'Health',
+  'settings.capabilities.status.ok': 'OK',
+  'settings.capabilities.status.disabled': 'Disabled',
+  'settings.capabilities.status.degraded': 'Degraded',
+  'settings.capabilities.status.cooling': 'Cooling',
+  'settings.capabilities.status.error': 'Error',
+  'settings.capabilities.cap.search': 'Search',
+  'settings.capabilities.cap.read': 'Read',
+  'settings.capabilities.cap.account': 'Account',
+  'settings.capabilities.cap.hot': 'Hot',
+  'settings.capabilities.cap.benchmark': 'Benchmark',
+  'settings.capabilities.yes': 'Yes',
+  'settings.capabilities.no': 'No',
+  'settings.capabilities.errCount': 'Errors {n}',
+  'settings.capabilities.lastError': 'Last error {time}',
+  'settings.capabilities.lastSuccess': 'Last success {time}',
+  'settings.capabilities.coolingUntil': 'Cooling until {time}',
+  'settings.capabilities.kind.hot': 'Hot',
+  'settings.capabilities.kind.search': 'Search',
+  'settings.capabilities.kind.read': 'Read',
+  'settings.capabilities.kind.account': 'Account',
+  'settings.capabilities.kind.benchmark': 'Benchmark',
+  'settings.capabilities.auth.public': 'Public',
+  'settings.capabilities.auth.login': 'Login required',
+  'settings.capabilities.auth.none': 'No login',
+  'settings.capabilities.cap.login': 'Login',
+  'settings.capabilities.cap.status': 'Status',
+  'settings.capabilities.cap.profile': 'Profile',
+  'settings.capabilities.cap.works': 'Works',
+  'settings.capabilities.cap.favorites': 'Favorites',
+  'library.origin.own_article': 'My historical article',
+  'library.originField': 'Origin',
+  'library.originFilter': 'All origins',
+  'library.platformField': 'Platform (optional)',
+  'library.publishedAtField': 'Published at (optional, ISO)',
+  'library.bulkOwn': 'Mark as my article',
+  'library.bulkGeneral': 'Mark as general material',
+  'settings.domainBudget': 'Daily domain search budget',
+  'settings.domainBudgetHint': 'Integer 1–200 limiting automatic domain searches per day.',
+  'settings.domainBudgetInvalid': 'Daily budget must be an integer from 1 to 200',
+  'settings.domainBudgetSaveError': 'Failed to save daily budget',
+  'settings.domainBudgetSave': 'Save budget',
+  'settings.saveError': 'Failed to save settings',
+
+  'accounts.tab.followed': 'Following',
+  'accounts.tab.discover': 'Find',
+  'accounts.baseline.retry': 'Retry',
+  'accounts.analysis.analyze': 'Analyze',
+  'accounts.analysis.analyzing': 'Analyzing…',
+  'accounts.analysis.refresh': 'Force refresh',
+  'accounts.analysis.cached': 'Cached',
+  'accounts.analysis.fresh': 'Just updated',
+  'accounts.analysis.generatedAt': 'Analyzed at',
+  'accounts.analysis.sampleSize': 'Sample size',
+  'accounts.analysis.insufficient': 'Small sample ({n} works); treat results with caution',
+  'accounts.analysis.workCount': '{n} works',
+  'accounts.analysis.median': 'Median interactions',
+  'accounts.analysis.mean': 'Mean interactions',
+  'accounts.analysis.max': 'Max interactions',
+  'accounts.analysis.cadence': 'Cadence',
+  'accounts.analysis.cadenceDays': 'About every {days} days',
+  'accounts.analysis.cadenceNone': 'Too few samples for cadence',
+  'accounts.analysis.viral': 'Viral distribution',
+  'accounts.analysis.topWorks': 'Top works',
+  'accounts.analysis.topTerms': 'Top terms',
+  'accounts.analysis.topicClusters': 'Topic clusters',
+  'accounts.analysis.insights': 'Insights',
+  'accounts.analysis.interactions': 'Interactions',
+  'accounts.analysis.error': 'Analysis failed',
+  'accounts.discover.subtitle': 'Discover candidate authors by platform and keywords, then add them as benchmarks',
+  'accounts.discover.platforms': 'Platforms',
+  'accounts.discover.platformsPh': 'e.g. xiaohongshu,bilibili (empty for all)',
+  'accounts.discover.keywords': 'Keywords',
+  'accounts.discover.keywordsPh': 'Domain or topic keywords',
+  'accounts.discover.limit': 'Limit',
+  'accounts.discover.search': 'Search candidates',
+  'accounts.discover.searching': 'Searching…',
+  'accounts.discover.loading': 'Loading…',
+  'accounts.discover.hint': 'Candidates need public profile data and can be added as benchmarks in one click',
+  'accounts.discover.status': 'Platform status',
+  'accounts.discover.status.cached': 'Cached',
+  'accounts.discover.status.ok': 'OK',
+  'accounts.discover.status.empty': 'Empty',
+  'accounts.discover.status.cooling': 'Cooling',
+  'accounts.discover.status.not_logged_in': 'Not logged in',
+  'accounts.discover.status.failed': 'Failed',
+  'accounts.discover.status.unsupported': 'Unsupported',
+  'accounts.discover.empty': 'No candidate authors',
+  'accounts.discover.error': 'Discovery failed',
+  'accounts.discover.reason': 'Reason',
+  'accounts.discover.sampleWorks': 'Sample works',
+  'accounts.discover.worksCount': '{n} works',
+  'accounts.discover.add': 'Add benchmark',
+  'accounts.discover.adding': 'Adding…',
+  'accounts.discover.added': 'Added {n}',
+  'accounts.discover.addedOne': 'Added',
+  'accounts.discover.addError': 'Failed to add',
+  'accounts.discover.needsProfileUrl': 'Missing profile URL; add manually',
+  'accounts.discover.cannotAdd': 'One-click add not supported',
+  'accounts.discover.total': 'Total {n} candidates',
+  'positioning.rules.stance': 'Stance',
+
   'footer.hint': 'TopicBar · local first',
 }
 
@@ -1051,6 +2013,79 @@ const CSS = `
 #dsh-topicbar-root .tb-run-table th, #dsh-topicbar-root .tb-run-table td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--dsw-alias-border-l1); vertical-align:top; }
 #dsh-topicbar-root .tb-run-table th { color:var(--dsw-alias-label-secondary); font-weight:500; white-space:nowrap; }
 #dsh-topicbar-root .tb-run-table-wrap { overflow-x:auto; border:1px solid var(--dsw-alias-border-l1); border-radius:8px; }
+#dsh-topicbar-root .tb-tabs { display:flex; gap:4px; flex-wrap:wrap; border-bottom:1px solid var(--dsw-alias-separator-primary); margin:8px 0 12px; }
+#dsh-topicbar-root .tb-tab { appearance:none; border:0; background:transparent; color:var(--dsw-alias-label-secondary); font:inherit; font-size:13px; padding:7px 12px; border-bottom:2px solid transparent; cursor:pointer; border-radius:0; }
+#dsh-topicbar-root .tb-tab:hover { color:var(--dsw-alias-label-primary); }
+#dsh-topicbar-root .tb-tab[aria-selected="true"] { color:var(--dsw-alias-label-primary); border-bottom-color:var(--dsw-alias-brand-primary, #4f7cff); font-weight:600; }
+#dsh-topicbar-root .tb-chip { display:inline-flex; align-items:center; gap:4px; padding:1px 7px; border-radius:999px; font-size:11px; line-height:1.6; border:1px solid var(--dsw-alias-border-l1); background:var(--dsw-alias-bg-l1); color:var(--dsw-alias-label-secondary); white-space:nowrap; }
+#dsh-topicbar-root .tb-chip[data-tone="accent"] { color:var(--dsw-alias-brand-primary, #4f7cff); border-color:var(--dsw-alias-brand-primary, #4f7cff); }
+#dsh-topicbar-root .tb-chip[data-origin="own"] { color:#2f7d4f; border-color:#2f7d4f; }
+#dsh-topicbar-root .tb-chip[data-origin="own_article"] { color:#2f7d4f; border-color:#2f7d4f; }
+#dsh-topicbar-root .tb-chip[data-origin="competitor"] { color:#a35a12; border-color:#a35a12; }
+#dsh-topicbar-root .tb-chip[data-tone="danger"] { color:#b42318; border-color:#b42318; }
+#dsh-topicbar-root .tb-domain-list, #dsh-topicbar-root .tb-cand-list, #dsh-topicbar-root .tb-method-list, #dsh-topicbar-root .tb-bench-discover { display:flex; flex-direction:column; gap:10px; }
+#dsh-topicbar-root .tb-domain-card { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; }
+#dsh-topicbar-root .tb-domain-head { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; justify-content:space-between; }
+#dsh-topicbar-root .tb-domain-name { font-weight:600; font-size:13px; overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-domain-meta { display:flex; flex-wrap:wrap; gap:4px 10px; font-size:12px; color:var(--dsw-alias-label-secondary); }
+#dsh-topicbar-root .tb-domain-actions, #dsh-topicbar-root .tb-cand-actions, #dsh-topicbar-root .tb-explain-actions { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+#dsh-topicbar-root .tb-domain-rule { font-size:12px; overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-domain-templates { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0; }
+#dsh-topicbar-root .tb-template-btn { appearance:none; border:1px dashed var(--dsw-alias-border-l1); background:var(--dsw-alias-bg-l1); color:var(--dsw-alias-label-primary); font:inherit; font-size:12px; padding:4px 9px; border-radius:999px; cursor:pointer; }
+#dsh-topicbar-root .tb-form-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:8px 12px; }
+#dsh-topicbar-root .tb-feed-item { border:1px solid var(--dsw-alias-border-l1); border-radius:8px; padding:8px 10px; display:flex; flex-direction:column; gap:4px; }
+#dsh-topicbar-root .tb-feed-title { font-size:13px; font-weight:500; overflow-wrap:anywhere; text-decoration:none; color:inherit; }
+#dsh-topicbar-root .tb-feed-title:hover { text-decoration:underline; }
+#dsh-topicbar-root .tb-cand-card { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; }
+#dsh-topicbar-root .tb-cand-card[data-duplicate="true"] { opacity:.62; border-style:dashed; }
+#dsh-topicbar-root .tb-cand-head { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:baseline; justify-content:space-between; }
+#dsh-topicbar-root .tb-cand-title { font-weight:600; font-size:13px; overflow-wrap:anywhere; color:inherit; text-decoration:none; }
+#dsh-topicbar-root .tb-cand-title:hover { text-decoration:underline; }
+#dsh-topicbar-root .tb-cand-score { font-size:12px; font-weight:600; color:var(--dsw-alias-label-primary); white-space:nowrap; }
+#dsh-topicbar-root .tb-cand-meta { display:flex; flex-wrap:wrap; gap:4px 6px; align-items:center; font-size:12px; color:var(--dsw-alias-label-secondary); }
+#dsh-topicbar-root .tb-cand-reasons { margin:4px 0 0; padding-left:18px; font-size:12px; color:var(--dsw-alias-label-secondary); }
+#dsh-topicbar-root .tb-cand-brief { font-size:12px; color:var(--dsw-alias-label-secondary); overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-cand-key { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11px; color:var(--dsw-alias-label-secondary); overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-explain { border-top:1px dashed var(--dsw-alias-border-l1); margin-top:6px; padding-top:6px; display:flex; flex-direction:column; gap:4px; font-size:12px; }
+#dsh-topicbar-root .tb-breakdown { display:flex; flex-wrap:wrap; gap:4px 8px; font-size:12px; }
+#dsh-topicbar-root .tb-method-card { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; }
+#dsh-topicbar-root .tb-method-detail { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:12px; font-size:13px; overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-ideation { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; }
+#dsh-topicbar-root .tb-prompt-box { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11px; line-height:1.5; white-space:pre-wrap; overflow-wrap:anywhere; max-height:260px; overflow:auto; background:var(--dsw-alias-bg-l1); border:1px solid var(--dsw-alias-border-l1); border-radius:8px; padding:8px; }
+#dsh-topicbar-root .tb-raw-json { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11px; line-height:1.45; white-space:pre-wrap; overflow-wrap:anywhere; max-height:240px; overflow:auto; background:var(--dsw-alias-bg-l1); border:1px solid var(--dsw-alias-border-l1); border-radius:8px; padding:8px; }
+#dsh-topicbar-root .tb-analyze-box { border-top:1px dashed var(--dsw-alias-border-l1); margin-top:8px; padding-top:8px; display:flex; flex-direction:column; gap:6px; font-size:12px; }
+#dsh-topicbar-root .tb-analyze-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:6px 12px; }
+#dsh-topicbar-root .tb-discover-card { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; }
+#dsh-topicbar-root .tb-discover-head { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:baseline; justify-content:space-between; }
+#dsh-topicbar-root .tb-discover-name { font-weight:600; font-size:13px; overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-baseline { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; margin:10px 0; }
+#dsh-topicbar-root .tb-baseline-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:6px 12px; font-size:12px; }
+#dsh-topicbar-root .tb-pos-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:12px; align-items:start; }
+#dsh-topicbar-root .tb-rules-list, #dsh-topicbar-root .tb-feedback-list { display:flex; flex-direction:column; gap:6px; }
+#dsh-topicbar-root .tb-rule-item { border:1px solid var(--dsw-alias-border-l1); border-radius:8px; padding:6px 9px; display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; font-size:12px; }
+#dsh-topicbar-root .tb-cap-table { width:100%; border-collapse:collapse; font-size:12px; }
+#dsh-topicbar-root .tb-cap-table th, #dsh-topicbar-root .tb-cap-table td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--dsw-alias-border-l1); vertical-align:top; }
+#dsh-topicbar-root .tb-cap-table th { color:var(--dsw-alias-label-secondary); font-weight:500; white-space:nowrap; }
+#dsh-topicbar-root .tb-cap-table-wrap { overflow-x:auto; border:1px solid var(--dsw-alias-border-l1); border-radius:8px; }
+#dsh-topicbar-root .tb-copied { color:var(--dsw-alias-label-secondary); font-size:12px; }
+#dsh-topicbar-root .tb-metrics { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:8px 12px; margin:6px 0; }
+#dsh-topicbar-root .tb-metric-label { font-size:12px; color:var(--dsw-alias-label-secondary); }
+#dsh-topicbar-root .tb-metric-value { font-size:14px; font-weight:600; overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-chip-row { display:flex; flex-wrap:wrap; gap:6px; margin:4px 0; }
+#dsh-topicbar-root .tb-account-analysis { margin-top:8px; border-top:1px dashed var(--dsw-alias-border-l1); padding-top:8px; }
+#dsh-topicbar-root .tb-analysis-result { display:flex; flex-direction:column; gap:6px; margin-top:6px; }
+#dsh-topicbar-root .tb-domain-row { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; margin-top:8px; }
+#dsh-topicbar-root .tb-btn-danger { color:#b42318; border-color:#b42318; }
+#dsh-topicbar-root .tb-warn { color:#a35a12; font-size:12px; }
+#dsh-topicbar-root .tb-chip-kind { font-size:11px; }
+#dsh-topicbar-root .tb-chip-domain { font-size:11px; }
+#dsh-topicbar-root .tb-ideation-raw, #dsh-topicbar-root .tb-onboarding { margin-top:8px; }
+#dsh-topicbar-root .tb-json { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:11px; line-height:1.45; white-space:pre-wrap; overflow-wrap:anywhere; max-height:240px; overflow:auto; background:var(--dsw-alias-bg-l1); border:1px solid var(--dsw-alias-border-l1); border-radius:8px; padding:8px; }
+#dsh-topicbar-root .tb-checkbox, #dsh-topicbar-root .tb-checkbox-list { display:inline-flex; align-items:center; gap:6px; font-size:13px; }
+#dsh-topicbar-root .tb-checkbox-list { display:flex; flex-wrap:wrap; gap:6px 12px; }
+#dsh-topicbar-root .tb-method-doc { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:12px; font-size:13px; overflow-wrap:anywhere; }
+#dsh-topicbar-root .tb-method-item { border:1px solid var(--dsw-alias-border-l1); border-radius:10px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; }
+#dsh-topicbar-root .tb-steps { margin:0; padding-left:18px; font-size:12px; color:var(--dsw-alias-label-secondary); }
 @media (max-width: 600px) {
   #dsh-topicbar-root .tb-topbar { flex-wrap:wrap; gap:8px; padding:8px 10px; }
   #dsh-topicbar-root .tb-brand { flex:1 1 auto; font-size:16px; }
@@ -1075,11 +2110,11 @@ const CSS = `
 
 const NAV_ITEMS = [
   ['discover', 'nav.discover', 'M4'],
-  ['search', 'nav.search', 'M2'],
   ['library', 'nav.library', 'M4'],
   ['topics', 'nav.topics', 'M4'],
   ['benchmarks', 'nav.benchmarks', 'M5'],
   ['accounts', 'nav.accounts', 'M5'],
+  ['positioning', 'nav.positioning', 'M3'],
   ['settings', 'nav.settings', 'M6'],
 ]
 
@@ -1287,6 +2322,108 @@ function tbFormatBytes(value) {
   return (n / (1024 * 1024 * 1024)).toFixed(2) + ' GB'
 }
 
+function tbCopyText(text) {
+  return new Promise((resolve, reject) => {
+    let clip = null
+    try { clip = typeof navigator !== 'undefined' ? navigator.clipboard : null } catch { clip = null }
+    if (!clip || typeof clip.writeText !== 'function') {
+      reject(new Error('clipboard unavailable'))
+      return
+    }
+    clip.writeText(String(text == null ? '' : text)).then(() => resolve(true), (err) => reject(err || new Error('copy failed')))
+  })
+}
+
+function tbDupTopicTitle(dup) {
+  if (!dup) return ''
+  if (typeof dup === 'string') return dup
+  return dup.title || dup.topicTitle || dup.name || dup.id || dup.topicId || ''
+}
+
+function tbDupTopicId(dup) {
+  if (!dup) return ''
+  if (typeof dup === 'string') return dup
+  return dup.id || dup.topicId || ''
+}
+
+function tbExtractTemplates(payload) {
+  if (Array.isArray(payload)) return payload.filter((x) => x && typeof x === 'object' && (x.name || x.rule))
+  if (payload && typeof payload === 'object') {
+    if (Array.isArray(payload.templates)) return payload.templates.filter((x) => x && typeof x === 'object' && (x.name || x.rule))
+    if (payload.data && typeof payload.data === 'object' && Array.isArray(payload.data.templates)) return payload.data.templates.filter((x) => x && typeof x === 'object' && (x.name || x.rule))
+    if (payload.profile && typeof payload.profile === 'object' && Array.isArray(payload.profile.templates)) return payload.profile.templates.filter((x) => x && typeof x === 'object' && (x.name || x.rule))
+  }
+  return []
+}
+
+function tbCountOf(value) {
+  if (typeof value === 'number') return Number.isFinite(value) ? value : 0
+  if (Array.isArray(value)) return value.length
+  if (value && typeof value === 'object') {
+    if (typeof value.count === 'number') return value.count
+    if (Array.isArray(value.items)) return value.items.length
+    if (Array.isArray(value.topics)) return value.topics.length
+    if (Array.isArray(value.candidates)) return value.candidates.length
+  }
+  return 0
+}
+
+function tbListOf(value, keys) {
+  if (Array.isArray(value)) return value
+  if (value && typeof value === 'object') {
+    for (const key of keys) {
+      if (Array.isArray(value[key])) return value[key]
+    }
+  }
+  return []
+}
+
+function tbBuildIdeationPrompt(t, ctx) {
+  const data = ctx && typeof ctx === 'object' ? ctx : {}
+  const profile = data.profile && typeof data.profile === 'object' ? data.profile : {}
+  const limits = data.limits && typeof data.limits === 'object' ? data.limits : {}
+  const candidates = tbListOf(data.hot, ['candidates', 'items'])
+  const ownCount = tbCountOf(data.ownArticles)
+  const gaps = tbListOf(data.gaps, ['items', 'domains', 'gaps'])
+  const overlaps = tbListOf(data.overlaps, ['items'])
+  const lines = []
+  lines.push(t('topics.ideation.promptBody'))
+  lines.push('')
+  lines.push('- ' + formatText(t('topics.ideation.summary'), {
+    candidates: tbCountOf(data.hot),
+    history: tbCountOf(data.history),
+    own: ownCount,
+    gaps: gaps.length,
+  }))
+  if (typeof limits.windowHours === 'number') {
+    lines.push('- ' + formatText(t('topics.ideation.limits'), {
+      windowHours: limits.windowHours,
+      candidateCap: limits.candidateCap ?? '—',
+      historyCap: limits.historyCap ?? '—',
+      workCap: limits.workCap ?? '—',
+    }))
+  }
+  if (profile.positioning) lines.push('- ' + t('positioning.profile.positioning') + ': ' + String(profile.positioning))
+  if (profile.audience) lines.push('- ' + t('positioning.profile.audience') + ': ' + String(profile.audience))
+  if (Array.isArray(profile.platforms) && profile.platforms.length) lines.push('- ' + t('positioning.profile.platforms') + ': ' + profile.platforms.join(', '))
+  if (gaps.length) lines.push('- ' + formatText(t('topics.ideation.gaps'), { names: gaps.map((g) => (typeof g === 'string' ? g : (g.name || g.id || ''))).filter(Boolean).join('、') }))
+  else lines.push('- ' + t('topics.ideation.noGaps'))
+  if (overlaps.length) lines.push('- ' + formatText(t('topics.ideation.overlaps'), { n: overlaps.length }))
+  if (candidates.length) {
+    lines.push('')
+    candidates.slice(0, 30).forEach((c, idx) => {
+      if (!c || typeof c !== 'object') return
+      const kinds = Array.isArray(c.kinds) ? c.kinds.join('/') : ''
+      const score = c.scorePreview && typeof c.scorePreview.total === 'number' ? ' · ' + c.scorePreview.total : ''
+      lines.push((idx + 1) + '. [' + (kinds || '—') + '] ' + (c.title || '') + (c.platform ? ' (' + c.platform + ')' : '') + score + (c.duplicateOfTopic ? ' ⚠ ' + formatText(t('topics.cand.duplicate'), { title: tbDupTopicTitle(c.duplicateOfTopic) }) : ''))
+    })
+  }
+  lines.push('')
+  lines.push(t('topics.ideation.dataLabel') + ':')
+  lines.push(JSON.stringify(data))
+  return lines.join('\n')
+}
+
 function tbCooldownText(until, now) {
   const ms = Date.parse(until || '')
   if (!Number.isFinite(ms) || ms <= now) return ''
@@ -1387,6 +2524,7 @@ function AccountCard(props) {
     notice ? React.createElement('div', { className: 'tb-notice tb-ok' }, notice) : null,
     errorText ? React.createElement('div', { className: 'tb-notice tb-error' }, errorText) : null,
     browserIssue ? React.createElement('div', { className: 'tb-notice tb-error' }, t('accounts.noBrowser')) : null,
+    account && account.id ? React.createElement(AccountAnalysisPanel, { t, account }) : null,
     React.createElement('div', { className: 'tb-account-actions' },
       loggedIn ? [
         !noSync ? React.createElement('button', { key: 'sync', className: 'tb-btn', disabled: syncDisabled, onClick: onSync, 'data-action': 'sync' },
@@ -1401,7 +2539,7 @@ function AccountCard(props) {
   )
 }
 
-function AccountsPage(props) {
+function MyAccountsPanel(props) {
   const { t, refreshKey } = props
   const [accounts, setAccounts] = React.useState([])
   const [loading, setLoading] = React.useState(true)
@@ -1600,9 +2738,7 @@ function AccountsPage(props) {
   const anyEndpoint = Object.values(byPlatform).some((a) => a && a.cooldownUntil && Date.parse(a.cooldownUntil) > Date.now())
   const now = useTbNow(anyEndpoint)
   const showGrid = !loading || accounts.length > 0
-  return React.createElement('div', { 'data-topicbar-page': 'accounts' },
-    React.createElement('h2', { className: 'tb-page-title' }, t('page.accounts')),
-    React.createElement('div', { className: 'tb-sub tb-muted' }, t('accounts.subtitle')),
+  return React.createElement('div', { 'data-topicbar-panel': 'accounts' },
     browserIssue ? React.createElement('div', { className: 'tb-card tb-error', 'data-testid': 'accounts-browser-issue' }, t('accounts.noBrowser')) : null,
     loadError ? React.createElement('div', { className: 'tb-card' },
       React.createElement('div', { className: 'tb-error' }, tbErrorText(t, loadError, 'accounts.error')),
@@ -1911,7 +3047,7 @@ function BenchmarkCard(props) {
   )
 }
 
-function BenchmarksPage(props) {
+function BenchmarksPanel(props) {
   const { t, refreshKey } = props
   const [accounts, setAccounts] = React.useState([])
   const [loading, setLoading] = React.useState(true)
@@ -2034,9 +3170,7 @@ function BenchmarksPage(props) {
 
   const showEmpty = !loading && !loadError && accounts.length === 0
   const showEmptyGroup = !loading && !loadError && accounts.length > 0 && filtered.length === 0
-  return React.createElement('div', { 'data-topicbar-page': 'benchmarks' },
-    React.createElement('h2', { className: 'tb-page-title' }, t('page.benchmarks')),
-    React.createElement('div', { className: 'tb-sub tb-muted' }, t('benchmarks.subtitle')),
+  return React.createElement('div', { 'data-topicbar-panel': 'benchmarks' },
     React.createElement('div', { className: 'tb-sub tb-muted' }, t('benchmarks.platformNote')),
     React.createElement('div', { className: 'tb-toolbar' },
       React.createElement('button', { className: 'tb-btn', onClick: () => { setAddOpen((v) => !v); setAddError(null) } }, addOpen ? t('benchmarks.cancel') : t('benchmarks.add')),
@@ -2084,475 +3218,6 @@ function BenchmarksPage(props) {
     !loading && filtered.length > 0 ? React.createElement('div', { className: 'tb-bench-grid' },
       filtered.map((account) => React.createElement(BenchmarkCard, { key: account.id, t, account, onChanged: load, onRemoved: handleRemoved })),
     ) : null,
-  )
-}
-
-function DiscoverSignalsPanel(props) {
-  const { mode, t, refreshKey, onUnreadChange } = props
-  const [data, setData] = React.useState({ loading: true, error: null, payload: null, quality: null })
-  const [subs, setSubs] = React.useState({ items: [], unreadTotal: 0 })
-  const [hitState, setHitState] = React.useState('unread')
-  const [minPlatforms, setMinPlatforms] = React.useState(2)
-  const [loadingMore, setLoadingMore] = React.useState(false)
-  const [ruleDraft, setRuleDraft] = React.useState({ name: '', rule: '', platforms: '' })
-  const [busy, setBusy] = React.useState(false)
-  const [actError, setActError] = React.useState(null)
-  const [notice, setNotice] = React.useState(null)
-  const [tick, setTick] = React.useState(0)
-
-  React.useEffect(() => {
-    let alive = true
-    setData((s) => ({ ...s, loading: true, error: null }))
-    if (mode === 'clusters') {
-      Promise.all([
-        tbApi('/signals/clusters?windowHours=72&minPlatforms=' + encodeURIComponent(minPlatforms) + '&limit=40'),
-        tbApi('/signals/quality').catch(() => null),
-      ]).then(([payload, quality]) => {
-        if (alive) setData({ loading: false, error: null, payload, quality })
-      }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
-    } else if (mode === 'rising') {
-      Promise.all([
-        tbApi('/signals/rising?windowHours=72&limit=30'),
-        tbApi('/signals/quality').catch(() => null),
-      ]).then(([payload, quality]) => {
-        if (alive) setData({ loading: false, error: null, payload, quality })
-      }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
-    } else if (mode === 'push') {
-      const qs = new URLSearchParams({ limit: '50', offset: '0' })
-      if (hitState) qs.set('state', hitState)
-      Promise.all([
-        tbApi('/subscriptions'),
-        tbApi('/subscriptions/inbox?' + qs.toString()),
-      ]).then(([subRes, inboxRes]) => {
-        if (!alive) return
-        setSubs(subRes || { items: [], unreadTotal: 0 })
-        if (onUnreadChange) onUnreadChange(subRes?.unreadTotal ?? inboxRes?.unreadTotal ?? 0)
-        setData({ loading: false, error: null, payload: inboxRes, quality: null })
-      }).catch((e) => { if (alive) setData({ loading: false, error: e, payload: null, quality: null }) })
-    }
-    return () => { alive = false }
-  }, [mode, hitState, minPlatforms, refreshKey, tick])
-
-  async function loadMoreHits() {
-    const cur = data.payload
-    if (!cur || !cur.hasMore || loadingMore) return
-    const curItems = cur.items || []
-    setLoadingMore(true); setActError(null)
-    try {
-      const qs = new URLSearchParams({ limit: '50', offset: String(curItems.length) })
-      if (hitState) qs.set('state', hitState)
-      const next = await tbApi('/subscriptions/inbox?' + qs.toString())
-      const seen = new Set(curItems.map((h) => h.subscriptionId + ':' + h.itemId))
-      const merged = curItems.slice()
-      for (const h of (next?.items || [])) {
-        const k = h.subscriptionId + ':' + h.itemId
-        if (!seen.has(k)) { seen.add(k); merged.push(h) }
-      }
-      if (onUnreadChange && next?.unreadTotal !== undefined) onUnreadChange(next.unreadTotal)
-      setData((s) => ({
-        ...s,
-        payload: { ...(next || cur), items: merged },
-      }))
-    } catch (err) { setActError(err) } finally { setLoadingMore(false) }
-  }
-
-  async function addSubscription(e) {
-    if (e && e.preventDefault) e.preventDefault()
-    if (!ruleDraft.rule.trim()) { setActError(new Error('请输入订阅词规则（支持普通词、+必须词、!排除词）')); return }
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      const platforms = ruleDraft.platforms.split(/[,，]/).map((x) => x.trim()).filter(Boolean)
-      const res = await tbApi('/subscriptions', {
-        method: 'POST',
-        body: { name: ruleDraft.name.trim() || null, rule: ruleDraft.rule.trim(), platforms: platforms.length ? platforms : null },
-      })
-      setRuleDraft({ name: '', rule: '', platforms: '' })
-      const bf = res?.backfill
-      setNotice(bf ? ('已添加订阅并回填命中 ' + bf.matched + ' 条（扫描 ' + bf.scanned + ' 条）') : '已添加订阅')
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  async function toggleSub(sub) {
-    setBusy(true); setActError(null)
-    try {
-      await tbApi('/subscriptions/' + encodeURIComponent(sub.id), { method: 'PATCH', body: { enabled: !sub.enabled } })
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  async function backfillSub(sub) {
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      const res = await tbApi('/subscriptions/' + encodeURIComponent(sub.id) + '/backfill', { method: 'POST', body: { limit: 500 } })
-      setNotice('回填完成：新增 ' + res.matched + ' 条（跳过 ' + res.skipped + ' 条）')
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  async function removeSub(sub) {
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      await tbApi('/subscriptions/' + encodeURIComponent(sub.id), { method: 'DELETE' })
-      setNotice('已删除订阅及其历史命中记录')
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  async function markHit(hit, state) {
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      const res = await tbApi('/subscriptions/hits', {
-        method: 'POST',
-        body: { subscriptionId: hit.subscriptionId, itemId: hit.itemId, state },
-      })
-      if (onUnreadChange && typeof res?.unreadTotal === 'number') onUnreadChange(res.unreadTotal)
-      setNotice(state === 'saved' ? '已收藏到素材库并记录偏好' : (state === 'dismissed' ? '已忽略并记录偏好' : '已标记已读'))
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  const quality = data.quality
-  const qualityBar = quality ? React.createElement('div', { className: 'tb-card tb-muted', 'data-topicbar-quality': 'true' },
-    '情报质量 · 健康源 ' + quality.sources.healthy + '/' + quality.sources.enabled
-    + ' · 失败 ' + quality.sources.failing
-    + ' · 冷却 ' + quality.sources.cooling
-    + ' · 近 24h 新增 ' + quality.content.fetchedLast24h
-    + ' · 正文完整率 ' + (quality.content.bodyCoveragePercent === null ? '—' : quality.content.bodyCoveragePercent + '%')
-    + ' · 双样本趋势覆盖率 ' + (quality.content.multiSnapshotCoveragePercent === null ? '—' : quality.content.multiSnapshotCoveragePercent + '%')) : null
-
-  if (data.loading) return React.createElement('div', { className: 'tb-muted', role: 'status' }, t('discover.loading'))
-  if (data.error) return React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' },
-    tbErrorText(t, data.error), ' ',
-    React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setTick((x) => x + 1) }, t('common.retry')))
-
-  if (mode === 'clusters') {
-    const items = data.payload?.items || []
-    return React.createElement('div', { 'data-topicbar-panel': 'clusters' },
-      qualityBar,
-      React.createElement('div', { className: 'tb-toolbar', style: { marginBottom: '8px' } },
-        [[2, '仅跨平台 (≥2)'], [1, '全部事件 (≥1)']].map(([val, label]) =>
-          React.createElement('button', {
-            key: String(val), type: 'button',
-            className: 'tb-btn', 'data-active': String(minPlatforms === val),
-            'aria-pressed': minPlatforms === val,
-            onClick: () => setMinPlatforms(val),
-          }, label))),
-      !items.length ? React.createElement('div', { className: 'tb-card tb-muted' },
-        minPlatforms >= 2
-          ? React.createElement('span', null, '当前时间窗内暂无跨平台共振簇。 ',
-            React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setMinPlatforms(1) }, '查看全部事件 (≥1)'))
-          : '当前时间窗内暂无事件簇，先刷新热榜积累情报。')
-        : React.createElement('div', { className: 'tb-list' }, items.map((cl) => React.createElement('div', { className: 'tb-card', key: cl.clusterKey },
-          React.createElement('div', { className: 'tb-item-head' },
-            React.createElement('span', { className: 'tb-badge' }, cl.platformCount + ' 平台 · ' + cl.itemCount + ' 条'),
-            React.createElement('strong', { className: 'tb-item-title' }, cl.title),
-            cl.bestRank ? React.createElement('span', { className: 'tb-rank' }, '#' + cl.bestRank) : null,
-          ),
-          React.createElement('div', { className: 'tb-item-meta' },
-            ...cl.platforms.map((p) => React.createElement('span', { className: 'tb-chip', key: p }, p)),
-            ...(cl.reasons || []).map((r, i) => React.createElement('span', { className: 'tb-lib-tag', key: 'r' + i }, r)),
-          ),
-          React.createElement('div', { className: 'tb-muted', style: { marginTop: '6px' } },
-            (cl.items || []).map((it, idx) => React.createElement('div', { key: it.id || idx },
-              React.createElement('a', { href: it.url, target: '_blank', rel: 'noreferrer' }, '[' + it.platform + '] ' + it.title)))),
-        ))),
-    )
-  }
-
-  if (mode === 'rising') {
-    const byMetric = data.payload?.byMetric || []
-    const byRank = data.payload?.byRank || []
-    return React.createElement('div', { 'data-topicbar-panel': 'rising' },
-      qualityBar,
-      React.createElement('div', { className: 'tb-muted', style: { marginBottom: '8px' } }, data.payload?.note || ''),
-      React.createElement('h3', null, '计数升温（同源同口径）'),
-      !byMetric.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '暂无足够双样本计数升温条目，持续刷新几次热榜后会自动出现。')
-        : React.createElement('div', { className: 'tb-list' }, byMetric.map((it) => React.createElement('div', { className: 'tb-card', key: it.itemId },
-          React.createElement('a', { className: 'tb-item-title', href: it.url, target: '_blank', rel: 'noreferrer' }, it.title),
-          React.createElement('div', { className: 'tb-item-meta' },
-            React.createElement('span', null, it.platform),
-            React.createElement('span', null, it.momentum.metric + ' +' + it.momentum.delta + '（' + (it.momentum.velocityPerHour ?? '-') + '/h）'),
-            it.momentum.acceleration ? React.createElement('span', { className: 'tb-chip' }, it.momentum.acceleration) : null),
-        ))),
-      React.createElement('h3', { style: { marginTop: '12px' } }, '名次跃升（同源真实排名）'),
-      !byRank.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '暂无足够双样本名次跃升条目。')
-        : React.createElement('div', { className: 'tb-list' }, byRank.map((it) => React.createElement('div', { className: 'tb-card', key: it.itemId },
-          React.createElement('a', { className: 'tb-item-title', href: it.url, target: '_blank', rel: 'noreferrer' }, it.title),
-          React.createElement('div', { className: 'tb-item-meta' },
-            React.createElement('span', null, it.platform),
-            React.createElement('span', null, '上升 ' + it.momentum.delta + ' 位（当前 #' + it.momentum.latestValue + '）')),
-        ))),
-    )
-  }
-
-  // push: 关键词订阅管理 + 本地收件箱
-  const hits = data.payload?.items || []
-  return React.createElement('div', { 'data-topicbar-panel': 'push' },
-    React.createElement('form', { className: 'tb-card', onSubmit: addSubscription },
-      React.createElement('div', { className: 'tb-muted', style: { marginBottom: '6px' } }, '关键词推送（本地收件箱 · 支持普通词、+必须词、!/-排除词、双引号短语；关闭程序期间无后台推送）'),
-      React.createElement('div', { className: 'tb-toolbar' },
-        React.createElement('input', { className: 'tb-input tb-search-input', placeholder: '例如：AI +agent !广告', value: ruleDraft.rule, onChange: (e) => setRuleDraft((d) => ({ ...d, rule: e.target.value })) }),
-        React.createElement('input', { className: 'tb-input', placeholder: '名称（可选）', value: ruleDraft.name, onChange: (e) => setRuleDraft((d) => ({ ...d, name: e.target.value })) }),
-        React.createElement('input', { className: 'tb-input', placeholder: '平台过滤（逗号分隔，可选）', value: ruleDraft.platforms, onChange: (e) => setRuleDraft((d) => ({ ...d, platforms: e.target.value })) }),
-        React.createElement('button', { className: 'tb-btn', type: 'submit', disabled: busy }, '添加订阅'),
-      ),
-    ),
-    actError ? React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, actError)) : null,
-    notice ? React.createElement('div', { className: 'tb-notice tb-ok', role: 'status' }, notice) : null,
-    (subs.items || []).length ? React.createElement('div', { className: 'tb-card' },
-      React.createElement('strong', null, '我的订阅（' + subs.items.length + '）'),
-      subs.items.map((sub) => React.createElement('div', { className: 'tb-lib-row', key: sub.id },
-        React.createElement('span', null, (sub.name ? sub.name + ' · ' : '') + sub.rule),
-        React.createElement('span', { className: 'tb-chip' }, '未读 ' + sub.unreadCount + ' / ' + sub.totalHits),
-        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => toggleSub(sub) }, sub.enabled ? '暂停' : '启用'),
-        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => backfillSub(sub) }, '回填历史'),
-        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, title: '删除订阅同时清理该订阅的命中记录', onClick: () => removeSub(sub) }, '删除'),
-      )),
-    ) : React.createElement('div', { className: 'tb-card tb-muted' }, '还没有关键词订阅，添加一个开始自动捕获线索。'),
-    React.createElement('div', { className: 'tb-toolbar' },
-      [['unread', '未读'], ['read', '已读'], ['saved', '已收藏'], ['dismissed', '已忽略'], ['', '全部']].map(([val, label]) =>
-        React.createElement('button', {
-          key: val || 'all', type: 'button',
-          className: 'tb-btn', 'data-active': String(hitState === val),
-          onClick: () => setHitState(val),
-        }, label)),
-    ),
-    !hits.length ? React.createElement('div', { className: 'tb-card tb-muted' }, '该筛选下暂无命中。')
-      : React.createElement('div', { className: 'tb-list' }, hits.map((h) => React.createElement('div', { className: 'tb-card', key: h.subscriptionId + ':' + h.itemId },
-        React.createElement('div', { className: 'tb-item-head' },
-          React.createElement('span', { className: 'tb-badge' }, h.platform),
-          React.createElement('a', { className: 'tb-item-title', href: h.url, target: '_blank', rel: 'noreferrer' }, h.title),
-        ),
-        React.createElement('div', { className: 'tb-item-meta' },
-          React.createElement('span', null, '订阅：' + (h.subscriptionName || h.subscriptionRule)),
-          ...(h.matchedTerms || []).map((mt) => React.createElement('span', { className: 'tb-lib-tag', key: mt }, mt)),
-          React.createElement('span', { className: 'tb-muted' }, h.state),
-        ),
-        React.createElement('div', { className: 'tb-result-actions' },
-          h.state === 'unread' ? React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => markHit(h, 'read') }, '标已读') : null,
-          h.state !== 'saved' ? React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => markHit(h, 'saved') }, '收藏') : null,
-          h.state !== 'dismissed' ? React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => markHit(h, 'dismissed') }, '忽略') : null,
-        ),
-      ))),
-    data.payload?.hasMore ? React.createElement('div', { className: 'tb-toolbar', style: { marginTop: '8px', justifyContent: 'center' } },
-      React.createElement('button', { className: 'tb-btn', type: 'button', disabled: loadingMore || busy, onClick: loadMoreHits },
-        loadingMore ? '加载中…' : ('加载更多（已显示 ' + hits.length + ' / ' + (data.payload.total ?? hits.length) + '）'))) : null,
-  )
-}
-
-function DiscoverPage(props) {
-  const { t, query, refreshKey, offline } = props
-  const [tab, setTab] = React.useState('list')
-  const [unreadTotal, setUnreadTotal] = React.useState(0)
-  const [category, setCategory] = React.useState('')
-  const [platform, setPlatform] = React.useState('')
-  const [sort, setSort] = React.useState('rank')
-  const [page, setPage] = React.useState(1)
-  const [nonce, setNonce] = React.useState(0)
-  const [refreshing, setRefreshing] = React.useState(false)
-  const [state, setState] = React.useState({ loading: true, error: null, data: null })
-  const [favorites, setFavorites] = React.useState({})
-  const [favoriteBusy, setFavoriteBusy] = React.useState(null)
-  const [favoriteError, setFavoriteError] = React.useState(null)
-  const [refreshError, setRefreshError] = React.useState(null)
-  const [now, setNow] = React.useState(Date.now())
-  const [showGuide, setShowGuide] = React.useState(() => {
-    try { return window.localStorage.getItem('topicbar.guide.v1') !== '1' } catch { return false }
-  })
-
-  function dismissGuide() {
-    try { window.localStorage.setItem('topicbar.guide.v1', '1') } catch { /* ignore storage errors */ }
-    setShowGuide(false)
-  }
-
-  React.useEffect(() => {
-    const timer = setInterval(() => setNow(Date.now()), 1000)
-    return () => clearInterval(timer)
-  }, [])
-
-  React.useEffect(() => { setPage(1) }, [query])
-
-  React.useEffect(() => {
-    let live = true
-    const qs = new URLSearchParams()
-    if (query) qs.set('keyword', query)
-    if (category) qs.set('category', category)
-    if (platform) qs.set('platform', platform)
-    if (sort) qs.set('sort', sort)
-    qs.set('page', String(page))
-    qs.set('pageSize', '30')
-    setState((s) => ({ ...s, loading: true, error: null }))
-    tbApi('/hot?' + qs.toString())
-      .then((data) => { if (live) setState({ loading: false, error: null, data }) })
-      .catch((e) => { if (live) setState({ loading: false, error: e, data: null }) })
-    return () => { live = false }
-  }, [query, category, platform, sort, page, refreshKey, nonce])
-
-  const categories = []
-  const platforms = []
-  for (const s of state.data?.sources || []) {
-    if (s.category && !categories.includes(s.category)) categories.push(s.category)
-    if (s.platform && !platforms.includes(s.platform)) platforms.push(s.platform)
-  }
-  const totalPages = state.data ? Math.max(1, Math.ceil(state.data.total / state.data.pageSize)) : 1
-
-  async function refresh(source = null) {
-    if (offline) { setRefreshError({ code: 'OFFLINE', message: '' }); return }
-    setRefreshing(true)
-    setRefreshError(null)
-    try {
-      const body = {}
-      if (source) body.source = source
-      else if (platform) body.platform = platform
-      const r = await fetch('/topicbar/api/hot/refresh', {
-        method: 'POST', credentials: 'same-origin',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify(body),
-      })
-      const j = await r.json().catch(() => null)
-      if (!r.ok || !j || !j.ok) throw new Error((j && j.error && j.error.message) || ('HTTP ' + r.status))
-      setPage(1)
-      setNonce((x) => x + 1)
-    } catch (e) {
-      setRefreshError(e)
-    } finally { setRefreshing(false) }
-  }
-
-  async function favorite(item) {
-    setFavoriteBusy(item.id)
-    setFavoriteError(null)
-    try {
-      const r = await fetch('/topicbar/api/materials/favorite', {
-        method: 'POST', credentials: 'same-origin',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ itemId: item.id }),
-      })
-      const j = await r.json()
-      if (!j.ok) throw new Error(j.error?.message || 'unknown error')
-      setFavorites((f) => ({ ...f, [item.id]: true }))
-    } catch (e) {
-      setFavoriteError(e)
-    } finally { setFavoriteBusy(null) }
-  }
-
-  let content
-  if (state.loading) content = React.createElement('div', { className: 'tb-muted', role: 'status' }, t('discover.loading'))
-  else if (state.error) content = React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' },
-    React.createElement('div', null, tbErrorText(t, state.error, 'discover.error')),
-    React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setNonce((x) => x + 1) }, t('common.retry')))
-  else if (!state.data || !state.data.items.length) content = React.createElement('div', { className: 'tb-empty' },
-    React.createElement('span', null, t('discover.empty')),
-    React.createElement('button', { className: 'tb-btn', type: 'button', disabled: refreshing || offline, onClick: () => refresh() }, t('discover.refresh')))
-  else content = React.createElement('div', { className: 'tb-list' },
-    state.data.items.map((item, i) => React.createElement('div', { className: 'tb-item', key: item.id },
-    React.createElement('div', { className: 'tb-item-head' },
-      React.createElement('span', { className: 'tb-rank' }, '#' + (item.rank ?? (i + 1))),
-      React.createElement('a', { className: 'tb-item-title', href: item.url, target: '_blank', rel: 'noreferrer' }, item.title),
-      React.createElement('button', {
-        className: 'tb-btn tb-fav',
-        disabled: favoriteBusy === item.id || favorites[item.id],
-        onClick: () => favorite(item),
-      }, favorites[item.id] ? t('discover.favorited') : t('discover.favorite')),
-    ),
-    itemSummaryText(item) ? React.createElement('div', { className: 'tb-item-summary', title: item.summary || '' }, itemSummaryText(item)) : null,
-    React.createElement('div', { className: 'tb-item-meta' },
-      React.createElement('span', null, item.platform),
-      React.createElement('span', null, item.source_id || ''),
-      itemTimeText(item) ? React.createElement('span', null, itemTimeText(item)) : null,
-      ...itemStats(item).map((x) => React.createElement('span', { key: x }, x)),
-    ),
-    )),
-    favoriteError ? React.createElement('div', { className: 'tb-error', role: 'alert' }, tbErrorText(t, favoriteError, 'discover.favoriteError')) : null,
-  )
-
-  React.useEffect(() => {
-    let live = true
-    tbApi('/subscriptions/unread')
-      .then((res) => { if (live && typeof res?.unreadTotal === 'number') setUnreadTotal(res.unreadTotal) })
-      .catch(() => {})
-    return () => { live = false }
-  }, [refreshKey, nonce])
-
-  const tabBar = React.createElement('div', { className: 'tb-toolbar', role: 'tablist', 'aria-label': '热点视图' },
-    [
-      ['list', '热榜列表'],
-      ['clusters', '跨平台共振'],
-      ['rising', '升温信号'],
-      ['push', '关键词推送' + (unreadTotal > 0 ? ' (' + unreadTotal + ')' : '')],
-    ].map(([id, label]) => React.createElement('button', {
-      key: id, type: 'button', role: 'tab', 'aria-selected': tab === id,
-      className: 'tb-btn', 'data-active': String(tab === id),
-      onClick: () => setTab(id),
-    }, label)),
-  )
-
-  return React.createElement('div', { 'data-topicbar-page': 'discover' },
-    React.createElement('h2', { className: 'tb-page-title' }, t('page.discover')),
-    React.createElement('p', { className: 'tb-sub tb-muted' }, t('discover.subtitle')),
-    tabBar,
-    tab !== 'list' ? React.createElement(DiscoverSignalsPanel, { mode: tab, t, refreshKey: refreshKey + nonce, onUnreadChange: setUnreadTotal }) : React.createElement(React.Fragment, null,
-    showGuide ? React.createElement('div', { className: 'tb-card tb-guide' },
-      React.createElement('strong', null, t('guide.title')),
-      React.createElement('ol', { className: 'tb-guide-steps' },
-        React.createElement('li', null, t('guide.step1')),
-        React.createElement('li', null, t('guide.step2')),
-        React.createElement('li', null, t('guide.step3'))),
-      React.createElement('div', { className: 'tb-guide-actions' },
-        React.createElement('button', { className: 'tb-btn', type: 'button', onClick: dismissGuide }, t('guide.dismiss')))) : null,
-    React.createElement('div', { className: 'tb-toolbar' },
-      React.createElement('label', null, t('discover.category') + ' ',
-        React.createElement('select', { className: 'tb-select', 'aria-label': t('discover.category'), value: category, onChange: (e) => { setCategory(e.target.value); setPage(1) } },
-          React.createElement('option', { value: '' }, t('discover.all')),
-          categories.map((x) => React.createElement('option', { key: x, value: x }, x)),
-        )),
-      React.createElement('label', null, t('discover.platform') + ' ',
-        React.createElement('select', { className: 'tb-select', 'aria-label': t('discover.platform'), value: platform, onChange: (e) => { setPlatform(e.target.value); setPage(1) } },
-          React.createElement('option', { value: '' }, t('discover.all')),
-          platforms.map((x) => React.createElement('option', { key: x, value: x }, x)),
-        )),
-      React.createElement('label', null, t('discover.sort') + ' ',
-        React.createElement('select', { className: 'tb-select', 'aria-label': t('discover.sort'), value: sort, onChange: (e) => { setSort(e.target.value); setPage(1) } },
-          React.createElement('option', { value: 'rank' }, t('discover.sort.rank')),
-          React.createElement('option', { value: 'latest' }, t('discover.sort.latest')),
-          React.createElement('option', { value: 'heat' }, t('discover.sort.heat')),
-        )),
-      React.createElement('button', { className: 'tb-btn', onClick: () => refresh(), disabled: refreshing || offline }, refreshing ? t('discover.refreshing') : t('discover.refresh')),
-      state.data ? React.createElement('span', { className: 'tb-muted', style: { fontSize: '12px' } }, formatText(t('discover.total'), { n: state.data.total })) : null,
-    ),
-    refreshError ? React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, refreshError, 'discover.refreshError')) : null,
-    state.data?.sources?.length ? React.createElement('div', { className: 'tb-sourcebar' },
-      state.data.sources.map((s) => {
-        const [key, label] = sourceState(s)
-        const extra = key === 'cooling' ? ' · ' + formatText(t('discover.cooling'), { t: s.coolingUntil }) : ''
-        return React.createElement('span', { key: s.id, className: 'tb-chip', 'data-state': key, title: s.name + extra }, s.name)
-      })
-    ) : null,
-    state.data?.sources?.length ? React.createElement('div', { className: 'tb-failures' },
-      state.data.sources.filter((s) => ['error', 'cooling'].includes(sourceState(s)[0])).map((s) => {
-        const [key, label] = sourceState(s)
-        const remaining = key === 'cooling' && s.coolingUntil ? Math.max(0, Math.ceil((Date.parse(s.coolingUntil) - now) / 1000)) : null
-        return React.createElement('div', { className: 'tb-card tb-failure', key: s.id, 'data-state': key },
-          React.createElement('div', { className: 'tb-failure-head' },
-            React.createElement('strong', null, s.name),
-            React.createElement('span', { className: 'tb-chip', 'data-state': key }, t('discover.failureTitle')),
-          ),
-          React.createElement('div', { className: 'tb-error' },
-            (s.lastErrorCode || (key === 'cooling' ? 'COOLDOWN' : 'SOURCE_DOWN')) + ': ' + (s.lastErrorMessage || t('discover.unknownError'))),
-          remaining !== null ? React.createElement('div', { className: 'tb-muted' }, formatText(t('discover.cooldownLeft'), { s: remaining })) : null,
-          React.createElement('div', { className: 'tb-failure-actions' },
-            React.createElement('button', { className: 'tb-btn', onClick: () => refresh(s.id), disabled: refreshing || offline }, t('discover.retry')),
-          ),
-        )
-      })
-    ) : null,
-    content,
-    state.data && state.data.total > state.data.pageSize ? React.createElement('div', { className: 'tb-pager' },
-      React.createElement('button', { className: 'tb-btn', disabled: page <= 1, onClick: () => setPage((p) => Math.max(1, p - 1)) }, t('discover.prev')),
-      React.createElement('span', { className: 'tb-muted' }, formatText(t('discover.page'), { p: page }) + ' / ' + totalPages),
-      React.createElement('button', { className: 'tb-btn', disabled: page >= totalPages, onClick: () => setPage((p) => p + 1) }, t('discover.next')),
-    ) : null,
-    ),
   )
 }
 
@@ -2823,6 +3488,7 @@ function LibraryPage(props) {
   const [type, setType] = React.useState('')
   const [tag, setTag] = React.useState('')
   const [platform, setPlatform] = React.useState('')
+  const [origin, setOrigin] = React.useState('')
   const [dateFrom, setDateFrom] = React.useState('')
   const [dateTo, setDateTo] = React.useState('')
   const [sort, setSort] = React.useState('created')
@@ -2839,8 +3505,11 @@ function LibraryPage(props) {
   const [draftNote, setDraftNote] = React.useState('')
   const [draftTags, setDraftTags] = React.useState('')
   const [draftType, setDraftType] = React.useState('text')
+  const [draftOrigin, setDraftOrigin] = React.useState('general')
+  const [draftPlatform, setDraftPlatform] = React.useState('')
+  const [draftPublishedAt, setDraftPublishedAt] = React.useState('')
   const [showCreate, setShowCreate] = React.useState(false)
-  const [form, setForm] = React.useState({ title: '', text: '', tags: '' })
+  const [form, setForm] = React.useState({ title: '', text: '', tags: '', origin: 'general', platform: '', publishedAt: '' })
   const [busy, setBusy] = React.useState(false)
   const [actionError, setActionError] = React.useState(null)
   const [notice, setNotice] = React.useState(null)
@@ -2863,6 +3532,7 @@ function LibraryPage(props) {
     if (type) qs.set('type', type)
     if (tag) qs.set('tag', tag)
     if (platform) qs.set('platform', platform)
+    if (origin) qs.set('origin', origin)
     if (dateFrom) qs.set('from', dateFrom)
     if (dateTo) qs.set('to', dateTo)
     if (sort) qs.set('sort', sort)
@@ -2876,7 +3546,7 @@ function LibraryPage(props) {
       setState({ loading: false, error: null, data, stats: stats || null })
     }).catch((e) => { if (alive) setState({ loading: false, error: e, data: null, stats: null }) })
     return () => { alive = false }
-  }, [reload, refreshKey, type, tag, platform, dateFrom, dateTo, sort])
+  }, [reload, refreshKey, type, tag, platform, origin, dateFrom, dateTo, sort])
 
   async function postJson(url, body, method) {
     return tbApi(url.replace('/topicbar/api', ''), { method: method || 'POST', body })
@@ -2888,6 +3558,7 @@ function LibraryPage(props) {
     const seq = ++detailSeqRef.current
     setDetail(m); setDetailLoading(true)
     setDraftNote(m.note || ''); setDraftTags((m.tags || []).join(', ')); setDraftType(m.type || 'text')
+    setDraftOrigin(m.origin || 'general'); setDraftPlatform(m.platform || ''); setDraftPublishedAt(m.published_at || m.publishedAt || '')
     setActionError(null); setNotice(null); setDetailCascade(false); setDetailDeleteOpen(false)
     try {
       const full = await tbApi('/library/' + encodeURIComponent(m.id))
@@ -2897,6 +3568,7 @@ function LibraryPage(props) {
         setDraftNote(full.note || '')
         setDraftTags((full.tags || []).join(', '))
         setDraftType(full.type || 'text')
+        setDraftOrigin(full.origin || 'general'); setDraftPlatform(full.platform || ''); setDraftPublishedAt(full.published_at || full.publishedAt || '')
       }
       setDetailLoading(false)
     } catch (e) {
@@ -2921,6 +3593,11 @@ function LibraryPage(props) {
       if (!['text', 'link', 'file'].includes(bulkTypeDraft)) { setActionError(new Error(t('library.needType'))); return }
       body.type = bulkTypeDraft
     }
+    if (action === 'setOrigin') {
+      if (!['general', 'own_article'].includes(opts.origin)) return
+      body.action = 'set_origin'
+      body.origin = opts.origin
+    }
     setBusy(true); setActionError(null); setNotice(null)
     try {
       const data = await postJson('/topicbar/api/library/bulk', body)
@@ -2937,8 +3614,12 @@ function LibraryPage(props) {
     if (!form.text.trim() && !form.title.trim()) { setActionError(new Error(t('library.needContent'))); return }
     setBusy(true); setActionError(null); setNotice(null)
     try {
-      await postJson('/topicbar/api/library', { type: 'text', title: form.title || form.text.slice(0, 60), text: form.text, tags: form.tags.split(/[,，]/).map((x) => x.trim()).filter(Boolean) })
-      setForm({ title: '', text: '', tags: '' }); setShowCreate(false); setNotice(t('library.created')); setReload((x) => x + 1)
+      const createBody = { type: 'text', title: form.title || form.text.slice(0, 60), text: form.text, tags: form.tags.split(/[,，]/).map((x) => x.trim()).filter(Boolean) }
+      if (form.origin && form.origin !== 'general') createBody.origin = form.origin
+      if (form.platform.trim()) createBody.platform = form.platform.trim()
+      if (form.publishedAt.trim()) createBody.publishedAt = form.publishedAt.trim()
+      await postJson('/topicbar/api/library', createBody)
+      setForm({ title: '', text: '', tags: '', origin: 'general', platform: '', publishedAt: '' }); setShowCreate(false); setNotice(t('library.created')); setReload((x) => x + 1)
     } catch (e) { setActionError(e) } finally { setBusy(false) }
   }
 
@@ -2970,7 +3651,7 @@ function LibraryPage(props) {
     const seq = detailSeqRef.current
     setBusy(true); setActionError(null); setNotice(null)
     try {
-      await postJson('/topicbar/api/library/' + encodeURIComponent(targetId), { note: draftNote, type: draftType, tags: draftTags.split(/[,，]/).map((x) => x.trim()).filter(Boolean) }, 'PATCH')
+      await postJson('/topicbar/api/library/' + encodeURIComponent(targetId), { note: draftNote, type: draftType, tags: draftTags.split(/[,，]/).map((x) => x.trim()).filter(Boolean), origin: draftOrigin, platform: draftPlatform.trim() || null, publishedAt: draftPublishedAt.trim() || null }, 'PATCH')
       const updated = await tbApi('/library/' + encodeURIComponent(targetId))
       if (updated && detailSeqRef.current === seq) setDetail(updated)
       setNotice(t('library.saved')); setReload((x) => x + 1)
@@ -3008,7 +3689,7 @@ function LibraryPage(props) {
   const tagOptions = state.stats?.tags || []
   const cards = view === 'cards'
     ? React.createElement('div', { className: 'tb-lib-cards' }, items.map((m) => React.createElement('button', { className: 'tb-card tb-lib-card', key: m.id, onClick: () => openDetail(m) },
-        React.createElement('div', { className: 'tb-item-head' }, React.createElement('span', { className: 'tb-badge' }, t('library.type.' + m.type)), React.createElement('strong', { className: 'tb-item-title' }, m.title)),
+        React.createElement('div', { className: 'tb-item-head' }, React.createElement('span', { className: 'tb-badge' }, t('library.type.' + m.type)), React.createElement('span', { className: 'tb-chip', 'data-origin': m.origin || 'general' }, t('library.origin.' + (m.origin || 'general'))), React.createElement('strong', { className: 'tb-item-title' }, m.title)),
         m.note ? React.createElement('div', { className: 'tb-item-summary' }, m.note) : null,
         React.createElement('div', { className: 'tb-item-meta' }, ...(m.tags || []).map((x) => React.createElement('span', { className: 'tb-lib-tag', key: x }, x)),
           m.duplicateCount > 0 ? React.createElement('span', { className: 'tb-chip', 'data-dup': 'true' }, formatText(t('library.duplicate'), { n: m.duplicateCount })) : null),
@@ -3017,6 +3698,7 @@ function LibraryPage(props) {
         React.createElement('input', { type: 'checkbox', 'aria-label': t('library.detail') + ': ' + (m.title || m.id), checked: selected.includes(m.id), onChange: () => toggle(m.id) }),
         React.createElement('button', { className: 'tb-btn', onClick: () => openDetail(m) }, m.title),
         React.createElement('span', null, t('library.type.' + m.type)),
+        React.createElement('span', { className: 'tb-chip', 'data-origin': m.origin || 'general' }, t('library.origin.' + (m.origin || 'general'))),
         m.duplicateCount > 0 ? React.createElement('span', { className: 'tb-chip', 'data-dup': 'true' }, formatText(t('library.duplicate'), { n: m.duplicateCount })) : null,
         React.createElement('span', { className: 'tb-muted' }, m.created_at || ''),
       )))
@@ -3029,6 +3711,7 @@ function LibraryPage(props) {
       React.createElement('select', { className: 'tb-select', 'aria-label': t('library.allTypes'), value: type, onChange: (e) => setType(e.target.value) }, React.createElement('option', { value: '' }, t('library.allTypes')), ['text', 'link', 'file'].map((x) => React.createElement('option', { key: x, value: x }, t('library.type.' + x)))),
       React.createElement('select', { className: 'tb-select', 'aria-label': t('library.allTags'), value: tag, onChange: (e) => setTag(e.target.value) }, React.createElement('option', { value: '' }, t('library.allTags')), tagOptions.map((x) => React.createElement('option', { key: x.name || x, value: x.name || x }, x.name || x))),
       React.createElement('select', { className: 'tb-select', 'aria-label': t('library.allPlatforms'), value: platform, onChange: (e) => setPlatform(e.target.value) }, React.createElement('option', { value: '' }, t('library.allPlatforms')), LIBRARY_PLATFORMS.map((x) => React.createElement('option', { key: x, value: x }, x))),
+      React.createElement('select', { className: 'tb-select', 'aria-label': t('library.originFilter'), value: origin, onChange: (e) => setOrigin(e.target.value), 'data-origin-filter': 'true' }, React.createElement('option', { value: '' }, t('library.originFilter')), ['general', 'own_article'].map((x) => React.createElement('option', { key: x, value: x }, t('library.origin.' + x)))),
       React.createElement('input', { className: 'tb-input', type: 'date', title: t('library.dateFrom'), 'aria-label': t('library.dateFrom'), value: dateFrom, onChange: (e) => setDateFrom(e.target.value) }),
       React.createElement('input', { className: 'tb-input', type: 'date', title: t('library.dateTo'), 'aria-label': t('library.dateTo'), value: dateTo, onChange: (e) => setDateTo(e.target.value) }),
       React.createElement('select', { className: 'tb-select', 'aria-label': t('library.sort'), value: sort, onChange: (e) => setSort(e.target.value) }, ['created', 'updated', 'title', 'oldest'].map((x) => React.createElement('option', { key: x, value: x }, t('library.sort.' + x)))),
@@ -3050,6 +3733,9 @@ function LibraryPage(props) {
     showCreate ? React.createElement('div', { className: 'tb-lib-form' },
       React.createElement('input', { className: 'tb-input', 'aria-label': t('library.titleField'), placeholder: t('library.titleField'), value: form.title, onChange: (e) => setForm({ ...form, title: e.target.value }) }),
       React.createElement('input', { className: 'tb-input', 'aria-label': t('library.tagsField'), placeholder: t('library.tagsField'), value: form.tags, onChange: (e) => setForm({ ...form, tags: e.target.value }) }),
+      React.createElement('select', { className: 'tb-select', 'aria-label': t('library.originField'), value: form.origin, onChange: (e) => setForm({ ...form, origin: e.target.value }) }, ['general', 'own_article'].map((x) => React.createElement('option', { key: x, value: x }, t('library.origin.' + x)))),
+      React.createElement('input', { className: 'tb-input', 'aria-label': t('library.platformField'), placeholder: t('library.platformField'), value: form.platform, onChange: (e) => setForm({ ...form, platform: e.target.value }) }),
+      React.createElement('input', { className: 'tb-input', 'aria-label': t('library.publishedAtField'), placeholder: t('library.publishedAtField'), value: form.publishedAt, onChange: (e) => setForm({ ...form, publishedAt: e.target.value }) }),
       React.createElement('textarea', { 'aria-label': t('library.textField'), placeholder: t('library.textField'), value: form.text, onChange: (e) => setForm({ ...form, text: e.target.value }) }),
       React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: createText }, t('library.save')),
     ) : null,
@@ -3059,6 +3745,8 @@ function LibraryPage(props) {
       React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => bulkAction('tag') }, t('library.bulkTag')),
       React.createElement('select', { className: 'tb-select', 'aria-label': t('library.bulkType'), value: bulkTypeDraft, onChange: (e) => setBulkTypeDraft(e.target.value) }, ['text', 'link', 'file'].map((x) => React.createElement('option', { key: x, value: x }, t('library.type.' + x)))),
       React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => bulkAction('setType') }, t('library.bulkType')),
+      React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy || !selected.length, onClick: () => bulkAction('setOrigin', { origin: 'own_article' }) }, t('library.bulkOwn')),
+      React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy || !selected.length, onClick: () => bulkAction('setOrigin', { origin: 'general' }) }, t('library.bulkGeneral')),
       React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => bulkAction('delete') }, t('library.bulkDelete')),
       React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setSelected([]) }, t('library.cancel')),
     ) : null,
@@ -3101,6 +3789,9 @@ function LibraryPage(props) {
           React.createElement('select', { className: 'tb-select', 'aria-label': t('library.typeField'), value: draftType, disabled: busy || detailLoading, onChange: (e) => setDraftType(e.target.value) }, ['text', 'link', 'file'].map((x) => React.createElement('option', { key: x, value: x }, t('library.type.' + x)))),
           React.createElement('input', { className: 'tb-input', 'aria-label': t('library.note'), placeholder: t('library.note'), value: draftNote, disabled: busy || detailLoading, onChange: (e) => setDraftNote(e.target.value) }),
           React.createElement('input', { className: 'tb-input', 'aria-label': t('library.tagsField'), placeholder: t('library.tagsField'), value: draftTags, disabled: busy || detailLoading, onChange: (e) => setDraftTags(e.target.value) }),
+          React.createElement('select', { className: 'tb-select', 'aria-label': t('library.originField'), value: draftOrigin, disabled: busy || detailLoading, onChange: (e) => setDraftOrigin(e.target.value) }, ['general', 'own_article'].map((x) => React.createElement('option', { key: x, value: x }, t('library.origin.' + x)))),
+          React.createElement('input', { className: 'tb-input', 'aria-label': t('library.platformField'), placeholder: t('library.platformField'), value: draftPlatform, disabled: busy || detailLoading, onChange: (e) => setDraftPlatform(e.target.value) }),
+          React.createElement('input', { className: 'tb-input', 'aria-label': t('library.publishedAtField'), placeholder: t('library.publishedAtField'), value: draftPublishedAt, disabled: busy || detailLoading, onChange: (e) => setDraftPublishedAt(e.target.value) }),
           React.createElement('button', { className: 'tb-btn', disabled: busy || detailLoading, onClick: saveDetail }, t('library.save')),
           React.createElement('button', { className: 'tb-btn', disabled: busy, onClick: () => setDetailDeleteOpen(true) }, t('library.delete')),
           React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy || detailLoading, onClick: () => { if (detailUploadRef.current) detailUploadRef.current.click() } }, t('library.uploadDetail')),
@@ -3117,137 +3808,7 @@ function LibraryPage(props) {
   )
 }
 
-function TopicsInspirationPanel(props) {
-  const { t, refreshKey, onUseDraft } = props
-  const [open, setOpen] = React.useState(false)
-  const [data, setData] = React.useState({ loading: false, error: null, suggestions: [], profile: null })
-  const [ruleDraft, setRuleDraft] = React.useState({ facet: 'keyword', value: '', stance: 'hide', scope: '*' })
-  const [busy, setBusy] = React.useState(false)
-  const [savedMap, setSavedMap] = React.useState({})
-  const [notice, setNotice] = React.useState(null)
-  const [actError, setActError] = React.useState(null)
-  const [tick, setTick] = React.useState(0)
-
-  React.useEffect(() => {
-    if (!open) return
-    let alive = true
-    setData((s) => ({ ...s, loading: true, error: null }))
-    Promise.all([
-      tbApi('/signals/suggestions?windowHours=72&limit=10'),
-      tbApi('/signals/profile'),
-    ]).then(([sRes, pRes]) => {
-      if (alive) setData({ loading: false, error: null, suggestions: sRes?.items || [], profile: pRes || null })
-    }).catch((e) => { if (alive) setData((s) => ({ ...s, loading: false, error: e })) })
-    return () => { alive = false }
-  }, [open, refreshKey, tick])
-
-  async function favoriteSuggestion(item) {
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      await tbApi('/materials/favorite', { method: 'POST', body: { itemId: item.itemId } })
-      setSavedMap((m) => ({ ...m, [item.itemId]: true }))
-      setNotice('已收藏到素材库并记录偏好')
-      setTick((x) => x + 1)
-    } catch (e) { setActError(e) } finally { setBusy(false) }
-  }
-
-  async function dismiss(item) {
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      await tbApi('/signals/feedback', {
-        method: 'POST',
-        body: { dedupeKey: 'dismiss:' + item.itemId, itemId: item.itemId, action: 'dismiss' },
-      })
-      setNotice('已记录“不感兴趣”，后续推荐会降低类似方向权重')
-      setTick((x) => x + 1)
-    } catch (e) { setActError(e) } finally { setBusy(false) }
-  }
-
-  async function addRule(e) {
-    if (e && e.preventDefault) e.preventDefault()
-    if (!ruleDraft.value.trim()) { setActError(new Error('请输入规则值')); return }
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      await tbApi('/signals/rules', {
-        method: 'POST',
-        body: { facet: ruleDraft.facet, value: ruleDraft.value.trim(), stance: ruleDraft.stance, scope: ruleDraft.scope.trim() || '*' },
-      })
-      setRuleDraft((d) => ({ ...d, value: '' }))
-      setNotice('已保存偏好规则（硬屏蔽规则优先级高于加权规则）')
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  async function removeRule(id) {
-    setBusy(true); setActError(null)
-    try {
-      await tbApi('/signals/rules/' + encodeURIComponent(id), { method: 'DELETE' })
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  async function clearFeedback() {
-    setBusy(true); setActError(null); setNotice(null)
-    try {
-      const res = await tbApi('/signals/feedback', { method: 'DELETE' })
-      setNotice('已清空历史行为反馈（共 ' + (res?.deleted ?? 0) + ' 条）')
-      setTick((x) => x + 1)
-    } catch (err) { setActError(err) } finally { setBusy(false) }
-  }
-
-  const rules = data.profile?.rules || []
-  return React.createElement('div', { className: 'tb-card', 'data-topicbar-inspiration': 'true' },
-    React.createElement('div', { className: 'tb-toolbar' },
-      React.createElement('strong', null, '灵感参考（附带 · 基于你的偏好与真实信号，不自动建卡）'),
-      React.createElement('button', { className: 'tb-btn', type: 'button', 'aria-expanded': open, onClick: () => setOpen((x) => !x) }, open ? '收起' : '展开灵感参考'),
-    ),
-    open ? React.createElement('div', null,
-      actError ? React.createElement('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, actError)) : null,
-      notice ? React.createElement('div', { className: 'tb-notice tb-ok', role: 'status' }, notice) : null,
-      data.loading ? React.createElement('div', { className: 'tb-muted' }, t('topics.loading'))
-        : data.error ? React.createElement('div', { className: 'tb-error', role: 'alert' }, tbErrorText(t, data.error))
-          : !data.suggestions.length ? React.createElement('div', { className: 'tb-muted' }, '当前暂无推荐灵感，刷新热榜或添加订阅后会自动浮现。')
-            : React.createElement('div', { className: 'tb-list', style: { marginTop: '8px' } }, data.suggestions.map((s) =>
-              React.createElement('div', { className: 'tb-card', key: s.clusterKey },
-                React.createElement('div', { className: 'tb-item-head' },
-                  React.createElement('span', { className: 'tb-badge' }, s.platformCount + ' 平台'),
-                  React.createElement('a', { className: 'tb-item-title', href: s.url, target: '_blank', rel: 'noreferrer' }, s.title),
-                ),
-                React.createElement('div', { className: 'tb-item-meta' },
-                  ...(s.reasons || []).map((r, idx) => React.createElement('span', { className: 'tb-lib-tag', key: idx }, r))),
-                React.createElement('div', { className: 'tb-result-actions' },
-                  React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => onUseDraft(s) }, '填入草稿'),
-                  React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy || savedMap[s.itemId], onClick: () => favoriteSuggestion(s) }, savedMap[s.itemId] ? '已收藏' : '收藏'),
-                  React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => dismiss(s) }, '不感兴趣'),
-                ),
-              ))),
-      React.createElement('form', { className: 'tb-toolbar', style: { marginTop: '10px' }, onSubmit: addRule },
-        React.createElement('span', { className: 'tb-muted' }, '偏好规则：'),
-        React.createElement('select', { className: 'tb-select', value: ruleDraft.facet, onChange: (e) => setRuleDraft((d) => ({ ...d, facet: e.target.value })) },
-          React.createElement('option', { value: 'keyword' }, '关键词'),
-          React.createElement('option', { value: 'author' }, '作者'),
-          React.createElement('option', { value: 'tag' }, '标签'),
-          React.createElement('option', { value: 'platform' }, '平台'),
-        ),
-        React.createElement('input', { className: 'tb-input', placeholder: '值（如：广告 / bilibili）', value: ruleDraft.value, onChange: (e) => setRuleDraft((d) => ({ ...d, value: e.target.value })) }),
-        React.createElement('select', { className: 'tb-select', value: ruleDraft.stance, onChange: (e) => setRuleDraft((d) => ({ ...d, stance: e.target.value })) },
-          React.createElement('option', { value: 'hide' }, '硬屏蔽（hide）'),
-          React.createElement('option', { value: 'demote' }, '降权（demote）'),
-          React.createElement('option', { value: 'boost' }, '关注加权（boost）'),
-        ),
-        React.createElement('input', { className: 'tb-input', style: { maxWidth: '100px' }, placeholder: '作用域（*）', value: ruleDraft.scope, onChange: (e) => setRuleDraft((d) => ({ ...d, scope: e.target.value })) }),
-        React.createElement('button', { className: 'tb-btn', type: 'submit', disabled: busy }, '保存规则'),
-        React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: clearFeedback }, '清空行为反馈'),
-      ),
-      rules.length ? React.createElement('div', { className: 'tb-item-meta', style: { marginTop: '6px' } },
-        rules.map((r) => React.createElement('span', { className: 'tb-chip', key: r.id },
-          r.stance + ' ' + r.facet + ':' + r.value + (r.scope !== '*' ? '@' + r.scope : '') + ' ',
-          React.createElement('button', { type: 'button', className: 'tb-btn', style: { padding: '0 4px' }, 'aria-label': '删除规则', onClick: () => removeRule(r.id) }, '×')))) : null,
-    ) : null,
-  )
-}
-
-function TopicsPage(props) {
+function TopicsBoardPanel(props) {
   const { t, refreshKey } = props
   const STATUSES = ['idea', 'researching', 'ready', 'used', 'archived']
   const [state, setState] = React.useState({ loading: true, error: null, data: null, stats: null })
@@ -3262,6 +3823,9 @@ function TopicsPage(props) {
   const [actError, setActError] = React.useState(null)
   const [notice, setNotice] = React.useState(null)
   const titleRef = React.useRef(null)
+  const [explainMap, setExplainMap] = React.useState({})
+  const [explainOpen, setExplainOpen] = React.useState(null)
+  const [confirmDel, setConfirmDel] = React.useState(null)
 
   React.useEffect(() => {
     let alive = true
@@ -3330,6 +3894,34 @@ function TopicsPage(props) {
     try { await postJson('/topicbar/api/topics/' + encodeURIComponent(topic.id), { status }, 'PATCH'); setNotice(t('topics.moved')); setReload((x) => x + 1) }
     catch (e) { setActError(e) } finally { setBusy(false) }
   }
+  async function deleteTopic(topic) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/topics/' + encodeURIComponent(topic.id), { method: 'DELETE' })
+      setConfirmDel(null); setNotice(t('topics.board.deleted')); setReload((x) => x + 1)
+    } catch (e) { setActError(e) } finally { setBusy(false) }
+  }
+  async function rescore(topic) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      const body = topic ? { id: topic.id } : {}
+      const data = await tbApi('/topics/rescore', { method: 'POST', body })
+      setNotice(formatText(t('topics.board.recalcDone'), { n: data?.updated ?? data?.rescored ?? data?.count ?? 0 }))
+      setReload((x) => x + 1)
+    } catch (e) { setActError(new Error(t('topics.board.recalcError') + ' ' + tbErrorText(t, e))) } finally { setBusy(false) }
+  }
+  async function toggleExplain(topic) {
+    if (explainOpen === topic.id) { setExplainOpen(null); return }
+    setExplainOpen(topic.id)
+    if (explainMap[topic.id]) return
+    setActError(null)
+    try {
+      const data = await tbApi('/topics/' + encodeURIComponent(topic.id) + '/explain')
+      setExplainMap((m) => ({ ...m, [topic.id]: data || null }))
+    } catch (e) {
+      setExplainMap((m) => ({ ...m, [topic.id]: { error: e } }))
+    }
+  }
 
   function toggleTopic(topic) {
     if (expanded === topic.id) { setExpanded(null); return }
@@ -3376,9 +3968,7 @@ function TopicsPage(props) {
 
   const items = state.data?.items || []
   const stat = state.stats
-  return React.createElement('div', { 'data-topicbar-page': 'topics' },
-    React.createElement('h2', { className: 'tb-page-title' }, t('topics.title')),
-    React.createElement('div', { className: 'tb-muted' }, t('topics.subtitle')),
+  return React.createElement('div', { 'data-topicbar-panel': 'board' },
     React.createElement('div', { className: 'tb-toolbar' },
       React.createElement('select', { className: 'tb-select', 'aria-label': t('topics.allPlatforms'), value: filters.platform, onChange: (e) => setFilters({ ...filters, platform: e.target.value }) }, React.createElement('option', { value: '' }, t('topics.allPlatforms')), platformOptions.map((x) => React.createElement('option', { key: x, value: x }, x))),
       React.createElement('select', { className: 'tb-select', 'aria-label': t('topics.allTags'), value: filters.tag, onChange: (e) => setFilters({ ...filters, tag: e.target.value }) }, React.createElement('option', { value: '' }, t('topics.allTags')), tagOptions.map((x) => React.createElement('option', { key: x, value: x }, x))),
@@ -3387,24 +3977,8 @@ function TopicsPage(props) {
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/topics/export?format=json' }, t('topics.exportJson')),
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/topics/export?format=md' }, t('topics.exportMarkdown')),
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/topics/export?format=zip' }, t('topics.exportZip')),
+      React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => rescore(null) }, t('topics.board.recalcAll')),
     ),
-    React.createElement(TopicsInspirationPanel, {
-      t,
-      refreshKey: refreshKey + reload,
-      onUseDraft: (s) => {
-        setForm((cur) => {
-          const hasDraft = Boolean(cur.title.trim())
-          return {
-            ...cur,
-            title: hasDraft ? cur.title : (s.title || ''),
-            quote: cur.quote || (s.title || ''),
-            evidenceItem: { itemId: s.itemId, title: s.title || s.itemId },
-          }
-        })
-        setNotice('已填入灵感证据草稿（未覆盖已有标题，请确认角度后点击「新建选题」保存）')
-        if (titleRef.current) titleRef.current.focus()
-      },
-    }),
     React.createElement('div', { className: 'tb-card' },
       React.createElement('div', { className: 'tb-muted' }, t('topics.new')),
       form.evidenceItem ? React.createElement('div', { className: 'tb-toolbar' },
@@ -3439,9 +4013,25 @@ function TopicsPage(props) {
             React.createElement('div', { className: 'tb-topic-title' }, topic.title),
             React.createElement('div', { className: 'tb-topic-meta' }, t('topics.score') + ': ' + (topic.score?.total ?? topic.score?.score ?? '-') + ' · ' + formatText(t('topics.evidenceCount'), { n: topic.evidence?.length || 0 })),
             topic.score ? React.createElement('div', { className: 'tb-topic-meta' }, ['relevance', 'freshness', 'heat', 'competition'].map((k) => t('topics.dim.' + k) + ' ' + (topic.score[k] ?? '-')).join(' · ')) : null,
+            (topic.origin && topic.origin !== 'general') || topic.usedAt || (topic.domains || []).length || topic.scoreVersion ? React.createElement('div', { className: 'tb-chip-row' },
+              topic.origin && topic.origin !== 'general' ? React.createElement('span', { className: 'tb-chip' }, t('topics.board.origin') + ': ' + t('library.origin.' + topic.origin)) : null,
+              topic.usedAt ? React.createElement('span', { className: 'tb-chip' }, t('topics.board.usedAt') + ': ' + tbFormatDate(topic.usedAt)) : null,
+              (topic.domains || []).map((d) => React.createElement('span', { className: 'tb-chip', key: d.id || d.name }, t('topics.board.domainSource.' + d.source) + ': ' + (d.name || d.id))),
+              topic.scoreVersion != null ? React.createElement('span', { className: 'tb-chip tb-muted' }, t('topics.board.version') + ' ' + topic.scoreVersion) : null,
+            ) : null,
+            (topic.reasons || []).length ? React.createElement('div', { className: 'tb-chip-row' }, (topic.reasons || []).map((r, i) => React.createElement('span', { className: 'tb-chip', key: (r?.type || 'r') + i }, (r?.type ? r.type + ': ' : '') + (r?.text || '')))) : null,
+            topic.brief ? React.createElement('div', { className: 'tb-topic-meta' }, t('topics.board.briefSnapshot') + ': ' + [topic.brief.format || 'brief', topic.brief.length ? topic.brief.length + ' 字' : null, topic.brief.nextStep || null, topic.brief.platform || null].filter(Boolean).join(' · ')) : null,
             React.createElement('div', null,
               React.createElement('select', { className: 'tb-select', 'aria-label': t('topics.status'), value: topic.status, disabled: busy, onChange: (e) => move(topic, e.target.value) }, STATUSES.map((s) => React.createElement('option', { key: s, value: s }, t('topics.status.' + s)))),
               React.createElement('button', { className: 'tb-btn', type: 'button', 'aria-expanded': expanded === topic.id, onClick: () => toggleTopic(topic) }, t('topics.evidence')),
+              React.createElement('button', { className: 'tb-btn', type: 'button', 'aria-expanded': explainOpen === topic.id, onClick: () => toggleExplain(topic) }, explainOpen === topic.id ? t('topics.board.hideExplain') : t('topics.board.explain')),
+              React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => rescore(topic) }, t('topics.board.recalc')),
+              confirmDel === topic.id
+                ? React.createElement('span', { className: 'tb-result-actions' },
+                  React.createElement('span', { className: 'tb-muted' }, t('topics.board.deleteConfirm')),
+                  React.createElement('button', { className: 'tb-btn tb-btn-danger', type: 'button', disabled: busy, onClick: () => deleteTopic(topic) }, t('topics.board.delete')),
+                  React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setConfirmDel(null) }, t('common.cancel')))
+                : React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => setConfirmDel(topic.id) }, t('topics.board.delete')),
             ),
             expanded === topic.id ? React.createElement('div', null,
               (topic.evidence || []).length ? topic.evidence.map((ev) => React.createElement('div', { className: 'tb-topic-evidence', key: ev.id || (ev.quote || '').slice(0, 20) }, (ev.title || ev.quote || t('topics.noEvidence')) + (ev.quote && ev.title ? ' · ' + ev.quote : ''))) : React.createElement('div', { className: 'tb-muted' }, t('topics.noEvidence')),
@@ -3461,6 +4051,24 @@ function TopicsPage(props) {
                 React.createElement('button', { className: 'tb-btn', disabled: busy, onClick: () => saveTopic(topic) }, t('topics.save')),
               ),
             ) : null,
+            explainOpen === topic.id ? React.createElement('div', { className: 'tb-card tb-explain' },
+              !explainMap[topic.id] ? React.createElement('div', { className: 'tb-muted' }, t('topics.board.explainLoading'))
+                : explainMap[topic.id].error ? React.createElement('div', { className: 'tb-error', role: 'alert' }, t('topics.board.explainError') + ' ' + tbErrorText(t, explainMap[topic.id].error))
+                : (() => {
+                  const ex = explainMap[topic.id] || {}
+                  const stored = ex.stored || ex.score || null
+                  const fresh = ex.fresh || null
+                  const stale = Boolean(ex.stale) || (stored && fresh && Number(stored.total ?? stored.score) !== Number(fresh.total ?? fresh.score))
+                  return React.createElement('div', null,
+                    React.createElement('div', { className: 'tb-topic-meta' },
+                      t('topics.board.stored') + ': ' + (stored ? (stored.total ?? stored.score ?? '-') : '-') + ' · ' +
+                      t('topics.board.fresh') + ': ' + (fresh ? (fresh.total ?? fresh.score ?? '-') : '-') + ' · ' +
+                      (stale ? t('topics.board.stale') : (ex.version != null ? t('topics.board.version') + ' ' + ex.version : ''))),
+                    fresh ? React.createElement('div', { className: 'tb-topic-meta' }, ['relevance', 'freshness', 'heat', 'competition'].map((k) => t('topics.dim.' + k) + ' ' + (fresh[k] ?? stored?.[k] ?? '-')).join(' · ')) : null,
+                    (ex.reasons || stored?.reasons || []).length ? React.createElement('div', { className: 'tb-topic-meta' }, t('topics.board.reasons') + ': ' + (ex.reasons || stored?.reasons || []).map((r) => (r?.type ? r.type + ': ' : '') + (r?.text || '')).join('；')) : null,
+                    ex.briefSnapshot || ex.brief ? React.createElement('div', { className: 'tb-topic-meta' }, t('topics.board.briefSnapshot') + ': ' + JSON.stringify(ex.briefSnapshot || ex.brief)) : null,
+                  )
+                })()) : null,
           )),
         )))),
   )
@@ -3468,8 +4076,9 @@ function TopicsPage(props) {
 
 function SettingsPage(props) {
   const { t, refreshKey } = props
-  const [state, setState] = React.useState({ loading: true, error: null, settings: null, diag: null, backups: null, accounts: null, events: null })
+  const [state, setState] = React.useState({ loading: true, error: null, settings: null, diag: null, backups: null, accounts: null, events: null, caps: null })
   const [draft, setDraft] = React.useState({ rateLimitProfile: 'standard', autoSync: false, disabledSources: [] })
+  const [budgetInput, setBudgetInput] = React.useState('')
   const [notice, setNotice] = React.useState('')
   const [busy, setBusy] = React.useState(false)
   const fileRef = React.useRef(null)
@@ -3478,14 +4087,15 @@ function SettingsPage(props) {
   const now = useTbNow(true)
 
   const loadAll = React.useCallback(async (signal) => {
-    const [settings, diag, backups, accounts, events] = await Promise.all([
+    const [settings, diag, backups, accounts, events, caps] = await Promise.all([
       tbApi('/settings', { signal }),
       tbApi('/diagnostics', { signal }),
       tbApi('/backups', { signal }).catch(() => null),
       tbApi('/accounts?role=my', { signal }).catch(() => ({ items: [] })),
       tbApi('/events?limit=20', { signal }).catch(() => ({ items: [] })),
+      tbApi('/capabilities', { signal }).catch(() => null),
     ])
-    return { settings, diag, backups, accounts, events }
+    return { settings, diag, backups, accounts, events, caps }
   }, [])
 
   React.useEffect(() => {
@@ -3500,6 +4110,7 @@ function SettingsPage(props) {
         autoSync: Boolean(d.settings.autoSync),
         disabledSources: Array.isArray(d.settings.disabledSources) ? d.settings.disabledSources : [],
       })
+      setBudgetInput(String((d.settings.domainSearch && d.settings.domainSearch.dailyBudget) ?? 60))
     }).catch((e) => { if (live && e?.name !== 'AbortError') setState((s) => ({ ...s, loading: false, error: e })) })
     return () => {
       live = false
@@ -3527,6 +4138,7 @@ function SettingsPage(props) {
         autoSync: Boolean(d.settings.autoSync),
         disabledSources: Array.isArray(d.settings.disabledSources) ? d.settings.disabledSources : [],
       })
+      setBudgetInput(String((d.settings.domainSearch && d.settings.domainSearch.dailyBudget) ?? 60))
       setNotice(silent ? '' : (message || t('settings.saved')))
     } catch (e) {
       if (e?.name === 'AbortError' || controller.signal.aborted || !mountedRef.current) return
@@ -3554,6 +4166,13 @@ function SettingsPage(props) {
       signal,
       body: { rateLimitProfile: draft.rateLimitProfile, autoSync: draft.autoSync, disabledSources: draft.disabledSources },
     })
+    return t('settings.saved')
+  })
+  const saveBudget = () => run(async (signal) => {
+    const raw = String(budgetInput).trim()
+    const n = Number(raw)
+    if (!/^\d+$/.test(raw) || !Number.isInteger(n) || n < 1 || n > 200) throw Object.assign(new Error(t('settings.domainBudgetInvalid')), { code: 'INVALID_INPUT' })
+    await tbApi('/settings', { method: 'PUT', signal, body: { domainSearch: { dailyBudget: n } } })
     return t('settings.saved')
   })
   const cleanCache = () => {
@@ -3656,6 +4275,44 @@ function SettingsPage(props) {
   const cooldowns = (d && d.cooldowns) || []
   const logFiles = (d && d.logs && d.logs.files) || []
   const busyAttr = busy || state.loading
+  const caps = state.caps || null
+  const capSources = caps && Array.isArray(caps.sources) ? caps.sources : []
+  const capGroups = []
+  const capGroupIndex = new Map()
+  for (const s of capSources) {
+    const key = s.platform || 'other'
+    if (!capGroupIndex.has(key)) { capGroupIndex.set(key, capGroups.length); capGroups.push({ platform: key, rows: [] }) }
+    capGroups[capGroupIndex.get(key)].rows.push(s)
+  }
+  const capStatusLabels = ['ok', 'disabled', 'degraded', 'cooling', 'error']
+  const renderCapSource = (s) => {
+    const sid = s.sourceId || s.id || s.name
+    const health = s.health || {}
+    const rawStatus = s.status || (s.enabled === false ? 'disabled' : (health.errorCount > 0 ? 'degraded' : 'ok'))
+    const status = capStatusLabels.includes(rawStatus) ? rawStatus : 'ok'
+    const kind = s.kind || 'hot'
+    const capKeys = s.capabilities && typeof s.capabilities === 'object' ? Object.keys(s.capabilities) : []
+    const togglable = (s.enabled !== null && s.enabled !== undefined) || kind === 'hot' || kind === 'search' || kind === 'read'
+    return React.createElement('div', { key: sid, className: 'tb-settings-source', 'data-source-id': sid },
+      togglable
+        ? React.createElement('input', { type: 'checkbox', 'aria-label': s.name || sid, checked: !disabled.includes(sid), disabled: busyAttr, onChange: () => toggleSource(sid) })
+        : React.createElement('span', { className: 'tb-chip' }, t('settings.capabilities.kind.' + kind)),
+      React.createElement('span', { className: 'tb-settings-grow' },
+        React.createElement('strong', null, s.name || sid),
+        React.createElement('span', { className: 'tb-muted' }, ' · ' + String(s.platform || '') + ' · ' + t('settings.capabilities.kind.' + kind) + (s.rateProfile ? ' · ' + s.rateProfile : '') + (s.auth ? ' · ' + t('settings.capabilities.auth.' + s.auth) : '')),
+        React.createElement('span', { className: 'tb-muted', 'data-source-health': status }, ' · ' + t('settings.capabilities.status.' + status)),
+        health.errorCount > 0 ? React.createElement('span', { className: 'tb-muted' }, ' · ' + t('settings.capabilities.errCount', { n: health.errorCount })) : null,
+        health.errorCode ? React.createElement('span', { className: 'tb-muted' }, ' (' + health.errorCode + ')') : null,
+        health.lastErrorAt ? React.createElement('span', { className: 'tb-muted' }, ' · ' + t('settings.capabilities.lastError', { time: tbFormatDate(health.lastErrorAt) })) : null,
+        health.coolingUntil ? React.createElement('span', { className: 'tb-muted' }, ' · ' + t('settings.capabilities.coolingUntil', { time: tbFormatDate(health.coolingUntil) })) : null,
+      ),
+      capKeys.length ? React.createElement('span', { className: 'tb-chip-row' }, capKeys.map((k) => {
+        const v = s.capabilities[k]
+        const text = t('settings.capabilities.cap.' + k) + ':' + (typeof v === 'boolean' ? (v ? t('settings.capabilities.yes') : t('settings.capabilities.no')) : String(v ?? '—'))
+        return React.createElement('span', { key: k, className: 'tb-chip', 'data-cap': k }, text)
+      })) : null,
+    )
+  }
 
   return React.createElement('div', { 'data-topicbar-page': 'settings' },
     React.createElement('div', { className: 'tb-toolbar' },
@@ -3719,14 +4376,39 @@ function SettingsPage(props) {
             ),
           ),
         ),
-        React.createElement('div', { className: 'tb-section-title' }, t('settings.sources')),
+        React.createElement('div', { className: 'tb-section-title' }, t('settings.capabilities.title')),
         React.createElement('div', { className: 'tb-muted' }, t('settings.sourcesHint')),
-        React.createElement('div', { className: 'tb-settings-source-list' },
-          sources.map((s) => React.createElement('label', { key: s.id, className: 'tb-settings-source' },
-            React.createElement('input', { type: 'checkbox', checked: !disabled.includes(s.id), onChange: () => toggleSource(s.id) }),
-            React.createElement('span', null, s.name + (s.errorCount > 0 ? ' · !' + s.errorCount : '')),
-            React.createElement('em', null, s.platform),
-          )),
+        caps ? (
+          capGroups.length ? React.createElement('div', { className: 'tb-settings-source-list', 'data-capabilities': 'true' },
+            capGroups.map((g) => React.createElement('div', { key: g.platform, className: 'tb-cap-group' },
+              React.createElement('div', { className: 'tb-muted' }, g.platform),
+              g.rows.map(renderCapSource),
+            )),
+          ) : React.createElement('div', { className: 'tb-muted' }, t('settings.capabilities.empty'))
+        ) : React.createElement('div', { className: 'tb-muted' }, state.loading ? t('settings.capabilities.loading') : t('settings.capabilities.error')),
+        caps && Array.isArray(caps.platforms) && caps.platforms.length ? React.createElement('div', null,
+          React.createElement('div', { className: 'tb-section-title' }, t('settings.capabilities.platforms')),
+          React.createElement('div', { className: 'tb-run-table-wrap' },
+            React.createElement('table', { className: 'tb-run-table', 'data-capability-matrix': 'true' },
+              React.createElement('thead', null, React.createElement('tr', null,
+                React.createElement('th', null, t('settings.capabilities.platform')),
+                ['hot', 'search', 'read', 'account', 'benchmark'].map((k) => React.createElement('th', { key: k }, t('settings.capabilities.cap.' + k))),
+              )),
+              React.createElement('tbody', null, caps.platforms.map((p) => React.createElement('tr', { key: p.platform || p.id },
+                React.createElement('td', null, p.name || p.platform || p.id),
+                ['hot', 'search', 'read', 'account', 'benchmark'].map((k) => {
+                  const has = p[k] !== undefined ? Boolean(p[k]) : (Array.isArray(p.kinds) && p.kinds.includes(k))
+                  return React.createElement('td', { key: k, 'data-kind': k }, has ? t('settings.capabilities.yes') : t('settings.capabilities.no'))
+                }),
+              ))),
+            ),
+          ),
+        ) : null,
+        React.createElement('div', { className: 'tb-section-title' }, t('settings.domainBudget')),
+        React.createElement('div', { className: 'tb-muted' }, t('settings.domainBudgetHint')),
+        React.createElement('div', { className: 'tb-settings-actions' },
+          React.createElement('input', { className: 'tb-input', type: 'number', min: '1', max: '200', step: '1', 'aria-label': t('settings.domainBudget'), value: budgetInput, disabled: busyAttr, onChange: (e) => setBudgetInput(e.target.value) }),
+          React.createElement('button', { type: 'button', className: 'tb-btn', disabled: busyAttr, onClick: saveBudget }, t('settings.domainBudgetSave')),
         ),
         React.createElement('div', { className: 'tb-settings-actions' },
           React.createElement('button', { type: 'button', className: 'tb-btn', disabled: busyAttr, onClick: save }, t('settings.save')),
@@ -3825,6 +4507,1759 @@ function SettingsPage(props) {
   )
 }
 
+
+// ===== v7 discover panel =====
+// ---- v7 发现：领域 / 热榜 / 搜索 / 信号 ----
+function tbEl(type, props) {
+  const children = Array.prototype.slice.call(arguments, 2)
+  if (children.length === 0) return React.createElement(type, props)
+  if (children.length === 1) return React.createElement(type, props, children[0])
+  return React.createElement(type, props, ...children)
+}
+
+function tbMarkDomainHit(domainId, itemId, state, note) {
+  const body = { domainId, itemId, state }
+  if (note !== undefined && note !== null) body.note = note
+  return tbApi('/domains/hits', { method: 'POST', body }).catch((err) => {
+    const fallbackCodes = ['NOT_FOUND', 'METHOD_NOT_ALLOWED', 'HTTP_404', 'HTTP_405', 'HTTP_400']
+    if (err && err.code && !fallbackCodes.includes(err.code)) throw err
+    const legacy = { subscriptionId: domainId, itemId, state }
+    if (note !== undefined && note !== null) legacy.note = note
+    return tbApi('/subscriptions/hits', { method: 'POST', body: legacy })
+  })
+}
+
+function tbDomainStatusLabel(t, status) {
+  const s = String(status || '').toLowerCase()
+  if (!s) return t('domains.status.never')
+  if (s === 'cooling' || s === 'cooldown') return t('domains.status.cooling')
+  if (s === 'error' || s === 'failed' || s === 'fail') return t('domains.status.error')
+  if (s === 'ok' || s === 'success' || s === 'done' || s === 'searched' || s === 'matched') return t('domains.status.ok')
+  return s
+}
+
+function tbDomainStateLabel(t, state) {
+  if (state === 'saved') return t('domains.state.favorite')
+  if (state === 'dismissed') return t('domains.state.ignored')
+  if (state === 'read') return t('domains.state.read')
+  return t('domains.state.unread')
+}
+
+function tbRefreshedCount(res) {
+  if (!res || typeof res !== 'object') return 0
+  if (Array.isArray(res.searched)) return res.searched.reduce((a, x) => a + Number(x && (x.matched ?? x.added) || 0), 0)
+  if (typeof res.matched === 'number') return res.matched
+  if (typeof res.added === 'number') return res.added
+  return 0
+}
+
+function DomainFeedList(props) {
+  const { t, domainId, state, refreshKey, onMarked, onError } = props
+  const [items, setItems] = React.useState([])
+  const [total, setTotal] = React.useState(0)
+  const [hasMore, setHasMore] = React.useState(false)
+  const [loading, setLoading] = React.useState(true)
+  const [moreLoading, setMoreLoading] = React.useState(false)
+  const [error, setError] = React.useState(null)
+  const [busyKey, setBusyKey] = React.useState('')
+  const [tick, setTick] = React.useState(0)
+  const gate = React.useRef(null)
+  if (!gate.current) gate.current = tbCreateRequestGate()
+
+  React.useEffect(() => {
+    const request = gate.current.begin()
+    setLoading(true)
+    setError(null)
+    const qs = new URLSearchParams({ limit: '30', offset: '0' })
+    if (domainId) qs.set('domainId', domainId)
+    if (state && state !== 'all') qs.set('state', state)
+    tbApi('/domains/feed?' + qs.toString(), { signal: request.signal })
+      .then((res) => {
+        if (!request.isCurrent()) return
+        setItems(Array.isArray(res && res.items) ? res.items : [])
+        setTotal(Number(res && res.total != null ? res.total : 0))
+        setHasMore(Boolean(res && res.hasMore))
+      })
+      .catch((err) => { if (request.isCurrent() && err && err.name !== 'AbortError') setError(err) })
+      .finally(() => { if (request.isCurrent()) setLoading(false) })
+    return () => { gate.current.cancel() }
+  }, [domainId, state, refreshKey, tick])
+
+  async function loadMore() {
+    setMoreLoading(true)
+    try {
+      const qs = new URLSearchParams({ limit: '30', offset: String(items.length) })
+      if (domainId) qs.set('domainId', domainId)
+      if (state && state !== 'all') qs.set('state', state)
+      const res = await tbApi('/domains/feed?' + qs.toString())
+      const next = Array.isArray(res && res.items) ? res.items : []
+      setItems((prev) => prev.concat(next.filter((n) => !prev.some((p) => p.itemId === n.itemId && p.domainId === n.domainId))))
+      setHasMore(Boolean(res && res.hasMore))
+    } catch (err) { if (onError) onError(err); setError(err) } finally { setMoreLoading(false) }
+  }
+
+  async function mark(item, nextState) {
+    const key = String(item.domainId || domainId || '') + ':' + item.itemId
+    setBusyKey(key + ':' + nextState)
+    try {
+      const res = await tbMarkDomainHit(item.domainId || domainId, item.itemId, nextState)
+      if (onMarked) onMarked(res, item, nextState)
+      setTick((x) => x + 1)
+    } catch (err) {
+      if (onError) onError(err)
+      setError(err)
+    } finally { setBusyKey('') }
+  }
+
+  if (loading) return tbEl('div', { className: 'tb-muted', role: 'status', 'data-topicbar-feed': 'loading' }, t('domains.feedLoading'))
+  if (error) {
+    return tbEl('div', { className: 'tb-notice tb-error', role: 'alert', 'data-topicbar-feed': 'error' },
+      tbEl('div', null, tbErrorText(t, error, 'domains.feedError')),
+      tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setTick((x) => x + 1) }, t('domains.retry')))
+  }
+  if (!items.length) return tbEl('div', { className: 'tb-muted', 'data-topicbar-feed': 'empty' }, t('domains.feedEmpty'))
+  return tbEl('div', { 'data-topicbar-feed': 'list' },
+    tbEl('div', { className: 'tb-list' }, items.map((it) => {
+      const key = String(it.domainId || '') + ':' + it.itemId
+      const st = it.state || 'unread'
+      return tbEl('div', { className: 'tb-card', key, 'data-feed-item': it.itemId, 'data-state': st },
+        tbEl('div', { className: 'tb-item-head' },
+          it.platform ? tbEl('span', { className: 'tb-badge' }, it.platform) : null,
+          tbEl('a', { className: 'tb-item-title', href: it.url || it.canonicalUrl || '#', target: '_blank', rel: 'noreferrer' }, it.title || '(untitled)'),
+          tbEl('span', { className: 'tb-chip' }, tbDomainStateLabel(t, st))),
+        tbEl('div', { className: 'tb-item-meta' },
+          it.domainName ? tbEl('span', { className: 'tb-chip' }, it.domainName) : null,
+          it.authorName ? tbEl('span', null, it.authorName) : null,
+          it.publishedAt || it.fetchedAt ? tbEl('span', null, tbFormatDate(it.publishedAt || it.fetchedAt)) : null,
+          ...((Array.isArray(it.matchedTerms) ? it.matchedTerms : []).slice(0, 6).map((mt, i) => tbEl('span', { className: 'tb-lib-tag', key: 'mt' + i }, mt)))),
+        it.summary ? tbEl('div', { className: 'tb-item-summary' }, String(it.summary).slice(0, 180)) : null,
+        tbEl('div', { className: 'tb-result-actions' },
+          st !== 'read' && st !== 'saved'
+            ? tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busyKey), onClick: () => mark(it, 'read') }, t('domains.mark.read'))
+            : null,
+          st !== 'saved'
+            ? tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busyKey), onClick: () => mark(it, 'saved') }, t('domains.mark.favorite'))
+            : null,
+          st !== 'dismissed'
+            ? tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busyKey), onClick: () => mark(it, 'dismissed') }, t('domains.mark.ignore'))
+            : null),
+      )
+    })),
+    hasMore ? tbEl('div', { className: 'tb-toolbar', style: { justifyContent: 'center' } },
+      tbEl('button', { className: 'tb-btn', type: 'button', disabled: moreLoading, onClick: loadMore },
+        t('domains.loadMore') + ' (' + items.length + ' / ' + tbFormatNumber(total) + ')')) : null,
+  )
+}
+
+function DomainForm(props) {
+  const { t, initial, templates, busy, onSubmit, onCancel } = props
+  const [draft, setDraft] = React.useState(() => ({
+    name: initial && initial.name || '',
+    rule: initial && initial.rule || '',
+    platforms: initial && Array.isArray(initial.platforms) ? initial.platforms.join(', ') : '',
+    enabled: initial ? initial.enabled !== false : true,
+    autoSearch: Boolean(initial && initial.autoSearch),
+  }))
+  const set = (k, v) => setDraft((d) => Object.assign({}, d, { [k]: v }))
+  function applyTemplate(idx) {
+    const tpl = idx === '' ? null : templates[Number(idx)]
+    if (!tpl) return
+    const plats = Array.isArray(tpl.platforms) ? tpl.platforms.join(', ') : String(tpl.platforms || '')
+    setDraft((d) => Object.assign({}, d, {
+      name: d.name || tpl.name || '',
+      rule: tpl.rule || tpl.name || '',
+      platforms: plats,
+    }))
+  }
+  function submit(e) {
+    if (e && e.preventDefault) e.preventDefault()
+    const platforms = String(draft.platforms || '').split(/[,，\s]+/).map((x) => x.trim()).filter(Boolean)
+    onSubmit({
+      name: String(draft.name || '').trim(),
+      rule: String(draft.rule || '').trim(),
+      platforms,
+      enabled: Boolean(draft.enabled),
+      autoSearch: Boolean(draft.autoSearch),
+    })
+  }
+  return tbEl('form', { className: 'tb-card', 'data-topicbar-domain-form': initial && initial.id ? 'edit' : 'create', onSubmit: submit },
+    tbEl('strong', null, initial && initial.id ? t('domains.editTitle') : t('domains.createTitle')),
+    templates && templates.length ? tbEl('div', { className: 'tb-toolbar' },
+      tbEl('label', null, t('domains.templatesTitle') + ' ',
+        tbEl('select', { className: 'tb-select', 'aria-label': t('domains.templatesTitle'), defaultValue: '', onChange: (e) => applyTemplate(e.target.value) },
+          tbEl('option', { value: '' }, '—'),
+          templates.map((tpl, i) => tbEl('option', { key: tpl.name || i, value: String(i) }, tpl.name || tpl.rule || ('#' + (i + 1))))))) : null,
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('input', { className: 'tb-input', 'aria-label': t('domains.name'), placeholder: t('domains.namePh'), value: draft.name, onChange: (e) => set('name', e.target.value) }),
+      tbEl('input', { className: 'tb-input tb-search-input', 'aria-label': t('domains.rule'), placeholder: t('domains.rulePh'), value: draft.rule, onChange: (e) => set('rule', e.target.value) }),
+      tbEl('input', { className: 'tb-input', 'aria-label': t('domains.platforms'), placeholder: t('domains.platformsPh'), value: draft.platforms, onChange: (e) => set('platforms', e.target.value) }),
+    ),
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('label', null, tbEl('input', { type: 'checkbox', checked: draft.enabled, onChange: (e) => set('enabled', e.target.checked) }), ' ' + t('domains.enabled')),
+      tbEl('label', null, tbEl('input', { type: 'checkbox', checked: draft.autoSearch, onChange: (e) => set('autoSearch', e.target.checked) }), ' ' + t('domains.autoSearch')),
+      tbEl('button', { className: 'tb-btn', type: 'submit', disabled: Boolean(busy) }, busy ? t('domains.saving') : (initial && initial.id ? t('domains.save') : t('domains.create'))),
+      tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busy), onClick: onCancel }, t('domains.cancel')),
+    ),
+  )
+}
+
+function DomainsPanel(props) {
+  const { t, refreshKey, offline, onUnreadChange, onDataChanged } = props
+  const [state, setState] = React.useState({ loading: true, error: null, items: [] })
+  const [unreadTotal, setUnreadTotal] = React.useState(null)
+  const [templates, setTemplates] = React.useState([])
+  const [form, setForm] = React.useState(null)
+  const [busy, setBusy] = React.useState('')
+  const [notice, setNotice] = React.useState('')
+  const [actError, setActError] = React.useState(null)
+  const [confirmId, setConfirmId] = React.useState('')
+  const [tick, setTick] = React.useState(0)
+  const [feedDomain, setFeedDomain] = React.useState('')
+  const [feedState, setFeedState] = React.useState('unread')
+  const gate = React.useRef(null)
+  if (!gate.current) gate.current = tbCreateRequestGate()
+
+  React.useEffect(() => {
+    const request = gate.current.begin()
+    setState((s) => ({ loading: true, error: null, items: s.items || [] }))
+    Promise.all([
+      tbApi('/domains', { signal: request.signal }),
+      tbApi('/domains/unread', { signal: request.signal }).catch(() => null),
+    ])
+      .then(([res, unread]) => {
+        if (!request.isCurrent()) return
+        const items = tbListOf(res, ['items', 'domains'])
+        const summed = items.reduce((a, d) => a + Number(d.unreadCount || 0), 0)
+        const serverTotal = unread && Number(unread.unreadTotal ?? unread.total ?? unread.count)
+        const total = Number.isFinite(serverTotal) ? serverTotal : summed
+        setUnreadTotal(total)
+        setState({ loading: false, error: null, items })
+        if (onUnreadChange) onUnreadChange(total)
+      })
+      .catch((err) => { if (request.isCurrent() && err && err.name !== 'AbortError') setState({ loading: false, error: err, items: [] }) })
+    return () => { gate.current.cancel() }
+  }, [refreshKey, tick])
+
+  React.useEffect(() => {
+    let alive = true
+    tbApi('/domains/templates')
+      .then((res) => { if (alive) setTemplates(tbExtractTemplates(res)) })
+      .catch(() => {
+        tbApi('/profile').then((res) => { if (alive) setTemplates(tbExtractTemplates(res)) }).catch(() => {})
+      })
+    return () => { alive = false }
+  }, [])
+
+  function reload() {
+    setTick((x) => x + 1)
+    if (onDataChanged) onDataChanged()
+  }
+
+  async function submitForm(payload) {
+    const editing = form && form.id
+    if (!payload.rule) { setActError({ code: 'INVALID_INPUT', message: t('domains.rule') }); return }
+    setBusy(editing ? 'save' : 'create')
+    setActError(null)
+    setNotice('')
+    try {
+      if (editing) await tbApi('/domains/' + encodeURIComponent(form.id), { method: 'PATCH', body: payload })
+      else await tbApi('/domains', { method: 'POST', body: payload })
+      setForm(null)
+      setNotice(editing ? t('domains.saved') : t('domains.created'))
+      reload()
+    } catch (err) { setActError(err) } finally { setBusy('') }
+  }
+
+  async function removeDomain(d) {
+    setBusy('remove:' + d.id)
+    setActError(null)
+    setNotice('')
+    try {
+      await tbApi('/domains/' + encodeURIComponent(d.id), { method: 'DELETE' })
+      setConfirmId('')
+      setNotice(t('domains.removed'))
+      if (feedDomain === d.id) setFeedDomain('')
+      reload()
+    } catch (err) { setActError(err) } finally { setBusy('') }
+  }
+
+  async function refreshDomain(d) {
+    if (offline) { setActError({ code: 'OFFLINE', message: '' }); return }
+    setBusy('refresh:' + d.id)
+    setActError(null)
+    setNotice('')
+    try {
+      const res = await tbApi('/domains/' + encodeURIComponent(d.id) + '/refresh', { method: 'POST', body: {} })
+      setNotice(formatText(t('domains.refreshResult'), { n: tbRefreshedCount(res) }))
+      reload()
+    } catch (err) { setActError(err) } finally { setBusy('') }
+  }
+
+  async function backfillDomain(d) {
+    setBusy('backfill:' + d.id)
+    setActError(null)
+    setNotice('')
+    try {
+      const res = await tbApi('/domains/' + encodeURIComponent(d.id) + '/backfill', { method: 'POST', body: { limit: 500 } })
+      setNotice(formatText(t('domains.backfillResult'), { scanned: res && res.scanned != null ? res.scanned : 0, matched: res && res.matched != null ? res.matched : 0 }))
+      reload()
+    } catch (err) { setActError(err) } finally { setBusy('') }
+  }
+
+  function onMarked(res, item, nextState) {
+    if (nextState === 'saved') {
+      if (res && res.materialId) setNotice(formatText(t('domains.favorited'), { id: res.materialId }))
+      else setNotice(t('domains.favoritedNoId'))
+    } else {
+      setNotice(t('domains.mark.done'))
+    }
+    const unread = res && typeof res.unreadTotal === 'number' ? res.unreadTotal : null
+    if (unread !== null && onUnreadChange) {
+      setState((s) => ({ loading: s.loading, error: s.error, items: s.items.map((d) => (d.id === (item.domainId || feedDomain) ? Object.assign({}, d, { unreadCount: unread }) : d)) }))
+    }
+    if (onDataChanged) onDataChanged()
+  }
+
+  const domains = state.items || []
+  const filterOptions = [['unread', t('domains.filter.unread')], ['read', t('domains.filter.read')], ['saved', t('domains.filter.favorite')], ['dismissed', t('domains.filter.ignored')], ['all', t('domains.filter.all')]]
+
+  return tbEl('div', { 'data-topicbar-panel': 'domains' },
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('button', { className: 'tb-btn', type: 'button', 'data-topicbar-action': 'new-domain', onClick: () => { setActError(null); setNotice(''); setForm(form ? null : {}) } }, t('domains.createTitle')),
+      tbEl('span', { className: 'tb-muted' }, t('domains.subtitle')),
+    ),
+    form !== null ? tbEl(DomainForm, { t, key: (form && form.id) || 'new', initial: form, templates, busy, onSubmit: submitForm, onCancel: () => { setForm(null); setActError(null) } }) : null,
+    actError ? tbEl('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, actError)) : null,
+    notice ? tbEl('div', { className: 'tb-notice tb-ok', role: 'status' }, notice) : null,
+    state.loading && !domains.length ? tbEl('div', { className: 'tb-muted', role: 'status' }, t('domains.loading')) : null,
+    state.error ? tbEl('div', { className: 'tb-notice tb-error', role: 'alert' },
+      tbEl('div', null, tbErrorText(t, state.error, 'domains.error')),
+      tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setTick((x) => x + 1) }, t('domains.retry'))) : null,
+    !state.loading && !state.error && !domains.length ? tbEl('div', { className: 'tb-card tb-muted' }, t('domains.empty')) : null,
+    !state.loading && !state.error ? tbEl('div', { className: 'tb-muted', 'data-topicbar-unread': String(unreadTotal ?? 0) }, formatText(t('domains.unreadTotal'), { n: unreadTotal ?? 0 })) : null,
+    domains.length ? tbEl('div', { className: 'tb-list', 'data-topicbar-domains': 'list' }, domains.map((d) => {
+      const key = String(d.id)
+      return tbEl('div', { className: 'tb-card tb-domain-card', key, 'data-domain-id': d.id, 'data-topicbar-domain': d.id },
+        tbEl('div', { className: 'tb-item-head' },
+          tbEl('strong', { className: 'tb-item-title' }, d.name || d.rule || key),
+          tbEl('span', { className: 'tb-chip', 'data-domain-enabled': String(d.enabled !== false) }, d.enabled !== false ? t('domains.enabled') : t('domains.enabledOff')),
+          d.autoSearch ? tbEl('span', { className: 'tb-chip', 'data-domain-auto': '1' }, t('domains.autoSearch')) : null,
+          tbEl('span', { className: 'tb-chip', 'data-domain-unread': String(d.unreadCount || 0) }, formatText(t('domains.unread'), { n: d.unreadCount || 0 })),
+          tbEl('span', { className: 'tb-chip' }, formatText(t('domains.totalHits'), { n: d.totalHits || 0 })),
+        ),
+        tbEl('div', { className: 'tb-muted', style: { marginTop: '2px' } }, (d.name && d.rule) ? d.rule : ''),
+        tbEl('div', { className: 'tb-item-meta' },
+          ...(Array.isArray(d.platforms) ? d.platforms : []).map((p) => tbEl('span', { className: 'tb-chip', key: 'p' + p }, tbPlatformName(t, p))),
+          tbEl('span', null, t('domains.lastSearchedAt') + ': ' + (d.lastSearchedAt ? tbFormatDate(d.lastSearchedAt) : t('domains.neverSearched'))),
+          d.lastAttemptAt ? tbEl('span', null, t('domains.lastAttemptAt') + ': ' + tbFormatDate(d.lastAttemptAt)) : null,
+          tbEl('span', null, t('domains.lastSearchStatus') + ': ' + tbDomainStatusLabel(t, d.lastSearchStatus)),
+          tbEl('span', { className: 'tb-muted' }, t('domains.feed') + ' · ' + tbFormatDate(d.lastMatchedAt)),
+        ),
+        confirmId === key
+          ? tbEl('div', { className: 'tb-result-actions', role: 'alertdialog' },
+            tbEl('span', { className: 'tb-muted' }, formatText(t('domains.removeConfirm'), { name: d.name || d.rule || key })),
+            tbEl('button', { className: 'tb-btn tb-btn-danger', type: 'button', disabled: Boolean(busy), onClick: () => removeDomain(d) }, t('domains.remove')),
+            tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setConfirmId('') }, t('domains.cancel')))
+          : tbEl('div', { className: 'tb-result-actions' },
+            tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => { setFeedDomain(key); setFeedState('unread') } }, t('domains.feed')),
+            tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busy) || offline, onClick: () => refreshDomain(d) }, busy === 'refresh:' + key ? t('domains.refreshing') : t('domains.refresh')),
+            tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busy), onClick: () => backfillDomain(d) }, busy === 'backfill:' + key ? t('domains.backfilling') : t('domains.backfill')),
+            tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busy), onClick: () => { setActError(null); setNotice(''); setForm({ id: d.id, name: d.name || '', rule: d.rule || '', platforms: Array.isArray(d.platforms) ? d.platforms : [], enabled: d.enabled !== false, autoSearch: Boolean(d.autoSearch) }) } }, t('domains.edit')),
+            tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busy), onClick: () => setConfirmId(key) }, t('domains.remove'))),
+      )
+    })) : null,
+    tbEl('div', { className: 'tb-card', 'data-topicbar-panel': 'domain-feed' },
+      tbEl('strong', null, t('domains.feedTitle')),
+      tbEl('div', { className: 'tb-toolbar' },
+        tbEl('label', null, t('domains.feedDomain') + ' ',
+          tbEl('select', { className: 'tb-select', 'aria-label': t('domains.feedDomain'), value: feedDomain, onChange: (e) => setFeedDomain(e.target.value) },
+            tbEl('option', { value: '' }, t('domains.feedAll')),
+            domains.map((d) => tbEl('option', { key: d.id, value: d.id }, d.name || d.rule || d.id)))),
+        filterOptions.map(([val, label]) => tbEl('button', {
+          key: val, type: 'button', className: 'tb-btn', 'data-active': String(feedState === val), 'data-feed-filter': val,
+          onClick: () => setFeedState(val),
+        }, label)),
+      ),
+      tbEl(DomainFeedList, { t, domainId: feedDomain, state: feedState, refreshKey: refreshKey + ':' + tick, onMarked }),
+    ),
+  )
+}
+
+function SignalsPanel(props) {
+  const { t, refreshKey } = props
+  const [sub, setSub] = React.useState('clusters')
+  const [minPlatforms, setMinPlatforms] = React.useState(2)
+  const [tick, setTick] = React.useState(0)
+  const [state, setState] = React.useState({ loading: true, error: null, payload: null })
+  const gate = React.useRef(null)
+  if (!gate.current) gate.current = tbCreateRequestGate()
+
+  React.useEffect(() => {
+    const request = gate.current.begin()
+    setState((s) => ({ loading: true, error: null, payload: s.payload }))
+    let path
+    if (sub === 'clusters') path = '/signals/clusters?windowHours=72&minPlatforms=' + encodeURIComponent(minPlatforms) + '&limit=40'
+    else if (sub === 'rising') path = '/signals/rising?windowHours=72&limit=30'
+    else path = '/signals/quality'
+    tbApi(path, { signal: request.signal })
+      .then((payload) => { if (request.isCurrent()) setState({ loading: false, error: null, payload }) })
+      .catch((err) => { if (request.isCurrent() && err && err.name !== 'AbortError') setState({ loading: false, error: err, payload: null }) })
+    return () => { gate.current.cancel() }
+  }, [sub, minPlatforms, refreshKey, tick])
+
+  const subTabs = [['clusters', t('discover.signals.clusters')], ['rising', t('discover.signals.rising')], ['quality', t('discover.signals.quality')]]
+  let content
+  if (state.loading) content = tbEl('div', { className: 'tb-muted', role: 'status' }, t('common.loading'))
+  else if (state.error) content = tbEl('div', { className: 'tb-notice tb-error', role: 'alert' },
+    tbEl('div', null, tbErrorText(t, state.error)),
+    tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setTick((x) => x + 1) }, t('common.retry')))
+  else if (sub === 'clusters') {
+    const items = tbListOf(state.payload, ['items', 'clusters'])
+    content = tbEl('div', { 'data-topicbar-panel': 'clusters' },
+      tbEl('div', { className: 'tb-toolbar' },
+        [[2, t('discover.signals.minPlatforms2')], [1, t('discover.signals.minPlatforms1')]].map(([val, label]) =>
+          tbEl('button', { key: String(val), type: 'button', className: 'tb-btn', 'data-active': String(minPlatforms === val), 'aria-pressed': minPlatforms === val, onClick: () => setMinPlatforms(val) }, label))),
+      !items.length ? tbEl('div', { className: 'tb-card tb-muted' }, t('signals.empty'))
+        : tbEl('div', { className: 'tb-list' }, items.map((cl, idx) => tbEl('div', { className: 'tb-card', key: cl.clusterKey || idx },
+          tbEl('div', { className: 'tb-item-head' },
+            tbEl('span', { className: 'tb-badge' }, (cl.platformCount != null ? cl.platformCount : (cl.platforms || []).length) + ' 平台 · ' + (cl.itemCount != null ? cl.itemCount : (cl.items || []).length) + ' 条'),
+            tbEl('strong', { className: 'tb-item-title' }, cl.title || cl.clusterKey || ''),
+            cl.bestRank ? tbEl('span', { className: 'tb-rank' }, '#' + cl.bestRank) : null),
+          tbEl('div', { className: 'tb-item-meta' },
+            ...((cl.platforms || []).map((p) => tbEl('span', { className: 'tb-chip', key: p }, tbPlatformName(t, p)))),
+            ...((cl.reasons || []).map((r, i) => tbEl('span', { className: 'tb-lib-tag', key: 'r' + i }, typeof r === 'string' ? r : (r && r.text) || '')))),
+          tbEl('div', { className: 'tb-muted', style: { marginTop: '6px' } },
+            (cl.items || []).slice(0, 6).map((it, i) => tbEl('div', { key: (it && (it.id || it.itemId)) || i },
+              it && it.url ? tbEl('a', { href: it.url, target: '_blank', rel: 'noreferrer' }, '[' + (it.platform || '') + '] ' + (it.title || '')) : tbEl('span', null, it && it.title))))),
+        )))
+  } else if (sub === 'rising') {
+    const byMetric = tbListOf(state.payload && state.payload.byMetric, [])
+    const byRank = tbListOf(state.payload && state.payload.byRank, [])
+    content = tbEl('div', { 'data-topicbar-panel': 'rising' },
+      state.payload && state.payload.note ? tbEl('div', { className: 'tb-muted' }, String(state.payload.note)) : null,
+      tbEl('h3', null, t('signals.rising.byMetric')),
+      !byMetric.length ? tbEl('div', { className: 'tb-card tb-muted' }, t('signals.empty'))
+        : tbEl('div', { className: 'tb-list' }, byMetric.map((it, idx) => tbEl('div', { className: 'tb-card', key: it.itemId || idx },
+          it.url ? tbEl('a', { className: 'tb-item-title', href: it.url, target: '_blank', rel: 'noreferrer' }, it.title || '') : tbEl('strong', { className: 'tb-item-title' }, it.title || ''),
+          tbEl('div', { className: 'tb-item-meta' },
+            tbEl('span', null, it.platform || ''),
+            it.momentum ? tbEl('span', null, (it.momentum.metric || '') + ' +' + (it.momentum.delta != null ? it.momentum.delta : '-') + '（' + (it.momentum.velocityPerHour != null ? it.momentum.velocityPerHour : '-') + '/h）') : null,
+            it.momentum && it.momentum.acceleration ? tbEl('span', { className: 'tb-chip' }, it.momentum.acceleration) : null)))) ,
+      tbEl('h3', { style: { marginTop: '12px' } }, t('signals.rising.byRank')),
+      !byRank.length ? tbEl('div', { className: 'tb-card tb-muted' }, t('signals.empty'))
+        : tbEl('div', { className: 'tb-list' }, byRank.map((it, idx) => tbEl('div', { className: 'tb-card', key: it.itemId || idx },
+          it.url ? tbEl('a', { className: 'tb-item-title', href: it.url, target: '_blank', rel: 'noreferrer' }, it.title || '') : tbEl('strong', { className: 'tb-item-title' }, it.title || ''),
+          tbEl('div', { className: 'tb-item-meta' },
+            tbEl('span', null, it.platform || ''),
+            it.momentum ? tbEl('span', null, t('signals.rising.rise') + ' ' + it.momentum.delta + '（#' + it.momentum.latestValue + '）') : null)))))
+  } else {
+    const q = state.payload || {}
+    const sources = q.sources || {}
+    const contentInfo = q.content || {}
+    content = tbEl('div', { 'data-topicbar-panel': 'quality' },
+      tbEl('h3', null, t('signals.qualityTitle')),
+      tbEl('div', { className: 'tb-card', 'data-topicbar-quality': 'true' },
+        tbEl('div', { className: 'tb-item-meta' },
+          tbEl('span', { className: 'tb-chip' }, t('signals.q.total') + ': ' + (sources.total != null ? sources.total : '—')),
+          tbEl('span', { className: 'tb-chip' }, t('signals.q.enabled') + ': ' + (sources.enabled != null ? sources.enabled : '—')),
+          tbEl('span', { className: 'tb-chip' }, t('signals.q.healthy') + ': ' + (sources.healthy != null ? sources.healthy : '—')),
+          tbEl('span', { className: 'tb-chip' }, t('signals.q.failing') + ': ' + (sources.failing != null ? sources.failing : '—')),
+          tbEl('span', { className: 'tb-chip' }, t('signals.q.cooling') + ': ' + (sources.cooling != null ? sources.cooling : '—')),
+          tbEl('span', { className: 'tb-chip' }, t('signals.q.unrun') + ': ' + (sources.unrun != null ? sources.unrun : '—'))),
+        tbEl('div', { className: 'tb-item-meta' },
+          tbEl('span', null, t('signals.q.fetched24h') + ': ' + (contentInfo.fetchedLast24h != null ? contentInfo.fetchedLast24h : '—')),
+          tbEl('span', null, t('signals.q.items') + ': ' + (contentInfo.totalItems != null ? contentInfo.totalItems : '—')),
+          tbEl('span', null, t('signals.q.bodyRate') + ': ' + (contentInfo.bodyCoveragePercent == null ? '—' : contentInfo.bodyCoveragePercent + '%')),
+          tbEl('span', null, t('signals.q.multiRate') + ': ' + (contentInfo.multiSnapshotCoveragePercent == null ? '—' : contentInfo.multiSnapshotCoveragePercent + '%'))),
+        (sources.topFailing || []).length ? tbEl('div', { className: 'tb-muted', style: { marginTop: '6px' } },
+          t('signals.q.topFailing') + ': ' + (sources.topFailing || []).map((s) => (s.name || s.id) + ' ×' + (s.errorCount || 0)).join('、')) : null),
+    )
+  }
+  return tbEl('div', { 'data-topicbar-panel': 'signals' },
+    tbEl('div', { className: 'tb-toolbar' },
+      subTabs.map(([id, label]) => tbEl('button', { key: id, type: 'button', className: 'tb-btn', 'data-active': String(sub === id), 'data-signal-tab': id, onClick: () => setSub(id) }, label))),
+    content,
+  )
+}
+
+function DiscoverHotPanel(props) {
+  const { t, query, refreshKey, offline } = props
+  const [category, setCategory] = React.useState('')
+  const [platform, setPlatform] = React.useState('')
+  const [sort, setSort] = React.useState('rank')
+  const [page, setPage] = React.useState(1)
+  const [nonce, setNonce] = React.useState(0)
+  const [refreshing, setRefreshing] = React.useState(false)
+  const [state, setState] = React.useState({ loading: true, error: null, data: null })
+  const [favorites, setFavorites] = React.useState({})
+  const [favoriteBusy, setFavoriteBusy] = React.useState(null)
+  const [favoriteError, setFavoriteError] = React.useState(null)
+  const [refreshError, setRefreshError] = React.useState(null)
+  const [now, setNow] = React.useState(Date.now())
+  const [showGuide, setShowGuide] = React.useState(() => {
+    try { return window.localStorage.getItem('topicbar.guide.v1') !== '1' } catch { return false }
+  })
+
+  function dismissGuide() {
+    try { window.localStorage.setItem('topicbar.guide.v1', '1') } catch { /* ignore storage errors */ }
+    setShowGuide(false)
+  }
+
+  React.useEffect(() => {
+    const timer = setInterval(() => setNow(Date.now()), 1000)
+    return () => clearInterval(timer)
+  }, [])
+
+  React.useEffect(() => { setPage(1) }, [query])
+
+  React.useEffect(() => {
+    let live = true
+    const qs = new URLSearchParams()
+    if (query) qs.set('keyword', query)
+    if (category) qs.set('category', category)
+    if (platform) qs.set('platform', platform)
+    if (sort) qs.set('sort', sort)
+    qs.set('page', String(page))
+    qs.set('pageSize', '30')
+    setState((s) => ({ ...s, loading: true, error: null }))
+    tbApi('/hot?' + qs.toString())
+      .then((data) => { if (live) setState({ loading: false, error: null, data }) })
+      .catch((e) => { if (live) setState({ loading: false, error: e, data: null }) })
+    return () => { live = false }
+  }, [query, category, platform, sort, page, refreshKey, nonce])
+
+  const categories = []
+  const platforms = []
+  for (const s of state.data?.sources || []) {
+    if (s.category && !categories.includes(s.category)) categories.push(s.category)
+    if (s.platform && !platforms.includes(s.platform)) platforms.push(s.platform)
+  }
+  const totalPages = state.data ? Math.max(1, Math.ceil(state.data.total / state.data.pageSize)) : 1
+
+  async function refresh(source = null) {
+    if (offline) { setRefreshError({ code: 'OFFLINE', message: '' }); return }
+    setRefreshing(true)
+    setRefreshError(null)
+    try {
+      const body = {}
+      if (source) body.source = source
+      else if (platform) body.platform = platform
+      const r = await fetch('/topicbar/api/hot/refresh', {
+        method: 'POST', credentials: 'same-origin',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(body),
+      })
+      const j = await r.json().catch(() => null)
+      if (!r.ok || !j || !j.ok) throw new Error((j && j.error && j.error.message) || ('HTTP ' + r.status))
+      setPage(1)
+      setNonce((x) => x + 1)
+    } catch (e) {
+      setRefreshError(e)
+    } finally { setRefreshing(false) }
+  }
+
+  async function favorite(item) {
+    setFavoriteBusy(item.id)
+    setFavoriteError(null)
+    try {
+      const r = await fetch('/topicbar/api/materials/favorite', {
+        method: 'POST', credentials: 'same-origin',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ itemId: item.id }),
+      })
+      const j = await r.json()
+      if (!j.ok) throw new Error(j.error?.message || 'unknown error')
+      setFavorites((f) => ({ ...f, [item.id]: true }))
+    } catch (e) {
+      setFavoriteError(e)
+    } finally { setFavoriteBusy(null) }
+  }
+
+  let content
+  if (state.loading) content = tbEl('div', { className: 'tb-muted', role: 'status' }, t('discover.loading'))
+  else if (state.error) content = tbEl('div', { className: 'tb-notice tb-error', role: 'alert' },
+    tbEl('div', null, tbErrorText(t, state.error, 'discover.error')),
+    tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setNonce((x) => x + 1) }, t('common.retry')))
+  else if (!state.data || !state.data.items.length) content = tbEl('div', { className: 'tb-empty' },
+    tbEl('span', null, t('discover.empty')),
+    tbEl('button', { className: 'tb-btn', type: 'button', disabled: refreshing || offline, onClick: () => refresh() }, t('discover.refresh')))
+  else content = tbEl('div', { className: 'tb-list' },
+    state.data.items.map((item, i) => tbEl('div', { className: 'tb-item', key: item.id },
+      tbEl('div', { className: 'tb-item-head' },
+        tbEl('span', { className: 'tb-rank' }, '#' + (item.rank ?? (i + 1))),
+        tbEl('a', { className: 'tb-item-title', href: item.url, target: '_blank', rel: 'noreferrer' }, item.title),
+        tbEl('button', {
+          className: 'tb-btn tb-fav',
+          disabled: favoriteBusy === item.id || favorites[item.id],
+          onClick: () => favorite(item),
+        }, favorites[item.id] ? t('discover.favorited') : t('discover.favorite'))),
+      itemSummaryText(item) ? tbEl('div', { className: 'tb-item-summary', title: item.summary || '' }, itemSummaryText(item)) : null,
+      tbEl('div', { className: 'tb-item-meta' },
+        tbEl('span', null, item.platform),
+        tbEl('span', null, item.source_id || ''),
+        itemTimeText(item) ? tbEl('span', null, itemTimeText(item)) : null,
+        ...itemStats(item).map((x) => tbEl('span', { key: x }, x))))),
+    favoriteError ? tbEl('div', { className: 'tb-error', role: 'alert' }, tbErrorText(t, favoriteError, 'discover.favoriteError')) : null,
+  )
+
+  return tbEl('div', { 'data-topicbar-panel': 'hot' },
+    showGuide ? tbEl('div', { className: 'tb-card tb-guide' },
+      tbEl('strong', null, t('guide.title')),
+      tbEl('ol', { className: 'tb-guide-steps' },
+        tbEl('li', null, t('guide.step1')),
+        tbEl('li', null, t('guide.step2')),
+        tbEl('li', null, t('guide.step3'))),
+      tbEl('div', { className: 'tb-guide-actions' },
+        tbEl('button', { className: 'tb-btn', type: 'button', onClick: dismissGuide }, t('guide.dismiss')))) : null,
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('label', null, t('discover.category') + ' ',
+        tbEl('select', { className: 'tb-select', 'aria-label': t('discover.category'), value: category, onChange: (e) => { setCategory(e.target.value); setPage(1) } },
+          tbEl('option', { value: '' }, t('discover.all')),
+          categories.map((x) => tbEl('option', { key: x, value: x }, x)))),
+      tbEl('label', null, t('discover.platform') + ' ',
+        tbEl('select', { className: 'tb-select', 'aria-label': t('discover.platform'), value: platform, onChange: (e) => { setPlatform(e.target.value); setPage(1) } },
+          tbEl('option', { value: '' }, t('discover.all')),
+          platforms.map((x) => tbEl('option', { key: x, value: x }, tbPlatformName(t, x))))),
+      tbEl('label', null, t('discover.sort') + ' ',
+        tbEl('select', { className: 'tb-select', 'aria-label': t('discover.sort'), value: sort, onChange: (e) => { setSort(e.target.value); setPage(1) } },
+          tbEl('option', { value: 'rank' }, t('discover.sort.rank')),
+          tbEl('option', { value: 'latest' }, t('discover.sort.latest')),
+          tbEl('option', { value: 'heat' }, t('discover.sort.heat')))),
+      tbEl('button', { className: 'tb-btn', onClick: () => refresh(), disabled: refreshing || offline }, refreshing ? t('discover.refreshing') : t('discover.refresh')),
+      state.data ? tbEl('span', { className: 'tb-muted', style: { fontSize: '12px' } }, formatText(t('discover.total'), { n: state.data.total })) : null),
+    refreshError ? tbEl('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, refreshError, 'discover.refreshError')) : null,
+    state.data && state.data.sources && state.data.sources.length ? tbEl('div', { className: 'tb-sourcebar' },
+      state.data.sources.map((s) => {
+        const [key] = sourceState(s)
+        const extra = key === 'cooling' ? ' · ' + formatText(t('discover.cooling'), { t: s.coolingUntil }) : ''
+        return tbEl('span', { key: s.id, className: 'tb-chip', 'data-state': key, title: s.name + extra }, s.name)
+      })) : null,
+    state.data && state.data.sources && state.data.sources.length ? tbEl('div', { className: 'tb-failures' },
+      state.data.sources.filter((s) => ['error', 'cooling'].includes(sourceState(s)[0])).map((s) => {
+        const [key] = sourceState(s)
+        const remaining = key === 'cooling' && s.coolingUntil ? Math.max(0, Math.ceil((Date.parse(s.coolingUntil) - now) / 1000)) : null
+        return tbEl('div', { className: 'tb-card tb-failure', key: s.id, 'data-state': key },
+          tbEl('div', { className: 'tb-failure-head' },
+            tbEl('strong', null, s.name),
+            tbEl('span', { className: 'tb-chip', 'data-state': key }, t('discover.failureTitle'))),
+          tbEl('div', { className: 'tb-error' }, (s.lastErrorCode || (key === 'cooling' ? 'COOLDOWN' : 'SOURCE_DOWN')) + ': ' + (s.lastErrorMessage || t('discover.unknownError'))),
+          remaining !== null ? tbEl('div', { className: 'tb-muted' }, formatText(t('discover.cooldownLeft'), { s: remaining })) : null,
+          tbEl('div', { className: 'tb-failure-actions' },
+            tbEl('button', { className: 'tb-btn', onClick: () => refresh(s.id), disabled: refreshing || offline }, t('discover.retry'))))
+      })) : null,
+    content,
+    state.data && state.data.total > state.data.pageSize ? tbEl('div', { className: 'tb-pager' },
+      tbEl('button', { className: 'tb-btn', disabled: page <= 1, onClick: () => setPage((p) => Math.max(1, p - 1)) }, t('discover.prev')),
+      tbEl('span', { className: 'tb-muted' }, formatText(t('discover.page'), { p: page }) + ' / ' + totalPages),
+      tbEl('button', { className: 'tb-btn', disabled: page >= totalPages, onClick: () => setPage((p) => p + 1) }, t('discover.next'))) : null,
+  )
+}
+
+function DiscoverPage(props) {
+  const { t, query, refreshKey, offline, focusTab, focusNonce, onUnreadChange, onDataChanged } = props
+  const [tab, setTab] = React.useState('domains')
+  const [unreadTotal, setUnreadTotal] = React.useState(0)
+  const [searchNonce, setSearchNonce] = React.useState(0)
+
+  React.useEffect(() => {
+    if (focusTab) {
+      setTab(focusTab)
+      if (focusTab === 'search') setSearchNonce((x) => x + 1)
+    }
+  }, [focusTab, focusNonce])
+
+  const tabs = [['domains', t('discover.tab.domains')], ['hot', t('discover.tab.hot')], ['search', t('discover.tab.search')], ['signals', t('discover.tab.signals')]]
+  return tbEl('div', { 'data-topicbar-page': 'discover' },
+    tbEl('h2', { className: 'tb-page-title' }, t('page.discover')),
+    tbEl('p', { className: 'tb-sub tb-muted' }, t('discover.subtitle')),
+    tbEl('div', { className: 'tb-toolbar', role: 'tablist', 'aria-label': t('page.discover') },
+      tabs.map(([id, label]) => tbEl('button', {
+        key: id, type: 'button', role: 'tab', 'aria-selected': tab === id,
+        className: 'tb-btn', 'data-active': String(tab === id), 'data-discover-tab': id,
+        onClick: () => setTab(id),
+      }, label))),
+    tab === 'domains' ? tbEl(DomainsPanel, { t, refreshKey, offline, onUnreadChange, onDataChanged }) : null,
+    tab === 'hot' ? tbEl(DiscoverHotPanel, { t, query, refreshKey, offline }) : null,
+    tab === 'search' ? tbEl(SearchPage, { t, query, searchNonce, setQuery: () => {}, offline }) : null,
+    tab === 'signals' ? tbEl(SignalsPanel, { t, refreshKey }) : null,
+  )
+}
+
+
+
+// ===== v7 topics panel =====
+// ---- v7 选题：候选 / 看板 / 方法 / 选题思考 ----
+function tbCandidateEvidence(c) {
+  const arr = Array.isArray(c && c.evidence) ? c.evidence : []
+  const out = []
+  for (const e of arr) {
+    if (!e || typeof e !== 'object') continue
+    const quote = String(e.quote || e.title || e.text || '').trim()
+    if (e.materialId) out.push({ materialId: String(e.materialId), quote: quote || String(e.materialId) })
+    else if (e.itemId) out.push({ itemId: String(e.itemId), quote: quote || String(e.itemId) })
+  }
+  return out
+}
+
+function tbCandidateBriefText(c) {
+  const b = c && c.brief
+  if (!b) return null
+  if (typeof b === 'string') return b
+  if (typeof b !== 'object') return null
+  return [b.format, b.length ? String(b.length) : null, b.nextStep, b.platform, b.evidenceCount != null ? String(b.evidenceCount) : null].filter(Boolean).join(' · ') || null
+}
+
+function TopicsIdeationPanel(props) {
+  const { t, refreshKey } = props
+  const [open, setOpen] = React.useState(false)
+  const [state, setState] = React.useState({ loading: false, error: null, data: null })
+  const [windowHours, setWindowHours] = React.useState(24)
+  const [domainId, setDomainId] = React.useState('')
+  const [domains, setDomains] = React.useState([])
+  const [notice, setNotice] = React.useState(null)
+  const [busy, setBusy] = React.useState(false)
+  const [tick, setTick] = React.useState(0)
+
+  React.useEffect(() => {
+    if (!open) return
+    let alive = true
+    setState((s) => ({ ...s, loading: true, error: null }))
+    const qs = new URLSearchParams()
+    qs.set('windowHours', String(windowHours || 24))
+    if (domainId) qs.set('domainId', domainId)
+    tbApi('/topics/context?' + qs.toString())
+      .then((data) => { if (alive) setState({ loading: false, error: null, data: data || {} }) })
+      .catch((e) => { if (alive) setState({ loading: false, error: e, data: null }) })
+    return () => { alive = false }
+  }, [open, windowHours, domainId, refreshKey, tick])
+
+  React.useEffect(() => {
+    if (!open || domains.length) return
+    let alive = true
+    tbApi('/domains').then((res) => { if (alive) setDomains(tbListOf(res, ['items', 'domains'])) }).catch(() => {})
+    return () => { alive = false }
+  }, [open, domains.length])
+
+  const data = state.data
+  const gaps = tbListOf(data && data.gaps, ['items', 'domains', 'gaps'])
+  const summary = data ? formatText(t('topics.ideation.summary'), {
+    candidates: tbCountOf(data.hot),
+    history: tbCountOf(data.history),
+    own: tbCountOf(data.ownArticles),
+    gaps: gaps.length,
+  }) : ''
+  const limits = data && data.limits && typeof data.limits === 'object' ? data.limits : null
+
+  function copyPrompt() {
+    if (!data) return
+    setBusy(true); setNotice(null)
+    const text = tbBuildIdeationPrompt(t, data)
+    tbCopyText(text)
+      .then(() => setNotice(t('topics.ideation.copied')))
+      .catch(() => setNotice(t('topics.ideation.copyFailed')))
+      .then(() => setBusy(false))
+  }
+
+  return tbEl('div', { className: 'tb-card tb-ideation', 'data-topicbar-panel': 'ideation' },
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('strong', null, t('topics.ideation.title')),
+      tbEl('button', { className: 'tb-btn', type: 'button', 'aria-expanded': open, onClick: () => { setOpen((v) => !v); setNotice(null) } }, open ? t('common.close') : t('topics.ideation.open'))),
+    !open ? null : tbEl('div', null,
+      tbEl('div', { className: 'tb-toolbar' },
+        tbEl('label', { className: 'tb-muted' }, t('topics.cand.window') + ' ',
+          tbEl('select', { className: 'tb-select', 'aria-label': t('topics.cand.window'), value: String(windowHours), onChange: (e) => setWindowHours(Number(e.target.value) || 24) },
+            [6, 12, 24, 48, 72, 168].map((h) => tbEl('option', { key: h, value: String(h) }, formatText(t('topics.cand.windowHours'), { n: h }))))),
+        tbEl('select', { className: 'tb-select', 'aria-label': t('topics.cand.domain'), value: domainId, onChange: (e) => setDomainId(e.target.value) },
+          tbEl('option', { value: '' }, t('topics.cand.allDomains')),
+          domains.map((d) => tbEl('option', { key: d.id, value: d.id }, d.name || d.rule || d.id))),
+        tbEl('button', { className: 'tb-btn', type: 'button', disabled: busy || !data, onClick: copyPrompt }, t('topics.ideation.copy'))),
+      state.loading ? tbEl('div', { className: 'tb-muted' }, t('topics.ideation.loading'))
+        : state.error ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('topics.ideation.error') + ' ' + tbErrorText(t, state.error),
+          tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setTick((x) => x + 1) }, t('common.retry')))
+        : data ? tbEl('div', null,
+          tbEl('div', { className: 'tb-topic-meta' }, summary),
+          limits ? tbEl('div', { className: 'tb-topic-meta tb-muted' }, formatText(t('topics.ideation.limits'), {
+            windowHours: limits.windowHours != null ? limits.windowHours : windowHours,
+            candidateCap: limits.candidateCap != null ? limits.candidateCap : (limits.candidates != null ? limits.candidates : '—'),
+            historyCap: limits.historyCap != null ? limits.historyCap : (limits.history != null ? limits.history : '—'),
+            workCap: limits.workCap != null ? limits.workCap : (limits.works != null ? limits.works : '—'),
+          })) : null,
+          notice ? tbEl('div', { className: notice === t('topics.ideation.copied') ? 'tb-ok' : 'tb-error', role: 'status' }, notice) : null,
+          tbEl('details', { className: 'tb-ideation-raw' },
+            tbEl('summary', null, t('topics.ideation.raw')),
+            tbEl('pre', { className: 'tb-json' }, JSON.stringify(data, null, 2))))
+        : null),
+  )
+}
+
+function CandidatesPanel(props) {
+  const { t, refreshKey } = props
+  const [filters, setFilters] = React.useState({ windowHours: 24, domainId: '', platform: '', limit: 50, includeUsed: false })
+  const [state, setState] = React.useState({ loading: true, error: null, data: null })
+  const [reload, setReload] = React.useState(0)
+  const [domains, setDomains] = React.useState([])
+  const [busyKey, setBusyKey] = React.useState('')
+  const [notice, setNotice] = React.useState(null)
+  const [actError, setActError] = React.useState(null)
+  const [ignored, setIgnored] = React.useState({})
+  const [added, setAdded] = React.useState({})
+
+  React.useEffect(() => {
+    let alive = true
+    tbApi('/domains').then((res) => { if (alive) setDomains(tbListOf(res, ['items', 'domains'])) }).catch(() => {})
+    return () => { alive = false }
+  }, [])
+
+  React.useEffect(() => {
+    let alive = true
+    setState((s) => ({ ...s, loading: true, error: null }))
+    const qs = new URLSearchParams()
+    qs.set('windowHours', String(filters.windowHours || 24))
+    if (filters.domainId) qs.set('domainId', filters.domainId)
+    if (filters.platform) qs.set('platform', filters.platform)
+    qs.set('limit', String(filters.limit || 50))
+    if (filters.includeUsed) qs.set('includeUsed', 'true')
+    tbApi('/topics/candidates?' + qs.toString())
+      .then((data) => { if (alive) setState({ loading: false, error: null, data: data || {} }) })
+      .catch((e) => { if (alive) setState({ loading: false, error: e, data: null }) })
+    return () => { alive = false }
+  }, [reload, refreshKey, filters.windowHours, filters.domainId, filters.platform, filters.limit, filters.includeUsed])
+
+  const domainName = (id) => {
+    const d = domains.find((x) => x.id === id)
+    return d ? (d.name || d.rule || id) : id
+  }
+
+  async function addCandidate(c) {
+    const key = c.key || c.url || c.title
+    setBusyKey('add:' + key); setActError(null); setNotice(null)
+    try {
+      const evidence = tbCandidateEvidence(c)
+      if (evidence.length) {
+        await tbApi('/topics', {
+          method: 'POST',
+          body: { title: c.title || '', rationale: tbCandidateBriefText(c) || null, evidence },
+        })
+        setAdded((m) => ({ ...m, [key]: true }))
+        setNotice(formatText(t('topics.cand.added'), { n: 1 }))
+      } else {
+        const body = { count: 1, windowHours: filters.windowHours || 24 }
+        if (filters.domainId) body.domainId = filters.domainId
+        if (c.platform) body.platform = c.platform
+        const res = await tbApi('/topics/generate', { method: 'POST', body })
+        const n = res && (typeof res.generated === 'number' ? res.generated : Array.isArray(res.items) ? res.items.length : 1)
+        setAdded((m) => ({ ...m, [key]: true }))
+        setNotice(formatText(t('topics.cand.added'), { n: n || 0 }))
+      }
+      setReload((x) => x + 1)
+    } catch (e) { setActError(new Error(t('topics.cand.addError') + ' ' + tbErrorText(t, e))) } finally { setBusyKey('') }
+  }
+
+  function copyTitle(c) {
+    tbCopyText(c.title || '')
+      .then(() => setNotice(t('common.copied')))
+      .catch(() => setActError(new Error(t('common.copyFailed'))))
+  }
+
+  async function ignoreCandidate(c) {
+    const key = c.key || c.url || c.title
+    setBusyKey('ignore:' + key); setActError(null); setNotice(null)
+    try {
+      const itemId = c.itemId || c.key || c.url || c.title
+      await tbApi('/signals/feedback', {
+        method: 'POST',
+        body: { dedupeKey: 'dismiss:candidate:' + (c.key || itemId), itemId: String(itemId), action: 'dismiss' },
+      })
+      setIgnored((m) => ({ ...m, [key]: true }))
+      setNotice(t('topics.cand.ignored'))
+    } catch (e) { setActError(new Error(t('topics.cand.ignoreError') + ' ' + tbErrorText(t, e))) } finally { setBusyKey('') }
+  }
+
+  const payload = state.data || {}
+  const list = tbListOf(payload, ['candidates', 'items'])
+  const total = typeof payload.total === 'number' ? payload.total : list.length
+  const windowHours = typeof payload.windowHours === 'number' ? payload.windowHours : filters.windowHours
+
+  return tbEl('div', { 'data-topicbar-panel': 'candidates' },
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('label', { className: 'tb-muted' }, t('topics.cand.window') + ' ',
+        tbEl('select', { className: 'tb-select', 'aria-label': t('topics.cand.window'), value: String(filters.windowHours), onChange: (e) => setFilters({ ...filters, windowHours: Number(e.target.value) || 24 }) },
+          [6, 12, 24, 48, 72, 168].map((h) => tbEl('option', { key: h, value: String(h) }, formatText(t('topics.cand.windowHours'), { n: h }))))),
+      tbEl('select', { className: 'tb-select', 'aria-label': t('topics.cand.domain'), value: filters.domainId, onChange: (e) => setFilters({ ...filters, domainId: e.target.value }) },
+        tbEl('option', { value: '' }, t('topics.cand.allDomains')),
+        domains.map((d) => tbEl('option', { key: d.id, value: d.id }, d.name || d.rule || d.id))),
+      tbEl('select', { className: 'tb-select', 'aria-label': t('topics.cand.platform'), value: filters.platform, onChange: (e) => setFilters({ ...filters, platform: e.target.value }) },
+        tbEl('option', { value: '' }, t('topics.cand.allPlatforms')),
+        LIBRARY_PLATFORMS.map((p) => tbEl('option', { key: p, value: p }, p))),
+      tbEl('label', { className: 'tb-muted tb-checkbox' },
+        tbEl('input', { type: 'checkbox', checked: filters.includeUsed, onChange: (e) => setFilters({ ...filters, includeUsed: Boolean(e.target.checked) }) }),
+        ' ' + t('topics.cand.includeUsed')),
+      tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setReload((x) => x + 1) }, t('common.retry'))),
+    tbEl('div', { className: 'tb-muted' }, t('topics.cand.title') + ' · ' + formatText(t('topics.cand.total'), { n: total }) + ' · ' + formatText(t('topics.cand.windowHours'), { n: windowHours })),
+    actError ? tbEl('div', { className: 'tb-error', role: 'alert' }, actError.message || String(actError)) : null,
+    notice ? tbEl('div', { className: 'tb-ok', role: 'status' }, notice) : null,
+    state.loading ? tbEl('div', { className: 'tb-muted' }, t('topics.cand.loading'))
+      : state.error ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('topics.cand.error') + ' ' + tbErrorText(t, state.error),
+        tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setReload((x) => x + 1) }, t('topics.cand.retry')))
+      : !list.length ? tbEl('div', { className: 'tb-card tb-empty' }, tbEl('div', { className: 'tb-muted' }, t('topics.cand.empty')))
+      : tbEl('div', { className: 'tb-cand-list' }, list.map((c, idx) => {
+        const key = c.key || c.url || c.title || String(idx)
+        const dup = c.duplicateOfTopic
+        const isIgnored = Boolean(ignored[key])
+        const isAdded = Boolean(added[key])
+        const kinds = Array.isArray(c.kinds) ? c.kinds : []
+        const pref = c.preference && typeof c.preference === 'object' ? c.preference : null
+        const reasons = Array.isArray(c.reasons) ? c.reasons : []
+        const score = c.scorePreview && typeof c.scorePreview === 'object' ? c.scorePreview : null
+        const briefText = tbCandidateBriefText(c)
+        const domainIds = Array.isArray(c.domainIds) ? c.domainIds : []
+        const evidenceCount = Array.isArray(c.evidence) ? c.evidence.length : (typeof c.itemCount === 'number' ? c.itemCount : 0)
+        return tbEl('div', { className: 'tb-card tb-cand' + (dup || isIgnored ? ' tb-cand-disabled' : ''), key, 'data-cand-key': key },
+          tbEl('div', { className: 'tb-cand-title' }, c.title || '(untitled)'),
+          tbEl('div', { className: 'tb-chip-row' },
+            c.platform ? tbEl('span', { className: 'tb-chip' }, c.platform) : null,
+            kinds.map((k) => tbEl('span', { className: 'tb-chip tb-chip-kind', key: k }, t('topics.kind.' + k))),
+            score ? tbEl('span', { className: 'tb-chip' }, t('topics.cand.score') + ' ' + (score.total != null ? score.total : '—')) : null,
+            c.sourceBonus != null ? tbEl('span', { className: 'tb-chip' }, t('topics.cand.sourceBonus') + ' ' + c.sourceBonus) : null,
+            domainIds.map((id) => tbEl('span', { className: 'tb-chip tb-chip-domain', key: String(id) }, domainName(id))),
+            pref && pref.visibility ? tbEl('span', { className: 'tb-chip' }, t('topics.cand.pref.' + (pref.visibility === 'hidden' ? 'hidden' : 'scoped'))) : null,
+            pref && pref.affinity > 0 ? tbEl('span', { className: 'tb-chip' }, t('topics.cand.pref.boost')) : null,
+            pref && pref.affinity < 0 ? tbEl('span', { className: 'tb-chip' }, t('topics.cand.pref.demote')) : null,
+            typeof c.platformCount === 'number' ? tbEl('span', { className: 'tb-chip' }, formatText(t('topics.cand.platformCount'), { n: c.platformCount })) : null,
+            typeof c.itemCount === 'number' ? tbEl('span', { className: 'tb-chip' }, formatText(t('topics.cand.itemCount'), { n: c.itemCount })) : null,
+            typeof c.bestRank === 'number' ? tbEl('span', { className: 'tb-chip' }, formatText(t('topics.cand.bestRank'), { n: c.bestRank })) : null,
+            evidenceCount ? tbEl('span', { className: 'tb-chip' }, formatText(t('topics.cand.evidenceCount'), { n: evidenceCount })) : null,
+          ),
+          c.url ? tbEl('div', { className: 'tb-topic-meta' }, tbEl('a', { href: c.url, target: '_blank', rel: 'noreferrer' }, c.url)) : null,
+          (c.publishedAt || c.latestAt) ? tbEl('div', { className: 'tb-topic-meta tb-muted' }, tbFormatDate(c.publishedAt || c.latestAt)) : null,
+          dup ? tbEl('div', { className: 'tb-warn', role: 'status' }, formatText(t('topics.cand.duplicate'), { title: tbDupTopicTitle(dup) })) : null,
+          reasons.length ? tbEl('div', { className: 'tb-cand-reasons' },
+            tbEl('strong', null, t('topics.cand.reasons') + ':'),
+            tbEl('ul', null, reasons.map((r, i) => tbEl('li', { key: (r && r.type ? r.type : 'r') + i },
+              (r && r.type ? r.type + ': ' : '') + (r && r.text ? r.text : String(r || '')),
+              r && Array.isArray(r.refs) && r.refs.length ? tbEl('span', { className: 'tb-muted' }, ' [' + r.refs.length + ' refs]') : null)))) : null,
+          briefText ? tbEl('div', { className: 'tb-topic-meta' }, t('topics.cand.brief') + ': ' + briefText) : null,
+          c.key ? tbEl('div', { className: 'tb-topic-meta tb-muted' }, t('topics.cand.key') + ': ' + c.key) : null,
+          tbEl('div', { className: 'tb-result-actions' },
+            tbEl('button', { className: 'tb-btn', 'data-active': 'true', type: 'button', disabled: Boolean(busyKey) || Boolean(dup) || isIgnored || isAdded, onClick: () => addCandidate(c) },
+              busyKey === 'add:' + key ? t('topics.cand.adding') : (isAdded ? t('topics.cand.add') + ' ✓' : t('topics.cand.add'))),
+            tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => copyTitle(c) }, t('topics.cand.copyTitle')),
+            tbEl('button', { className: 'tb-btn', type: 'button', disabled: Boolean(busyKey) || isIgnored, onClick: () => ignoreCandidate(c) }, isIgnored ? t('topics.cand.ignored') : t('topics.cand.ignore'))),
+        )
+      })),
+  )
+}
+
+function MethodsPanel(props) {
+  const { t, refreshKey } = props
+  const [state, setState] = React.useState({ loading: true, error: null, items: [] })
+  const [selected, setSelected] = React.useState(null)
+  const [detail, setDetail] = React.useState({ loading: false, error: null, text: '' })
+  const [notice, setNotice] = React.useState(null)
+  const [reload, setReload] = React.useState(0)
+
+  React.useEffect(() => {
+    let alive = true
+    setState({ loading: true, error: null, items: [] })
+    tbApi('/methods')
+      .then((res) => {
+        if (!alive) return
+        const items = tbListOf(res, ['items', 'methods', 'skills']).map((m) => {
+          if (typeof m === 'string') return { name: m, description: '' }
+          return { name: m.name || m.id || '', description: m.description || m.desc || '' }
+        }).filter((m) => m.name)
+        setState({ loading: false, error: null, items })
+      })
+      .catch((e) => { if (alive) setState({ loading: false, error: e, items: [] }) })
+    return () => { alive = false }
+  }, [refreshKey, reload])
+
+  React.useEffect(() => {
+    if (!selected) { setDetail({ loading: false, error: null, text: '' }); return }
+    let alive = true
+    setDetail({ loading: true, error: null, text: '' })
+    tbApi('/methods/' + encodeURIComponent(selected))
+      .then((res) => {
+        if (!alive) return
+        let text = ''
+        if (typeof res === 'string') text = res
+        else if (res && typeof res === 'object') text = res.content || res.body || res.markdown || res.prompt || res.text || res.skill || ''
+        setDetail({ loading: false, error: null, text: String(text || '') })
+      })
+      .catch((e) => { if (alive) setDetail({ loading: false, error: e, text: '' }) })
+    return () => { alive = false }
+  }, [selected, refreshKey])
+
+  function copySkill() {
+    if (!detail.text) return
+    tbCopyText(detail.text)
+      .then(() => setNotice(t('topics.methods.copied')))
+      .catch(() => setNotice(t('topics.methods.copyFailed')))
+  }
+
+  return tbEl('div', { 'data-topicbar-panel': 'methods' },
+    tbEl('div', { className: 'tb-section-title' }, t('topics.methods.title')),
+    tbEl('div', { className: 'tb-muted' }, t('topics.methods.subtitle')),
+    notice ? tbEl('div', { className: notice === t('topics.methods.copied') ? 'tb-ok' : 'tb-error', role: 'status' }, notice) : null,
+    selected ? tbEl('div', { className: 'tb-card' },
+      tbEl('div', { className: 'tb-toolbar' },
+        tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => { setSelected(null); setNotice(null) } }, t('topics.methods.back')),
+        tbEl('strong', null, selected),
+        tbEl('button', { className: 'tb-btn', 'data-active': 'true', type: 'button', disabled: !detail.text, onClick: copySkill }, t('topics.methods.copyPrompt'))),
+      detail.loading ? tbEl('div', { className: 'tb-muted' }, t('topics.methods.detailLoading'))
+        : detail.error ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('topics.methods.detailError') + ' ' + tbErrorText(t, detail.error))
+        : tbEl('div', { className: 'tb-method-doc' }, detail.text ? React.createElement(MarkdownView, { text: detail.text }) : tbEl('div', { className: 'tb-muted' }, '—')))
+      : state.loading ? tbEl('div', { className: 'tb-muted' }, t('topics.methods.loading'))
+      : state.error ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('topics.methods.error') + ' ' + tbErrorText(t, state.error),
+        tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setReload((x) => x + 1) }, t('common.retry')))
+      : !state.items.length ? tbEl('div', { className: 'tb-card tb-empty' }, tbEl('div', { className: 'tb-muted' }, t('topics.methods.empty')))
+      : tbEl('div', { className: 'tb-method-list' }, state.items.map((m) => tbEl('button', {
+        className: 'tb-card tb-method-item', type: 'button', key: m.name, 'data-method-name': m.name,
+        onClick: () => { setSelected(m.name); setNotice(null) },
+      },
+        tbEl('strong', null, m.name),
+        m.description ? tbEl('div', { className: 'tb-muted' }, m.description) : null))),
+  )
+}
+
+function TopicsPage(props) {
+  const { t, refreshKey } = props
+  const [tab, setTab] = React.useState('candidates')
+  return tbEl('div', { 'data-topicbar-page': 'topics' },
+    tbEl('h2', { className: 'tb-page-title' }, t('topics.title')),
+    tbEl('div', { className: 'tb-muted' }, t('topics.subtitle')),
+    tbEl('div', { className: 'tb-tabs', role: 'tablist' },
+      ['candidates', 'board', 'methods'].map((k) => tbEl('button', {
+        key: k, type: 'button', role: 'tab', 'aria-selected': tab === k,
+        className: 'tb-tab',
+        onClick: () => setTab(k),
+      }, t('topics.tab.' + k)))),
+    tab === 'candidates' ? tbEl('div', null,
+      React.createElement(TopicsIdeationPanel, { t, refreshKey }),
+      React.createElement(CandidatesPanel, { t, refreshKey }))
+      : tab === 'board' ? React.createElement(TopicsBoardPanel, { t, refreshKey })
+      : React.createElement(MethodsPanel, { t, refreshKey }),
+  )
+}
+
+
+
+// ===== v7 positioning panel =====
+// ---- v7 定位：画像 / 领域管理 / 偏好规则 / 行为账本 / 重新引导 ----
+function tbNormalizeProfilePayload(res) {
+  const raw = res && typeof res === 'object' ? res : {}
+  const p = raw.profile && typeof raw.profile === 'object' ? raw.profile : raw
+  return {
+    positioning: p.positioning || '',
+    audience: p.audience || '',
+    platforms: Array.isArray(p.platforms) ? p.platforms : (typeof p.platforms === 'string' ? p.platforms.split(/[,，]/).map((x) => x.trim()).filter(Boolean) : []),
+    notes: p.notes || '',
+  }
+}
+
+function PositioningProfilePanel(props) {
+  const { t, refreshKey, onDataChanged } = props
+  const [state, setState] = React.useState({ loading: true, error: null })
+  const [form, setForm] = React.useState({ positioning: '', audience: '', platforms: '', notes: '' })
+  const [busy, setBusy] = React.useState(false)
+  const [notice, setNotice] = React.useState(null)
+  const [actError, setActError] = React.useState(null)
+  const [reload, setReload] = React.useState(0)
+
+  React.useEffect(() => {
+    let alive = true
+    setState({ loading: true, error: null })
+    tbApi('/profile')
+      .then((res) => {
+        if (!alive) return
+        const p = tbNormalizeProfilePayload(res)
+        setForm({ positioning: p.positioning, audience: p.audience, platforms: p.platforms.join(', '), notes: p.notes })
+        setState({ loading: false, error: null })
+      })
+      .catch((e) => { if (alive) setState({ loading: false, error: e }) })
+    return () => { alive = false }
+  }, [refreshKey, reload])
+
+  async function save() {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/profile', {
+        method: 'PUT',
+        body: {
+          positioning: String(form.positioning || '').trim() || null,
+          audience: String(form.audience || '').trim() || null,
+          platforms: String(form.platforms || '').split(/[,，]/).map((x) => x.trim()).filter(Boolean),
+          notes: String(form.notes || '').trim() || null,
+        },
+      })
+      setNotice(t('positioning.profile.saved'))
+      if (typeof onDataChanged === 'function') onDataChanged()
+    } catch (e) { setActError(e) } finally { setBusy(false) }
+  }
+
+  return tbEl('div', { className: 'tb-card', 'data-topicbar-panel': 'profile' },
+    tbEl('div', { className: 'tb-section-title' }, t('positioning.profile.title')),
+    state.loading ? tbEl('div', { className: 'tb-muted' }, t('positioning.profile.loading'))
+      : state.error ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('positioning.profile.error') + ' ' + tbErrorText(t, state.error),
+        tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setReload((x) => x + 1) }, t('common.retry')))
+      : tbEl('div', null,
+        tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.profile.positioning'), placeholder: t('positioning.profile.positioningPh'), value: form.positioning, onChange: (e) => setForm({ ...form, positioning: e.target.value }) }),
+        tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.profile.audience'), placeholder: t('positioning.profile.audiencePh'), value: form.audience, onChange: (e) => setForm({ ...form, audience: e.target.value }) }),
+        tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.profile.platforms'), placeholder: t('positioning.profile.platformsPh'), value: form.platforms, onChange: (e) => setForm({ ...form, platforms: e.target.value }) }),
+        tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.profile.notes'), placeholder: t('positioning.profile.notesPh'), value: form.notes, onChange: (e) => setForm({ ...form, notes: e.target.value }) }),
+        tbEl('div', { className: 'tb-toolbar' },
+          tbEl('button', { className: 'tb-btn', 'data-active': 'true', type: 'button', disabled: busy, onClick: save }, busy ? t('positioning.profile.saving') : t('positioning.profile.save')))),
+    actError ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('positioning.profile.saveError') + ' ' + tbErrorText(t, actError)) : null,
+    notice ? tbEl('div', { className: 'tb-ok', role: 'status' }, notice) : null,
+  )
+}
+
+function PositioningRulesPanel(props) {
+  const { t, refreshKey, onDataChanged } = props
+  const [state, setState] = React.useState({ loading: true, error: null, rules: [] })
+  const [draft, setDraft] = React.useState({ facet: 'keyword', value: '', stance: 'hide', scope: '*' })
+  const [busy, setBusy] = React.useState(false)
+  const [notice, setNotice] = React.useState(null)
+  const [actError, setActError] = React.useState(null)
+  const [reload, setReload] = React.useState(0)
+
+  React.useEffect(() => {
+    let alive = true
+    setState((s) => ({ ...s, loading: true, error: null }))
+    tbApi('/signals/rules')
+      .then((res) => { if (alive) setState({ loading: false, error: null, rules: tbListOf(res, ['items', 'rules']) }) })
+      .catch(() => tbApi('/signals/profile')
+        .then((res) => {
+          if (!alive) return
+          const rules = Array.isArray(res && res.rules) ? res.rules : []
+          setState({ loading: false, error: null, rules })
+        })
+        .catch((e) => { if (alive) setState({ loading: false, error: e, rules: [] }) }))
+    return () => { alive = false }
+  }, [refreshKey, reload])
+
+  async function addRule(e) {
+    if (e && e.preventDefault) e.preventDefault()
+    if (!String(draft.value || '').trim()) { setActError(new Error(t('positioning.rules.rulePh'))); return }
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/signals/rules', {
+        method: 'POST',
+        body: { facet: draft.facet, value: String(draft.value).trim(), stance: draft.stance, scope: String(draft.scope || '').trim() || '*' },
+      })
+      setDraft((d) => ({ ...d, value: '' }))
+      setNotice(t('positioning.rules.added'))
+      setReload((x) => x + 1)
+      if (typeof onDataChanged === 'function') onDataChanged()
+    } catch (err) { setActError(new Error(t('positioning.rules.addError') + ' ' + tbErrorText(t, err))) } finally { setBusy(false) }
+  }
+
+  async function removeRule(rule) {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      await tbApi('/signals/rules/' + encodeURIComponent(rule.id || rule.value || ''), { method: 'DELETE' })
+      setNotice(t('positioning.rules.removed'))
+      setReload((x) => x + 1)
+      if (typeof onDataChanged === 'function') onDataChanged()
+    } catch (err) { setActError(new Error(t('positioning.rules.removeError') + ' ' + tbErrorText(t, err))) } finally { setBusy(false) }
+  }
+
+  const rules = state.rules || []
+  return tbEl('div', { className: 'tb-card', 'data-topicbar-panel': 'rules' },
+    tbEl('div', { className: 'tb-section-title' }, t('positioning.rules.title')),
+    tbEl('div', { className: 'tb-muted' }, t('positioning.rules.subtitle')),
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('select', { className: 'tb-select', 'aria-label': t('positioning.rules.facet'), value: draft.facet, onChange: (e) => setDraft({ ...draft, facet: e.target.value }) },
+        ['keyword', 'author', 'tag', 'platform'].map((f) => tbEl('option', { key: f, value: f }, t('positioning.rules.facet.' + f)))),
+      tbEl('select', { className: 'tb-select', 'aria-label': t('positioning.rules.stance'), value: draft.stance, onChange: (e) => setDraft({ ...draft, stance: e.target.value }) },
+        ['boost', 'demote', 'hide'].map((f) => tbEl('option', { key: f, value: f }, t('positioning.rules.stance.' + f)))),
+      tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.rules.rule'), placeholder: t('positioning.rules.rulePh'), value: draft.value, onChange: (e) => setDraft({ ...draft, value: e.target.value }) }),
+      tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.rules.scope'), placeholder: t('positioning.rules.scopePh'), value: draft.scope, onChange: (e) => setDraft({ ...draft, scope: e.target.value }) }),
+      tbEl('button', { className: 'tb-btn', 'data-active': 'true', type: 'button', disabled: busy, onClick: addRule }, busy ? t('positioning.rules.adding') : t('positioning.rules.add'))),
+    actError ? tbEl('div', { className: 'tb-error', role: 'alert' }, actError.message || String(actError)) : null,
+    notice ? tbEl('div', { className: 'tb-ok', role: 'status' }, notice) : null,
+    state.loading ? tbEl('div', { className: 'tb-muted' }, t('positioning.rules.loading'))
+      : state.error ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('positioning.rules.loadError') + ' ' + tbErrorText(t, state.error),
+        tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setReload((x) => x + 1) }, t('common.retry')))
+      : !rules.length ? tbEl('div', { className: 'tb-muted' }, t('positioning.rules.empty'))
+      : tbEl('div', { className: 'tb-settings-list' }, rules.map((r, i) => tbEl('div', { className: 'tb-settings-item', key: r.id || i },
+        tbEl('span', { className: 'tb-settings-grow' },
+          tbEl('span', { className: 'tb-chip' }, t('positioning.rules.facet.' + r.facet) || r.facet),
+          ' ' + (r.value || '') + ' · ' + (t('positioning.rules.stance.' + r.stance) || r.stance) + ' · ' + (r.scope || '*')),
+        tbEl('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => removeRule(r) }, t('positioning.rules.remove'))))),
+  )
+}
+
+function PositioningFeedbackPanel(props) {
+  const { t, refreshKey } = props
+  const [state, setState] = React.useState({ loading: true, error: null, items: [] })
+  const [busy, setBusy] = React.useState(false)
+  const [notice, setNotice] = React.useState(null)
+  const [actError, setActError] = React.useState(null)
+  const [confirmClear, setConfirmClear] = React.useState(false)
+  const [reload, setReload] = React.useState(0)
+
+  React.useEffect(() => {
+    let alive = true
+    setState((s) => ({ ...s, loading: true, error: null }))
+    tbApi('/signals/feedback?limit=100')
+      .then((res) => { if (alive) setState({ loading: false, error: null, items: tbListOf(res, ['items', 'feedback']) }) })
+      .catch((e) => { if (alive) setState({ loading: false, error: e, items: [] }) })
+    return () => { alive = false }
+  }, [refreshKey, reload])
+
+  async function clearAll() {
+    setBusy(true); setActError(null); setNotice(null)
+    try {
+      const res = await tbApi('/signals/feedback', { method: 'DELETE' })
+      setConfirmClear(false)
+      setNotice(formatText(t('positioning.feedback.cleared'), { n: res && res.deleted != null ? res.deleted : 0 }))
+      setReload((x) => x + 1)
+    } catch (err) { setActError(new Error(t('positioning.feedback.clearError') + ' ' + tbErrorText(t, err))) } finally { setBusy(false) }
+  }
+
+  const items = state.items || []
+  return tbEl('div', { className: 'tb-card', 'data-topicbar-panel': 'feedback' },
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('strong', null, t('positioning.feedback.title')),
+      confirmClear
+        ? tbEl('span', { className: 'tb-result-actions' },
+          tbEl('span', { className: 'tb-muted' }, t('positioning.feedback.clearConfirm')),
+          tbEl('button', { className: 'tb-btn tb-btn-danger', type: 'button', disabled: busy, onClick: clearAll }, t('positioning.feedback.clear')),
+          tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setConfirmClear(false) }, t('common.cancel')))
+        : tbEl('button', { className: 'tb-btn', type: 'button', disabled: busy || !items.length, onClick: () => setConfirmClear(true) }, t('positioning.feedback.clear'))),
+    tbEl('div', { className: 'tb-muted' }, t('positioning.feedback.subtitle')),
+    actError ? tbEl('div', { className: 'tb-error', role: 'alert' }, actError.message || String(actError)) : null,
+    notice ? tbEl('div', { className: 'tb-ok', role: 'status' }, notice) : null,
+    state.loading ? tbEl('div', { className: 'tb-muted' }, t('positioning.feedback.loading'))
+      : state.error ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('positioning.feedback.loadError') + ' ' + tbErrorText(t, state.error),
+        tbEl('button', { className: 'tb-btn', type: 'button', onClick: () => setReload((x) => x + 1) }, t('common.retry')))
+      : !items.length ? tbEl('div', { className: 'tb-muted' }, t('positioning.feedback.empty'))
+      : tbEl('div', { className: 'tb-settings-list' }, items.map((f, i) => tbEl('div', { className: 'tb-settings-item', key: f.id || i },
+        tbEl('span', { className: 'tb-settings-grow' },
+          tbEl('span', { className: 'tb-chip' }, f.action || '—'),
+          ' ' + [f.itemId, f.topicId, f.dedupeKey].filter(Boolean).join(' · ')),
+        tbEl('span', { className: 'tb-muted' }, f.createdAt ? tbFormatDate(f.createdAt) : '')))),
+  )
+}
+
+function PositioningOnboardingPanel(props) {
+  const { t, defaultProfile, onDone, onCancel, refreshKey } = props
+  const [step, setStep] = React.useState(0)
+  const [form, setForm] = React.useState({
+    positioning: (defaultProfile && defaultProfile.positioning) || '',
+    audience: (defaultProfile && defaultProfile.audience) || '',
+    platforms: (defaultProfile && Array.isArray(defaultProfile.platforms) ? defaultProfile.platforms.join(', ') : ''),
+  })
+  const [templates, setTemplates] = React.useState([])
+  const [picked, setPicked] = React.useState([])
+  const [busy, setBusy] = React.useState(false)
+  const [notice, setNotice] = React.useState(null)
+  const [actError, setActError] = React.useState(null)
+
+  React.useEffect(() => {
+    let alive = true
+    tbApi('/domains/templates')
+      .then((res) => { if (alive) setTemplates(tbExtractTemplates(res)) })
+      .catch(() => tbApi('/profile').then((res) => { if (alive) setTemplates(tbExtractTemplates(res)) }).catch(() => {}))
+    return () => { alive = false }
+  }, [refreshKey])
+
+  function toggleTemplate(name) {
+    setPicked((cur) => cur.includes(name) ? cur.filter((x) => x !== name) : cur.concat([name]))
+  }
+
+  async function submit() {
+    setBusy(true); setActError(null); setNotice(null)
+    const body = {
+      positioning: String(form.positioning || '').trim() || null,
+      audience: String(form.audience || '').trim() || null,
+      platforms: String(form.platforms || '').split(/[,，]/).map((x) => x.trim()).filter(Boolean),
+      templates: picked,
+    }
+    try {
+      try {
+        await tbApi('/profile/onboarding', { method: 'POST', body })
+      } catch (err) {
+        const code = err && err.code ? String(err.code) : ''
+        if (code !== 'HTTP_404' && code !== 'HTTP_405') throw err
+        await tbApi('/profile', { method: 'PUT', body: { positioning: body.positioning, audience: body.audience, platforms: body.platforms } })
+      }
+      setNotice(t('positioning.onboarding.done'))
+      if (typeof onDone === 'function') onDone()
+    } catch (e) { setActError(e) } finally { setBusy(false) }
+  }
+
+  const pTemplates = templates.filter((x) => x && x.name)
+  return tbEl('div', { className: 'tb-card tb-onboarding', 'data-topicbar-panel': 'onboarding' },
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('strong', null, t('positioning.onboarding.title')),
+      tbEl('button', { className: 'tb-btn', type: 'button', onClick: onCancel }, t('positioning.onboarding.cancel'))),
+    tbEl('div', { className: 'tb-muted' }, t('positioning.onboarding.desc')),
+    tbEl('ol', { className: 'tb-steps' },
+      tbEl('li', { className: step === 0 ? 'tb-step tb-step-active' : 'tb-step' }, t('positioning.onboarding.step.profile')),
+      tbEl('li', { className: step === 1 ? 'tb-step tb-step-active' : 'tb-step' }, t('positioning.onboarding.step.platforms')),
+      tbEl('li', { className: step === 2 ? 'tb-step tb-step-active' : 'tb-step' }, t('positioning.onboarding.step.domains'))),
+    step === 0 ? tbEl('div', null,
+      tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.profile.positioning'), placeholder: t('positioning.profile.positioningPh'), value: form.positioning, onChange: (e) => setForm({ ...form, positioning: e.target.value }) }),
+      tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.profile.audience'), placeholder: t('positioning.profile.audiencePh'), value: form.audience, onChange: (e) => setForm({ ...form, audience: e.target.value }) }))
+      : step === 1 ? tbEl('div', null,
+        tbEl('input', { className: 'tb-input', 'aria-label': t('positioning.profile.platforms'), placeholder: t('positioning.onboarding.platformsPh'), value: form.platforms, onChange: (e) => setForm({ ...form, platforms: e.target.value }) }))
+      : tbEl('div', null,
+        !pTemplates.length ? tbEl('div', { className: 'tb-muted' }, t('positioning.onboarding.noTemplates'))
+          : tbEl('div', { className: 'tb-checkbox-list' }, pTemplates.map((tpl) => tbEl('label', { className: 'tb-muted tb-checkbox', key: tpl.name },
+            tbEl('input', { type: 'checkbox', checked: picked.includes(tpl.name), onChange: () => toggleTemplate(tpl.name) }),
+            ' ' + tpl.name + (tpl.rule ? ' · ' + tpl.rule : ''))))),
+    actError ? tbEl('div', { className: 'tb-error', role: 'alert' }, t('positioning.onboarding.error') + ' ' + tbErrorText(t, actError)) : null,
+    notice ? tbEl('div', { className: 'tb-ok', role: 'status' }, notice) : null,
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('button', { className: 'tb-btn', type: 'button', disabled: step === 0, onClick: () => setStep((s) => Math.max(0, s - 1)) }, t('positioning.onboarding.prev')),
+      step < 2 ? tbEl('button', { className: 'tb-btn', 'data-active': 'true', type: 'button', onClick: () => setStep((s) => Math.min(2, s + 1)) }, t('positioning.onboarding.next'))
+        : tbEl('button', { className: 'tb-btn', 'data-active': 'true', type: 'button', disabled: busy, onClick: submit }, busy ? t('positioning.onboarding.submitting') : t('positioning.onboarding.submit'))),
+  )
+}
+
+function PositioningPage(props) {
+  const { t, refreshKey, onDataChanged } = props
+  const [onboarding, setOnboarding] = React.useState(false)
+  const [nonce, setNonce] = React.useState(0)
+  const [profile, setProfile] = React.useState(null)
+  const [profileVersion, setProfileVersion] = React.useState(0)
+
+  React.useEffect(() => {
+    let alive = true
+    tbApi('/profile').then((res) => { if (alive) { setProfile(tbNormalizeProfilePayload(res)); setProfileVersion((x) => x + 1) } }).catch(() => {})
+    return () => { alive = false }
+  }, [refreshKey, nonce])
+
+  function changed() {
+    setNonce((x) => x + 1)
+    if (typeof onDataChanged === 'function') onDataChanged()
+  }
+
+  return tbEl('div', { 'data-topicbar-page': 'positioning' },
+    tbEl('h2', { className: 'tb-page-title' }, t('page.positioning')),
+    tbEl('div', { className: 'tb-muted' }, t('positioning.subtitle')),
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('button', { className: 'tb-btn', type: 'button', 'aria-expanded': onboarding, onClick: () => setOnboarding((v) => !v) },
+        onboarding ? t('positioning.onboarding.cancel') : t('positioning.onboarding.open'))),
+    onboarding ? React.createElement(PositioningOnboardingPanel, {
+      t, defaultProfile: profile, refreshKey: refreshKey + nonce,
+      onCancel: () => setOnboarding(false),
+      onDone: () => { setOnboarding(false); changed() },
+    }) : null,
+    React.createElement(PositioningProfilePanel, { t, refreshKey: refreshKey + nonce, onDataChanged: changed }),
+    React.createElement(DomainsPanel, { t, refreshKey: refreshKey + nonce, onDataChanged: changed }),
+    React.createElement(PositioningRulesPanel, { t, refreshKey: refreshKey + nonce, onDataChanged: changed }),
+    React.createElement(PositioningFeedbackPanel, { t, refreshKey: refreshKey + nonce }),
+  )
+}
+
+
+
+// ===== v7 accounts panel =====
+// ---- v7 账号 / 对标：方向基线、账号分析、找对标 ----
+function tbOwnArticlesCount(ownArticles) {
+  const oa = ownArticles && typeof ownArticles === 'object' ? ownArticles : null
+  if (!oa) return null
+  if (Number.isFinite(Number(oa.total))) return Number(oa.total)
+  const a = (oa.fromAccounts && Number.isFinite(Number(oa.fromAccounts.count))) ? Number(oa.fromAccounts.count) : 0
+  const m = (oa.fromMaterials && Number.isFinite(Number(oa.fromMaterials.count))) ? Number(oa.fromMaterials.count) : 0
+  if (!oa.fromAccounts && !oa.fromMaterials) return null
+  return a + m
+}
+
+function tbBaselineWorksCount(entry) {
+  if (!entry || typeof entry !== 'object') return null
+  for (const key of ['worksCount', 'sampleSize', 'workCount', 'works']) {
+    const v = entry[key]
+    if (Array.isArray(v)) return v.length
+    if (Number.isFinite(Number(v))) return Number(v)
+  }
+  return null
+}
+
+function BaselineCard(props) {
+  const { t, refreshKey, ownCount } = props
+  const [loading, setLoading] = React.useState(true)
+  const [error, setError] = React.useState(null)
+  const [baseline, setBaseline] = React.useState(null)
+  const [nonce, setNonce] = React.useState(0)
+  React.useEffect(() => {
+    let alive = true
+    setLoading(true)
+    setError(null)
+    tbApi('/accounts/baseline').then((data) => {
+      if (!alive) return
+      setBaseline(data && typeof data === 'object' ? data : {})
+      setLoading(false)
+    }).catch((err) => {
+      if (!alive) return
+      setError(err)
+      setLoading(false)
+    })
+    return () => { alive = false }
+  }, [refreshKey, nonce])
+
+  const b = baseline || {}
+  const interactions = b.interactions && typeof b.interactions === 'object' ? b.interactions : {}
+  const cadence = b.cadence && typeof b.cadence === 'object' ? b.cadence : {}
+  const topTerms = Array.isArray(b.topTerms) ? b.topTerms : []
+  const accounts = Array.isArray(b.accounts) ? b.accounts : []
+  const sampleSize = Number.isFinite(Number(b.sampleSize)) ? Number(b.sampleSize) : 0
+
+  return tbEl('div', { className: 'tb-card', 'data-topicbar-baseline': 'true' },
+    tbEl('div', { className: 'tb-section-title' }, t('accounts.baseline.title')),
+    tbEl('div', { className: 'tb-muted tb-sub' }, t('accounts.baseline.subtitle')),
+    loading ? tbEl('div', { className: 'tb-muted' }, t('accounts.baseline.loading')) : null,
+    error ? tbEl('div', null,
+      tbEl('div', { className: 'tb-error' }, tbErrorText(t, error, 'accounts.baseline.error')),
+      tbEl('button', { type: 'button', className: 'tb-btn', onClick: () => setNonce((x) => x + 1) }, t('accounts.baseline.retry')),
+    ) : null,
+    !loading && !error && sampleSize === 0 ? tbEl('div', { className: 'tb-muted' }, t('accounts.baseline.empty')) : null,
+    !loading && !error && sampleSize > 0 ? tbEl('div', null,
+      tbEl('div', { className: 'tb-metrics' },
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.sample')), tbEl('div', { className: 'tb-metric-value' }, String(sampleSize))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.avg')), tbEl('div', { className: 'tb-metric-value' }, tbFormatNumber(interactions.mean !== undefined ? interactions.mean : b.avgInteractions))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.median')), tbEl('div', { className: 'tb-metric-value' }, tbFormatNumber(interactions.median))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.cadence')),
+          tbEl('div', { className: 'tb-metric-value' }, cadence.avgIntervalDays !== undefined && cadence.avgIntervalDays !== null ? formatText(t('accounts.baseline.cadenceDays'), { days: tbFormatNumber(cadence.avgIntervalDays) }) : '—')),
+      ),
+      topTerms.length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.terms')),
+        tbEl('div', { className: 'tb-chip-row', style: { display: 'flex', flexWrap: 'wrap', gap: '6px' } }, topTerms.slice(0, 12).map((term, i) => {
+          const label = typeof term === 'string' ? term : String((term && (term.term || term.text)) || '')
+          const count = term && typeof term === 'object' && term.count !== undefined ? ' ×' + term.count : ''
+          return tbEl('span', { key: 'term-' + i, className: 'tb-chip' }, label + count)
+        })),
+      ) : null,
+      accounts.length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.accounts')),
+        tbEl('div', { className: 'tb-settings-list' }, accounts.map((entry, i) => {
+          const e = entry && typeof entry === 'object' ? entry : {}
+          const works = tbBaselineWorksCount(e)
+          return tbEl('div', { key: 'baseline-acc-' + i, className: 'tb-settings-item' },
+            tbEl('span', { className: 'tb-settings-grow' }, [tbPlatformName(t, e.platform), e.name || e.handle || e.accountId || ''].filter(Boolean).join(' · ')),
+            works !== null ? tbEl('span', { className: 'tb-muted' }, formatText(t('accounts.analysis.workCount'), { n: works })) : null,
+          )
+        })),
+      ) : null,
+      ownCount !== null && ownCount !== undefined ? tbEl('div', { className: 'tb-muted tb-sub' }, formatText(t('accounts.baseline.ownCount'), { n: ownCount })) : null,
+    ) : null,
+  )
+}
+
+function tbAnalysisSummary(result) {
+  const r = result && typeof result === 'object' ? result : {}
+  const nested = r.analysis && typeof r.analysis === 'object' ? r.analysis : {}
+  const merged = Object.assign({}, r, nested)
+  const interactions = merged.interactions && typeof merged.interactions === 'object' ? merged.interactions : {}
+  const viral = merged.viral && typeof merged.viral === 'object' ? merged.viral : {}
+  const cadence = merged.cadence && typeof merged.cadence === 'object' ? merged.cadence : {}
+  return {
+    raw: r,
+    sampleSize: Number.isFinite(Number(merged.sampleSize)) ? Number(merged.sampleSize) : (Number.isFinite(Number(r.sampleSize)) ? Number(r.sampleSize) : 0),
+    insufficient: Boolean(r.insufficient) || merged.insufficient === true,
+    generatedAt: r.generatedAt || merged.generatedAt || null,
+    cached: r.cached === true,
+    interactions,
+    distribution: Array.isArray(viral.distribution) ? viral.distribution : [],
+    viralCounts: viral.counts && typeof viral.counts === 'object' ? viral.counts : {},
+    viralCount: Number.isFinite(Number(viral.viralCount)) ? Number(viral.viralCount) : null,
+    topWorks: Array.isArray(merged.topWorks) ? merged.topWorks : [],
+    topTerms: Array.isArray(merged.topTerms) ? merged.topTerms : [],
+    topicClusters: Array.isArray(merged.topicClusters) ? merged.topicClusters : [],
+    cadence,
+    insights: Array.isArray(merged.insights) ? merged.insights : [],
+  }
+}
+
+function AccountAnalysisPanel(props) {
+  const { t, account } = props
+  const [loading, setLoading] = React.useState(false)
+  const [refreshing, setRefreshing] = React.useState(false)
+  const [error, setError] = React.useState(null)
+  const [result, setResult] = React.useState(null)
+  const alive = React.useRef(true)
+  React.useEffect(() => {
+    alive.current = true
+    return () => { alive.current = false }
+  }, [])
+
+  function run(force) {
+    if (!account || !account.id) return
+    if (force) setRefreshing(true); else setLoading(true)
+    setError(null)
+    tbApi('/accounts/' + encodeURIComponent(account.id) + '/analyze', { method: 'POST', body: force ? { refresh: true } : {} })
+      .then((data) => {
+        if (!alive.current) return
+        setResult(data && typeof data === 'object' ? data : {})
+        setLoading(false)
+        setRefreshing(false)
+      })
+      .catch((err) => {
+        if (!alive.current) return
+        setError(err)
+        setLoading(false)
+        setRefreshing(false)
+      })
+  }
+
+  const s = result ? tbAnalysisSummary(result) : null
+  return tbEl('div', { className: 'tb-account-analysis', 'data-account-analysis': account && account.id ? String(account.id) : '' },
+    tbEl('div', { className: 'tb-toolbar' },
+      tbEl('button', { type: 'button', className: 'tb-btn', disabled: loading || refreshing, onClick: () => run(false) },
+        loading ? t('accounts.analysis.analyzing') : t('accounts.analysis.analyze')),
+      result ? tbEl('button', { type: 'button', className: 'tb-btn', disabled: loading || refreshing, onClick: () => run(true) },
+        refreshing ? t('accounts.analysis.analyzing') : t('accounts.analysis.refresh')) : null,
+    ),
+    error ? tbEl('div', { className: 'tb-error' }, tbErrorText(t, error, 'accounts.analysis.error')) : null,
+    s ? tbEl('div', { className: 'tb-analysis-result' },
+      tbEl('div', { className: 'tb-muted tb-sub' },
+        (s.cached ? t('accounts.analysis.cached') : t('accounts.analysis.fresh'))
+        + (s.generatedAt ? ' · ' + t('accounts.analysis.generatedAt') + ' ' + tbFormatDate(s.generatedAt) : '')
+        + ' · ' + t('accounts.analysis.sampleSize') + ' ' + String(s.sampleSize)),
+      s.insufficient || s.sampleSize < 3
+        ? tbEl('div', { className: 'tb-notice' }, formatText(t('accounts.analysis.insufficient'), { n: s.sampleSize }))
+        : null,
+      s.sampleSize > 0 ? tbEl('div', { className: 'tb-metrics' },
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.median')), tbEl('div', { className: 'tb-metric-value' }, tbFormatNumber(s.interactions.median))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.mean')), tbEl('div', { className: 'tb-metric-value' }, tbFormatNumber(s.interactions.mean))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.max')), tbEl('div', { className: 'tb-metric-value' }, tbFormatNumber(s.interactions.max))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.cadence')),
+          tbEl('div', { className: 'tb-metric-value' }, s.cadence.avgIntervalDays !== undefined && s.cadence.avgIntervalDays !== null ? formatText(t('accounts.analysis.cadenceDays'), { days: tbFormatNumber(s.cadence.avgIntervalDays) }) : t('accounts.analysis.cadenceNone'))),
+      ) : null,
+      s.distribution.length || Object.keys(s.viralCounts).length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.viral')),
+        tbEl('div', { className: 'tb-chip-row', style: { display: 'flex', flexWrap: 'wrap', gap: '6px' } }, (s.distribution.length
+          ? s.distribution.map((d) => ({ level: d.level, count: d.count }))
+          : Object.keys(s.viralCounts).map((k) => ({ level: k, count: s.viralCounts[k] }))
+        ).map((d, i) => tbEl('span', { key: 'viral-' + i, className: 'tb-chip' }, String(d.level || '') + ' ×' + String(d.count === undefined ? 0 : d.count)))),
+      ) : null,
+      s.topTerms.length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.topTerms')),
+        tbEl('div', { className: 'tb-chip-row', style: { display: 'flex', flexWrap: 'wrap', gap: '6px' } }, s.topTerms.slice(0, 12).map((term, i) => tbEl('span', { key: 'aterm-' + i, className: 'tb-chip' },
+          (typeof term === 'string' ? term : String((term && (term.term || term.text)) || '')) + (term && term.count !== undefined ? ' ×' + term.count : '')))),
+      ) : null,
+      s.topicClusters.length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.topicClusters')),
+        tbEl('div', { className: 'tb-settings-list' }, s.topicClusters.slice(0, 8).map((cluster, i) => {
+          const terms = Array.isArray(cluster && cluster.terms) ? cluster.terms.join(' ') : String((cluster && (cluster.term || cluster.label)) || '')
+          const count = cluster && (cluster.workCount !== undefined ? cluster.workCount : cluster.count)
+          return tbEl('div', { key: 'cluster-' + i, className: 'tb-settings-item' },
+            tbEl('span', { className: 'tb-settings-grow' }, terms || '—'),
+            count !== undefined ? tbEl('span', { className: 'tb-muted' }, '×' + String(count)) : null)
+        })),
+      ) : null,
+      s.topWorks.length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.topWorks')),
+        tbEl('div', { className: 'tb-settings-list' }, s.topWorks.slice(0, 8).map((w, i) => {
+          const work = w && typeof w === 'object' ? w : {}
+          return tbEl('div', { key: 'topwork-' + i, className: 'tb-settings-item' },
+            work.url ? tbEl('a', { href: work.url, target: '_blank', rel: 'noreferrer', className: 'tb-settings-grow' }, work.title || work.url)
+              : tbEl('span', { className: 'tb-settings-grow' }, work.title || '—'),
+            tbEl('span', { className: 'tb-muted' }, [work.level || '', work.interactions !== undefined ? t('accounts.analysis.interactions') + ' ' + tbFormatNumber(work.interactions) : ''].filter(Boolean).join(' · ')))
+        })),
+      ) : null,
+      s.insights.length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.analysis.insights')),
+        tbEl('ul', { className: 'tb-list' }, s.insights.map((line, i) => tbEl('li', { key: 'insight-' + i }, String(line)))),
+      ) : null,
+    ) : null,
+  )
+}
+
+function DiscoverAccountsPanel(props) {
+  const { t, onAdded } = props
+  const [platforms, setPlatforms] = React.useState('')
+  const [keywords, setKeywords] = React.useState('')
+  const [limit, setLimit] = React.useState('10')
+  const [loading, setLoading] = React.useState(false)
+  const [error, setError] = React.useState(null)
+  const [result, setResult] = React.useState(null)
+  const [notice, setNotice] = React.useState('')
+  const [adding, setAdding] = React.useState('')
+  const [addErrors, setAddErrors] = React.useState({})
+  const [addedKeys, setAddedKeys] = React.useState({})
+  const alive = React.useRef(true)
+  React.useEffect(() => {
+    alive.current = true
+    return () => { alive.current = false }
+  }, [])
+
+  function search() {
+    const params = []
+    const p = platforms.split(/[,，\s]+/).map((x) => x.trim()).filter(Boolean).join(',')
+    // 方案 §5.5：每平台每次调用只发 1 条查询 → 多个关键词合成一条查询文本。
+    const k = keywords.split(/[,，\s]+/).map((x) => x.trim()).filter(Boolean).join(' ')
+    const lim = Math.max(1, Math.min(50, Number(limit) || 10))
+    if (p) params.push('platforms=' + encodeURIComponent(p))
+    if (k) params.push('keyword=' + encodeURIComponent(k))
+    params.push('limit=' + encodeURIComponent(String(lim)))
+    setLoading(true)
+    setError(null)
+    setNotice('')
+    tbApi('/accounts/discover?' + params.join('&')).then((data) => {
+      if (!alive.current) return
+      setResult(data && typeof data === 'object' ? data : { candidates: [], platformStatuses: [] })
+      setLoading(false)
+    }).catch((err) => {
+      if (!alive.current) return
+      setError(err)
+      setLoading(false)
+    })
+  }
+
+  function addCandidate(candidate) {
+    const c = candidate && typeof candidate === 'object' ? candidate : {}
+    const key = String(c.platform || '') + '|' + String(c.authorId || c.authorName || '')
+    // 方案 §5.5：可添加目标是 addInput（平台账号 id/handle），可直接交给 accounts.add。
+    const addInput = String(c.addInput || '')
+    const legacyUrl = Array.isArray(c.sampleWorks) && c.sampleWorks[0] ? c.sampleWorks[0].url : null
+    if (!addInput && !legacyUrl) return
+    setAdding(key)
+    setAddErrors((prev) => { const next = Object.assign({}, prev); delete next[key]; return next })
+    const body = addInput
+      ? { platform: c.platform, handle: addInput, role: 'benchmark' }
+      : { platform: c.platform, url: legacyUrl, role: 'benchmark' }
+    tbApi('/accounts', { method: 'POST', body }).then(() => {
+      if (!alive.current) return
+      setAdding('')
+      setAddedKeys((prev) => Object.assign({}, prev, { [key]: true }))
+      setNotice(formatText(t('accounts.discover.added'), { n: 1 }))
+      if (typeof onAdded === 'function') onAdded()
+    }).catch((err) => {
+      if (!alive.current) return
+      setAdding('')
+      setAddErrors((prev) => Object.assign({}, prev, { [key]: err }))
+    })
+  }
+
+  const candidates = Array.isArray(result && result.candidates) ? result.candidates : []
+  const rawStatuses = result && result.platformStatuses ? result.platformStatuses : []
+  // 平台状态为数组（方案 §5.5）；兼容旧的对象形态。
+  const statusList = Array.isArray(rawStatuses)
+    ? rawStatuses
+    : (rawStatuses && typeof rawStatuses === 'object'
+      ? Object.keys(rawStatuses).map((p) => ({ platform: p, ...(rawStatuses[p] && typeof rawStatuses[p] === 'object' ? rawStatuses[p] : {}) }))
+      : [])
+  const statusLabel = (status) => t('accounts.discover.status.' + (['ok', 'empty', 'cooling', 'not_logged_in', 'failed', 'unsupported'].includes(String(status)) ? String(status) : 'failed'))
+
+  return tbEl('div', { 'data-topicbar-accounts-discover': 'true' },
+    tbEl('div', { className: 'tb-card' },
+      tbEl('div', { className: 'tb-muted tb-sub' }, t('accounts.discover.subtitle')),
+      tbEl('div', { className: 'tb-toolbar' },
+        tbEl('input', { className: 'tb-input', placeholder: t('accounts.discover.platformsPh'), 'aria-label': t('accounts.discover.platforms'), value: platforms, onChange: (e) => setPlatforms(e.target.value) }),
+        tbEl('input', { className: 'tb-input', placeholder: t('accounts.discover.keywordsPh'), 'aria-label': t('accounts.discover.keywords'), value: keywords, onChange: (e) => setKeywords(e.target.value) }),
+        tbEl('input', { className: 'tb-input', style: { width: '72px' }, type: 'number', min: '1', max: '50', 'aria-label': t('accounts.discover.limit'), value: limit, onChange: (e) => setLimit(e.target.value) }),
+        tbEl('button', { type: 'button', className: 'tb-btn', 'data-active': 'true', disabled: loading, onClick: search }, loading ? t('accounts.discover.searching') : t('accounts.discover.search')),
+      ),
+      !result && !loading && !error ? tbEl('div', { className: 'tb-muted' }, t('accounts.discover.hint')) : null,
+      loading ? tbEl('div', { className: 'tb-muted' }, t('accounts.discover.loading')) : null,
+      error ? tbEl('div', { className: 'tb-error' }, tbErrorText(t, error, 'accounts.discover.error')) : null,
+      notice ? tbEl('div', { className: 'tb-notice', role: 'status' }, notice) : null,
+      statusList.length ? tbEl('div', { className: 'tb-sub' },
+        tbEl('div', { className: 'tb-metric-label' }, t('accounts.discover.status')),
+        tbEl('div', { className: 'tb-chip-row', style: { display: 'flex', flexWrap: 'wrap', gap: '6px' } }, statusList.map((st, si) => {
+          const s = st && typeof st === 'object' ? st : {}
+          const p = String(s.platform || '')
+          return tbEl('span', { key: 'pstatus-' + si + '-' + p, className: 'tb-chip', title: s.message ? String(s.message) : undefined },
+            tbPlatformName(t, p) + ' · ' + statusLabel(s.status) + (s.cached ? ' · ' + t('accounts.discover.status.cached') : ''))
+        })),
+      ) : null,
+    ),
+    result && !loading && candidates.length === 0 ? tbEl('div', { className: 'tb-muted tb-sub' }, t('accounts.discover.empty')) : null,
+    candidates.length ? tbEl('div', { className: 'tb-sub' },
+      tbEl('div', { className: 'tb-muted' }, formatText(t('accounts.discover.total'), { n: candidates.length })),
+      tbEl('div', { className: 'tb-account-grid' }, candidates.map((cand, i) => {
+        const c = cand && typeof cand === 'object' ? cand : {}
+        const key = String(c.platform || '') + '|' + String(c.authorId || c.authorName || '')
+        const isAdded = c.added === true || Boolean(addedKeys[key])
+        const samples = Array.isArray(c.topWorks) ? c.topWorks : (Array.isArray(c.sampleWorks) ? c.sampleWorks : [])
+        const addErr = addErrors[key]
+        const worksCount = c.postCount !== undefined
+          ? c.postCount
+          : (c.worksCount !== undefined ? c.worksCount : (c.workCount !== undefined ? c.workCount : samples.length))
+        const reasonList = Array.isArray(c.reasons)
+          ? c.reasons.map((x) => String(x ?? '')).filter(Boolean)
+          : (c.reason ? [String(c.reason)] : [])
+        return tbEl('div', { key: 'cand-' + i, className: 'tb-card', 'data-discover-candidate': key },
+          tbEl('div', { style: { display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' } },
+            tbEl('span', { className: 'tb-chip' }, tbPlatformName(t, c.platform)),
+            tbEl('span', null, String(c.authorName || c.authorId || '—')),
+            tbEl('span', { className: 'tb-muted' }, formatText(t('accounts.discover.worksCount'), { n: worksCount })),
+          ),
+          reasonList.length ? tbEl('div', { className: 'tb-muted' }, t('accounts.discover.reason') + '：' + reasonList.join('；')) : null,
+          samples.length ? tbEl('div', { className: 'tb-sub' },
+            tbEl('div', { className: 'tb-metric-label' }, t('accounts.discover.sampleWorks')),
+            tbEl('ul', { className: 'tb-list' }, samples.slice(0, 5).map((w, wi) => {
+              const work = w && typeof w === 'object' ? w : { title: String(w) }
+              return tbEl('li', { key: 'sw-' + wi }, work.url
+                ? tbEl('a', { href: work.url, target: '_blank', rel: 'noreferrer' }, work.title || work.url)
+                : (work.title || '—'))
+            })),
+          ) : null,
+          tbEl('div', { className: 'tb-toolbar' },
+            isAdded
+              ? tbEl('span', { className: 'tb-chip', 'data-state': 'ok' }, t('accounts.discover.addedOne'))
+              : (c.addable && (c.addInput || c.target))
+                ? tbEl('button', { type: 'button', className: 'tb-btn', disabled: adding === key, onClick: () => addCandidate(c) }, adding === key ? t('accounts.discover.adding') : t('accounts.discover.add'))
+                : tbEl('span', { className: 'tb-muted' }, (c.needs_profile_url || c.addReason === 'needs_profile_url') ? t('accounts.discover.needsProfileUrl') : t('accounts.discover.cannotAdd')),
+          ),
+          addErr ? tbEl('div', { className: 'tb-error' }, tbErrorText(t, addErr, 'accounts.discover.addError')) : null,
+        )
+      })),
+    ) : null,
+  )
+}
+
+function AccountsHomePage(props) {
+  const { t, refreshKey } = props
+  const [nonce, setNonce] = React.useState(0)
+  const [ownCount, setOwnCount] = React.useState(null)
+
+  React.useEffect(() => {
+    let alive = true
+    tbApi('/topics/context?windowHours=72').then((data) => {
+      if (!alive) return
+      setOwnCount(tbOwnArticlesCount(data && data.ownArticles))
+    }).catch(() => { if (alive) setOwnCount(null) })
+    return () => { alive = false }
+  }, [refreshKey, nonce])
+
+  return tbEl('div', { 'data-topicbar-page': 'accounts' },
+    tbEl('h2', { className: 'tb-page-title' }, t('page.accounts')),
+    tbEl('div', { className: 'tb-sub tb-muted' }, t('accounts.subtitle')),
+    tbEl(BaselineCard, { t, refreshKey: refreshKey + ':' + nonce, ownCount }),
+    tbEl(MyAccountsPanel, { t, refreshKey: refreshKey + ':' + nonce }),
+  )
+}
+
+function BenchmarksAccountsPage(props) {
+  const { t, refreshKey } = props
+  const [tab, setTab] = React.useState('following')
+  const [nonce, setNonce] = React.useState(0)
+
+  return tbEl('div', { 'data-topicbar-page': 'benchmarks' },
+    tbEl('h2', { className: 'tb-page-title' }, t('page.benchmarks')),
+    tbEl('div', { className: 'tb-sub tb-muted' }, t('benchmarks.subtitle')),
+    tbEl('div', { className: 'tb-tabs', role: 'tablist' },
+      ['following', 'discover'].map((k) => tbEl('button', {
+        key: k, type: 'button', role: 'tab', 'aria-selected': tab === k,
+        className: 'tb-tab',
+        'data-accounts-tab': k,
+        onClick: () => setTab(k),
+      }, t('accounts.tab.' + k)))),
+    tab === 'following' ? tbEl('div', null,
+      tbEl(BenchmarksPanel, { t, refreshKey: refreshKey + ':' + nonce }),
+    ) : null,
+    tab === 'discover' ? tbEl(DiscoverAccountsPanel, {
+      t,
+      onAdded: () => setNonce((x) => x + 1),
+    }) : null,
+  )
+}
+
 function TopicBarApp(ctx) {
   function App() {
     useLocaleTick(ctx)
@@ -3832,7 +6267,9 @@ function TopicBarApp(ctx) {
     const [page, setPage] = React.useState('discover')
     const [query, setQuery] = React.useState('')
     const [refreshKey, setRefreshKey] = React.useState(0)
-    const [searchNonce, setSearchNonce] = React.useState(0)
+    const [focusTab, setFocusTab] = React.useState(null)
+    const [focusNonce, setFocusNonce] = React.useState(0)
+    const [unreadTotal, setUnreadTotal] = React.useState(0)
     const [offline, setOffline] = React.useState(() => typeof navigator !== 'undefined' && navigator.onLine === false)
     React.useEffect(() => {
       const update = () => setOffline(typeof navigator !== 'undefined' && navigator.onLine === false)
@@ -3852,12 +6289,18 @@ function TopicBarApp(ctx) {
     const pageTitle = page === 'settings' ? t('page.settings') : t('page.' + page)
     let body
     if (page === 'settings') body = React.createElement(SettingsPage, { t, refreshKey })
-    else if (page === 'discover') body = React.createElement(DiscoverPage, { t, query, refreshKey, offline })
-    else if (page === 'search') body = React.createElement(SearchPage, { t, query, searchNonce, setQuery, offline })
+    else if (page === 'discover') body = React.createElement(DiscoverPage, {
+      t, query, refreshKey, offline, focusTab, focusNonce,
+      onUnreadChange: (n) => setUnreadTotal(Number(n) || 0),
+      onDataChanged: () => setRefreshKey((x) => x + 1),
+    })
     else if (page === 'library') body = React.createElement(LibraryPage, { t, refreshKey, offline })
     else if (page === 'topics') body = React.createElement(TopicsPage, { t, refreshKey })
-    else if (page === 'accounts') body = React.createElement(AccountsPage, { t, refreshKey })
-    else if (page === 'benchmarks') body = React.createElement(BenchmarksPage, { t, refreshKey })
+    else if (page === 'benchmarks') body = React.createElement(BenchmarksAccountsPage, { t, refreshKey })
+    else if (page === 'accounts') body = React.createElement(AccountsHomePage, { t, refreshKey })
+    else if (page === 'positioning') body = React.createElement(PositioningPage, {
+      t, refreshKey, onDataChanged: () => setRefreshKey((x) => x + 1),
+    })
     else body = React.createElement('div', { 'data-topicbar-page': page, 'key': page + refreshKey },
       React.createElement('h2', { className: 'tb-page-title' }, pageTitle),
       React.createElement('div', { className: 'tb-card' }, React.createElement('div', { className: 'tb-muted' }, t('placeholder.soon'))),
@@ -3865,14 +6308,14 @@ function TopicBarApp(ctx) {
     return React.createElement('div', { id: 'dsh-topicbar-root', 'data-topicbar-root': 'true' },
       React.createElement(TopBar, {
         t, page, setPage, query, setQuery,
-        onRefresh: () => { if (page === 'search') setSearchNonce((x) => x + 1); else setRefreshKey((x) => x + 1) },
+        onRefresh: () => setRefreshKey((x) => x + 1),
         onSettings: go('settings'),
-        onSearch: () => { setPage('search'); setSearchNonce((x) => x + 1) },
+        onSearch: () => { setPage('discover'); setFocusTab('search'); setFocusNonce((x) => x + 1) },
       }),
       offline ? React.createElement('div', { className: 'tb-offline', role: 'status', 'data-topicbar-offline': 'true' }, t('app.offline')) : null,
       React.createElement('div', { className: 'tb-body' },
         React.createElement('nav', { className: 'tb-nav', 'aria-label': t('meta.title') },
-          NAV_ITEMS.map(([id, key]) => React.createElement('button', { key: id, className: 'tb-nav-item', 'data-active': String(page === id), 'aria-current': page === id ? 'page' : undefined, onClick: go(id) }, t(key))),
+          NAV_ITEMS.map(([id, key]) => React.createElement('button', { key: id, className: 'tb-nav-item', 'data-active': String(page === id), 'aria-current': page === id ? 'page' : undefined, onClick: go(id) }, t(key) + (id === 'discover' && unreadTotal > 0 ? ' (' + unreadTotal + ')' : ''))),
         ),
         React.createElement('main', { className: 'tb-content' }, body),
       ),
@@ -3883,7 +6326,32 @@ function TopicBarApp(ctx) {
 
 exports.inject = ['slots', 'locale']
 
-exports.__test = { markdownTokens, tbApi, tbErrorText, tbCreateRequestGate, SettingsPage }
+exports.__test = {
+  markdownTokens,
+  tbApi,
+  tbErrorText,
+  tbCreateRequestGate,
+  SettingsPage,
+  zh,
+  en,
+  NAV_ITEMS,
+  tbBuildIdeationPrompt,
+  tbExtractTemplates,
+  tbCountOf,
+  tbListOf,
+  tbMarkDomainHit,
+  tbDomainStatusLabel,
+  tbDomainStateLabel,
+  tbRefreshedCount,
+  tbDupTopicId,
+  tbDupTopicTitle,
+  tbCandidateEvidence,
+  tbCandidateBriefText,
+  tbNormalizeProfilePayload,
+  tbOwnArticlesCount,
+  tbBaselineWorksCount,
+  tbAnalysisSummary,
+}
 
 exports.apply = function apply(ctx) {
   ctx.effect(() => ctx.locale.register(NS, { zh, en }), 'topicbar: locale')

@@ -15,10 +15,10 @@ test('migrate: 0001_init 一次应用、二次跳过、17 张业务表 + FTS', (
   const dbPath = path.join(dir, 'topicbar.db')
   const db = openDatabase(dbPath)
   const first = migrate(db, { dbPath, backupsDir: path.join(dir, 'backups') })
-  assert.deepEqual(first.applied, [1, 2, 3, 4, 5, 6])
-  assert.equal(first.currentVersion, 6)
+  assert.deepEqual(first.applied, [1, 2, 3, 4, 5, 6, 7])
+  assert.equal(first.currentVersion, 7)
   assert.deepEqual(migrate(db, { dbPath, backupsDir: path.join(dir, 'backups') }).applied, [])
-  assert.equal(migrationStatus(db).version, 6)
+  assert.equal(migrationStatus(db).version, 7)
   assert.equal(integrityOk(db), true)
   const names = db.prepare("SELECT name FROM sqlite_master WHERE type='table'").all().map((r) => r.name)
   for (const n of ['content_items', 'content_item_sources', 'topics', 'topic_evidence', 'materials', 'material_tags', 'sources', 'accounts', 'settings', 'events', 'fetch_runs']) assert.ok(names.includes(n), n)
@@ -32,7 +32,7 @@ test('migrate: 0001_init 一次应用、二次跳过、17 张业务表 + FTS', (
 
 test('migrate: 迁移文件可读取且包含 17 张表声明', () => {
   const ms = readMigrations()
-  assert.equal(ms.length, 6)
+  assert.equal(ms.length, 7)
   assert.match(ms[0].sql, /CREATE TABLE IF NOT EXISTS content_items/)
   assert.match(ms[0].sql, /CREATE VIRTUAL TABLE IF NOT EXISTS content_fts USING fts5/)
   assert.match(ms[1].sql, /idx_materials_item_unique/)

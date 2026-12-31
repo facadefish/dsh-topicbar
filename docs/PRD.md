@@ -1,8 +1,8 @@
 # 选题吧（TopicBar）产品需求文档
 
-- 文档版本：v1.0（实现基线）
-- 日期：2026-12-26（最后更新 2026-12-29）
-- 状态：v1.0.2 + v2.1 方向修正已实现（schema v6 / 21 表 / 8 工具 / 358 项测试）
+- 文档版本：v7（选题核心重构实现基线）
+- 日期：2026-12-26（最后更新 2026-12-31）
+- 状态：v7 选题核心重构已实现（schema v7 / 26 张普通表 + 2 张 FTS 虚表 / 9 个 Agent 工具 / 3 个 DSH 运行时技能 / 546 项测试）；设计背景与评审结论见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)
 - 插件包名：`dsh-topicbar`
 - 插件显示名：选题吧
 - 项目目录：本仓库根目录
@@ -12,7 +12,9 @@
 
 ## 0. 一句话
 
-**选题吧是一个完全独立、数据统一、长期可维护的本地「选题工作台」**：把全网热点、平台搜索、对标账号、素材收藏收进同一个数据库，围绕「选题」串成一条可追溯的证据链，既能在侧边栏里点着用，也能被 Agent 直接调用。
+**选题吧是一个完全独立、数据统一、长期可维护的本地「选题工作台」**：把全网热点、平台搜索、领域命中、对标账号、素材收藏、我的历史文章与创作者定位收进同一个数据库，围绕「选题」串成一条可追溯的证据链，既能在侧边栏里点着用，也能被 Agent 直接调用。
+
+插件**只做选题、不创作**：不写正文、不生成成稿标题/文案/脚本/封面/配图，不发布、不排期。**不引入其他 agent 或 AI，只沿用 DSH 既有模型与能力**；插件不做 AI 判断，只提供确定性事实、评分与候选，是否值得做由当前会话已配置的 DSH 模型结合用户定位判断。
 
 它**不读取、不调用、不依赖任何其他 DSH 插件**；所有采集能力随插件内置。其他开源项目只作为调研参考与可借鉴实现，代码按许可改造后聚合进本插件。
 
@@ -31,9 +33,9 @@
 面向个人自媒体运营者、产品经理、独立开发者的**本地情报搜集与信号转化工作台**。
 
 **第一性原理优先级**：
-1. **核心**：**情报搜集、聚合与信号转化**——足够多、真实、高质量、干净的热点、关键词推送、搜索、阅读、对标作品与趋势信号，是好选题的唯一来源。
+1. **核心**：**情报搜集、聚合与信号转化**——足够多、真实、高质量、干净的热点、领域流、搜索、阅读、对标作品、我的历史文章与趋势信号，是好选题的唯一来源。
 2. **复利**：**创作者自己的判断与偏好沉淀**——没有统一选题规则，只有创作者本人的意见（收藏、采用、改写、打标、忽略、硬屏蔽、已用）。
-3. **附带**：**个性化灵感推荐**——基于「真实信号 × 创作者偏好」提供启发，绝不代替创作者决定。
+3. **附带**：**候选池与选题方法**——基于「真实信号 × 创作者定位与偏好」给出可解释候选与确定性评分，选题方法由 3 个 DSH 运行时技能提供，绝不代替创作者决定。
 
 ### 1.3 设计信条
 
@@ -52,15 +54,17 @@
 | 编号 | 目标 | 可验证结果 |
 |---|---|---|
 | G1 | 情报搜集与质量 | 内置 57 路热榜源、30 分钟刷新，失败源不拖垮整体；提供源健康、24h 新增、正文完整率与双样本趋势覆盖率报告 |
-| G2 | 关键词推送与聚合 | TrendRadar 风格词组订阅（普通词、`+必须词`、`!/-排除词`）+ 本地收件箱（`unread/read/saved/dismissed`）；跨平台有界事件聚合与同口径升温趋势 |
-| G3 | 一处搜与读 | 17 搜索源 / 21 阅读源统一成 `ContentItem`，结果与热榜共享采集与订阅命中链路 |
-| G4 | 素材与对标沉淀 | 粘贴链接、搜索结果、热榜与订阅命中一键入素材库；对标账号资料、作品列表、快照与异常爆款识别 |
-| G5 | 创作者偏好与灵感参考 | 显式 `creator_signals` 行为账本 + NewsBlur 启发的三态规则（`boost`/`demote`/`hide`，`hide` 硬优先）；附带灵感参考仅作启发，须创作者确认才建卡；既有四维评分仅作基线参考 |
-| G6 | 架构可长期 | 零插件依赖、Node 内置能力优先、SQLite（schema v6 / 21 表）+ 文件、版本化迁移、全量导出与 8 个 Agent 工具 |
+| G2 | 领域流与聚合 | TrendRadar 风格词组规则的领域（普通词、`+必须词`、`!/-排除词`）+ 领域命中流（`unread/read/saved/dismissed`，合并热榜/搜索/阅读来源）；自动搜索默认关闭、开启后按预算受控运行；跨平台有界事件聚合与同口径升温趋势 |
+| G3 | 一处搜与读 | 17 路已注册搜索源（另 2 路预留）/ 21 路阅读源统一成 `ContentItem`，结果与热榜、领域命中共享采集链路 |
+| G4 | 素材与对标沉淀 | 粘贴链接、搜索结果、热榜与领域命中一键入素材库，素材带 `origin`（通用 / 我的历史文章）、`platform`、`published_at`；对标账号公开发现、资料、作品列表、快照、爆款拆解缓存与异常爆款识别；我的账号输出方向基线 |
+| G5 | 定位、偏好与候选池 | `CreatorProfile` 定位画像（首次三步引导）+ 显式 `creator_signals` 行为账本 + 三态规则（`boost`/`demote`/`hide`，`hide` 硬优先）；选题候选池五类（领域/聚簇/升温/对标爆款/素材）确定性生成、可解释、可查重；3 个 DSH 运行时技能提供选题方法；评分 v2 含 `reasons`/`brief`/`score_version` |
+| G6 | 架构可长期 | 零插件依赖、Node 内置能力优先、SQLite（schema v7 / 26 张普通表 + 2 张 FTS 虚表）+ 文件、版本化迁移与同事务迁移钩子、全量导出与 9 个 Agent 工具；不引入其他 agent 或 AI |
 
 ### 2.2 非目标
 
-- ❌ 不做创作、排版、配图、视频生成。
+- ❌ 不做创作、排版、配图、视频生成：不写正文、不生成成稿标题/文案/脚本/封面/配图，不发布、不排期。
+- ❌ 不引入其他 agent 或 AI；只沿用 DSH 既有模型与能力。插件不做 AI 判断，只提供确定性事实、评分与候选，定性判断由 DSH 既有模型完成。
+- ❌ 不做收藏夹自动入库素材（favorites-to-material 未在当前版本交付，现有账号适配器均无 `favorites` 实现）。
 - ❌ 不做发布、评论、点赞、关注、私信等任何平台写操作。
 - ❌ 不做多租户、云同步、团队协作。
 - ❌ 不依赖付费数据接口作为核心能力；不把付费源设成默认。
@@ -79,11 +83,11 @@
 
 ### 3.2 典型场景
 
-1. **早间扫热点**：打开选题吧 → 今日热点按平台分组 → 按领域关键词过滤 → 收藏 3 条。
-2. **找对标**：添加 3 个同赛道账号 → 看最近作品（最多 20 条，受平台公开上限约束） → 标出高于账号中位数 2 倍的爆款 → 拆解标题/选题角度。
-3. **攒素材**：刷到好文章/视频 → 粘贴链接 → 自动抓标题、正文、作者、封面 → 打标签、写备注。
-4. **做选题**：选中 5 条素材 → 生成选题卡 → 看评分与证据 → 调整角度 → 标记“调研中/可写/已用”。
-5. **复盘**：按平台/标签/时间筛选素材与选题 → 导出 Markdown/JSON 给创作工具或归档。
+1. **早间扫热点**：打开选题吧 → 发现页签「领域」看领域流未读、切「热榜」按平台分组、「搜索」跨平台搜、「信号」看集群与升温 → 收藏 3 条。
+2. **找对标**：在对标页签「找对标」按平台与关键词发现候选 → 添加 3 个同赛道账号 → 看最近作品（最多 20 条，受平台公开上限约束） → 标出高于账号中位数 2 倍的爆款 → 拆解爆款主题簇并映射为选题候选或证据。
+3. **攒素材**：刷到好文章/视频 → 粘贴链接 → 自动抓标题、正文、作者、封面 → 打标签、写备注；自己的历史文章按 `own_article` 入库，用于查重与延续。
+4. **做选题**：在定位页签填写画像、管理领域与偏好规则 → 选题页签「候选」看五类候选与查重提示 → 「方法」读选题思考/复盘/对标拆解技能 → 打开候选落卡，查看评分解释与证据 → 标记“调研中/可写/已用”。
+5. **复盘**：按平台/标签/时间筛选素材与选题 → 用选题方法查重、找领域空白与可延续选题 → 导出 Markdown/JSON 给创作工具或归档。
 
 ---
 
@@ -177,6 +181,8 @@
 
 `account_id + captured_at` 主键，记录 `followers`、`following`、`posts`、`likes` 等。用于增长曲线。
 
+`account_works`（账号作品）记录 `account_id + item_id + relation`（`work`/`favorite`/`like`）与首次/最近发现时间；账号作品可作为选题的三态证据之一（`account_id + work_item_id + work_relation`）。
+
 #### Material（素材）
 
 用户主动收藏的最小单元。可以指向一个 `ContentItem`，也可以是一段纯文本/上传文件/图片。
@@ -190,6 +196,9 @@
 | `text_content` | 纯文本素材正文，或上传文件提取的文本（参与 `material_fts`） |
 | `note` | 用户备注 |
 | `source_url` | 原始链接 |
+| `origin` | 素材来源：`general`（普通素材，默认）或 `own_article`（我的历史文章）；受 CHECK 约束，用于查重与延续 |
+| `platform` | 平台（可空；来自内容条目时可由条目回填；用于历史文章匹配） |
+| `published_at` | 发布时间（可空；我的历史文章的时间） |
 | `created_at` / `updated_at` | 时间 |
 
 #### MaterialAsset（素材附件）
@@ -205,15 +214,19 @@
 | `angle` | 切入角度 |
 | `audience` | 目标读者 |
 | `platform` | 主投平台（可空=全平台） |
-| `score` | 评分对象：`{relevance,freshness,heat,competition,total}` |
+| `score` | 评分对象：v1 为 `{relevance,freshness,heat,competition,total}`；v2 追加 `version:2` 与 `breakdown`（`keywordHit`/`diversity`/`fitBonus`/`latestAt`/`stats`/`bestRank`/`sameKeyword`/`sameDomainTopics`/`matchedDomains`/`competitionV1`/`weights`） |
 | `keywords` | 持久化关键词数组（存储于 `topics.keywords_json`，独立于 `score_json`；缺省或空数组时按标题回退） |
 | `rationale` | 推荐理由（可解释） |
+| `reasons` | 评分理由列表 JSON（`reasons_json`，v7 新增，如领域/平台/共振/热度/对标/基线/素材/新鲜度/爆款等确定性依据） |
+| `brief` | 选题简报 JSON（`brief_json`，v7 新增，固定枚举：`format` 图文/短视频/长文/清单/对比/问答、`length` 短/中/长、`nextStep` 补证据/补对标拆解/可进入大纲/先查证，另含 `evidenceCount`/`platform`） |
+| `scoreVersion` | 评分版本（`score_version`，默认 2；历史行视为 v1，下次写入时重算为 v2） |
+| `origin` | 选题来源信息 JSON（`origin_json`，v7 新增，记录候选/素材/领域等出处） |
 | `status` | `idea` / `researching` / `ready` / `used` / `archived` |
 | `created_at` / `updated_at` | 时间 |
 
 #### TopicEvidence（选题证据）
 
-`topic_id` + `item_id`（可空）+ `material_id`（可空）+ `quote` + `weight`。`item_id` 与 `material_id` 恰一非空（CHECK 约束）；纯文本/上传文件素材通过 `material_id` 成为证据；一个选题至少 1 条证据；`quote` 为原文摘录，保证可追溯。
+三态证据（v7 重建）：`topic_id` + `item_id`（可空）+ `material_id`（可空）+ `account_id`/`work_item_id`/`work_relation`（可空）+ `quote` + `weight`。`item_id`、`material_id`、`work_item_id` **恰一非空**（CHECK 约束）；`work` 三列同空或同非空，并通过复合外键 `(account_id, work_item_id, work_relation) → account_works(account_id, item_id, relation)` 约束为 RESTRICT。`item_id` 级联删除，`material_id`/账号作品证据为 RESTRICT（被引用时不可硬删）；触发器 `trg_evidence_min_one` 保证直接删除最后一条证据（含删除被引用内容引起的级联）被拒绝，选题至少保留 1 条证据；`quote` 为原文摘录，保证可追溯。
 
 #### FetchRun（抓取记录）
 
@@ -222,6 +235,28 @@
 #### Event（事件日志）
 
 只追加：`type`、`entity_type`、`entity_id`、`payload`、`created_at`。用于审计、回放、未来迁移；不参与主查询。
+
+#### v7 新增实体（迁移 `0007_topic_core.sql`）
+
+#### CreatorProfile（创作者画像）
+
+单行表 `creator_profile`（`id` 固定为 1）：`positioning`（定位）、`audience`（受众）、`platforms_json`（主投平台数组）、`notes`（备注/禁忌）、`onboarding_done`（是否完成引导）、`created_at`/`updated_at`。定位页签与三步引导读写该表；`positioning` + `platforms` 参与评分 v2 的 `fitBonus` 与候选偏好过滤。
+
+#### Domain（领域）
+
+表 `domains`：`id`、`name`、`rule`（TrendRadar 风格字面量词组规则：普通词、`+必须词`、`!/-排除词`、双引号短语）、`keywords_json`（由规则派生的关键词）、`platforms_json`、`auto_search`（是否自动搜索，默认 0）、`enabled`（默认 1）、`max_hits_per_run`、`last_matched_at`、`last_attempt_at`（自动搜索到期口径）、`last_searched_at`、`last_search_status`、`created_at`/`updated_at`。取代历史 `keyword_subscriptions`（旧表冻结只读、保留一版兼容）。
+
+#### DomainItem（领域命中）
+
+表 `domain_items`：`domain_id` + `item_id` 主键，合并记录领域命中条目；`origins_json`（来源集合 `hot`/`search`/`read`，空记 `unknown`）、`first_seen_at`、`matched_terms_json`、`state`（`unread`/`read`/`saved`/`dismissed`，默认 `unread`）。取代历史 `subscription_hits`。
+
+#### TopicDomain（选题-领域归属）
+
+表 `topic_domains`：`topic_id` + `domain_id` 主键；`source`（`manual` 人工保留 / `auto` 自动匹配，默认 `auto`）、`matched_at`。人工归属在重算时保留；自动归属由选题证据文本与启用领域规则确定性匹配。
+
+#### AccountAnalysis（账号分析缓存）
+
+表 `account_analyses`：`account_id` 主键（随账号同步/删除失效），`generated_at`、`sample_size`、`summary_json`（爆款拆解结果）。`accounts analyze` 默认读缓存，`refresh=true` 重算并落缓存。
 
 ### 4.2 统一 ID 与去重
 
@@ -239,10 +274,17 @@
 - **快照与当前值分离**：`stats` 是当前值，`MetricsSnapshot` 是历史；趋势/爆款用快照算，列表用当前值。
 - **只追加的关键事实**：指标、事件、抓取记录只增不改；内容主表允许更新（正文补全、标题修正），但每次更新写 Event。
 - **v2.1 订阅与创作者偏好实体**（迁移 `0006_subscriptions_and_feedback.sql`，完整 DDL 见 `docs/ARCHITECTURE.md` §5.2）：
-  - `KeywordSubscription`（`keyword_subscriptions`）：关键词词组规则、限定平台、启用状态、单轮命中上限。
-  - `SubscriptionHit`（`subscription_hits`）：幂等命中记录与收件箱状态（`unread`/`read`/`saved`/`dismissed`），受 `cleanupCache` 保护。
+  - `KeywordSubscription`（`keyword_subscriptions`）：v2.1 关键词词组订阅；v7 起由 `Domain` 承载，旧表冻结只读、保留一版兼容（历史口径）。
+  - `SubscriptionHit`（`subscription_hits`）：v2.1 订阅命中与收件箱状态；v7 起由 `DomainItem` 承载，旧表冻结只读、保留一版兼容（历史口径）。
   - `CreatorSignal`（`creator_signals`）：创作者显式行为账本（`save`/`adopt`/`edit`/`tag`/`dismiss`/`mark_used`），带 `dedupe_key` 部分唯一索引，不纳入自动 `generate()` 草稿。
   - `PreferenceRule`（`preference_rules`）：三态显式偏好规则（`facet`：`keyword`/`author`/`tag`/`platform`；`stance`：`boost`/`demote`/`hide`；`scope`：`*` 或平台），`hide` 永远硬优先压过 `boost`。
+- **v7 选题核心实体**（迁移 `0007_topic_core.sql` + 同事务钩子 `0007_topic_core.backfill.mjs`，完整 DDL 见 `docs/ARCHITECTURE.md` §5.2）：
+  - `CreatorProfile`（`creator_profile`）：创作者定位、受众、主投平台、备注与引导完成标记（单行）。
+  - `Domain`（`domains`）/ `DomainItem`（`domain_items`）：领域规则与合并后的领域命中流（默认 `auto_search=0`）。
+  - `TopicDomain`（`topic_domains`）：选题与领域的归属（`manual`/`auto`）。
+  - `AccountAnalysis`（`account_analyses`）：对标/账号爆款拆解缓存。
+  - 列扩展：`topics` 增 `reasons_json`/`brief_json`/`score_version`（默认 2）/`origin_json`；`materials` 增 `origin`（`general`|`own_article`）/`platform`/`published_at`；`topic_evidence` 重建为三态证据 + 复合外键 RESTRICT + 至少一条证据触发器。
+  - 旧表 `keyword_subscriptions`/`subscription_hits` 与旧路由 `/subscriptions*` 保留一版只读/兼容，新代码统一走领域模型。
 
 ### 4.4 数据关系图
 
@@ -252,9 +294,13 @@ Source 1 ──< ContentItemSource >── ContentItem >──< MetricsSnapshot
 ContentItem 1 ──< Material >──< MaterialAsset
 Account 1 ──< AccountSnapshot
 Account 1 ──< AccountWork >── ContentItem
-TopicCard 1 ──< TopicEvidence >── ContentItem / Material
-KeywordSubscription 1 ──< SubscriptionHit >── ContentItem
-ContentItem / Material / TopicCard 1 ──< CreatorSignal
+Account 1 ──< AccountAnalysis（1:0..1 缓存）
+Domain 1 ──< DomainItem >── ContentItem
+Domain 1 ──< TopicDomain >── TopicCard
+TopicCard 1 ──< TopicEvidence >── ContentItem / Material / AccountWork
+CreatorProfile 1 ── 单行（定位/平台）
+CreatorSignal / PreferenceRule ── 消费 ContentItem / Material / TopicCard
+KeywordSubscription 1 ──< SubscriptionHit >── ContentItem（历史冻结表，v7 仅回填来源）
 ```
 
 ---
@@ -263,12 +309,16 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 
 ### 5.1 发现（热点）
 
+- 页面分四页签：**领域 / 热榜 / 搜索 / 信号**（见 §6.2）。
 - 内置 **57 路热榜源**：NewsNow 协议 41 路 + 原生 16 路（按源注册表实际数量为准，验收 ≥40 路可用）。
 - 分组：按平台/类别（综合、科技、财经、社区、视频、游戏、汽车等）。
 - 排序：热度、更新时间、来源；支持按关键词/领域过滤。
 - 单源失败：显示“该源暂不可用 + 原因 + 重试”，不影响其他源。
 - 刷新：默认 30 分钟；可手动刷新；同一源 30 分钟内不重复请求。
 - 收藏：任意条目一键进素材库（自动抓详情，失败则先存链接卡）。
+- 领域：14 个内置领域模板 + 自建领域；规则用 TrendRadar 风格词组（普通词、`+必须词`、`!/-排除词`、双引号短语），命中条目合并进领域流（`unread`/`read`/`saved`/`dismissed`），来源合并热榜/搜索/阅读。
+- 领域自动搜索：按领域 `auto_search` 开关运行，默认关闭；每 30 分钟调度一次（初始延迟 5 分钟），单轮最多 3 个到期领域、每领域每轮最多 6 个平台、每平台一次查询，`maxHitsPerRun` 未设时按 6，受日预算 `settings.domainSearch.dailyBudget`（默认 60，1–200）与过期预算（6 小时）约束；到期口径为 `last_attempt_at`。UI 领域上的「刷新」调用 `POST /domains/:id/refresh`，校验领域存在后触发一轮自动搜索（与定时同一 `runAutoSearch`，按到期与预算选取）。「回填」按规则扫描已有内容并补记领域命中。
+- 信号：跨平台事件聚簇、同口径升温分榜、采集质量报告（`/signals/*`）；旧关键词订阅与收件箱由领域/领域流承载，旧表 `keyword_subscriptions`/`subscription_hits` 冻结只读，`/subscriptions*` 路由保留一版兼容（内部委托领域服务，读写映射到 `domains`/`domain_items`）。
 
 ### 5.2 搜索与阅读
 
@@ -292,9 +342,11 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 ### 5.4 对标账号
 
 - 添加：粘贴主页链接或搜索账号；支持 7 平台，**不要求登录**。
+- 找对标：`accounts/discover` 按领域/关键词/平台找候选账号（`domainId`/`keyword`/`platforms`/`windowHours`/`minWorks`/`limit`/`includeUndated`，兼容保留旧 `keywords` 与 `add`），每平台每次调用只发 1 条查询，按作者聚合互动并标注 `addable`；返回 `candidates`/`lowConfidence`/`undatedSkipped`/`platformStatuses`（数组）/`failures`/`skipped`。`add=true` 可自动添加可添加项并去重；也可在「找对标」页签手动添加为对标；添加后经同步写入账号与作品。
 - 资料：昵称、头像、简介、粉丝数、作品数、认证信息。
 - 作品：经无需登录的公开入口读取最近可见作品（最多 20 条；实际条数以平台公开上限为准并写入 `limitations`），统一成 `ContentItem`。
 - 爆款识别：按该账号近 N 条作品的中位数计算，≥2× 标“潜力”、≥4× 标“爆款”、≥8× 标“现象级”；样本 <5 条标“样本不足”；互动 <20 标“数据偏低”。
+- 爆款拆解：`accounts analyze` 读取账号作品并生成拆解摘要缓存（`account_analyses`），默认读缓存、`refresh=true` 重算；`accounts baseline` 提供选题分析基线数据。账号作品（`accountId + workItemId + workRelation`）可直接作为选题证据。
 - 趋势：粉丝/作品数按天快照，画增长曲线。
 - 分组：按赛道分组，支持备注。
 
@@ -307,26 +359,41 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 
 ### 5.6 选题
 
-- 来源：选中素材/热点 → “生成选题”；也可手写。
-- 生成：标题、角度、目标读者、主投平台、推荐理由、评分（相关度/新鲜度/热度/竞争度）。
-- 证据：必须挂 ≥1 条素材/内容；每条证据带原文摘录与链接。
-- 看板：`idea → researching → ready → used → archived` 五列拖拽或按钮流转。
-- 复盘：按平台/标签/时间筛选；统计“已用选题数、素材转化率”。
+- 页面分三页签：**候选 / 看板 / 方法**，并带选题思考提示词（供 Agent 复用同一方法）。
+- **候选池**：由确定性规则从领域命中、升温条目、跨平台聚簇、对标爆款、素材五类来源生成候选（`kind`：`domain`/`rising`/`cluster`/`benchmark`/`material`），带评分 v2 与理由、证据引用；旧版独立灵感面板已并入候选池，不再作为独立功能。候选不自动落卡，落卡需用户确认。
+- **生成 / 落卡**：标题、角度、目标读者、主投平台、评分 v2（相关度/新鲜度/热度/竞争度 + `breakdown`）、确定性 `reasons` 列表与 `brief` 简报（`format`：图文/短视频/长文/清单/对比/问答；`length`：短/中/长；`nextStep`：补证据/补对标拆解/可进入大纲/先查证）、来源信息 `origin`。也可手写并挂已有证据。
+- **证据**：至少 1 条（触发器强制），三态：内容条目、素材（含上传文件）、账号作品；每条带原文摘录 `quote` 与可追溯引用。删除最后一条证据会被拒绝；被引用素材/账号作品为 RESTRICT 不可硬删。
+- **上下文（查重/延续）**：`context` 对候选给出 `duplicate`（标题与历史选题 Dice ≥ 0.6，或证据已被历史选题引用）与 `extension`（历史选题 overlap ∈ [0.2, 0.6)，或与我的历史文章 overlap ≥ 0.2）；默认取 30 条候选、30 条历史选题、30 条我的历史文章，窗口默认 72 小时（1–720 可调）。
+- **解释与重算**：`explain` 返回确定性理由、简报、证据与上下文；`rescore` 按当前画像/领域/规则重算，保留人工 `manual` 领域归属。
+- **方法**：`/methods` 与 `/methods/:name` 返回 3 个内置选题技能正文（`topicbar-topic-ideation`、`topicbar-topic-review`、`topicbar-benchmark-analysis`），只讲选题方法、不含创作。
+- **评分 v2**：权重 `relevance` 0.35 / `freshness` 0.25 / `heat` 0.25 / `competition` 0.15；`fitBonus` = 领域命中 10 + 平台命中 10；存在命中领域时竞争度 = `0.6×v1 + 0.4×min(100, 20×近 30 天同领域非归档选题数)`。
+- 看板：`idea → researching → ready → used → archived` 五列拖拽或按钮流转；支持删除选题（`DELETE /topics/:id`，级联证据）。
+- 复盘：按平台/标签/时间筛选；统计“已用选题数、素材转化率”；`topicbar-topic-review` 技能提供重复/延续/归档/领域空白复盘。
 - 导出：选题卡 Markdown/JSON（含证据链接）。
 
-### 5.7 设置
+### 5.7 定位与领域
+
+- **创作者画像**：定位、受众、主投平台、备注/禁忌；三步引导（画像 → 平台 → 领域）写入 `creator_profile`，`POST /profile/onboarding` 完成引导。
+- **领域**：领域管理、规则、命中流、未读计数、手动刷新、按领域回填历史命中；领域归属进入选题（`manual`/`auto`）并参与评分 v2 的 `fitBonus`/竞争度与候选来源。
+- **偏好规则与行为账本**：沿用 v2.1——偏好规则三态（`boost`/`demote`/`hide`，`hide` 硬优先）、行为账本（`save`/`adopt`/`edit`/`tag`/`dismiss`/`mark_used`）；定位页签承载两者管理（画像 / 领域 / 偏好规则 / 行为账本 / 重新引导）。
+- **重新引导**：可随时重跑引导，不丢已有画像与领域数据。
+
+### 5.8 设置
 
 - 存储：数据目录、备份、导出、清理。
 - 采集：刷新间隔、并发、限速档位、风控冷却、开关源。
 - 账号：登录管理、退出登录、清除本地登录态。
+- 领域搜索：自动搜索日预算（默认 60，1–200）与领域自动搜索开关。
+- 能力视图：接 `/capabilities`，按来源与平台展示可用能力、健康/冷却状态与停用来源。
 - 界面：主题跟随 DSH、语言（中文默认）。
 - 诊断：源健康、最近抓取、错误日志、版本信息。
 
-### 5.8 优先级
+### 5.9 优先级
 
 - **P0（MVP）**：热点、搜索/阅读、素材库、我的账号（基础）、设置、Agent 工具、SQLite 存储、侧边栏页面。
 - **P1**：对标账号与爆款、选题看板、账号池、定时刷新、导出增强。
-- **P2**：剪藏/书签导入、全文检索高级语法、外部通知/日报（注：本地跨平台事件聚簇、同口径升温信号、关键词订阅收件箱、显式偏好规则已于 v2.1 落地）。
+- **P2**：剪藏/书签导入、全文检索高级语法、外部通知/日报。
+- 已落地：v2.1（跨平台聚簇、同口径升温信号、订阅收件箱、显式偏好规则、行为账本）、v7 选题重构（领域模型、定位、候选池与上下文/解释/重算、对标找号与爆款拆解、3 个选题技能、9 工具；订阅收件箱由领域承载）。
 
 ---
 
@@ -336,24 +403,24 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 
 - 侧边栏新增「选题吧」入口（图标 + 名称），点击打开主页面。
 - 主页面顶部：产品名、全局搜索、刷新、设置。
-- 左侧导航：发现 / 搜索 / 素材库 / 选题 / 对标 / 账号 / 设置。
+- 左侧导航 7 项：发现 / 素材 / 选题 / 对标 / 账号 / 定位 / 设置。
 - 深浅色自动跟随 DSH 主题；1024 与 1440 宽无横向滚动。
 
 ### 6.2 关键页面
 
 | 页面 | 核心内容 |
 |---|---|
-| 发现 | 热榜列表 / 跨平台共振 / 升温信号 / 关键词推送（未读计数）四页签、采集质量栏、平台筛选、收藏按钮 |
-| 搜索 | 跨平台公开/登录态搜索、逐平台状态、同内容折叠、阅读抽屉 |
-| 素材库 | 搜索栏、筛选器、卡片/列表切换、批量操作、详情抽屉 |
-| 选题 | 可折叠「灵感参考」面板、三态偏好规则管理、五列看板、评分标签、证据数、新建选题、导出 |
-| 对标 | 账号分组、账号卡片、作品列表、爆款标记、粉丝曲线 |
+| 发现 | 领域 / 热榜 / 搜索 / 信号 四页签：领域管理与领域流（未读/已读/已存/忽略）、热榜列表与平台筛选、跨平台搜索与逐平台状态/阅读抽屉、聚簇/升温/采集质量信号；收藏按钮 |
+| 素材 | 搜索栏、筛选器（含 `origin` 来源筛选：`general`/`own_article`）、卡片/列表切换、批量操作（含批量 `set_origin`）、详情抽屉 |
+| 选题 | 候选 / 看板 / 方法 三页签 + 选题思考提示词：候选池（理由、评分、证据、重复/延续）、五列看板（评分标签、证据数、新建/导出/删除）、方法（3 个技能正文） |
+| 对标 | 已关注 / 找对标 两页签：账号分组、账号卡片、作品列表、爆款标记、爆款拆解、粉丝曲线；找对标搜索候选并添加 |
 | 账号 | 我的账号列表、登录状态、同步按钮、登录引导 |
-| 设置 | 存储/采集/账号/界面/诊断分区 |
+| 定位 | 画像 / 领域 / 偏好规则 / 行为账本 / 重新引导：定位与受众编辑、主投平台、领域与规则、三态偏好规则、行为账本、三步引导 |
+| 设置 | 存储/采集/账号/领域搜索/界面/诊断分区，能力视图接 `/capabilities` |
 
 ### 6.3 状态与空态
 
-- 首次使用：引导“先看热点 → 收藏 3 条 → 生成第一个选题”。
+- 首次使用：引导“定位引导（画像 → 平台 → 领域）→ 看领域/热点 → 收藏 3 条 → 生成候选并确认落卡”。
 - 无数据：插画 + 一句话说明 + 主操作按钮。
 - 失败：错误码 + 原因 + 重试；限流显示倒计时。
 - 未登录：登录引导卡片，不遮挡其他功能。
@@ -362,24 +429,26 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 
 ## 7. Agent 工具
 
-工具是 UI 的同一套应用服务，不是第二套逻辑；参数与返回结构统一。
+共 **9 个** Agent 工具。工具是 UI 的同一套应用服务，不是第二套逻辑；参数与返回结构统一；所有工具描述统一声明「只做选题、不创作」。判断由 DSH 既有模型完成，插件只给确定性事实与候选；不引入其他 agent 或 AI。
 
 | 工具 | 作用 | 主要参数 | 返回 |
 |---|---|---|---|
-| `topicbar_hot` | 热榜列表/刷新 | `platform?`, `source?`, `limit?`, `refresh?` | 统一 `ContentItem` 列表 + 源状态 |
+| `topicbar_profile` | 定位与领域/偏好/反馈 | `action`（get/update/onboarding/domains/unread/create_domain/update_domain/delete_domain/backfill_domain/templates/baseline/preferences/rules/set_rule/delete_rule/feedback/feedback_list/delete_feedback/clear_feedback） | 画像、领域、未读、模板、方向基线、规则与行为账本 |
+| `topicbar_hot` | 热榜与领域流 | `platform?`, `source?`, `limit?`, `refresh?`, `domainId?`, `state?`, `action`（list/refresh/mark/domains/domain_feed/domain_unread/mark_domain_item） | 统一 `ContentItem` 列表 + 源状态；领域流条目（含 domainId/domainName/domainRule） |
 | `topicbar_search` | 跨平台搜索 | `query`, `platforms?`, `sort?`, `limit?` | 统一列表 + 每平台状态 |
-| `topicbar_read` | 读取链接/ID | `url` 或 `itemId`, `save?` | `ContentItem` 详情 |
-| `topicbar_library` | 素材库 | `action`（list/search/save/get/tag/delete/export）, 其他按 action | 素材/结果 |
-| `topicbar_topics` | 选题 | `action`（list/create/update/generate/evidence/export） | 选题卡 |
-| `topicbar_accounts` | 账号/对标 | `action`（list/get/add/update/sync/status/login/logout/remove/benchmark/refresh/works/snapshots）, 其他按 action | 账号 DTO / 会话状态 / 对标分组 / 作品 / 快照 |
-| `topicbar_settings` | 设置 | `action`（get/set/health/export） | 设置/诊断 |
-| `topicbar_signals` | 情报信号/订阅/偏好 | `action`（subscriptions/subscribe/update_subscription/unsubscribe/backfill/inbox/unread/mark_hit/clusters/rising/quality/suggestions/profile/feedback/feedback_list/delete_feedback/clear_feedback/rules/set_rule/delete_rule） | 聚簇、升温、质量报告、灵感参考、订阅与规则 |
+| `topicbar_read` | 读取链接/ID | `url` 或 `itemId`, `save?`, `origin?`（`general`/`own_article`） | `ContentItem` 详情 |
+| `topicbar_library` | 素材库 | `action`（list/search/get/create/save/upload/tag/update/delete/bulk/export/stats）；`bulk` 的 `bulkAction`（delete/tag/addTags/removeTags/setType/set_origin）；`origin`/`platform`/`publishedAt` 可选，list 可按 `origin` 过滤 | 素材/结果 |
+| `topicbar_topics` | 选题看板与候选 | `action`（list/get/create/update/status/delete/generate/evidence/evidence-update/evidence-delete/stats/export/candidates/context/explain/rescore/methods/method；`inspirations` 为 `candidates` 别名） | 选题卡、候选池、上下文、解释、方法正文 |
+| `topicbar_accounts` | 账号/对标 | `action`（list/get/add/update/sync/status/login/logout/remove/benchmark/refresh/works/snapshots/discover/analyze/baseline），其他按 action | 账号 DTO / 会话状态 / 对标分组 / 作品 / 快照 / 候选账号 / 爆款拆解 / 方向基线 |
+| `topicbar_settings` | 设置 | `action`（get/set/health/export/capabilities） | 设置/诊断/能力视图 |
+| `topicbar_signals` | 信号与（旧）订阅 | `action`（subscriptions/subscribe/update_subscription/unsubscribe/backfill/inbox/unread/mark_hit/clusters/rising/quality/suggestions/profile/feedback/feedback_list/delete_feedback/clear_feedback/rules/set_rule/delete_rule） | 聚簇、升温、质量报告、订阅（旧 DTO 保留一版）与规则 |
 
 约定：
 
 - 所有工具输出 `{ ok, data?, error? }`；错误 `code` 用统一枚举（`NOT_LOGGED_IN`、`RATE_LIMITED`、`NOT_FOUND`、`TIMEOUT`、`PARSE_ERROR`、`SOURCE_DOWN`、`INVALID_INPUT`、`STORAGE_ERROR`）。
 - 工具调用产生的数据变更（收藏、生成选题、同步账号）必须与 UI 一致，并在 Event 表留痕。
 - 不在工具返回里塞平台原始大 JSON；需要时给 `itemId` 让调用方再读。
+- 判断（写什么、怎么切入、是否值得做）由 DSH 既有模型完成；插件只提供确定性事实、候选、理由与证据，不内置第二个 agent 或 AI。
 
 ---
 
@@ -402,11 +471,15 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 ├─────────────────────────────────────────────────────────────┤
 │ Application Layer                                           │
 │  HotService │ SearchService │ ReadService │ LibraryService  │
-│  AccountService │ BenchmarkService │ TopicService │ Export  │
+│  AccountService │ TopicService │ ProfileService │ DomainSvc   │
+│  CapabilityService │ CandidateService │ IdeationService     │
+│  SubscriptionService │ SignalService │ ExportService        │
 ├─────────────────────────────────────────────────────────────┤
 │ Domain Layer (pure, no I/O)                                 │
-│  ContentItem │ Material │ TopicCard │ Account │ ValueObjects│
-│  Policies: dedupe / scoring / evidence / rate rules         │
+│  ContentItem │ Material │ TopicCard │ Account │ CreatorProfile│
+│  Domain │ AccountAnalysis │ ValueObjects                    │
+│  Policies: dedupe / scoring(v2) / evidence(3态) / candidates│
+│            ideation-context / reasons / preferences / signals│
 ├─────────────────────────────────────────────────────────────┤
 │ Port Layer (interfaces)                                     │
 │  SourcePort │ AccountPort │ StoragePort │ HttpPort │ Clock  │
@@ -414,7 +487,8 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 ├─────────────────────────────────────────────────────────────┤
 │ Adapter / Infrastructure Layer                              │
 │  sources/<platform> │ accounts/<platform> │ sqlite │ files  │
-│  http client │ browser runtime │ scheduler │ migrations     │
+│  http client │ browser runtime │ scheduler │ migrations+hook│
+│  skills/content（3 个选题技能正文）                          │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -424,7 +498,7 @@ ContentItem / Material / TopicCard 1 ──< CreatorSignal
 - Domain 不 import Node API、不 import 任何适配器。
 - UI 与工具不直接访问 Adapter 或 SQLite，只调用 Application。
 
-### 8.3 目录结构（建议）
+### 8.3 目录结构
 
 ```
 dsh-topicbar/
@@ -435,23 +509,25 @@ dsh-topicbar/
 ├── locale/{zh,en}.json
 ├── lib/
 │   ├── domain/              # 实体、值对象、策略（纯函数）
-│   │   ├── models.js
-│   │   ├── ids.js
-│   │   ├── dedupe.js
-│   │   ├── scoring.js
-│   │   └── errors.js
+│   │   ├── models.js / ids.js / value-objects.js / errors.js
+│   │   ├── normalize.js / platform.js / canonical-url.js / hash.js / dedupe.js
+│   │   ├── scoring.js       # 评分 v2 与 v1 兼容
+│   │   ├── evidence.js      # 三态证据校验
+│   │   ├── candidates.js / ideation-context.js / reasons.js / benchmark-analysis.js
+│   │   ├── profile.js / domain-templates.js / settings.js / preferences.js / signals.js
+│   │   └── cooldown.js / redact.js
 │   ├── ports/               # 实际使用的接口契约
 │   │   ├── source-port.js
 │   │   └── account-port.js
 │   ├── app/                 # 应用服务（用例）
-│   │   ├── hot-service.js
-│   │   ├── search-service.js
-│   │   ├── read-service.js
-│   │   ├── library-service.js
+│   │   ├── hot-service.js / search-service.js / read-service.js
+│   │   ├── library-service.js / settings-service.js
 │   │   ├── account-service.js    # 薄门面，组合 accounts/ 子模块
-│   │   ├── accounts/             # dto / self-sync / benchmark-sync / session-manager
-│   │   ├── topic-service.js
-│   │   └── export-service.js
+│   │   ├── accounts/             # dto / self-sync / benchmark-sync / session-manager / discover / analysis
+│   │   ├── topic-service.js / ideation-service.js / candidate-service.js
+│   │   ├── profile-service.js / domain-service.js / capability-service.js
+│   │   ├── subscription-service.js / signal-service.js
+│   │   ├── export-service.js / data-service.js / diagnostics-service.js / async-utils.js
 │   ├── adapters/
 │   │   ├── sources/         # 57 路热榜 + 17 已注册搜索（另 2 预留）+ 21 读取
 │   │   │   ├── search/      # 公开搜索源
@@ -462,14 +538,15 @@ dsh-topicbar/
 │   ├── accounts/            # 8 平台登录态（7 对标 + 快手 login-only，注册见 lib/accounts/index.js）
 │   ├── browser/             # 内置 CDP 浏览器运行时（系统 Chrome/Edge、egress-proxy.js）
 │   ├── infra/
-│   │   ├── sqlite/          # db.js, migrations/ (0001–0006), repositories/
+│   │   ├── sqlite/          # db.js, migrations/ (0001–0007 + 0007_topic_core.backfill.mjs), repositories/
 │   │   ├── http/            # fetch 封装、超时、重试、代理隔离
 │   │   ├── files/           # 内容寻址文件库
 │   │   ├── backup/          # VACUUM INTO、ZIP、staging 校验与原子替换
 │   │   ├── scheduler/       # 定时、并发、限速
 │   │   └── logger.js
 │   ├── api/                 # HTTP 路由（/topicbar/api）
-│   ├── tools/               # 8 个 Agent 工具定义
+│   ├── tools/               # 9 个 Agent 工具定义（lib/tools/index.js）
+│   ├── skills/              # register.js + content/ 3 个选题技能（运行时注册，随 lib/ 打包）
 │   └── config.js
 ├── client/
 │   ├── src/index.js         # React 源码
@@ -509,13 +586,15 @@ export default {
 - SQLite 文件：`<dataDir>/topicbar.db`，WAL 模式，`busy_timeout=5000`。
 - 文件库：`<dataDir>/files/<sha256[0:2]>/<sha256[2:4]>/<sha256>`，内容寻址、天然去重。
 - 表结构见 [ARCHITECTURE.md](ARCHITECTURE.md) 的完整 DDL。
-- 仓储接口：`ItemRepository`、`ContentSourceRepository`、`AccountRepository`、`MaterialRepository`、`MaterialFtsRepository`、`TopicRepository`、`SourceRepository`、`MetricsRepository`、`EventRepository`。
+- schema v7：26 张普通表 + 2 张 FTS5 虚表（`content_fts`、`material_fts`）。
+- 仓储：`items`、`sources`、`accounts`、`account-analyses`、`materials`（含 FTS）、`topics`、`topic-domains`、`domains`、`preferences`、`profile`、`settings`、`events`、`metrics`、`fetch-runs`、`subscriptions`（旧表兼容）；见 `lib/infra/sqlite/repositories/index.js`。
 - 事务边界：一个用例一个事务；批量导入分批提交（每 200 条）。
+- 迁移钩子：`0007_topic_core.backfill.mjs` 的 `up(db)` 由 `migrate.js` 在同一事务内紧跟 SQL 执行，失败整体回滚。
 - 全文检索：`content_fts` + `material_fts` 两张 FTS5 虚表 + 触发器同步；中文优先用 trigram；若 SQLite 版本不支持，则降级为 LIKE 搜索（构建时能力探测）；<3 字符查询降级 LIKE。
 
 ### 8.6 HTTP API
 
-统一前缀 `/topicbar/api`，JSON，响应 `{ok, data, error}`；单条 prefix 路由注册，静态路由优先于 `:id` 参数路由；所有路由校验 `peer.principal.kind === 'owner'`；Host/Origin 校验沿用宿主 Connection；采集类 URL 经 SSRF 校验。
+统一前缀 `/topicbar/api`，JSON，响应 `{ok, data, error}`；单条 prefix 路由注册（当前 **101 条**），静态路由优先于 `:id` 参数路由；所有路由校验 `peer.principal.kind === 'owner'`；Host/Origin 校验沿用宿主 Connection；采集类 URL 经 SSRF 校验。以下为核心路由摘要，完整清单以 `lib/api/router.js` 为准。
 
 | 方法 | 路径 | 说明 |
 |---|---|---|
@@ -539,18 +618,34 @@ export default {
 | POST | `/account-sessions/:platform/logout` | 关闭该平台进程并只清除该平台 profile |
 | GET | `/benchmark` | 对标总览（分组、账号卡） |
 | POST | `/benchmark/:id/refresh` | 刷新对标账号（公开无登录读取） |
-| GET/PUT | `/settings` | 设置读写（运行期：限速档、来源开关、自动同步、UI 偏好） |
+| GET/PUT | `/settings` | 设置读写（运行期：限速档、来源开关、自动同步、UI 偏好、`domainSearch.dailyBudget`） |
 | POST | `/export` | 导出（markdown/json/zip） |
-| GET/POST | `/subscriptions` | 关键词订阅列表/创建（默认回填历史） |
-| PATCH/DELETE | `/subscriptions/:id` | 更新/删除订阅（级联删命中） |
-| POST | `/subscriptions/:id/backfill` | 手动回填订阅历史命中 |
-| GET | `/subscriptions/inbox` | 订阅命中收件箱（`subscriptionId`/`state`/分页） |
-| GET | `/subscriptions/unread` | 订阅未读命中计数 |
-| POST | `/subscriptions/hits` | 更新命中状态（`unread`/`read`/`saved`/`dismissed`） |
+| GET | `/profile` | 定位聚合（画像、领域、未读、引导状态） |
+| PUT | `/profile` | 更新画像；带 `domains`/`done` 时走引导完成逻辑 |
+| POST | `/profile/onboarding` | 完成三步定位引导（画像/平台/领域） |
+| GET | `/domains/templates` | 14 个内置领域模板 |
+| GET | `/domains`；POST | 领域列表（`enabled` 过滤）/ 新建领域 |
+| GET/PATCH/DELETE | `/domains/:id` | 领域详情 / 更新规则与开关 / 删除 |
+| GET | `/domains/feed`、`/domains/:id/feed` | 领域流（`domainId`/`state`/分页） |
+| GET | `/domains/unread` | 领域未读计数（`domainId`，兼容 `subscriptionId`） |
+| POST | `/domains/hits` | 标记领域命中状态（`domainId`/`itemId`/`state`：`unread`/`read`/`saved`/`dismissed`） |
+| POST | `/domains/:id/refresh` | 校验领域存在后触发一轮自动搜索（`runAutoSearch`，到期 + 预算） |
+| POST | `/domains/:id/backfill` | 按规则回填历史命中的领域项 |
+| GET | `/topics/candidates` | 候选池（`windowHours`/`domainId`/`platform`/`includeUsed`/`limit`） |
+| GET | `/topics/context` | 选题思考上下文（`windowHours`/`candidateLimit`/`historyLimit`/`ownArticleLimit`/`domainId`） |
+| GET | `/topics/:id/explain` | 选题解释（理由、简报、证据、重复/延续） |
+| POST | `/topics/rescore` | 按当前画像/领域/规则重算评分（`ids?`） |
+| DELETE | `/topics/:id` | 删除选题（级联证据；至少一条证据约束仍生效） |
+| GET | `/methods`、`/methods/:name` | 3 个选题方法技能正文 |
+| GET/POST | `/accounts/discover` | 按领域/关键词/平台找对标候选（`domainId`/`keyword`/`platforms`/`windowHours`/`minWorks`/`limit`/`includeUndated`，兼容旧 `keywords`/`add`；`platformStatuses` 为数组） |
+| POST | `/accounts/:id/analyze` | 爆款拆解（默认读缓存，`refresh=true` 重算） |
+| GET | `/accounts/baseline` | 我的账号方向基线 |
+| GET | `/capabilities` | 能力视图（来源/平台能力、健康、冷却、停用来源） |
+| GET/POST/PATCH/DELETE | `/subscriptions*`（`inbox`/`unread`/`hits`、`:id/backfill`） | **deprecated**：旧关键词订阅/收件箱，映射领域同形字段，保留一版兼容；新调用用 `/domains*` |
 | GET | `/signals/clusters` | 跨平台事件聚簇（先过滤 `hide`） |
 | GET | `/signals/rising` | 同口径计数速率与名次跃升分榜 |
 | GET | `/signals/quality` | 采集质量报告（健康源、`first_seen_at` 24h 新增、覆盖率） |
-| GET | `/signals/suggestions` | 附带灵感参考（不自动建选题卡） |
+| GET | `/signals/suggestions` | 信号建议（保留接口；v7 选题候选改由 `/topics/candidates` 提供，不自动建选题卡） |
 | GET | `/signals/profile` | 创作者偏好画像汇总与显式规则 |
 | GET/POST/DELETE | `/signals/feedback` | 查询/记录/清空创作者行为账本 |
 | DELETE | `/signals/feedback/:id` | 删除单条创作者行为信号 |
@@ -567,6 +662,7 @@ export default {
 - 触发 403/429/验证码：该平台冷却 30 分钟，连续触发翻倍至 6 小时；写 `fetch_runs` 并在 UI 显示倒计时。
 - 只读白名单：适配器只允许读接口/读页面；不提供写方法（发布、评论、点赞、关注、私信、删除）。
 - 浏览器引擎：默认无头；每平台独立 profile `<browserProfileDir>/<platform>/`；登录时才打开有头窗口（同一平台有头/无头互斥，登录前先停无头实例）；用户手动完成；退出登录只清除该平台 profile。
+- 领域自动搜索调度：`domainSearchScheduler` 每 30 分钟执行一次（初始延迟 5 分钟），调 `domainService.runAutoSearch()`；仅处理 `auto_search=1` 且 `enabled=1`、`last_attempt_at` 距今 ≥6 小时（或为空）的领域，按 `last_attempt_at` 升序公平选取，单轮 ≤3 个领域；每领域串行、最多 6 个平台、每平台一次查询；全局自然日预算 `domainSearch.dailyBudget`（默认 60，1–200）计数持久化在内部键 `domainSearchBudget`（只存当日 `{date, used}`，跨日重置；每次查询前先落盘计数）；预算耗尽即停，不写 `last_attempt_at`。无可用平台/无搜索后端/关键词无法组成查询的领域记 `skipped_disabled`，不耗预算；平台冷却/未登录记 `skipped_cooldown`/`skipped_not_logged_in`。`onItemsIngested` 只调 `domainService.matchItems(rows, 'hot')`；搜索与阅读入库经各自回调以 `search`/`read` 来源匹配领域。
 
 ### 8.8 配置与凭据
 
@@ -584,14 +680,14 @@ export default {
 - 不保存任何平台密码/令牌/Cookie 文本；登录态只存在于 `<dataDir>/browser/<platform>/` 的独立浏览器 profile 中（不导出、不备份）；禁止调用 Cookie 读取类 CDP 方法。
 - 不在代码、配置、导出、日志中存明文密码或 Cookie。
 
-运行期用户可写设置存 `settings` 表并经设置页/API 热生效：`rateLimitProfile`（conservative/standard/loose）、`disabledSources`（来源 ID 列表，同时作用于热榜/搜索/读取源）、`autoSync`（每 30 分钟自动同步已登录账号）、`uiPrefs`；设置页按存储、采集、账号、界面、诊断 5 分区展示，来源开关校验为已知源 ID，`/sources/:id` PATCH 走同一校验。`retentionDays`、`dataDir` 等 profile 配置仍只读。
+运行期用户可写设置存 `settings` 表并经设置页/API 热生效：`rateLimitProfile`（conservative/standard/loose）、`disabledSources`（来源 ID 列表，同时作用于热榜/搜索/读取源）、`autoSync`（每 30 分钟自动同步已登录账号）、`uiPrefs`、`domainSearch`（仅 `{dailyBudget}`，1–200 整数，默认 60）；内部键 `domainSearchBudget` 由 `domainService` 经 settings 仓储直接读写，不在 `settings.set` 白名单内。设置页按存储、采集、账号、领域搜索、界面、诊断分区展示，来源开关校验为已知源 ID，`/sources/:id` PATCH 走同一校验。`retentionDays`、`dataDir` 等 profile 配置仍只读。
 
 ### 8.9 可观测性
 
 - `fetch_runs`：每次抓取一行。
 - `events`：收藏、选题生成、状态变化、账号登录等关键动作。
 - 本地日志：`<dataDir>/logs/topicbar.log`，按天切割，保留 30 天。
-- 诊断页：源健康（成功/失败/延迟）、失败源与最近错误、限流冷却、数据库大小/schema、FTS、文件数、事件流/日志、运行时版本；设置页提供备份/全量导出/导入、清理缓存/日志与冷却解除；清理接口需确认参数，清理日志/缓存不删素材、选题、账号。
+- 诊断页：源健康（成功/失败/延迟）、失败源与最近错误、限流冷却、数据库大小/schema（v7 / 26 普通表 + 2 FTS）、FTS、文件数、事件流/日志、运行时版本；设置页提供备份/全量导出/导入、清理缓存/日志与冷却解除；清理接口需确认参数，清理日志/缓存不删素材、选题、账号。
 
 ### 8.10 “100 年”设计约束（硬规则）
 
@@ -609,6 +705,7 @@ export default {
 10. **可替换**：浏览器/HTTP/存储都在 Port 后面；换实现不改 Domain 与 Application。
 11. **最小依赖**：生产依赖只允许 Node 内置模块；开发依赖仅构建/测试（esbuild、测试框架）。
 12. **文档即代码**：数据字典、ADR、迁移说明与代码同仓；每次 schema 变更必须更新文档。
+13. **迁移钩子同事务**：数据回填类迁移以 `NNNN_*.backfill.mjs` 导出 `up(db)`，由 `lib/infra/sqlite/migrate.js` 在对应 SQL 同一事务内执行，失败整体回滚；钩子不得自行开事务或写事务外状态。
 
 ### 8.11 与参考实现的关系（只作为调研与借鉴，不引入依赖）
 
@@ -621,6 +718,7 @@ export default {
   - TrendRadar（`sansan0/TrendRadar`）：v2.1 词组规则语法（普通词 / `+` 必须 / `!` 排除，本项目扩展 `-` 别名与双引号短语）与未读收件箱语义借鉴。
   - NewsBlur Intelligence Trainer：v2.1 透明多维规则与集中管理理念借鉴（官方为 like/dislike/neutral，本项目扩展为 `boost`/`demote`/`hide` 且 `hide` 硬优先）。
   - Celerum / RadarRSS：v2.1 有界倒排词桶 + 代表项加权相似度的事件聚簇思路借鉴（与精确 `content_hash` 去重严格分离）。
+  - v7 选题核心：领域词组规则与领域流延续 TrendRadar 词组语法；选题评分理由/简报、候选查重（Dice 重叠）、对标爆款拆解均为插件内确定性实现，设计背景见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)；判断由 DSH 既有模型完成，不引入其他 agent 或 AI。
 - 第三方来源与许可见 [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md)。
 
 ---
@@ -640,14 +738,16 @@ export default {
 
 ### 9.3 删除
 
-- 素材删除默认只删素材卡，保留原文件（可配置为连带删除）。
-- 内容条目被素材引用时不允许硬删，只标记 `deleted_at`。
-- 选题删除为软删（`archived`）；硬删需二次确认。
+- 素材删除默认只删素材卡并保留原文件（`cascade=true` 才删零引用文件）；被选题证据引用的素材受 RESTRICT 保护，不可硬删。
+- 内容条目被素材引用时不允许硬删，只标记 `deleted_at`；被选题引用的内容条目同样受 `topic_evidence` 外键 RESTRICT 保护。
+- 选题删除（`DELETE /topics/:id`）为硬删并级联删除自身证据（事件留痕）；归档仍走状态流转 `archived`。
+- 账号作品证据（`account_works` 复合外键）为 RESTRICT，被引用时不可硬删；删除选题的最后一条证据（含通过删除内容引发的级联）由触发器 `trg_evidence_min_one` 拒绝。
 
 ### 9.4 备份与迁移
 
 - 每日自动备份 `topicbar.db` 到 `<dataDir>/backups/`，保留最近 7 份。
 - 迁移前强制备份；迁移失败自动回滚（用备份恢复）。
+- `0007_topic_core`：`0007_topic_core.sql` 与同事务钩子 `0007_topic_core.backfill.mjs`（`up(db)` / `backfillTopicDomains(db,{now})`）由 `migrate.js` 在同一事务执行——建表/加列/重建 `topic_evidence` 后，回填既有选题对启用领域的 `topic_domains` 归属；钩子失败整体回滚。库升级到 v7 后，历史选题 `score_version` 默认 2，旧评分按 v1 兼容读取并在下次重算时写为 v2。
 - 每日备份与导出均使用 SQLite 一致性快照（`VACUUM INTO` / online backup），不直接复制 WAL 三文件。
 - 导出/导入格式：`manifest.json`（版本、时间、表清单、文件哈希）+ `db/topicbar.db`（恢复真源）+ `data/*.jsonl`（仅开放读取与校验）+ `files/`。
 - 导入/恢复统一 staging：解包限额 → staging 还原 DB → 迁移 → `integrity_check` + `foreign_key_check` + 行数/文件哈希校验 → 停写原子替换；失败原库不动。
@@ -700,8 +800,8 @@ export default {
 4. **阅读**：公开阅读 12 源中 ≥8 源可用；登录态 9 路中 ≥5 路可用；读取总计 ≥15 路可用；粘贴链接后成功抓到标题/正文/作者/封面；失败有明确错误码。
 5. **素材库**：收藏、去重、标签、备注、全文搜索、Markdown/JSON 导出全部通过。
 6. **账号**：8 平台登录状态可检测（7 对标 + 快手 login-only）；7 平台各 1 个对标账号，均可经**无需登录的公开入口**读取账号资料与最近可见作品（最多 20 条；实际条数以平台公开上限为准并写入 `limitations`）；爆款标记正确；每平台独立 profile，退出只清该平台。
-7. **选题**：选中 3 条素材生成 ≥3 个选题卡；每张卡 ≥1 条证据；状态流转正常。
-8. **Agent 工具**：8 个工具在会话中可调用，返回与 UI 一致。
+7. **选题**：候选池（五类来源）可读、候选不自动落卡；选中 3 条素材或候选生成 ≥3 个选题卡；每张卡 ≥1 条证据（三态证据任一），删除最后一条证据被拒绝；状态流转、删除、导出正常；`context` 给出重复/延续，`explain` 给出确定性理由与简报，`rescore` 保留人工领域归属。
+8. **Agent 工具**：9 个工具（新增 `topicbar_profile`，各工具 v7 动作见 §7）在会话中可调用，返回与 UI 一致；工具描述均声明「只做选题、不创作」。
 9. **数据统一**：任意列表/详情/导出中，同一内容字段一致；无平台专属字段泄漏到业务层。
 10. **长期约束**：`package.json` 无其他 DSH 插件依赖；代码无其他插件 import；全量导出 zip 可在空库导入还原。
 11. **界面**：深浅色正常；1024/1440 宽无横向滚动；空态/错误态/登录态齐全。
@@ -711,6 +811,16 @@ export default {
 15. **保留策略**：`retentionDays>0` 时按日清理过期抓取缓存，不删素材、选题、账号。
 16. **性能**：固定基准机上 10 万内容 + 1 万素材 DB ≤2GB、冷启动 ≤1.5s、FTS P95 ≤200ms、热榜首屏 ≤3s、57 路全量刷新 ≤90s、单条详情 ≤20s。
 17. **运维**：卸载重装数据目录保留可恢复；备份/恢复/导出有 UI 与 CLI 两条路径；Windows 数据目录 ACL 仅当前用户可读写。
+
+### v7 选题核心
+
+1. **schema v7**：26 张普通表 + 2 张 FTS 虚表；迁移 0007 + 同事务回填钩子成功，回滚路径经测试覆盖。
+2. **定位与领域**：画像/引导可写可读；14 个领域模板；领域 CRUD、领域流状态流转、未读计数、回填可用；自动搜索默认关闭，开启后受到期/单轮 ≤3 领域/日预算/6 小时过期约束。
+3. **素材来源**：`origin` 仅 `general`/`own_article`（无 competitor），素材列表可按 `origin` 过滤并批量 `set_origin`。
+4. **对标**：`discover` 找候选（领域取词/时间窗/作者聚合/`addable`）并可 `add`；`analyze` 产出并缓存爆款拆解；`baseline` 输出方向基线；账号作品可作选题证据。
+5. **方法**：3 个 DSH 运行时技能注册成功（`topicbar-topic-ideation`、`topicbar-topic-review`、`topicbar-benchmark-analysis`），`/methods` 与工具 `methods`/`method` 返回正文；技能只含选题方法、不含创作。
+6. **界面**：7 项导航；发现四页签、选题三页签、对标两页签、定位五区块（画像/领域/偏好规则/行为账本/重新引导）；设置接 `/capabilities`。
+7. **兼容**：旧 `/subscriptions*` 路由与 `topicbar_signals` 旧动作/DTO 保留一版，行为与新领域一致。
 
 ### P1
 
@@ -724,7 +834,7 @@ export default {
 
 ## 13. 交付状态
 
-当前版本 `1.0.2`（含 v2.1 方向修正）已交付：插件骨架与数据层（schema v6 / 21 表）、57 路热榜、关键词订阅推送收件箱、跨平台事件聚合与同口径升温信号、采集质量报告、公开/登录态搜索与阅读、素材库、选题看板、创作者行为账本与三态偏好规则（`hide` 硬优先）、附带灵感参考、账号与公开对标、备份/恢复/导出、设置与诊断、离线与去重展示，8 个 Agent 工具，覆盖 358 项自动化测试。
+当前为 **v7 选题核心重构已实现** 状态：schema v7（26 张普通表 + 2 张 FTS 虚表）、57 路热榜、领域模型（领域规则/领域流/自动搜索调度）与定位（画像/三步引导/偏好规则/行为账本）、选题核心（候选池、上下文查重/延续、解释、评分 v2 重算、三态证据、选题简报）、对标找号与爆款拆解、公开/登录态搜索与阅读、素材库（`origin` 区分 `general`/`own_article`）、账号与公开对标、备份/恢复/导出、设置与能力视图、离线与去重展示；**9 个 Agent 工具**、**3 个 DSH 运行时技能**；`npm test` **546/546** 通过（53 个测试文件），`node scripts/check.mjs` 退出 0。旧关键词订阅/收件箱由领域/领域流承载，旧表/旧路由保留一版兼容。不含创作功能；不引入其他 agent 或 AI，判断由 DSH 既有模型完成，插件只给确定性事实与候选。设计背景见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)。
 
 ---
 
@@ -755,6 +865,7 @@ export default {
 
 ## 16. 参考文档
 
+- [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)：v7 选题核心重构方案（设计背景、ADR 与验收口径）。
 - [ARCHITECTURE.md](ARCHITECTURE.md)：完整分层、DDL、适配器契约、测试策略、ADR。
 - [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md)：开源归属与许可。
 - [DEVELOPMENT.md](DEVELOPMENT.md)：环境、安装/重载、开发顺序、验证命令、已知坑。

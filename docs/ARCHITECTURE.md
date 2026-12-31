@@ -1,9 +1,9 @@
 # 选题吧（TopicBar）架构设计
 
-- 版本：v1.0（实现基线）
-- 日期：2026-12-27（最后更新 2026-12-29）
+- 版本：v7（选题核心重构基线）
+- 日期：2026-12-27（最后更新 2026-12-31）
 - 对应 PRD：[PRD.md](PRD.md)
-- 状态：v1.0.2 + v2.1 实现（schema v6 / 21 表 / 8 工具 / 358 项测试，`scripts/check.mjs` 退出 0）。本文只描述当前实现与约束。
+- 状态：v7 实现（schema v7 / 26 张普通表 + 2 张 FTS 虚表 / 9 个 Agent 工具 / 3 个运行时技能 / 53 个测试文件 546 项测试，`node scripts/check.mjs` 退出 0）。本文只描述当前实现与约束；v7 设计背景见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)（评审通过的方案文档，非现状口径）。
 
 ---
 
@@ -11,7 +11,9 @@
 
 ### 1.1 目标
 
-用一套**单插件、零插件依赖、单数据库、开放格式**的架构，支撑「热点 → 搜索/阅读 → 素材 → 对标/账号 → 选题」的完整闭环，并保证：
+用一套**单插件、零插件依赖、单数据库、开放格式**的架构，支撑「定位 → 发现（热榜/搜索/信号/领域流）→ 素材 → 选题 → 对标/账号」的完整闭环，并保证：
+
+- 插件只提供确定性事实与候选（候选池、上下文、评分解释、理由、brief 枚举），判断由 DSH 既有模型完成；**不含创作功能**，不引入其他 agent 或 AI，只沿用 DSH 既有模型与能力；
 
 - 平台再多，核心不膨胀；
 - 数据结构再变，用户数据不丢；
@@ -22,19 +24,26 @@
 ```
 ┌──────────────────────────────────────────────────────────────┐
 │ Interface（接口层）                                          │
-│  DSH Agent Tools   │   Host HTTP API   │   React Client UI   │
+│  DSH Agent Tools(9) │ DSH Runtime Skills(3)                  │
+│  Host HTTP API(101 条路由) │ React Client UI（7 项导航）     │
 └──────────────────────────────┬───────────────────────────────┘
                                │ 只调用 Application
 ┌──────────────────────────────▼───────────────────────────────┐
 │ Application（应用层）                                        │
 │  HotService SearchService ReadService LibraryService        │
 │  AccountService BenchmarkService TopicService ExportService  │
+│  ProfileService DomainService CapabilityService              │
+│  CandidateService IdeationService SubscriptionService        │
+│  SignalService SettingsService DataService Diagnostics       │
 └──────────────────────────────┬───────────────────────────────┘
                                │ 只依赖 Domain + Port
 ┌──────────────────────────────▼───────────────────────────────┐
 │ Domain（领域层，纯函数，无 I/O）                             │
 │  ContentItem Material TopicCard Account Metric ValueObjects  │
-│  Policies: dedupe / scoring / evidence / canonical-url      │
+│  CreatorProfile Domain DomainItem TopicDomain AccountAnalysis│
+│  Policies: dedupe / scoring / evidence / candidates /        │
+│  ideation-context / preferences / signals / profile /        │
+│  reasons / domain-templates / benchmark-analysis             │
 └──────────────────────────────┬───────────────────────────────┘
                                │ 定义接口
 ┌──────────────────────────────▼───────────────────────────────┐
@@ -45,8 +54,9 @@
                                │ 实现
 ┌──────────────────────────────▼───────────────────────────────┐
 │ Adapter / Infrastructure（适配器与基础设施层）               │
-│  sources/<platform>  accounts/<platform>                     │
+│  sources/<platform>  accounts/<platform>  accounts/discover  │
 │  sqlite/  http/  files/  browser/  scheduler/  logging/      │
+│  skills/content/（运行时技能正文，随 lib/ 打包）             │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -65,14 +75,27 @@
 ```
 lib/
 ├── domain/
-│   ├── models.js          # 实体工厂与类型校验（JSDoc typedef）
+│   ├── models.js          # 实体工厂与类型校验（CreatorProfile / Domain / DomainItem / TopicDomain / AccountAnalysis 等）
 │   ├── value-objects.js   # Platform / ContentKind / SourceKind / ErrorCode
-│   ├── ids.js             # 稳定 ID、canonicalUrl、contentHash
+│   ├── ids.js             # 稳定 ID、contentHash
+│   ├── canonical-url.js   # canonicalUrl 归一化与分享令牌清理
 │   ├── dedupe.js          # 平台内/跨平台去重策略
-│   ├── scoring.js         # 热点分、爆款分、选题分
-│   ├── evidence.js        # 选题证据规则与统一 DTO（buildEvidenceView）
+│   ├── hash.js            # 稳定哈希辅助
+│   ├── scoring.js         # 热点分、爆款分、选题 v2 评分（四维 + breakdown）
+│   ├── evidence.js        # 选题证据规则与统一 DTO（buildEvidenceView；三态证据）
+│   ├── candidates.js      # 候选池纯函数：overlapScore (Dice)、duplicate≥0.6 / extension ≥0.2、来源序
+│   ├── ideation-context.js # 选题思考上下文重叠/空白/词频组装（确定性，不调模型）
+│   ├── reasons.js         # 选题理由类型（domain/platform/resonance/heat/benchmark/baseline/material/freshness/viral 等）
+│   ├── preferences.js     # 偏好规则与行为账本 → 画像/可见性/亲和度（boost/demote/hide）
+│   ├── profile.js         # 创作者画像派生（buildCreatorProfile）
+│   ├── signals.js         # 共振聚类、动量、领域词组规则 parseSubscriptionRule / matchSubscription
+│   ├── domain-templates.js # 领域模板
+│   ├── benchmark-analysis.js # 对标爆款主题拆解纯函数
 │   ├── normalize.js       # 纯函数内容归一化（显式 ISO 时间）
-│   ├── settings.js        # 运行期设置键与默认值
+│   ├── settings.js        # 运行期设置键与默认值（含 domainSearch.dailyBudget 1–200、内部键 domainSearchBudget）
+│   ├── cooldown.js        # 平台冷却计算与解析
+│   ├── platform.js        # 平台枚举与标识辅助
+│   ├── redact.js          # 敏感字段脱敏
 │   └── errors.js          # 领域错误（可映射到 HTTP/Tool 错误码）
 ├── ports/
 │   ├── source-port.js     # SourceAdapter 接口（仅校验 meta 与 hot/search/read 方法存在）
@@ -84,10 +107,19 @@ lib/
 │   ├── read-service.js
 │   ├── library-service.js
 │   ├── account-service.js # 薄门面，组合 accounts/ 子模块
-│   ├── accounts/          # dto / self-sync / benchmark-sync / session-manager
+│   ├── accounts/          # dto / self-sync / benchmark-sync / session-manager / discover.js / analysis.js
 │   ├── topic-service.js
 │   ├── export-service.js
-│   └── settings-service.js
+│   ├── settings-service.js
+│   ├── profile-service.js # 画像、领域、偏好与行为账本
+│   ├── domain-service.js  # 领域 CRUD、命中流、回填、自动搜索 runAutoSearch
+│   ├── capability-service.js # 来源级能力视图
+│   ├── candidate-service.js # 候选池聚合（领域/升温/共振/对标/素材）
+│   ├── ideation-service.js  # 选题思考上下文 context
+│   ├── subscription-service.js # 旧订阅兼容层（全量委托 DomainService）
+│   ├── signal-service.js   # 共振/升温/质量/偏好评估
+│   ├── data-service.js     # 备份/导出/导入/清理
+│   └── diagnostics-service.js # 健康诊断
 ├── adapters/
 │   ├── registry.js        # 自动发现 + 元数据清单
 │   ├── sources/
@@ -97,29 +129,34 @@ lib/
 │   │   ├── search/        # 公开搜索源
 │   │   ├── read/          # 公开阅读源
 │   │   └── login/         # 登录态搜索/阅读源
-├── accounts/                # 8 平台账号适配器 + public-benchmark.js（注册见 lib/accounts/index.js）
+├── accounts/                # 8 平台账号适配器 + public-benchmark.js + discover.js + analysis.js（注册见 lib/accounts/index.js）
+├── skills/
+│   ├── register.js          # 通过 ctx.skills 注册 3 个运行时选题技能（provider=dsh-topicbar）
+│   └── content/             # topicbar-topic-ideation.md / topicbar-topic-review.md / topicbar-benchmark-analysis.md
 ├── browser/                 # 系统 Chrome/Edge 发现、CDP、egress-proxy.js、page.js
 ├── infra/
 │   ├── sqlite/
 │   │   ├── db.js
-│   │   ├── migrate.js
+│   │   ├── migrate.js       # 按序执行迁移；SQL 后同事务执行同名 *.backfill.mjs 钩子
 │   │   ├── sql-utils.js       # escapeLike / quoteFtsMatch / chunkArray
 │   │   ├── migrations/
 │   │   │   ├── 0001_init.sql
-│   │   │   └── ...            # 当前至 0006_subscriptions_and_feedback.sql
-│   │   └── repositories/
+│   │   │   └── ...            # 当前至 0007_topic_core.sql + 0007_topic_core.backfill.mjs
+│   │   └── repositories/      # items/metrics/materials/topics/topic-domains/domains/accounts/account-analyses/
+│   │                          # profile/preferences/subscriptions/sources/fetch-runs/events/settings/index
 │   ├── http/
 │   │   ├── client.js      # 超时/重试/UA/代理隔离/错误映射
 │   │   └── rate-limiter.js
 │   ├── files/store.js     # 内容寻址文件库（含 zip.js / text-extract.js）
 │   ├── backup/data-manager.js # VACUUM INTO、ZIP、staging 校验与原子替换
 │   ├── scheduler/
-│   │   └── interval-scheduler.js # 单飞周期调度（backup/retention/autoSync 共用）
+│   │   └── interval-scheduler.js # 单飞周期调度（backup/retention/autoSync/domainSearch 共用）
 │   └── logger.js
 ├── config.js              # 运行期配置规范化与默认值再导出
-├── api/                   # /topicbar/api 路由
-├── tools/                 # 8 个 Agent 工具
-└── index.js               # 组合根（装配仓储/适配器/服务/路由/工具/调度）
+├── api/                   # /topicbar/api 路由（router.js 共 101 条 router.add 注册）
+├── tools/                 # 9 个 Agent 工具（统一声明「只做选题、不创作」）
+├── client/                # 单文件 React 客户端（7 项导航）
+└── index.js               # 组合根（装配仓储/适配器/服务/路由/工具/技能/调度）
 ```
 
 ---
@@ -183,9 +220,9 @@ interface SourceAdapter {
 
 ### 3.1C 设置与诊断
 
-- `SettingsService` 运行期设置存 `settings` 表并热生效：`rateLimitProfile`（conservative/standard/loose）、`disabledSources`（同时过滤热榜、搜索、读取源，启动时校验为已知源 ID）、`autoSync`（自动同步已登录账号，30 分钟周期）、`uiPrefs`；profile 级配置仍只读。`/sources/:id` PATCH 走同一校验；来源开关覆盖三类 registry 的并集。
-- 设置页 5 分区（存储、采集、账号、界面、诊断）：运行状态/DB/文件数/保留天数、备份/全量导出/导入/清理缓存/清理日志、来源开关与限速档保存、账号自动同步与退出、诊断源健康/失败源/冷却/事件/日志；`/settings/cleanup` 需确认参数。
-- 诊断 API：`GET /health`、`/diagnostics`、`/runs`（可按 source 过滤）、`/events`、`/settings`；`topicbar_settings` 提供 `get/set/health/export` 与备份动作。诊断对运行错误/事件 payload 脱敏，日志/源健康/冷却/运行记录聚合展示；成功抓取清理平台冷却，解除冷却同步账号 meta；每日保留任务在 `retentionDays>0` 时清理过期抓取缓存，日志按天切割保留 30 天，均不触碰素材、选题、账号、备份。
+- `SettingsService` 运行期设置存 `settings` 表并热生效：`rateLimitProfile`（conservative/standard/loose）、`disabledSources`（同时过滤热榜、搜索、读取源，启动时校验为已知源 ID）、`autoSync`（自动同步已登录账号，30 分钟周期）、`domainSearch.dailyBudget`（领域自动搜索每日预算，默认 60，整数 1–200）、`uiPrefs`；内部键 `domainSearchBudget`（`INTERNAL_SETTING_KEYS`，不对外开放设置）持久化当日已用计数；profile 级配置仍只读。`/sources/:id` PATCH 走同一校验；来源开关覆盖三类 registry 的并集。
+- 设置页 5 分区（存储、采集、账号、界面、诊断）：运行状态/DB/文件数/保留天数、备份/全量导出/导入/清理缓存/清理日志、来源开关与限速档保存、账号自动同步与退出、诊断源健康/失败源/冷却/事件/日志；采集分区展示「来源与能力」，由 `GET /capabilities` 提供按来源为行、平台分组的来源级能力视图（热榜/搜索/阅读/账号/领域流可用性与能力开关）；`/settings/cleanup` 需确认参数。
+- 诊断 API：`GET /health`、`/diagnostics`、`/runs`（可按 source 过滤）、`/events`、`/settings`、`/capabilities`；`topicbar_settings` 提供 `get/set/health/export/capabilities` 与备份动作。诊断对运行错误/事件 payload 脱敏，日志/源健康/冷却/运行记录聚合展示；成功抓取清理平台冷却，解除冷却同步账号 meta；每日保留任务在 `retentionDays>0` 时清理过期抓取缓存，日志按天切割保留 30 天，均不触碰素材、选题、账号、备份、领域命中流（`domain_items` 受保护）。
 
 ### 3.2 AccountPort
 
@@ -233,7 +270,8 @@ interface AccountAdapter {
 - 我的账号：仅能由登录流程创建；`sync` 按适配器能力同步资料/作品/收藏并归一化/入库，作品按 `normalizeRawItem` + 爆款计算；收藏仅当 `capabilities.favorites === true` 且实现 `favorites()` 时调用，不支持或失败时写 `limitations`/`partialErrors`/`favoritesError`，不吞资料/作品结果；整体失败按 `markAccountError` 写冷却/错误；登录失效写 `expired`，限流按 30 分钟起指数退避（上限 360 分钟、等级封顶 5）写冷却时间，冷却期返回 `RATE_LIMITED`；已登录我的账号不可直接移除（`CONFLICT`）。
 - 对标账号：`add` / `benchmark` / `refresh` 仅走公开无登录读取（`fetchPublicBenchmark`），不调用 `status()`、不读取 Cookie；公开读取使用独立的 `<platform>__public` 匿名 profile，不与会话 profile 共用；平台必须存在于公开对标白名单，实际作品数与 `limitations` / `worksStopReason` 由当次读取驱动；`add` 在队列内对已存在账号落 `meta.target`/分组/备注并刷新；`remove` 只删账号记录与关联，不删除已入库内容。
 - 作品与趋势：`works` 由 `account_works` 关联读取，返回 `interactions`（赞 + 评 + 转 + 藏）与基于账号中位数的 `viralLevel`，支持 `latest|published|hot|interactions|viral|likes|comments|shares`（`recent` 为 `latest` 别名）排序，非法排序抛 `INVALID_INPUT`；`snapshots` 仅返回最近 90 条，按 `captured_at` 升序；同步时按天写入 `account_snapshots`（同账号同日覆盖）。
-- HTTP API 均位于 `/topicbar/api` 下并仅 owner 可访问：`GET/POST /accounts`、`GET/PATCH/DELETE /accounts/:id`、`POST /accounts/:id/sync`、`GET /accounts/:id/works`、`GET /accounts/:id/snapshots`、`POST /account-sessions/:platform/login`、`GET /account-sessions/:platform/status`、`POST /account-sessions/:platform/logout`、`GET /benchmark`、`POST /benchmark/:id/refresh`；账号 id 含冒号时经 URL 编解码。
+- HTTP API 均位于 `/topicbar/api` 下并仅 owner 可访问：`GET/POST /accounts`、`GET/PATCH/DELETE /accounts/:id`、`POST /accounts/:id/sync`、`GET /accounts/:id/works`、`GET /accounts/:id/snapshots`、`POST /account-sessions/:platform/login`、`GET /account-sessions/:platform/status`、`POST /account-sessions/:platform/logout`、`GET /benchmark`、`POST /benchmark/:id/refresh`；v7 新增 `GET/POST /accounts/discover`（公开对标发现，可自动添加）、`POST /accounts/:id/analyze`（爆款拆解）、`GET /accounts/baseline`（我的账号方向基线）；账号 id 含冒号时经 URL 编解码。
+- 对标发现与拆解：`lib/app/accounts/discover.js` 的 `discover({platforms,keywords,limit,add})` 只走公开读取（不登录、不读 Cookie），复用既有公开搜索/平台主页入口给出可添加候选；`analysis.js` 生成账号分析缓存（`account_analyses`：样本量 + 爆款主题摘要），同步/删除账号时失效；`baseline` 由我的账号（`is_self=1`、`relation='work'`）与 `materials.origin='own_article'` 汇总方向基线，只给确定性统计，不调模型。
 
 ### 3.2C 账号页与对标页（客户端）
 
@@ -245,11 +283,39 @@ interface AccountAdapter {
 - 无浏览器降级：B站/抖音/X 公开对标可通过 HTTP 读取公开资料；B站作品必须经浏览器读取，无浏览器时保留资料但作品返回 `worksError` / `worksStopReason='error'`，不伪造；微博/小红书公开对标及登录态账号同步/登录明确返回 `BROWSER_UNAVAILABLE`；页面展示不可用原因。账号/对标/作品 DTO 的 `url`、`canonicalUrl` 经分享令牌清理（数据库保留原值），不返回 `xsec_token`。
 - 弹层：对标编辑分组/备注打开后可通过关闭按钮退出；账号退出确认与操作按钮在请求期间禁用，退出请求完成前保持等待文案。
 
+### 3.2D 客户端七工作区（v7）
+
+- 单文件客户端 `client/src/index.js` 固定 7 项导航：**发现**（页签：领域 / 热榜 / 搜索 / 信号）、**素材**、**选题**（页签：候选 / 看板 / 方法，含选题思考提示词，方法正文来自 `/methods`）、**对标**（页签：已关注 / 找对标）、**账号**（8 平台卡片 + 会话 + 方向基线）、**定位**（页签：画像 / 领域 / 偏好规则 / 行为账本 / 重新引导）、**设置**（采集分区「来源与能力」读 `/capabilities`）。
+- 素材页支持按 `origin` 筛选（`general` / `own_article`）与批量 `POST /library/bulk` `{bulkAction:'set_origin'}`；`origin` 枚举仅 `general`/`own_article`，不含 `competitor`（对标作品以 `topic_evidence` 的 account/work 复合外键表达，不转素材）。原独立「灵感建议」页已移除，并入选题→候选（旧工具/路由 `signals/suggestions` 保留别名一版）。
+- 发现→领域页读 `/domains*`（模板、未读、流、命中、CRUD、单领域刷新/回填）；选题→候选/方法读 `/topics/candidates`、`/methods`；对标→找对标读 `/accounts/discover`。
+
 ### 3.3 存储与浏览器契约
 
-存储接口没有单独的 port 文件：以 `lib/infra/sqlite/repositories/index.js` 返回的仓储集合（`items`、`metrics`、`materials`、`topics`、`accounts`、`sources`、`fetchRuns`、`events`、`settings`、`transaction`）为准，数据模型见 §5。
+存储接口没有单独的 port 文件：以 `lib/infra/sqlite/repositories/index.js` 返回的仓储集合（`items`、`metrics`、`materials`、`topics`、`topicDomains`、`domains`、`accounts`、`accountAnalyses`、`profile`、`preferences`、`subscriptions`、`sources`、`fetchRuns`、`events`、`settings`、`transaction`）为准，数据模型见 §5。
 
 浏览器接口同样没有单独的 port 文件：以 `lib/browser/runtime.js` 的 `createBrowserRuntime`（`ensureBrowser` / `newSession` / `profileDir`）与 §7 为准；底层启动系统 Chrome/Edge（`--remote-debugging-port=0 --user-data-dir=<profileDir>`），Node 内置 `WebSocket` 连 CDP，不依赖 Playwright/Python/OpenCLI。
+
+### 3.4 HTTP API 接口面（`/topicbar/api`，101 条路由注册）
+
+路由集中在 `lib/api/router.js`（`grep -c "router.add(" lib/api/router.js` = 101），仅 owner 可访问；静态路径先于 `:id` 匹配。完整字段口径见 PRD §8.6，下表按资源分组（括号内为 v7 新增或调整）：
+
+| 分组 | 路由 |
+|---|---|
+| 系统/设置 | `GET /health`、`GET/PUT /settings`、`POST /settings/cleanup`、`GET /capabilities`（新）、`GET /diagnostics`、`GET /runs`、`GET /events`、`GET /cooldowns`、`POST /cooldowns/:platform/clear` |
+| 定位 | `GET/PUT /profile`（新）、`POST /profile/onboarding`（新） |
+| 领域 | `GET /domains/templates`、`GET /domains/unread`、`GET /domains/feed`、`POST /domains/hits`、`GET/POST /domains`、`GET/PATCH/DELETE /domains/:id`、`GET /domains/:id/feed`、`POST /domains/:id/refresh`、`POST /domains/:id/backfill`（整组新） |
+| 热榜/搜索/阅读 | `GET /hot`、`POST /hot/refresh`、`GET /sources`、`PATCH /sources/:id`、`GET /search`、`GET /items/:id`、`POST /items/read` |
+| 素材 | `POST /materials/favorite`、`GET/POST /library`、`GET /library/stats`、`GET /library/export`、`POST /library/bulk`（含 `set_origin`）、`GET/PATCH/DELETE /library/:id`、`GET /library/:id/asset` |
+| 选题 | `GET/POST /topics`、`GET /topics/stats`、`GET /topics/export`、`POST /topics/generate`、`GET /topics/candidates`（新）、`GET /topics/context`（新）、`POST /topics/rescore`（新）、`GET/PATCH/DELETE /topics/:id`（DELETE 新、硬删）、`GET /topics/:id/explain`（新）、`POST /topics/:id/evidence`、`PATCH/DELETE /topics/:id/evidence/:evidenceId` |
+| 方法 | `GET /methods`、`GET /methods/:name`（新，读运行时技能正文） |
+| 账号/对标 | `GET/POST /accounts`、`GET/POST /accounts/discover`（新）、`GET /accounts/baseline`（新）、`GET/PATCH/DELETE /accounts/:id`、`POST /accounts/:id/sync`、`POST /accounts/:id/analyze`（新）、`GET /accounts/:id/works`、`GET /accounts/:id/snapshots`、`POST /account-sessions/:platform/login`、`GET /account-sessions/:platform/status`、`POST /account-sessions/:platform/logout`、`GET /benchmark`、`POST /benchmark/:id/refresh` |
+| 信号 | `GET /signals/clusters`、`GET /signals/rising`、`GET /signals/quality`、`GET /signals/suggestions`（旧别名）、`GET /signals/profile`、`GET/POST /signals/feedback`、`DELETE /signals/feedback/:id`、`GET/POST /signals/rules`、`DELETE /signals/rules/:id` |
+| 兼容 | `/subscriptions`、`/subscriptions/inbox`、`/subscriptions/unread`、`/subscriptions/hits`、`/subscriptions/:id`、`/subscriptions/:id/backfill`（保留 deprecated 一版，响应字段 `subscription*` 映射自 `domain*`） |
+| 数据 | `GET/POST /backups`、`POST /backups/:name/restore`、`GET /export`、`POST /import` |
+
+**Agent 工具面（9 个）**：`topicbar_hot`、`topicbar_search`、`topicbar_read`、`topicbar_library`、`topicbar_topics`、`topicbar_accounts`、`topicbar_profile`（新）、`topicbar_settings`、`topicbar_signals`。工具描述统一声明「只做选题、不创作」；`topicbar_signals` 旧 action（订阅/收件箱/偏好等）一版内保留别名并委托到 `topicbar_profile` / `topicbar_hot` 规范面。完整逐动作契约见 PRD §7 与 `lib/tools/index.js`。
+
+**运行时技能（3 个）**：`lib/skills/register.js` 以 `ctx.inject(['skills'], ...)` 向 DSH `skills` 服务注册 `topicbar-topic-ideation`、`topicbar-topic-review`、`topicbar-benchmark-analysis`（provider `dsh-topicbar`、source `runtime`），正文从 `lib/skills/content/<name>.md` 读取并随 `lib/` 打包；`lib/index.js` 通过 `ctx.effect(() => registerSkillDefinitions(ctx))` 挂载，卸载随 Cordis fiber 自动移除；`/methods` 读取同一份正文。技能只讲选题方法（选题思考、复盘查重、对标拆解），不含创作。
 
 ---
 
@@ -272,6 +338,8 @@ SourceRegistry.get(id) ──► AdapterRunner.run(adapter, params)
       ▼
 Application Service（Hot/Search/Read）──► HTTP API / Agent Tool / UI
 ```
+
+采集入库后的领域匹配钩子：`onItemsIngested(rows,'hot')` 只调 `domainService.matchItems(rows,'hot')`（搜索/阅读入口分别以 `'search'`、`'read'` 调同一方法），按领域规则写入 `domain_items`（同命中合并 `origins_json`，保留既有 `state`），不阻塞主流程；领域自动搜索走独立调度器（见 §8.2），不复用热榜队列。
 
 **错误分类**
 
@@ -309,7 +377,7 @@ Application Service（Hot/Search/Read）──► HTTP API / Agent Tool / UI
 ### 5.2 完整 DDL（SQLite，STRICT）
 
 > 所有时间用 ISO8601 UTC 文本；JSON 字段用 TEXT 存 `json_object`；金额/计数用 INTEGER。
-> 共 **21 张普通表 + 2 张 FTS 虚表**（`content_fts`、`material_fts`）；以 `lib/infra/sqlite/migrations/0001_init.sql`–`0006_subscriptions_and_feedback.sql` 为唯一执行真源，本节汇总表结构。
+> 共 **26 张普通表 + 2 张 FTS 虚表**（`content_fts`、`material_fts`）；以 `lib/infra/sqlite/migrations/0001_init.sql`–`0007_topic_core.sql` 为唯一执行真源，本节汇总表结构。下方先列 0001–0006 基线，再列 0007 增量与重建后的 `topic_evidence`（最终形态以 0007 为准）。
 
 ```sql
 PRAGMA journal_mode = WAL;
@@ -586,6 +654,95 @@ CREATE TABLE IF NOT EXISTS preference_rules (
 CREATE INDEX IF NOT EXISTS idx_preference_rules_scope ON preference_rules(scope, stance, facet);
 ```
 
+**v7 增量 DDL 摘要（`0007_topic_core.sql`，普通表 21 → 26）**
+
+```sql
+-- 新增 5 张普通表：creator_profile / domains / domain_items / topic_domains / account_analyses
+CREATE TABLE IF NOT EXISTS creator_profile (            -- 单行，id 固定 1
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  positioning TEXT, audience TEXT, platforms_json TEXT, notes TEXT,
+  onboarding_done INTEGER NOT NULL DEFAULT 0,
+  created_at TEXT NOT NULL, updated_at TEXT NOT NULL
+) STRICT;
+
+CREATE TABLE IF NOT EXISTS domains (                   -- 取代 keyword_subscriptions；rule 为字面量词组规则
+  id TEXT PRIMARY KEY, name TEXT NOT NULL, rule TEXT NOT NULL,
+  keywords_json TEXT, platforms_json TEXT,
+  auto_search INTEGER NOT NULL DEFAULT 0,              -- 自动搜索默认关闭
+  enabled INTEGER NOT NULL DEFAULT 1,
+  max_hits_per_run INTEGER,
+  last_matched_at TEXT, last_attempt_at TEXT, last_searched_at TEXT, last_search_status TEXT,
+  created_at TEXT NOT NULL, updated_at TEXT NOT NULL
+) STRICT;
+
+CREATE TABLE IF NOT EXISTS domain_items (              -- 领域命中流；origins_json 为 ["hot","search","read"] 子集，空为 ["unknown"]
+  domain_id TEXT NOT NULL REFERENCES domains(id) ON DELETE CASCADE,
+  item_id TEXT NOT NULL REFERENCES content_items(id) ON DELETE CASCADE,
+  origins_json TEXT NOT NULL DEFAULT '["unknown"]',
+  first_seen_at TEXT NOT NULL, matched_terms_json TEXT,
+  state TEXT NOT NULL DEFAULT 'unread' CHECK (state IN ('unread','read','saved','dismissed')),
+  PRIMARY KEY (domain_id, item_id)
+) STRICT;
+CREATE INDEX IF NOT EXISTS idx_domain_items_item ON domain_items(item_id);
+
+CREATE TABLE IF NOT EXISTS topic_domains (             -- manual 人工保留，auto 自动匹配重算
+  topic_id TEXT NOT NULL REFERENCES topics(id) ON DELETE CASCADE,
+  domain_id TEXT NOT NULL REFERENCES domains(id) ON DELETE CASCADE,
+  source TEXT NOT NULL DEFAULT 'auto' CHECK (source IN ('manual','auto')),
+  matched_at TEXT NOT NULL,
+  PRIMARY KEY (topic_id, domain_id)
+) STRICT;
+CREATE INDEX IF NOT EXISTS idx_topic_domains_domain ON topic_domains(domain_id, topic_id);
+
+CREATE TABLE IF NOT EXISTS account_analyses (          -- 账号分析缓存，随账号同步/删除失效
+  account_id TEXT PRIMARY KEY REFERENCES accounts(id) ON DELETE CASCADE,
+  generated_at TEXT NOT NULL, sample_size INTEGER NOT NULL, summary_json TEXT NOT NULL
+) STRICT;
+
+-- topics 增列：已有行视为 v1 评分，新行默认 v2
+ALTER TABLE topics ADD COLUMN reasons_json TEXT;
+ALTER TABLE topics ADD COLUMN brief_json TEXT;
+ALTER TABLE topics ADD COLUMN score_version INTEGER NOT NULL DEFAULT 2;
+ALTER TABLE topics ADD COLUMN origin_json TEXT;
+UPDATE topics SET score_version = 1;
+CREATE INDEX IF NOT EXISTS idx_topics_created_at ON topics(created_at);
+
+-- materials 增列：general 普通素材 / own_article 我的历史文章
+ALTER TABLE materials ADD COLUMN origin TEXT NOT NULL DEFAULT 'general' CHECK (origin IN ('general','own_article'));
+ALTER TABLE materials ADD COLUMN platform TEXT;
+ALTER TABLE materials ADD COLUMN published_at TEXT;
+CREATE INDEX IF NOT EXISTS idx_materials_origin ON materials(origin, created_at);
+
+-- 重建 topic_evidence：三态证据 item / material / work + 复合外键 RESTRICT + 最少一条证据触发器
+CREATE TABLE topic_evidence_new (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  topic_id TEXT NOT NULL REFERENCES topics(id) ON DELETE CASCADE,
+  item_id TEXT REFERENCES content_items(id) ON DELETE CASCADE,
+  material_id TEXT REFERENCES materials(id) ON DELETE RESTRICT,
+  account_id TEXT, work_item_id TEXT, work_relation TEXT,
+  quote TEXT, weight REAL NOT NULL DEFAULT 1.0,
+  CHECK ((item_id IS NOT NULL) + (material_id IS NOT NULL) + (work_item_id IS NOT NULL) = 1),
+  CHECK ((work_item_id IS NULL AND account_id IS NULL AND work_relation IS NULL)
+      OR (work_item_id IS NOT NULL AND account_id IS NOT NULL AND work_relation IS NOT NULL)),
+  FOREIGN KEY (account_id, work_item_id, work_relation)
+    REFERENCES account_works(account_id, item_id, relation) ON DELETE RESTRICT
+) STRICT;
+INSERT INTO topic_evidence_new (id, topic_id, item_id, material_id, quote, weight)
+  SELECT id, topic_id, item_id, material_id, quote, weight FROM topic_evidence;
+DROP TABLE topic_evidence;
+ALTER TABLE topic_evidence_new RENAME TO topic_evidence;
+-- 索引：idx_evidence_item / _material / _work（唯一，work 部分索引）；_work_ref / _item_ref / _material_ref / _topic
+CREATE TRIGGER IF NOT EXISTS trg_evidence_min_one
+BEFORE DELETE ON topic_evidence
+WHEN EXISTS (SELECT 1 FROM topics WHERE id = OLD.topic_id)
+  AND (SELECT COUNT(*) FROM topic_evidence WHERE topic_id = OLD.topic_id) <= 1
+BEGIN
+  SELECT RAISE(ABORT, 'topic must keep at least one evidence');
+END;
+```
+
+要点：`topic_evidence` 三选一（`item_id` / `material_id` / `work_item_id` + `account_id` + `work_relation` 齐全），素材侧与对标作品侧删除均为 `RESTRICT`（被证据引用时禁止删素材/作品/账号，解锁需先加新证据再删旧证据，或 `DELETE /topics/:id` 硬删选题）；每题至少一条证据由触发器拦截直接删最后一条证据（删选题本身时父行已不存在，不拦截级联清理）。旧 `keyword_subscriptions` / `subscription_hits` 冻结保留、只读一版，0007 内一次性回填 `domains` 与 `domain_items`（origins 由 `content_item_sources` 关联的 `sources.kind` 推导，`account` 不计入）。历史迁移只增不改。
+
 ### 5.3 全文检索
 
 ```sql
@@ -615,19 +772,22 @@ CREATE VIRTUAL TABLE IF NOT EXISTS material_fts USING fts5(
   3. 执行前备份 `topicbar.db` 到 `backups/pre-migrate-<version>.db`；
   4. 记录 checksum；失败回滚并提示。
 - 版本号只增不减；不允许修改历史迁移文件。
+- 同事务迁移钩子：`0007_topic_core.sql` 起，每个迁移文件可有同名 `<name>.backfill.mjs`，`migrate.js` 在 SQL 之后、写 `schema_migrations` 之前于**同一事务**执行其导出的 `up(db)`（脚本先写入临时文件并用 `sourceURL` 标注路径，相对 import 重写为绝对 `file://` URL）；钩子与 SQL 合并计算迁移 checksum；任一步失败整事务回滚，不引入 pending 状态。
 - 每次 schema 变更必须更新 ARCHITECTURE 的 DDL 与 PRD 数据字典。
 - 每日备份使用 SQLite 一致性快照（`VACUUM INTO` 或 online backup），不直接复制 WAL 中的三文件。
 - 导入/恢复采用 staging：解包限额 → staging 还原 DB → 对 staging DB 迁移 → `integrity_check` + `foreign_key_check` + 行数与文件哈希校验 → 停写并原子替换；DB 快照是恢复真源，JSONL 仅用于开放读取与校验。
 - 备份实现：`lib/infra/backup/data-manager.js`；`createBackup` 生成 `topicbar-YYYYMMDD-HHMMSS.db`（同日去重）并写 `manifest`/ZIP；`createDailyBackup` 使用 `VACUUM INTO` 当日快照，启动后 60 秒检查、之后每 24h；retention 按 mtime 保留最近 N 份（默认 7，含手动/每日）；`listBackups` 返回名称、时间、大小、kind。
 - 设置/清理实现：`lib/infra/logger.js` 以 JSONL 写 `<dataDir>/logs/topicbar-*.log`，按天切割并保留 30 天，字段级脱敏不落 token/cookie/密码；`lib/app/data-service.js` 的 `cleanupCache` 只删除过期缓存内容/关联，不删素材、选题、账号；`cleanupLogs` 清空日志文件；`retentionDays` 每日任务同时执行日志保留。
 - 全量导出 ZIP：`manifest.json`（format/version/createdAt/schemaVersion/app/tables/db/data/files/checksums）+ `db/topicbar.db` + `data/<table>.jsonl` + `files/**`；所有条目在 manifest 声明且 SHA-256 校验，导出/导入/恢复均交叉校验 `material_assets` 路径/哈希/字节数（`bytes IS NULL` 视为未知）；拒绝 `filesDir` 与 `browserProfileDir` 双向重叠；导出与导入统一受 `maxImportBytes`（默认 512 MiB）约束。ZIP 写时高压缩比自动回退 STORE，读时区分 DB/JSONL（2 GiB）与普通媒体（100 MiB）限额并对 `inflateRawSync` 施加 `maxOutputLength` 与剩余总预算保护。
-- Schema 当前为 v6（21 张普通表 + 2 FTS 虚表）：
+- Schema 当前为 **v7**（26 张普通表 + 2 FTS 虚表）：
   - `0005_topic_keywords.sql` 为 `topics` 添加 `keywords_json TEXT`，`score_json` 保持固定五维结构（仅作基线参考，不代表所有创作者的客观标准）。
   - `0006_subscriptions_and_feedback.sql` 新增 4 张 `STRICT` 表：`keyword_subscriptions`、`subscription_hits`（受 `cleanupCache` 保护，防止清掉未读与已忽略墓碑）、`creator_signals`（显式创作者行为账本，不纳入自动 `generate()` 草稿）、`preference_rules`（三态显式规则 `boost/demote/hide`，本项目扩展 `hide` 硬优先压过 `boost`）。历史迁移只增不改。
-- v2.1 信号与偏好模块：
+  - `0007_topic_core.sql`（v7 选题核心）：新增 `creator_profile`、`domains`、`domain_items`、`topic_domains`、`account_analyses` 5 张表（普通表 21 → 26）；`topics` 增 `reasons_json`、`brief_json`、`score_version`（新行默认 2，存量行回填为 1）、`origin_json`；`materials` 增 `origin`（CHECK `general|own_article`，默认 `general`）、`platform`、`published_at`；重建 `topic_evidence` 为三态证据（复合外键 RESTRICT + 最少一条证据触发器）；一次性回填 `domains`/`domain_items`，旧 `keyword_subscriptions`/`subscription_hits` 冻结只读。同事务钩子 `0007_topic_core.backfill.mjs` 对已有选题按证据文本与领域规则做确定性匹配，幂等写入 `topic_domains(source='auto')`（已有归属不覆盖、`manual` 不受影响，脏规则跳过不阻塞迁移）。
+- 领域与兼容层：`lib/domain/signals.js` 的 `parseSubscriptionRule`/`matchSubscription` 现作为领域规则引擎（领域 `rule` 即字面量词组规则，支持 `+` 必须词、`-`/`!` 排除词、双引号短语）；`lib/app/domain-service.js` 承载领域 CRUD、命中流、回填与自动搜索；`lib/app/subscription-service.js` 仅作旧路由/旧工具 action 的兼容别名层，全部委托 `DomainService`，新字段 `domainId/domainName/domainRule` 映射回旧 `subscription*` 字段。
+- v2.1 信号与偏好模块（v7 仍沿用，并迁入定位页）：
   - `lib/domain/signals.js`（零 I/O）：参考 Celerum/RadarRSS 的有界倒排词桶 + 代表项加权 Dice 事件聚合 `clusterEvents`、按 `sourceId` + 同口径指标/单位计算的 `computeMomentum`（旧无口径快照标 `unknown`）、借鉴 TrendRadar 词组语法并扩展 `-` 别名与双引号短语的无正则 `parseSubscriptionRule` / `matchSubscription`。
   - `lib/domain/preferences.js`（零 I/O）：借鉴 NewsBlur Intelligence Trainer 的多维集中管理理念，仅消费 `creator_signals` 与 `preference_rules` 构建画像并输出 `visibility/affinity/reasons[]`（`hide` 硬优先，具体平台 `scope` 优先于 `*`）。
-  - `lib/app/subscription-service.js`、`lib/app/signal-service.js` 及 `lib/infra/sqlite/repositories/{subscriptions,preferences}-repository.js`；通过 `topicbar_signals`（第 8 个工具）与 `/topicbar/api/subscriptions*`、`/topicbar/api/signals*`（静态优先路由，owner 鉴权）对外提供统一能力。
+  - `lib/app/signal-service.js` 及 `lib/infra/sqlite/repositories/{subscriptions,preferences}-repository.js`；通过 `topicbar_signals`（保留旧 action 一版）与 `/topicbar/api/signals*`（静态优先路由，owner 鉴权）、新 `/topicbar/api/domains*`、`topicbar_profile` 对外提供统一能力。
 - 导入/恢复：`restoreBackup(name)` 需确认；`importArchive(buffer)` 仅允许空库（空业务表/空文件目录），先校验当前空库，再在 staging 上校验并迁移，最后原子替换；任一阶段失败保留原库，备份替换失败从 staging 前备份恢复。旧 schema 版本在 staging 升级后写入；`sourceSchemaVersion` 与最终 `schemaVersion` 分别返回。
 - 去重展示：`normalizer` 将 `dedupe_group` 设为 `content_hash`；迁移 `0004_backfill_dedupe.sql` 回填历史 `content_hash`；`items-repository` 热榜列表按组折叠、组内取最早主条目并返回 `duplicate_count`；`SearchService` 合并跨源同组结果；`ReadService.getItem` 返回 `mergedItems`/`duplicateCount`；`LibraryService.list/favoriteItem` 折叠处理并返回 `mergedMaterials`/`duplicateCount`。
 - 离线：客户端 `App` 监听 `online/offline` 显示全局离线条；Discover/Search 离线时禁用联网操作并提示；素材库、选题、导出与本地搜索不依赖网络。`OFFLINE` 为统一错误码，服务端不产生该错误。
@@ -645,6 +805,10 @@ CREATE VIRTUAL TABLE IF NOT EXISTS material_fts USING fts5(
 | 选题证据 | `JOIN topic_evidence` | PK |
 | 账号作品 | `WHERE account_id=? ORDER BY published_at DESC` | account_works + items |
 | 抓取健康 | `WHERE source_id=? ORDER BY started_at DESC LIMIT 1` | fetch_runs(source_id, started_at) |
+| 领域命中流 | `domain_items WHERE domain_id=? AND state=? ORDER BY first_seen_at DESC` | PK(domain_id,item_id) + idx_domain_items_item |
+| 领域素材/选题匹配 | `materials WHERE origin=? ORDER BY created_at DESC`；`topic_domains WHERE domain_id=?` | idx_materials_origin；idx_topic_domains_domain |
+| 自动搜索到期扫描 | `domains WHERE auto_search=1 AND enabled=1 AND (last_attempt_at IS NULL OR last_attempt_at<=?)` | 领域表小，按 `COALESCE(last_attempt_at,''), id` 排序 LIMIT 3 |
+| 账号分析 | `account_analyses WHERE account_id=?` | PK account_id |
 
 查询原则：
 
@@ -678,6 +842,8 @@ lib/accounts/
 ├── index.js             # 注册 8 平台账号适配器
 ├── common.js            # 通用辅助与登录态降级
 ├── public-benchmark.js  # 匿名公开对标入口
+├── discover.js          # 公开对标发现（discover({platforms,keywords,limit,add})）
+├── analysis.js          # 账号爆款拆解与 account_analyses 缓存
 └── <platform>.js        # bilibili/zhihu/weibo/xiaohongshu/douyin/x；wechat 与 kuaishou（loginOnly）经 generic.js 注册
 ```
 
@@ -703,8 +869,12 @@ lib/accounts/
 ### 8.2 调度
 
 - 热榜：`setInterval(refreshIntervalMin)`；启动时延迟 5 秒执行一次。
-- 账号同步：手动优先，定时可选（P1）。
+- 账号同步：手动优先；可选自动同步（`settings.autoSync`，30 分钟周期，只对已登录账号生效）。
+- 备份：每日 `VACUUM INTO` 快照（启动后 60 秒检查，之后每 24h）；保留任务与日志/user 缓存清理按日执行。
+- 领域自动搜索：`domainSearchScheduler` 周期 30 分钟、初始延迟 5 分钟调用 `domainService.runAutoSearch()`（失败记 warn 日志不抛）；自动搜索**默认关闭**（`domains.auto_search` 默认 0）。到期口径为 `last_attempt_at`（NULL 或早于 6 小时即到期，`AUTO_SEARCH_INTERVAL_MS=6h`），按 `COALESCE(last_attempt_at,''), id` 排序，单轮最多 3 个领域（`AUTO_SEARCH_MAX_DOMAINS=3`）、每领域最多 `min(max_hits_per_run ?? 6, 6)` 个平台、每平台一次查询（查询串上限 180 字符）；自然日预算读 `settings.domainSearch.dailyBudget`（默认 60，1–200），已用计数持久化在内部键 `domainSearchBudget`，每平台搜索前先落盘计数再调用搜索（崩溃/重启不丢当日预算），预算耗尽只记 `skipped_budget` 事件且不写 `last_attempt_at`/状态，本轮 `stopped='budget_exhausted'`；搜索无后端、无可搜平台或无法组成查询时记 `skipped_disabled` 且不耗预算，限流/未登录冷却记 `skipped_cooldown`/`skipped_not_logged_in`。`POST /domains/:id/refresh` 复用同一个 `runAutoSearch()`。
+- 领域匹配：采集入库后由 `onItemsIngested` / `onSearchItemsIngested` / `onReadItemsIngested` 分别以 `'hot'`/`'search'`/`'read'` 调 `domainService.matchItems`；`onItemsIngested` 只调 `domainService.matchItems(rows,'hot')`，不触发搜索。
 - 任务队列：内存队列 + 持久化 `fetch_runs`（重启后可看到上次结果）；不引入外部队列。
+- 服务键（`lib/index.js` services，16 个）：`settings`、`hot`、`library`、`search`、`read`、`export`、`topics`、`accounts`、`signals`、`subscriptions`、`domains`、`profile`、`capabilities`、`data`、`diagnostics`、`cooldown`；`start()` 启动 hot/backup/retention/autoSync/domainSearch 五个调度器，`dispose()` 先停调度与浏览器再关库。
 
 ### 8.3 风控
 
@@ -725,6 +895,10 @@ lib/accounts/
 | API | 路由级测试（http server） | `node:test` |
 | E2E | headless DSH 安装插件 → 调用工具 → 查 DB | shell 脚本 |
 | 性能 | 10 万条种子数据，搜索 P95 <200ms | 脚本 |
+
+当前规模：`tests/*.test.mjs` 共 **53 个测试文件、546 项测试**，全部通过；`node scripts/check.mjs` 退出 0（层依赖、结构、CDP 只读等静态门禁）。
+
+v7 新增测试面：领域 CRUD/命中流/回填/自动搜索调度与预算（`domains`、`domain-service` 相关用例）、候选池与 `overlapScore` 阈值（duplicate ≥0.6 / extension ≥0.2）、选题思考上下文 `context`、评分 v2 与 `explain`/`rescore`、三态证据与最少一条证据触发器/复合外键 RESTRICT、`profile`/偏好规则/行为账本、定位与设置（`/capabilities`）、对标发现/分析、运行时技能注册与 `/methods` 正文读取、客户端 7 项导航与素材 `origin` 批量 `set_origin`。
 
 **契约测试**：每个适配器必须提供 `fixtures/*.json`（真实响应脱敏）与 `expected.json`；CI 比对归一化结果。新增平台未带 fixture 不允许合并。
 
@@ -752,6 +926,20 @@ lib/accounts/
 | ADR-016 | HTTP 采集 SSRF 防护 + raw 路由 owner 校验 | 防止 Agent 被诱导访问本机/内网；敏感操作仅 owner | 需 DNS 复核与重定向逐跳校验 |
 | ADR-017 | 导入/恢复 staging 流程 + DB 快照为恢复真源 | 旧备份可迁移、失败可回滚、避免半新半旧 | 导入需停写与原子替换 |
 | ADR-018 | 每平台独立浏览器 profile + 平台会话模型 + 快手 login-only | 退出只清该平台、避免 profile 锁、兑现 PRD 快手能力 | 进程管理复杂度上升 |
+| ADR-019 | 插件不做 AI 判断，只提供确定性事实与候选；判断由 DSH 既有模型完成 | 任务红线 + 判断外包，插件可测试、可复现 | 不引入其他 agent/模型；上下文只做确定性组装，不自动建卡 |
+| ADR-020 | 领域（`domains`/`domain_items`）统一承载关键词订阅，不并存两套概念；自动搜索默认关闭 | 去重概念、控成本与风控 | 旧订阅表/路由/工具 action 冻结保留一版并委托 DomainService |
+| ADR-021 | 选题评分权重不变、口径升级为 v2 并落 `breakdown`；空画像 + 空领域严格等于 v1 | 保证评分连续性与可解释 | 存量行 `score_version=1`，新行默认 2；`explain` 说明差异 |
+| ADR-022 | 选题方法以 DSH 运行时技能分发，正文在 `lib/skills/content/` 随 `lib/` 打包 | 复用 DSH `skills` 机制，不造第二套技能系统，发包可用 | `ctx.inject(['skills'])` 注册 3 个技能，卸载随 fiber 清理；`/methods` 读同一正文 |
+| ADR-023 | 工作区合并为 7 项导航（搜索并入发现、新增定位、原灵感建议 suggestions 并入候选池） | 信息架构围绕选题闭环 | 客户端 7 项导航与页签结构；偏好规则迁入定位页 |
+| ADR-024 | 对标作品证据用 `account_works` 复合主键外键 + `ON DELETE RESTRICT` | 数据库完整性 + 不破坏「每题至少一条证据」 | 解锁路径为「先加新证据再删旧证据」或硬删选题；归档不解除引用 |
+| ADR-025 | 能力视图以来源为行、平台为分组；`disabledSources` 保留对热榜/搜索/阅读的开关语义 | 不丢失现有来源级语义 | 设置页「来源与能力」读 `/capabilities` |
+| ADR-026 | 候选身份按代表条目合并（`item:<id>` / `work:...` / `material:<id>`），键不落库、不缓存、无 TTL | 唯一可实施、复用既有语义 | 重算匹配不到即 `STALE_CANDIDATE`；偏好沿用 `buildCreatorProfile`/`evaluateCandidate` |
+| ADR-027 | v7 迁移采用同事务迁移钩子（SQL + `up(db)` 同一事务），不引入 pending 状态 | 适配现有 `migrate()` 事务边界，失败即回滚 | 钩子与 SQL 合并 checksum；索引在 0007 一次性补全 |
+| ADR-028 | 收藏转素材移出本轮（当前 0 个适配器实现 `favorites`） | 无真实数据入口 | 列为后置项，能力视图如实显示 `favorites=false` |
+| ADR-029 | 选题技能保留并强化为 3 个运行时技能（核心 `topicbar-topic-ideation`） | 用户明确要求，方法沉淀给 DSH Agent | 技能只讲选题、不含创作，不写用户技能目录 |
+| ADR-030 | 历史输入统一为「我的账号作品（`is_self=1`、`relation='work'`）+ 素材 `origin='own_article'`」；`topics.context` 只做确定性上下文组装 | 沿用 DSH 现有模型、保留人的决定权 | 不调模型、不自动建卡；`ownArticleLimit` 为全局上限 |
+| ADR-031 | 工作标题 = 选题名（`topics.title`，Agent 可建议、用户确认后写入）；模型与插件均不得生成成稿标题/标题文案/可发布文本 | 与 brief 边界及选题思考流程一致 | 工具描述声明「只做选题、不创作」；brief 仅给枚举与理由 |
+| ADR-032 | `topics.context` 内部固定 `includeUsed=true` 取候选；候选查重与 context 重叠共用 Domain 纯函数 `overlapScore`（Dice `2×交集/(|A|+|B|)`） | 统一重叠度量，避免两套阈值 | 关系按 `duplicate → extension → fresh` 短路；`usedAt` 由 `topic.status` 事件派生 |
 
 ---
 
@@ -773,3 +961,7 @@ lib/accounts/
 - [ ] 纯文本/上传文件素材可创建、FTS 搜索并成为选题证据。
 - [ ] Windows 数据目录 ACL 仅当前用户可读写（`icacls` 校验）。
 - [ ] 代码中不存在 Cookie 读取 CDP 方法（`Network.getAllCookies` 等）。
+- [ ] v7 迁移 `0007_topic_core.sql` + `0007_topic_core.backfill.mjs` 在旧库上一次性成功，失败整事务回滚；`topic_evidence` 最少一条证据触发器与复合外键 RESTRICT 有测试覆盖。
+- [ ] 领域自动搜索默认关闭；开启后按 `last_attempt_at` 6 小时到期、单轮 ≤3 领域、自然日预算 `domainSearchBudget` 不超 `settings.domainSearch.dailyBudget`（1–200）。
+- [ ] 3 个运行时技能（`topicbar-topic-ideation` / `topicbar-topic-review` / `topicbar-benchmark-analysis`）在 DSH 中可见，正文随 `lib/` 打包，卸载后无残留；`/methods` 与技能正文一致。
+- [ ] 插件不含创作能力、不引入其他 agent/模型；所有工具描述声明「只做选题、不创作」，`brief`/`title` 不生成成稿标题或可发布文本。

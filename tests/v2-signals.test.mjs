@@ -124,8 +124,8 @@ test('v2 schema/services/API/tool: subscriptions inbox, cleanupCache guard, expl
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
   try {
-    // 17 original + 4 new tables = 21 ordinary tables
-    assert.equal(tableCount(rt.db), 21)
+    // 17 original + 4 new tables (v2) + 5 v7 tables = 26 ordinary tables
+    assert.equal(tableCount(rt.db), 26)
 
     // Seed two items (old fetched_at to test cleanupCache guard)
     const oldTs = '2025-01-01T00:00:00.000Z'
@@ -158,7 +158,7 @@ test('v2 schema/services/API/tool: subscriptions inbox, cleanupCache guard, expl
     // Re-matching same item is idempotent and does NOT reset saved -> unread
     const rematch = rt.services.subscriptions.matchItems([rt.repos.items.getById('zhihu:sub-1')])
     assert.equal(rematch.matched, 0)
-    assert.equal(rt.repos.subscriptions.getHit(sub.id, 'zhihu:sub-1').state, 'saved')
+    assert.equal(rt.repos.domains.getItem(sub.id, 'zhihu:sub-1').state, 'saved')
 
     // cleanupCache deletes unrelated old item, protects subscription_hits item
     const cleaned = rt.services.data.cleanup({ scope: 'cache', confirm: true, before: '2026-01-01T00:00:00.000Z' })
@@ -384,7 +384,7 @@ test('v2 signals regressions: long phrase, author, tag compatibility and 404 on 
     }
     const sub75 = rt.services.subscriptions.create({ rule: `"${longPhrase75}"`, backfill: true })
     assert.equal(sub75.backfill.matched, 2)
-    assert.deepEqual(JSON.parse(rt.repos.subscriptions.getHit(sub75.id, idDismiss75).matched_terms_json), [longPhrase75.toLowerCase()])
+    assert.deepEqual(JSON.parse(rt.repos.domains.getItem(sub75.id, idDismiss75).matched_terms_json), [longPhrase75.toLowerCase()])
 
     const rDismiss75 = resObj()
     await rt.handle({
@@ -493,7 +493,7 @@ test('v2 audit events: tool mutations emit privacy-safe events and skip no-ops',
     // Verify all expected event types exist and zero sensitive raw strings leaked into any column of events
     const rows = rt.db.prepare('SELECT id, type, entity_type, entity_id, payload_json FROM events ORDER BY id').all()
     const types = rows.map((r) => r.type)
-    assert.ok(types.includes('subscription.create'))
+    assert.ok(types.includes('domain.create'))
     assert.ok(types.includes('preference_rule.create'))
     assert.ok(types.includes('creator_signal.record'))
     assert.ok(types.includes('creator_signal.clear'))
@@ -504,10 +504,9 @@ test('v2 audit events: tool mutations emit privacy-safe events and skip no-ops',
     }
 
     // No-op update must NOT bump updated_at
-    const beforeUpd = rt.repos.subscriptions.getById(subId).updated_at
-    const noopChanges = rt.repos.subscriptions.update(subId, { rule: secretWord }, '2099-01-01T00:00:00.000Z')
-    assert.equal(noopChanges, 0)
-    assert.equal(rt.repos.subscriptions.getById(subId).updated_at, beforeUpd)
+    const beforeUpd = rt.repos.domains.getById(subId).updated_at
+    rt.services.subscriptions.update(subId, { rule: secretWord })
+    assert.equal(rt.repos.domains.getById(subId).updated_at, beforeUpd)
 
     // Hit event privacy: weibo-style nativeId keyword must NEVER appear in any column of events after match/read/dismiss/unsubscribe
     const canary = 'canarysourcekeyword'
@@ -526,8 +525,8 @@ test('v2 audit events: tool mutations emit privacy-safe events and skip no-ops',
     await sigTool.execute({ action: 'unsubscribe', id: canarySub.data.id }, {})
     const allEventsAfterCanary = rt.db.prepare('SELECT id, type, entity_type, entity_id, payload_json FROM events').all()
     for (const r of allEventsAfterCanary) {
-      if (r.type.startsWith('subscription')) {
-        assert.ok(!JSON.stringify(r).includes(canary), `subscription event row must not leak weibo keyword itemId: ${r.type}`)
+      if (r.type.startsWith('subscription') || r.type.startsWith('domain')) {
+        assert.ok(!JSON.stringify(r).includes(canary), `domain event row must not leak weibo keyword itemId: ${r.type}`)
       }
     }
 
@@ -541,7 +540,7 @@ test('v2 audit events: tool mutations emit privacy-safe events and skip no-ops',
     })
     const rbSub = rt.services.subscriptions.create({ rule: 'AtomicAuditCheck', backfill: true })
     assert.equal(rbSub.backfill.matched, 1)
-    const subsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM keyword_subscriptions').get().n
+    const subsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM domains').get().n
     const rulesBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM preference_rules').get().n
     const sigsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM creator_signals').get().n
     const matsBefore = rt.db.prepare('SELECT COUNT(*) AS n FROM materials').get().n
@@ -553,11 +552,11 @@ test('v2 audit events: tool mutations emit privacy-safe events and skip no-ops',
       assert.equal((await sigTool.execute({ action: 'set_rule', facet: 'keyword', value: 'WillRollback', stance: 'hide' }, {})).ok, false)
       assert.equal((await sigTool.execute({ action: 'feedback', signalAction: 'save', terms: { keywords: ['WillRollback'] } }, {})).ok, false)
       assert.equal((await sigTool.execute({ action: 'mark_hit', subscriptionId: rbSub.id, itemId: saveItemId, state: 'saved' }, {})).ok, false)
-      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM keyword_subscriptions').get().n, subsBefore)
+      assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM domains').get().n, subsBefore)
       assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM preference_rules').get().n, rulesBefore)
       assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM creator_signals').get().n, sigsBefore)
       assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM materials').get().n, matsBefore)
-      assert.equal(rt.repos.subscriptions.getHit(rbSub.id, saveItemId).state, 'unread')
+      assert.equal(rt.repos.domains.getItem(rbSub.id, saveItemId).state, 'unread')
       assert.equal(rt.db.prepare('SELECT COUNT(*) AS n FROM events').get().n, eventsBefore)
     } finally {
       rt.db.exec('DROP TRIGGER IF EXISTS temp.block_audit_events')

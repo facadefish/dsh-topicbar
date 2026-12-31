@@ -18,13 +18,14 @@
 
 <br clear="left" />
 
-TopicBar puts the whole loop — find a lead, save material, shape a topic, keep the evidence — into a DSH sidebar. Your data stays in one local SQLite file: **no sign-up, no cloud, no analytics, and no posting or engagement on your behalf.**
+TopicBar puts the whole loop — find a lead, save material, shape a topic, keep the evidence — into a DSH sidebar. Seven workspaces (Discover / Library / Topics / Benchmarks / Accounts / Positioning / Settings) cover domain subscriptions, 57 hot lists, public search and reading, a material library, a candidate pool and topic board, your past articles, benchmark discovery and viral breakdowns, and creator positioning. Your data stays in one local SQLite file: **no sign-up, no cloud, no analytics, and no posting or engagement on your behalf.**
 
 ## What makes it different
 
-- **One plugin, one loop.** 57 hot lists, public search and reading, a material library, a topic board and public benchmarking live in the same sidebar.
+- **One plugin, one complete topic loop.** Discover (domains / hot lists / search / signals) → Library (mark past posts as "my past articles") → Topics (candidate pool, ideation prompt, five-column board and score breakdown) → Benchmarks (discovery, viral breakdown, direction baseline) → Positioning (profile, preference rules, behaviour ledger), all in the same sidebar; the 57 hot lists stay.
+- **3 topic-method skills + 9 DSH tools.** Three runtime skills — topic ideation, topic review and benchmark analysis — with prompts you can copy to a DSH Agent; 9 Agent tools share the same local data as the UI.
 - **Local-first.** Data defaults to `{DSH_HOME}/topicbar`, with backup, restore and JSONL / Markdown / ZIP export. No telemetry.
-- **Read-only by design.** No publishing, comments, likes or messages. Logged-in capture only starts after you scan a QR code yourself; it never bypasses a CAPTCHA.
+- **Topics, not creation — read-only by design.** No drafting, no finished copy; no publishing, comments, likes or messages. No other agents or AI are called: judgement is left to DSH's own model. Logged-in capture only starts after you scan a QR code yourself; it never bypasses a CAPTCHA.
 - **Public means public.** Public benchmarking needs no login; account-level search/reading asks for yours, gives a clear prompt when it is missing, and never silently skips it.
 
 ## Screenshots
@@ -43,7 +44,7 @@ TopicBar puts the whole loop — find a lead, save material, shape a topic, keep
 
 1. Install it from GitHub with the command below (DSH 0.3.0-rc.5 to <0.5.0-0 and Node 24.22.3+ required).
 2. Restart DSH and open **TopicBar** in the left sidebar.
-3. Pick an item from a hot list, save it as material, then write an angle on the topic board.
+3. In **Discover**, create a domain or pick an item from a hot list and save it as material (mark past posts as "my past articles" in a batch), then open **Topics** to browse candidates or copy the ideation prompt to a DSH Agent.
 
 Command-line install (equivalent to the plugin manager):
 
@@ -70,7 +71,7 @@ Upgrading uses the same plugin manager. Uninstalling leaves `{DSH_HOME}/topicbar
 ## Install channels
 
 - GitHub repository (now): `dsh plugin --profile web add github:facadefish/dsh-topicbar`
-- GitHub Release: [v1.0.2 · dsh-topicbar-1.0.2.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.2)
+- GitHub Release: [v1.1.0 · dsh-topicbar-1.1.0.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.1.0)
 - DSH plugin market: submission pending (awesome-dsh-plugin requires a repository to be at least 1 day old).
 - npm: not published yet.
 - Source and issues: <https://github.com/facadefish/dsh-topicbar>
@@ -82,6 +83,9 @@ Windows, macOS and Linux are supported. TopicBar only reads content you open or 
 ## Known limitations
 
 - Read-only: no posting, comments, likes or messages.
+- No creation features: no drafting, no finished titles/copy/scripts/covers, no publishing or scheduling.
+- No other agents or AI are introduced: judgement is done by DSH's own model, and the plugin only provides deterministic facts and candidates. The ideation context is read-only, calls no model and never creates a topic card automatically.
+- Domain auto-search is off by default; once enabled it runs at most once per domain every 6 hours, at most 3 domains per round, under a global daily budget `domainSearch.dailyBudget` (default 60, range 1–200, adjustable in Settings).
 - Logged-in search and reading need an installed Chrome or Edge and a valid login; TopicBar says so when it is missing and never bypasses a CAPTCHA.
 - Data lives in one SQLite file for the current user on this machine; there is no team collaboration or cloud sync.
 - Hot-list sources can be rate-limited or go offline; disable or adjust them in Settings.
@@ -92,6 +96,7 @@ Windows, macOS and Linux are supported. TopicBar only reads content you open or 
 - **Does it need a network connection?** Hot lists, public search and reading do; the material library, topics and exports work offline.
 - **Does it need an API key?** No. Public sources need no account; logged-in search and reading are authorised by your own QR scan.
 - **Will it change my files?** No. TopicBar writes only under `{DSH_HOME}/topicbar`; exports go where you choose.
+- **Does it search domains automatically?** Off by default. Turn on auto-search per domain; it is bounded by 6 hours per domain, 3 domains per round and the daily budget, or trigger a round manually with "Search now".
 - **Where is my data?** By default `{DSH_HOME}/topicbar/topicbar.db`; back up and export it, with no cloud sync.
 
 ## Documentation
@@ -99,6 +104,7 @@ Windows, macOS and Linux are supported. TopicBar only reads content you open or 
 | Document | Contents |
 | --- | --- |
 | [User guide](docs/DETAIL.md) | Features, data formats, FAQ |
+| [Development guide](docs/DEVELOPMENT.md) | Code map, test gates, common changes and troubleshooting |
 | [Architecture](docs/ARCHITECTURE.md) | Modules, data flow, extension points |
 | [PRD](docs/PRD.md) | Domain model, interfaces and acceptance criteria |
 | [中文 README](README.md) | 中文介绍 |

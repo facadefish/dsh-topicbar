@@ -16,18 +16,22 @@ const OWNER = { principal: { kind: 'owner' } }
 test('createRuntime: 完整装配 + 幂等迁移', async () => {
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
-  assert.deepEqual(rt.migration.applied, [1, 2, 3, 4, 5, 6])
+  assert.deepEqual(rt.migration.applied, [1, 2, 3, 4, 5, 6, 7])
   assert.equal(rt.services.settings.get().dataDir, dir)
   assert.equal(rt.services.settings.health().ok, true)
-  assert.equal(rt.services.settings.health().db.migrations, 6)
+  assert.equal(rt.services.settings.health().db.migrations, 7)
   assert.equal(rt.registry.size, 57)
   assert.equal(rt.searchRegistry.size, 17)
   assert.equal(rt.readRegistry.size, 21)
   assert.equal(rt.repos.sources.listAll().length, 95)
+  for (const key of ['profile', 'domains', 'capabilities', 'signals', 'subscriptions', 'topics', 'accounts', 'library', 'settings']) {
+    assert.ok(rt.services[key], `services 缺少 ${key}`)
+  }
+  assert.equal(typeof rt.domainSearchScheduler?.start, 'function')
   await rt.dispose()
   const rt2 = createRuntime({ dataDir: dir })
   assert.deepEqual(rt2.migration.applied, [])
-  assert.deepEqual(rt2.migration.skipped, [1, 2, 3, 4, 5, 6])
+  assert.deepEqual(rt2.migration.skipped, [1, 2, 3, 4, 5, 6, 7])
   await rt2.dispose()
   fs.rmSync(dir, { recursive: true, force: true })
 })
@@ -65,7 +69,7 @@ test('apply: headless（无 webServer）注册工具后仍会启动调度器', a
     inject() { /* headless: 没有 webServer */ },
   }
   const rt = apply(ctx, { dataDir: dir })
-  assert.equal(registered, 8)
+  assert.equal(registered, 9)
   assert.equal(rt.scheduler.getStatus().running, true)
   for (const dispose of effects) await dispose()
   fs.rmSync(dir, { recursive: true, force: true })
@@ -236,8 +240,8 @@ test('matchRoute: 静态路由优先于动态 :id', async () => {
 test('tools: topicbar_settings 的 get/set/health 与 topicbar_hot 缓存空列表', async () => {
   const dir = tmpDir()
   const rt = createRuntime({ dataDir: dir })
-  const [settingsTool, hotTool] = rt.tools
-  assert.deepEqual(rt.tools.map((t) => t.name), ['topicbar_settings', 'topicbar_hot', 'topicbar_search', 'topicbar_read', 'topicbar_library', 'topicbar_topics', 'topicbar_accounts', 'topicbar_signals'])
+  const [settingsTool, , hotTool] = rt.tools
+  assert.deepEqual(rt.tools.map((t) => t.name), ['topicbar_settings', 'topicbar_profile', 'topicbar_hot', 'topicbar_search', 'topicbar_read', 'topicbar_library', 'topicbar_topics', 'topicbar_accounts', 'topicbar_signals'])
   let r = await settingsTool.execute({ action: 'get' }, {})
   assert.equal(r.ok, true)
   r = await settingsTool.execute({ action: 'set', patch: { uiPrefs: { theme: 'dark' } } }, {})

@@ -1,6 +1,6 @@
 {
   "name": "dsh-topicbar",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "选题吧 TopicBar：装在 DSH 里的本地只读社媒选题工作台。聚合 57 路热榜、公开搜索与阅读，把素材、对标账号和选题证据放进一个 SQLite 文件。",
   "license": "MIT",
   "author": "facadefish",

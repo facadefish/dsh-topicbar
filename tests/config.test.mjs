@@ -43,5 +43,5 @@ test('getDataPaths: 覆盖 §5.1 数据目录布局', () => {
 
 test('SETTINGS_KEYS: 只允许运行期设置，profile 级配置不可写', () => {
   assert.ok(!SETTINGS_KEYS.includes('dataDir'))
-  assert.deepEqual([...SETTINGS_KEYS], ['uiPrefs', 'rateLimitProfile', 'disabledSources', 'autoSync'])
+  assert.deepEqual([...SETTINGS_KEYS], ['uiPrefs', 'rateLimitProfile', 'disabledSources', 'autoSync', 'domainSearch'])
 })

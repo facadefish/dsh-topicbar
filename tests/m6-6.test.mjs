@@ -131,7 +131,7 @@ test('M6.6 migration 0004: 历史 content_hash 回填 dedupe_group', () => {
     db.prepare(`INSERT INTO content_items (id, platform, kind, url, canonical_url, title, fetched_at, content_hash, dedupe_group)
       VALUES ('legacy:2', 'v2ex', 'article', 'https://b.example/old', 'https://b.example/old', '旧条目二', '2026-01-01T00:00:00.000Z', 'h-old', NULL)`).run()
     const res = migrate(db, { dbPath, backupsDir: path.join(dir, 'backups') })
-    assert.deepEqual(res.applied, [4, 5, 6])
+    assert.deepEqual(res.applied, [4, 5, 6, 7])
     const rows = db.prepare('SELECT id, dedupe_group FROM content_items ORDER BY id').all()
     assert.deepEqual(rows.map((r) => r.dedupe_group), ['h-old', 'h-old'])
   } finally { try { db.close() } catch { /* ignore */ } cleanup(dir) }
