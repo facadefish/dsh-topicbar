@@ -4,7 +4,7 @@
 
 ## 0. 先读这 10 条
 
-1. 这是一个 DSH 单插件，包名 `dsh-topicbar`，版本 `1.0.1`。
+1. 这是一个 DSH 单插件，包名 `dsh-topicbar`，版本 `1.0.2`。
 2. 它只做**本地、只读**的社媒选题工作台；不发布、不评论、不点赞。
 3. 运行时零第三方依赖：只用 Node 24 内置模块，SQLite 用 `node:sqlite`，浏览器用系统 Chrome/Edge + CDP。
 4. 所有平台内容统一为 `ContentItem`，单库 SQLite + 内容寻址文件库。
@@ -69,7 +69,7 @@ docs/                       PRD、架构、使用指南、开发指南
 
 环境：支持 Windows、macOS 与 Linux；Node `^24.22.3 || >=26.13.1`，DSH `>=0.3.0-rc.5 <0.5.0-0`；登录态需要系统 Chrome/Edge。
 
-### 3.0 DSH 0.4 兼容性（1.0.1）
+### 3.0 DSH 0.4 兼容性（1.0.2）
 
 - 审计目标：DSH **0.4.0-rc.2**（提交 `29eacede`）。`engines.dsh` 与 `dsh.engines.dsh` 均为 `>=0.3.0-rc.5 <0.5.0-0`，兼容性预检只读取 `engines.dsh`，0.4.0-rc.2 放行、0.5.0-rc.1 拒绝。
 - 使用的 DSH API：`ctx.webServer.register({ kind: 'prefix', path: '/topicbar/api', auth: 'required', handler(req, res, peer) })`、`ctx.tools.register(...)`（8 个工具均含 `parameters` 与 `output.schema/render`）、`ctx.effect()`、`ctx.inject`、`ctx.slots` / `ctx.locale` 客户端注册、`window.__ModuleLoader__.load`。这些在 0.4.0-rc.2 中均保留。

@@ -70,7 +70,7 @@ Upgrading uses the same plugin manager. Uninstalling leaves `{DSH_HOME}/topicbar
 ## Install channels
 
 - GitHub repository (now): `dsh plugin --profile web add github:facadefish/dsh-topicbar`
-- GitHub Release: [v1.0.1 · dsh-topicbar-1.0.1.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.1)
+- GitHub Release: [v1.0.2 · dsh-topicbar-1.0.2.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.2)
 - DSH plugin market: submission pending (awesome-dsh-plugin requires a repository to be at least 1 day old).
 - npm: not published yet.
 - Source and issues: <https://github.com/facadefish/dsh-topicbar>

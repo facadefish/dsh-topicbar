@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
+import { VERSION } from '../lib/version.js'
 
 const root = path.resolve(import.meta.dirname, '..')
 
@@ -52,7 +53,8 @@ test('package.json: 插件声明完整', () => {
   assert.deepEqual(pkg.dsh.client.inject, [])
   assert.equal(pkg.engines.dsh, '>=0.3.0-rc.5 <0.5.0-0')
   assert.equal(pkg.dsh.engines.dsh, '>=0.3.0-rc.5 <0.5.0-0')
-  assert.equal(pkg.version, '1.0.1')
+  assert.equal(pkg.version, '1.0.2')
+  assert.equal(VERSION, pkg.version)
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml')
   assert.equal(pkg.exports['./client'], './client/dist/client.js')
 })

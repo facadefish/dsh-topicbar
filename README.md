@@ -70,7 +70,7 @@ node scripts/check.mjs
 ## 安装渠道
 
 - GitHub 仓库（当前）：`dsh plugin --profile web add github:facadefish/dsh-topicbar`
-- GitHub Release：[v1.0.1 · dsh-topicbar-1.0.1.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.1)
+- GitHub Release：[v1.0.2 · dsh-topicbar-1.0.2.tgz](https://github.com/facadefish/dsh-topicbar/releases/tag/v1.0.2)
 - DSH 插件市场：收录申请待提交（awesome-dsh-plugin 要求仓库创建满 1 天）。
 - npm：暂未发布。
 - 源码与问题：<https://github.com/facadefish/dsh-topicbar>
