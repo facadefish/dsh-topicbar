@@ -1,8 +1,8 @@
 # 选题吧（TopicBar）产品需求文档
 
 - 文档版本：v7（选题核心重构实现基线）
-- 日期：2026-12-26（最后更新 2026-12-31）
-- 状态：v7 选题核心重构已实现（schema v7 / 26 张普通表 + 2 张 FTS 虚表 / 9 个 Agent 工具 / 3 个 DSH 运行时技能 / 546 项测试）；设计背景与评审结论见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)
+- 日期：2026-12-26（最后更新 2027-01-01）
+- 状态：v7 选题核心重构与 M1–M3 精修已实现（schema v7 / 26 张普通表 + 2 张 FTS 虚表 / 9 个 Agent 工具 / 3 个 DSH 运行时技能 / 57 个测试文件 568 项测试）；设计背景与评审结论见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md) 与 [TOPIC-OPTIMIZATION-PLAN.md](TOPIC-OPTIMIZATION-PLAN.md)
 - 插件包名：`dsh-topicbar`
 - 插件显示名：选题吧
 - 项目目录：本仓库根目录
@@ -834,7 +834,7 @@ export default {
 
 ## 13. 交付状态
 
-当前为 **v7 选题核心重构已实现** 状态：schema v7（26 张普通表 + 2 张 FTS 虚表）、57 路热榜、领域模型（领域规则/领域流/自动搜索调度）与定位（画像/三步引导/偏好规则/行为账本）、选题核心（候选池、上下文查重/延续、解释、评分 v2 重算、三态证据、选题简报）、对标找号与爆款拆解、公开/登录态搜索与阅读、素材库（`origin` 区分 `general`/`own_article`）、账号与公开对标、备份/恢复/导出、设置与能力视图、离线与去重展示；**9 个 Agent 工具**、**3 个 DSH 运行时技能**；`npm test` **546/546** 通过（53 个测试文件），`node scripts/check.mjs` 退出 0。旧关键词订阅/收件箱由领域/领域流承载，旧表/旧路由保留一版兼容。不含创作功能；不引入其他 agent 或 AI，判断由 DSH 既有模型完成，插件只给确定性事实与候选。设计背景见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)。
+当前为 **v7 选题核心重构已实现** 状态：schema v7（26 张普通表 + 2 张 FTS 虚表）、57 路热榜、领域模型（领域规则/领域流/自动搜索调度）与定位（画像/三步引导/偏好规则/行为账本）、选题核心（候选池、上下文查重/延续、解释、评分 v2 重算、三态证据、选题简报）、对标找号与爆款拆解、公开/登录态搜索与阅读、素材库（`origin` 区分 `general`/`own_article`）、账号与公开对标、备份/恢复/导出、设置与能力视图、离线与去重展示；**9 个 Agent 工具**、**3 个 DSH 运行时技能**；`npm test` **568/568** 通过（57 个测试文件），`node scripts/check.mjs` 退出 0。旧关键词订阅/收件箱由领域/领域流承载，旧表/旧路由保留一版兼容。不含创作功能；不引入其他 agent 或 AI，判断由 DSH 既有模型完成，插件只给确定性事实与候选。设计背景见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md) 与 [TOPIC-OPTIMIZATION-PLAN.md](TOPIC-OPTIMIZATION-PLAN.md)。
 
 ---
 

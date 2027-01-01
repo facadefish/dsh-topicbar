@@ -157,13 +157,13 @@ test('overlaps：matchedOwnArticles 来源（account_work/own_article）与排�
   // c1: w1 0.6667 > m1 0.5714 → 仍为 extension（无历史重复）
   assert.equal(byKey.get('item:c1').relation, 'extension')
   assert.deepEqual(byKey.get('item:c1').matchedOwnArticles, [
-    { source: 'account_work', id: 'w1', title: 'aa bb cc dd', overlap: 0.6667 },
+    { source: 'account_work', accountId: 'acc1', id: 'w1', title: 'aa bb cc dd', overlap: 0.6667 },
     { source: 'own_article', id: 'm1', title: 'aa bb', overlap: 0.5714 },
   ])
   // c2: m1 0.5714 > w1 0.4444
   assert.deepEqual(byKey.get('item:c2').matchedOwnArticles, [
     { source: 'own_article', id: 'm1', title: 'aa bb', overlap: 0.5714 },
-    { source: 'account_work', id: 'w1', title: 'aa bb cc dd', overlap: 0.4444 },
+    { source: 'account_work', accountId: 'acc1', id: 'w1', title: 'aa bb cc dd', overlap: 0.4444 },
   ])
   // 同 overlap 时按 source 升序、id 升序
   const tie = buildIdeationContext({
@@ -345,8 +345,8 @@ test('hot：candidateLimit 截断、candidateTotal/total 口径、scoreTotal 回
   assert.equal(ctx.hot.total, 7)
   assert.equal(ctx.hot.truncated, true)
   assert.deepEqual(ctx.hot.items, [
-    { candidateKey: 'item:a', kinds: ['domain', 'rising'], title: 'A', platform: 'bilibili', url: 'https://a', scoreTotal: 80.5, reasons: ['理由A', '理由B'], domainIds: ['d1'] },
-    { candidateKey: 'item:b', kinds: ['cluster'], title: 'B', platform: 'zhihu', url: null, scoreTotal: 60, reasons: ['字符串理由'], domainIds: ['d2'] },
+    { candidateKey: 'item:a', kinds: ['domain', 'rising'], title: 'A', platform: 'bilibili', url: 'https://a', scoreTotal: 80.5, reasons: ['理由A', '理由B'], domainIds: ['d1'], quotable: false, evidence: null, unquotableReason: 'missing_ref' },
+    { candidateKey: 'item:b', kinds: ['cluster'], title: 'B', platform: 'zhihu', url: null, scoreTotal: 60, reasons: ['字符串理由'], domainIds: ['d2'], quotable: false, evidence: null, unquotableReason: 'missing_ref' },
   ])
   // candidateTotal 顶层优先
   const override = buildIdeationContext({ now, candidates, candidateTotal: 3 })
@@ -403,7 +403,7 @@ test('profile 与 limits：缺省值、平台规范化、计数覆盖与 clamp',
   const domains = [{ id: 'd1', name: 'A', enabled: true }, { id: 'd2', name: 'B', enabled: true }, { id: 'd3', name: 'C', enabled: false }]
   const ctx = buildIdeationContext({ now, domains })
   assert.deepEqual(ctx.profile, { positioning: '', audience: '', platforms: [], domainCount: 2, ruleCount: 0 })
-  assert.deepEqual(ctx.limits, { windowHours: 72, candidateLimit: 30, historyLimit: 30, ownArticleLimit: 30, truncated: false })
+  assert.deepEqual(ctx.limits, { windowHours: 72, candidateLimit: 30, historyLimit: 30, ownArticleLimit: 30, truncated: false, candidateOffset: 0, nextCandidateOffset: null })
 
   const custom = buildIdeationContext({
     now,
@@ -426,7 +426,7 @@ test('profile 与 limits：缺省值、平台规范化、计数覆盖与 clamp',
   assert.equal(top.profile.domainCount, 5)
   assert.equal(top.profile.ruleCount, 3)
   assert.deepEqual(top.profile.platforms, ['bilibili'])
-  assert.deepEqual(top.limits, { windowHours: 1, candidateLimit: 100, historyLimit: 1, ownArticleLimit: 100, truncated: false })
+  assert.deepEqual(top.limits, { windowHours: 1, candidateLimit: 100, historyLimit: 1, ownArticleLimit: 100, truncated: false, candidateOffset: 0, nextCandidateOffset: null })
 
   const max = buildIdeationContext({ now, windowHours: 999 })
   assert.equal(max.limits.windowHours, 720)

@@ -1,9 +1,9 @@
 # 选题吧（TopicBar）架构设计
 
 - 版本：v7（选题核心重构基线）
-- 日期：2026-12-27（最后更新 2026-12-31）
+- 日期：2026-12-27（最后更新 2027-01-01）
 - 对应 PRD：[PRD.md](PRD.md)
-- 状态：v7 实现（schema v7 / 26 张普通表 + 2 张 FTS 虚表 / 9 个 Agent 工具 / 3 个运行时技能 / 53 个测试文件 546 项测试，`node scripts/check.mjs` 退出 0）。本文只描述当前实现与约束；v7 设计背景见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md)（评审通过的方案文档，非现状口径）。
+- 状态：v7 + M1–M3 精修实现（schema v7 / 26 张普通表 + 2 张 FTS 虚表 / 9 个 Agent 工具 / 3 个运行时技能 / 57 个测试文件 568 项测试，`node scripts/check.mjs` 退出 0）。本文只描述当前实现与约束；设计背景见 [TOPIC-CORE-REFACTOR.md](TOPIC-CORE-REFACTOR.md) 与 [TOPIC-OPTIMIZATION-PLAN.md](TOPIC-OPTIMIZATION-PLAN.md)。
 
 ---
 
@@ -896,7 +896,7 @@ lib/accounts/
 | E2E | headless DSH 安装插件 → 调用工具 → 查 DB | shell 脚本 |
 | 性能 | 10 万条种子数据，搜索 P95 <200ms | 脚本 |
 
-当前规模：`tests/*.test.mjs` 共 **53 个测试文件、546 项测试**，全部通过；`node scripts/check.mjs` 退出 0（层依赖、结构、CDP 只读等静态门禁）。
+当前规模：`tests/*.test.mjs` 共 **57 个测试文件、568 项测试**，全部通过；`node scripts/check.mjs` 退出 0（层依赖、结构、CDP 只读等静态门禁）。
 
 v7 新增测试面：领域 CRUD/命中流/回填/自动搜索调度与预算（`domains`、`domain-service` 相关用例）、候选池与 `overlapScore` 阈值（duplicate ≥0.6 / extension ≥0.2）、选题思考上下文 `context`、评分 v2 与 `explain`/`rescore`、三态证据与最少一条证据触发器/复合外键 RESTRICT、`profile`/偏好规则/行为账本、定位与设置（`/capabilities`）、对标发现/分析、运行时技能注册与 `/methods` 正文读取、客户端 7 项导航与素材 `origin` 批量 `set_origin`。
 

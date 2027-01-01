@@ -135,14 +135,14 @@ test('client settings: 刷新只发一批带 signal 请求，卸载后不再写�
   await harness.wait()
   const refresh = harness.find(tree, (node) => node.type === 'button' && node.props.children === 'settings.refresh')
   assert.ok(refresh, 'refresh button should render')
-  assert.equal(requests.length, 6, 'initial load should fetch six settings endpoints')
+  assert.equal(requests.length, 7, 'initial load should fetch seven settings endpoints')
   assert.equal(harness.writes.some((w) => w.unmounted), false)
 
   requests.length = 0
   hang = true
   const pending = refresh.props.onClick()
   await harness.wait()
-  assert.equal(requests.length, 6, 'manual refresh must not double-load')
+  assert.equal(requests.length, 7, 'manual refresh must not double-load')
   assert.ok(requests.every((request) => request.signal instanceof AbortSignal), 'every refresh request must carry a signal')
 
   harness.unmount()

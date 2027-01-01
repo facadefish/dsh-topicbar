@@ -9,6 +9,7 @@
 | [开发指南](DEVELOPMENT.md) | 代码地图、运行、测试、常见改动 |
 | [架构说明](ARCHITECTURE.md) | 分层、数据流、扩展点 |
 | [产品需求](PRD.md) | 领域模型、接口与边界 |
+| [选题优化方案](TOPIC-OPTIMIZATION-PLAN.md) | v1.1.0 之上的 M1–M3 精修设计与评审验收记录 |
 | [参与贡献](../CONTRIBUTING.md) | 提交与代码约定 |
 | [安全策略](../SECURITY.md) | 报告问题与隐私边界 |
 | [第三方声明](../THIRD-PARTY-NOTICES.md) | NewsNow 等开源归属 |

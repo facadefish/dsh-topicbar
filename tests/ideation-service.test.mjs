@@ -62,7 +62,7 @@ test('ideation-service: context 返回 5.7.3 DTO 形状与默认 limits', () => 
     baseSeed(repos)
     const { ideationService } = makeServices(repos)
     const ctx = ideationService.context({ now: NOW })
-    assert.deepEqual(Object.keys(ctx).sort(), ['gaps', 'history', 'hot', 'limits', 'overlaps', 'ownArticles', 'profile'])
+    assert.deepEqual(Object.keys(ctx).sort(), ['coverage', 'gaps', 'history', 'hot', 'limits', 'overlapMeta', 'overlaps', 'ownArticles', 'profile'])
     assert.equal(ctx.limits.windowHours, 72)
     assert.equal(ctx.limits.candidateLimit, 30)
     assert.equal(ctx.limits.historyLimit, 30)

@@ -87,7 +87,7 @@ dsh plugin add <本仓库绝对路径> --profile <profile>
 
 ### 2.2 素材
 
-- 三种来源：粘贴文本、粘贴链接自动抓取、上传文件（Markdown/TXT/PDF/DOCX/HTML 等）。
+- 三种来源：粘贴文本、粘贴链接自动抓取、上传文件（Markdown/TXT/PDF/DOCX/HTML 等），以及「批量导入历史文章」（多选 `.md`/`.markdown`/`.txt`，严格 UTF-8、强制设为 `own_article`、双源 SHA-256 去重与脱敏汇总）。
 - 文件按 SHA-256 内容寻址保存；同一文件被多个素材引用时不会重复占空间。
 - 来源类型（`origin`）只有两种：**一般素材**（`general`）与**我的历史文章**（`own_article`）。可在新建/编辑时选择，收藏时选择，或在素材库勾选后批量「设为我的历史文章」/「设为一般素材」。
 - 「我的历史文章」可作选题证据，也进入选题思考的历史依据，但**不进候选池的「素材」类**。
@@ -120,7 +120,7 @@ dsh plugin add <本仓库绝对路径> --profile <profile>
 
 **方法**
 
-- 列出三个内置选题方法，可进入查看正文并「复制技能提示词」，也可返回方法列表。详见第 4 节。
+- 列出三个内置选题方法，可进入查看正文并「复制技能提示词」，也可返回方法列表；同时说明个人规则扩展路径（写在「定位 → 备注」或 DSH 原生用户技能目录，不设第二技能市场或 `save_skill`）。详见第 4 节。
 
 ### 2.4 对标
 
@@ -158,7 +158,8 @@ dsh plugin add <本仓库绝对路径> --profile <profile>
 
 ### 2.7 设置
 
-- **存储**：查看数据目录、数据库大小、文件数量；手动备份、每日备份、恢复、全量导出、导入（仅空库）。
+- **存储**：查看数据目录、数据库大小、文件数量与分层只读存储统计（`GET /settings/storage-stats`：抓取缓存显示可清行数、字节置未知；日志/备份/浏览器会话目录仅统计不读内容、跳过符号链接）；手动备份、每日备份、恢复、全量导出、导入（仅空库）。
+- **快捷面板**：任意工作区按 `Ctrl+K` / `⌘+K` 打开快捷面板，默认仅做本地筛选；显式提交 URL 时先本地精确查重（`GET /library?exactUrl=`），未存才联网读取收藏，非 URL 关键词显式提交才跳转搜索。
 - **采集**：限速档位、来源开关、自动同步开关。
 - **账号**：自动同步间隔、冷却解除。
 - **界面**：主题、默认页、每页条数等本地偏好。
@@ -185,7 +186,7 @@ dsh plugin add <本仓库绝对路径> --profile <profile>
 补充口径：
 
 - `topicbar_profile` 是本版新增的第 9 个工具；领域未读/命中流转也可经 `topicbar_hot` 操作。
-- `topicbar_topics` 新增 `candidates` / `context` / `explain` / `rescore` / `delete` / `methods` / `method`；`inspirations` 是 `candidates` 的别名；`generate` 同时保留旧的素材路径与新的候选路径（忽略 `rationale`）。
+- `topicbar_topics` 新增 `candidates` / `context`（支持 `compact` / `candidateOffset` / `includeExcerpt` 与全信封 ≤7600 裁剪） / `explain` / `rescore` / `delete` / `methods` / `method`；`inspirations` 是 `candidates` 的别名；`generate` 同时保留旧的素材路径与新的候选路径（忽略 `rationale`）。
 - `topicbar_accounts` 新增 `discover`（找对标候选，`add=true` 自动添加可添加项）、`analyze`（爆款拆解）、`baseline`（方向基线）。
 - `topicbar_signals` 的旧订阅、收件箱与偏好/反馈动作保留一版兼容别名（映射到领域与定位），新调用请用 `topicbar_profile` 与 `topicbar_hot`。
 - `topicbar_library` 的 `bulkAction` 新增 `set_origin`；`topicbar_read` 与 `topicbar_library` 的 `origin` 只接受 `general` 或 `own_article`。
@@ -209,7 +210,7 @@ dsh plugin add <本仓库绝对路径> --profile <profile>
 边界（三个技能正文均有声明）：
 
 - 只做选题，**不写正文**、不生成成稿标题/文案/脚本/封面/配图，不发布、不排期；
-- 不调用其他 agent/AI、不联网、不执行脚本、不配置模型，只沿用 DSH 现有模型；
+- 不调用其他 agent/AI、不直接执行脚本、不配置模型，只沿用 DSH 现有模型；查重与复核只读本地库，`topicbar-benchmark-analysis` 仅在用户明确触发/确认后通过插件既有 `discover`/`sync`/`analyze` 工具同步；
 - 只引用本地可查条目，不编造数据；`topics.context` 只读、不调模型、不自动建卡。
 
 ## 5. 数据、备份与隐私
@@ -253,7 +254,7 @@ exports/         导出临时文件
 
 - 只读：不提供任何发布/互动写操作。
 - 不含创作功能：不写正文、不生成成稿标题/文案/脚本/封面/配图，不发布、不排期。
-- 不引入其他 agent/AI：判断由 DSH 既有模型完成，插件只给确定性事实与候选；三个方法技能与选题上下文都不调模型、不联网、不自动建卡。
+- 不引入其他 agent/AI：判断由 DSH 既有模型完成，插件只给确定性事实与候选；选题思考/复盘技能与选题上下文都不调模型、不联网、不自动建卡，`topicbar-benchmark-analysis` 仅在用户明确触发/确认后通过插件既有工具联网同步。
 - 领域自动搜索默认关闭；开启后每领域 6 小时最多一次、单轮 ≤3 个领域，全局每日预算默认 60（1–200），超预算记 `skipped_budget`。
 - 找对标与爆款拆解是确定性规则与本地统计，不保证覆盖所有合适账号；公开对标条数受平台公开上限约束，页面「限制」说明为准。
 - 平台页面结构会变；适配器失败会显示错误并进入冷却，不会绕过验证码；登录态需要真人扫码，CI 只能测未登录路径。

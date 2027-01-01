@@ -232,6 +232,33 @@ const zh = {
   'settings.cleanupLogs': '清理日志',
   'settings.cleanupConfirm': '确认清理抓取缓存？素材、选题与账号不会被删除。',
   'settings.cleanupLogsConfirm': '确认删除本地日志文件？',
+  'settings.storageStatsTitle': '分层存储统计（只读）',
+  'settings.storageStatsCache': '抓取缓存（可清理）',
+  'settings.storageStatsCacheValue': '{rows} 条可清理记录（字节未知，删除行不等于磁盘释放）',
+  'settings.storageStatsLogs': '日志文件（可清理）',
+  'settings.storageStatsBackups': '本地备份（仅展示）',
+  'settings.storageStatsBrowser': '浏览器会话目录（仅展示，不读内容）',
+  'settings.storageStatsProtected': '受保护数据永不自动清理：素材、选题、证据、历史记录、账号、快照、领域命中。',
+  'settings.storageStatsMissing': '未创建',
+  'settings.storageStatsUnavailable': '暂不可用',
+  'library.batchImport': '批量导入历史文章',
+  'library.batchImporting': '批量导入中…',
+  'library.batchImportDone': '已导入 {created} 篇，重复跳过 {dup}，冲突（普通素材）跳过 {conflict}，失败 {failed}',
+  'library.batchImportDateHints': '时间来源提示 {n} 条',
+  'library.batchImportClientSkipped': '客户端跳过非 UTF-8 或不可读文件 {n} 个',
+  'methods.extendTitle': '个人选题规则扩展说明',
+  'methods.extendBody': '插件只内置 3 个选题方法技能，不设第二技能市场或 save_skill。个人偏好、行业口径与历史选题纪律请写在「定位 → 备注」，或放入 DSH 原生用户技能目录。',
+  'login.goAccounts': '前往账号页登录',
+  'login.domainSkippedHint': '以下领域上次搜索因未登录跳过：{names}',
+  'login.discoverNotLoggedInHint': '部分平台当前未登录：{platforms}。可前往账号页登录后重试。',
+  'quick.title': '快捷面板（Ctrl+K / ⌘+K）',
+  'quick.placeholder': '输入关键词做本地筛选/显式搜索，或粘贴链接显式读取收藏',
+  'quick.localHint': '默认仅本地筛选；点击按钮或回车显式提交后才联网搜索或读取链接。',
+  'quick.submitSearch': '显式联网搜索',
+  'quick.submitRead': '读取并收藏链接',
+  'quick.close': '关闭',
+  'quick.localMatches': '本地命中（素材 {m} / 最近 5 条选题中 {t}）',
+  'quick.dupUrl': '该链接已在素材库中（可打开素材库查看）',
   'settings.cleaned': '已清理：{n} 条',
   'settings.refreshInterval': '刷新间隔（分钟）',
   'settings.maxConcurrency': '并发数',
@@ -1153,6 +1180,33 @@ const en = {
   'settings.cleanupLogs': 'Clean logs',
   'settings.cleanupConfirm': 'Clean cached fetch items? Materials, topics and accounts are kept.',
   'settings.cleanupLogsConfirm': 'Delete local log files?',
+  'settings.storageStatsTitle': 'Tiered storage stats (read-only)',
+  'settings.storageStatsCache': 'Fetch cache (cleanable)',
+  'settings.storageStatsCacheValue': '{rows} cleanable rows (bytes unknown; deleting rows does not guarantee disk reclamation)',
+  'settings.storageStatsLogs': 'Log files (cleanable)',
+  'settings.storageStatsBackups': 'Local backups (read-only)',
+  'settings.storageStatsBrowser': 'Browser profile directory (read-only, contents not read)',
+  'settings.storageStatsProtected': 'Protected data is never auto-cleaned: materials, topics, evidence, history, accounts, snapshots, domain hits.',
+  'settings.storageStatsMissing': 'Not created',
+  'settings.storageStatsUnavailable': 'Unavailable',
+  'library.batchImport': 'Batch import own articles',
+  'library.batchImporting': 'Importing batch…',
+  'library.batchImportDone': 'Created {created}, skipped dup {dup}, conflict (general) {conflict}, failed {failed}',
+  'library.batchImportDateHints': '{n} date-source hint(s)',
+  'library.batchImportClientSkipped': 'Skipped {n} non-UTF-8 or unreadable file(s) on client',
+  'methods.extendTitle': 'Personal topic rule extensions',
+  'methods.extendBody': 'TopicBar ships only 3 built-in topic skills with no second marketplace or save_skill. Put personal preferences and rules in Positioning -> Notes, or use the native DSH user skills directory.',
+  'login.goAccounts': 'Open Accounts to sign in',
+  'login.domainSkippedHint': 'Domains skipped last run (not logged in): {names}',
+  'login.discoverNotLoggedInHint': 'Platforms not logged in: {platforms}. Sign in on the Accounts page and retry.',
+  'quick.title': 'Quick palette (Ctrl+K / ⌘+K)',
+  'quick.placeholder': 'Type keyword for local filter / explicit search, or paste URL to read & save',
+  'quick.localHint': 'Local-only while typing; external search or URL read runs only on explicit submit.',
+  'quick.submitSearch': 'Search online',
+  'quick.submitRead': 'Read & save URL',
+  'quick.close': 'Close',
+  'quick.localMatches': 'Local matches (materials {m} / {t} in latest 5 topics)',
+  'quick.dupUrl': 'This URL is already saved in the library.',
   'settings.cleaned': 'Cleaned: {n}',
   'settings.refreshInterval': 'Refresh interval (min)',
   'settings.maxConcurrency': 'Concurrency',
@@ -3256,7 +3310,7 @@ const LOGIN_SEARCH_PLATFORMS = ['zhihu', 'weibo', 'xiaohongshu', 'douyin', 'kuai
 const SEARCHABLE_PLATFORMS = ['bilibili', 'v2ex', 'juejin', 'youtube', 'github', 'hackernews', 'bluesky', 'mastodon', 'xueqiu', 'wechat', 'web', ...LOGIN_SEARCH_PLATFORMS]
 
 function SearchPage(props) {
-  const { t, query, searchNonce, setQuery, offline } = props
+  const { t, query, searchNonce, setQuery, offline, onOpenAccounts } = props
   const [keyword, setKeyword] = React.useState(query || '')
   const [selected, setSelected] = React.useState([])
   const [sort, setSort] = React.useState('relevance')
@@ -3282,6 +3336,7 @@ function SearchPage(props) {
     const q = keyword.trim()
     if (!q) { setState({ loading: false, error: null, data: null }); return }
     let live = true
+    const ac = new AbortController()
     const qs = new URLSearchParams()
     qs.set('query', q)
     if (selected.length) qs.set('platforms', selected.join(','))
@@ -3289,10 +3344,10 @@ function SearchPage(props) {
     qs.set('limit', String(limit))
     qs.set('page', String(page))
     setState((s) => ({ ...s, loading: true, error: null }))
-    tbApi('/search?' + qs.toString())
+    tbApi('/search?' + qs.toString(), { signal: ac.signal })
       .then((data) => { if (live) setState({ loading: false, error: null, data }) })
-      .catch((e) => { if (live) setState({ loading: false, error: e, data: null }) })
-    return () => { live = false }
+      .catch((e) => { if (live && e?.name !== 'AbortError') setState({ loading: false, error: e, data: null }) })
+    return () => { live = false; ac.abort() }
   }, [nonce, page, sort, limit, selected.join(','), offline])
 
   function submit(e) {
@@ -3388,6 +3443,9 @@ function SearchPage(props) {
       React.createElement('strong', null, t('search.failedTitle')),
       failedStatuses.map((s) => React.createElement('div', { key: s.sourceId || s.platform || s.name },
         (s.name || s.platform || '?') + '：' + (s.error ? tbErrorText(t, s.error) : t('search.statusError')),
+        s.error?.code === 'NOT_LOGGED_IN' && onOpenAccounts
+          ? React.createElement('button', { type: 'button', className: 'tb-btn', style: { marginLeft: '6px' }, 'data-login-hint': 'search', onClick: onOpenAccounts }, t('login.goAccounts'))
+          : null,
         s.error?.code === 'NOT_LOGGED_IN' && (s.error?.loginUrl || s.loginUrl)
           ? React.createElement('a', { href: s.error?.loginUrl || s.loginUrl, target: '_blank', rel: 'noreferrer', className: 'tb-login-link' }, ' ' + t('search.loginLink'))
           : null)),
@@ -3482,6 +3540,176 @@ function ReadDrawer(props) {
   )
 }
 
+function tbIsHttpUrl(input) {
+  const s = String(input || '').trim()
+  if (!s) return false
+  try {
+    const u = new URL(s)
+    return (u.protocol === 'http:' || u.protocol === 'https:') && Boolean(u.hostname)
+  } catch {
+    return false
+  }
+}
+
+function tbClassifyQuickInput(input) {
+  const s = String(input || '').trim()
+  if (!s) return { mode: 'empty', value: '' }
+  if (tbIsHttpUrl(s)) return { mode: 'url', url: s }
+  return { mode: 'keyword', query: s }
+}
+
+function tbDomainLoginSkippedList(domains, feedDomain) {
+  const list = Array.isArray(domains) ? domains : []
+  const target = feedDomain ? String(feedDomain) : ''
+  return list.filter((d) => d && d.lastSearchStatus === 'skipped_not_logged_in' && (!target || String(d.id) === target))
+}
+
+async function tbPrepareBatchImportFiles(fileList) {
+  const files = Array.from(fileList || [])
+  const decoder = new TextDecoder('utf-8', { fatal: true })
+  const items = []
+  const clientSkipped = []
+  for (let i = 0; i < files.length; i += 1) {
+    const f = files[i]
+    const name = String((f && f.name) || '')
+    try {
+      const buf = await f.arrayBuffer()
+      const content = decoder.decode(buf)
+      items.push({
+        index: i,
+        name,
+        content,
+        lastModified: (f && Number.isFinite(f.lastModified)) ? f.lastModified : null,
+      })
+    } catch {
+      clientSkipped.push({ index: i, filename: name, reason: 'invalid_utf8_or_unreadable' })
+    }
+  }
+  return { items, clientSkipped }
+}
+
+function tbFormatStorageDirValue(t, entry) {
+  if (!entry || entry.status === 'unavailable') return t('settings.storageStatsUnavailable')
+  if (entry.status === 'missing') return t('settings.storageStatsMissing')
+  const files = Number(entry.files ?? 0)
+  const bytes = entry.bytes != null ? tbFormatBytes(entry.bytes) : '—'
+  const suffix = entry.status === 'partial' ? ' (partial)' : ''
+  return files + ' files · ' + bytes + suffix
+}
+
+function QuickCommandPalette(props) {
+  const { t, open, onClose, onSubmitSearch, onOpenLibrary } = props
+  const [text, setText] = React.useState('')
+  const [busy, setBusy] = React.useState(false)
+  const [error, setError] = React.useState(null)
+  const [notice, setNotice] = React.useState('')
+  const [localStats, setLocalStats] = React.useState(null)
+  const inputRef = React.useRef(null)
+  const submitAcRef = React.useRef(null)
+
+  React.useEffect(() => {
+    if (!open) {
+      if (submitAcRef.current) { submitAcRef.current.abort(); submitAcRef.current = null }
+      setBusy(false)
+      return
+    }
+    setBusy(false)
+    setError(null)
+    setNotice('')
+    setLocalStats(null)
+    if (inputRef.current && typeof inputRef.current.focus === 'function') inputRef.current.focus()
+    return () => {
+      if (submitAcRef.current) { submitAcRef.current.abort(); submitAcRef.current = null }
+      setBusy(false)
+    }
+  }, [open])
+
+  // 默认仅做本地库筛选，键入不触发任何外网搜索或 URL 抓取。
+  React.useEffect(() => {
+    if (!open) return
+    const q = String(text || '').trim()
+    if (!q || tbIsHttpUrl(q)) { setLocalStats(null); return }
+    let alive = true
+    const ac = new AbortController()
+    const timer = setTimeout(() => {
+      Promise.all([
+        tbApi('/library?limit=5&q=' + encodeURIComponent(q), { signal: ac.signal }).catch(() => null),
+        tbApi('/topics?limit=5', { signal: ac.signal }).catch(() => null),
+      ]).then(([lib, tops]) => {
+        if (!alive) return
+        const mCount = Number(lib && (lib.total ?? (Array.isArray(lib.items) ? lib.items.length : 0))) || 0
+        const tItems = Array.isArray(tops && tops.items) ? tops.items : []
+        const ql = q.toLowerCase()
+        const tCount = tItems.filter((it) => String(it.title || '').toLowerCase().includes(ql)).length
+        setLocalStats({ m: mCount, t: tCount })
+      })
+    }, 180)
+    return () => { alive = false; clearTimeout(timer); ac.abort() }
+  }, [open, text])
+
+  if (!open) return null
+  const classified = tbClassifyQuickInput(text)
+
+  async function submitExplicit(e) {
+    if (e && e.preventDefault) e.preventDefault()
+    if (classified.mode === 'empty') return
+    if (classified.mode === 'keyword') {
+      onClose()
+      if (onSubmitSearch) onSubmitSearch(classified.query)
+      return
+    }
+    if (submitAcRef.current) submitAcRef.current.abort()
+    const ac = new AbortController()
+    submitAcRef.current = ac
+    setBusy(true); setError(null); setNotice('')
+    try {
+      const existing = await tbApi('/library?exactUrl=' + encodeURIComponent(classified.url), { signal: ac.signal })
+      if (ac.signal.aborted) return
+      if (existing && existing.match) {
+        setNotice(t('quick.dupUrl'))
+        return
+      }
+      await tbApi('/items/read', { method: 'POST', body: { url: classified.url, save: true }, signal: ac.signal })
+      if (ac.signal.aborted) return
+      setNotice(t('search.saved'))
+      if (onOpenLibrary) onOpenLibrary()
+      onClose()
+    } catch (err) {
+      if (!ac.signal.aborted && err?.name !== 'AbortError') setError(err)
+    } finally {
+      if (submitAcRef.current === ac) {
+        submitAcRef.current = null
+        if (!ac.signal.aborted) setBusy(false)
+      }
+    }
+  }
+
+  return tbEl('div', { className: 'tb-modal-backdrop', role: 'dialog', 'aria-modal': 'true', 'aria-label': t('quick.title'), 'data-quick-palette': 'true', onClick: (e) => { if (e.target === e.currentTarget) onClose() } },
+    tbEl('div', { className: 'tb-card tb-modal', style: { maxWidth: '560px', width: '92vw' } },
+      tbEl('div', { className: 'tb-toolbar' },
+        tbEl('strong', null, t('quick.title')),
+        tbEl('button', { type: 'button', className: 'tb-btn', onClick: onClose }, t('quick.close')),
+      ),
+      tbEl('form', { onSubmit: submitExplicit },
+        tbEl('input', {
+          ref: inputRef, className: 'tb-input', style: { width: '100%' },
+          'aria-label': t('quick.placeholder'), placeholder: t('quick.placeholder'),
+          value: text, onChange: (e) => { setText(e.target.value); setError(null); setNotice('') },
+          onKeyDown: (e) => { if (e.key === 'Escape') { e.preventDefault(); onClose() } },
+        }),
+        tbEl('div', { className: 'tb-muted', style: { marginTop: '6px' } }, t('quick.localHint')),
+        localStats ? tbEl('div', { className: 'tb-muted', style: { marginTop: '4px' } }, formatText(t('quick.localMatches'), localStats)) : null,
+        error ? tbEl('div', { className: 'tb-notice tb-error', role: 'alert' }, tbErrorText(t, error)) : null,
+        notice ? tbEl('div', { className: 'tb-notice tb-ok', role: 'status' }, notice) : null,
+        tbEl('div', { className: 'tb-toolbar', style: { marginTop: '8px' } },
+          tbEl('button', { type: 'submit', className: 'tb-btn', 'data-active': 'true', disabled: busy || classified.mode === 'empty' },
+            classified.mode === 'url' ? t('quick.submitRead') : t('quick.submitSearch')),
+        ),
+      ),
+    ),
+  )
+}
+
 function LibraryPage(props) {
   const { t, refreshKey, offline } = props
   const [q, setQ] = React.useState('')
@@ -3521,6 +3749,7 @@ function LibraryPage(props) {
   const [detailCascade, setDetailCascade] = React.useState(false)
   const [detailDeleteOpen, setDetailDeleteOpen] = React.useState(false)
   const uploadRef = React.useRef(null)
+  const batchUploadRef = React.useRef(null)
   const detailUploadRef = React.useRef(null)
   const detailSeqRef = React.useRef(0)
   const [detailLoading, setDetailLoading] = React.useState(false)
@@ -3634,6 +3863,37 @@ function LibraryPage(props) {
     } catch (err) { setActionError(err) } finally { setBusy(false); e.target.value = '' }
   }
 
+  async function importBatchFiles(e) {
+    const list = e.target.files
+    if (!list || !list.length) return
+    setBusy(true); setActionError(null); setNotice(null)
+    try {
+      const { items, clientSkipped } = await tbPrepareBatchImportFiles(list)
+      const parts = []
+      if (items.length > 0) {
+        const res = await postJson('/topicbar/api/library/import-batch', { files: items })
+        const summary = res || {}
+        const created = Number(summary.created) || 0
+        const dup = Number(summary.skippedDuplicate) || 0
+        const conflict = Number(summary.skippedConflictGeneral) || 0
+        const failed = Array.isArray(summary.failed) ? summary.failed.length : 0
+        const dateHints = Array.isArray(summary.dateHints) ? summary.dateHints.length : 0
+        parts.push(formatText(t('library.batchImportDone'), { created, dup, conflict, failed }))
+        if (dateHints > 0) parts.push(formatText(t('library.batchImportDateHints'), { n: dateHints }))
+        setReload((x) => x + 1)
+      }
+      if (clientSkipped.length > 0) {
+        parts.push(formatText(t('library.batchImportClientSkipped'), { n: clientSkipped.length }))
+      }
+      setNotice(parts.join(' · '))
+    } catch (err) {
+      setActionError(err)
+    } finally {
+      setBusy(false)
+      e.target.value = ''
+    }
+  }
+
   async function pasteLink() {
     const url = pasteDraft.trim()
     if (!url) return
@@ -3721,6 +3981,8 @@ function LibraryPage(props) {
       React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setShowCreate((x) => !x) }, t('library.newText')),
       React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, onClick: () => { if (uploadRef.current) uploadRef.current.click() } }, t('library.upload')),
       React.createElement('input', { ref: uploadRef, type: 'file', style: { display: 'none' }, tabIndex: -1, 'aria-hidden': 'true', onChange: uploadFile }),
+      React.createElement('button', { className: 'tb-btn', type: 'button', disabled: busy, 'data-library-batch-import': 'true', onClick: () => { if (batchUploadRef.current) batchUploadRef.current.click() } }, t('library.batchImport')),
+      React.createElement('input', { ref: batchUploadRef, type: 'file', multiple: true, accept: '.md,.markdown,.txt', style: { display: 'none' }, tabIndex: -1, 'aria-hidden': 'true', onChange: importBatchFiles }),
       React.createElement('button', { className: 'tb-btn', type: 'button', onClick: () => setShowPaste((x) => !x), 'aria-expanded': showPaste }, t('library.pasteUrl')),
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/library/export?format=json' }, t('library.export')),
       React.createElement('a', { className: 'tb-btn', href: '/topicbar/api/library/export?format=md' }, '导出 MD'),
@@ -4076,7 +4338,7 @@ function TopicsBoardPanel(props) {
 
 function SettingsPage(props) {
   const { t, refreshKey } = props
-  const [state, setState] = React.useState({ loading: true, error: null, settings: null, diag: null, backups: null, accounts: null, events: null, caps: null })
+  const [state, setState] = React.useState({ loading: true, error: null, settings: null, diag: null, backups: null, accounts: null, events: null, caps: null, storageStats: null })
   const [draft, setDraft] = React.useState({ rateLimitProfile: 'standard', autoSync: false, disabledSources: [] })
   const [budgetInput, setBudgetInput] = React.useState('')
   const [notice, setNotice] = React.useState('')
@@ -4087,15 +4349,16 @@ function SettingsPage(props) {
   const now = useTbNow(true)
 
   const loadAll = React.useCallback(async (signal) => {
-    const [settings, diag, backups, accounts, events, caps] = await Promise.all([
+    const [settings, diag, backups, accounts, events, caps, storageStats] = await Promise.all([
       tbApi('/settings', { signal }),
       tbApi('/diagnostics', { signal }),
       tbApi('/backups', { signal }).catch(() => null),
       tbApi('/accounts?role=my', { signal }).catch(() => ({ items: [] })),
       tbApi('/events?limit=20', { signal }).catch(() => ({ items: [] })),
       tbApi('/capabilities', { signal }).catch(() => null),
+      tbApi('/settings/storage-stats', { signal }).catch(() => null),
     ])
-    return { settings, diag, backups, accounts, events, caps }
+    return { settings, diag, backups, accounts, events, caps, storageStats }
   }, [])
 
   React.useEffect(() => {
@@ -4335,6 +4598,22 @@ function SettingsPage(props) {
           React.createElement('dt', null, t('settings.retention')), React.createElement('dd', null, String(settings.retentionDays ?? 0)),
         ),
         React.createElement('div', { className: 'tb-muted' }, t('settings.retentionHint')),
+        state.storageStats ? React.createElement('div', { className: 'tb-settings-sub', 'data-storage-stats': 'true' },
+          React.createElement('div', { className: 'tb-section-title' }, t('settings.storageStatsTitle')),
+          React.createElement('dl', { className: 'tb-kv' },
+            React.createElement('dt', null, t('settings.storageStatsCache')),
+            React.createElement('dd', null, state.storageStats.cache && state.storageStats.cache.status === 'ok'
+              ? formatText(t('settings.storageStatsCacheValue'), { rows: state.storageStats.cache.rows ?? 0 })
+              : t('settings.storageStatsUnavailable')),
+            React.createElement('dt', null, t('settings.storageStatsLogs')),
+            React.createElement('dd', null, tbFormatStorageDirValue(t, state.storageStats.logs)),
+            React.createElement('dt', null, t('settings.storageStatsBackups')),
+            React.createElement('dd', null, tbFormatStorageDirValue(t, state.storageStats.backups)),
+            React.createElement('dt', null, t('settings.storageStatsBrowser')),
+            React.createElement('dd', null, tbFormatStorageDirValue(t, state.storageStats.browserProfile)),
+          ),
+          React.createElement('div', { className: 'tb-muted' }, t('settings.storageStatsProtected')),
+        ) : null,
         React.createElement('div', { className: 'tb-settings-actions' },
           React.createElement('button', { type: 'button', className: 'tb-btn', disabled: busyAttr, onClick: backupNow }, t('settings.backupCreate')),
           React.createElement('button', { type: 'button', className: 'tb-btn', disabled: busyAttr, onClick: downloadAll }, t('settings.exportAll')),
@@ -4704,7 +4983,7 @@ function DomainForm(props) {
 }
 
 function DomainsPanel(props) {
-  const { t, refreshKey, offline, onUnreadChange, onDataChanged } = props
+  const { t, refreshKey, offline, onUnreadChange, onDataChanged, onOpenAccounts } = props
   const [state, setState] = React.useState({ loading: true, error: null, items: [] })
   const [unreadTotal, setUnreadTotal] = React.useState(null)
   const [templates, setTemplates] = React.useState([])
@@ -4880,6 +5159,14 @@ function DomainsPanel(props) {
           onClick: () => setFeedState(val),
         }, label)),
       ),
+      (() => {
+        const skippedLogin = tbDomainLoginSkippedList(domains, feedDomain)
+        if (!skippedLogin.length) return null
+        return tbEl('div', { className: 'tb-notice', role: 'status', 'data-login-hint': 'domain-feed', style: { marginBottom: '8px' } },
+          tbEl('span', null, formatText(t('login.domainSkippedHint'), { names: skippedLogin.map((d) => d.name || d.rule || d.id).join('、') })),
+          onOpenAccounts ? tbEl('button', { type: 'button', className: 'tb-btn', style: { marginLeft: '8px' }, onClick: onOpenAccounts }, t('login.goAccounts')) : null,
+        )
+      })(),
       tbEl(DomainFeedList, { t, domainId: feedDomain, state: feedState, refreshKey: refreshKey + ':' + tick, onMarked }),
     ),
   )
@@ -5156,7 +5443,7 @@ function DiscoverHotPanel(props) {
 }
 
 function DiscoverPage(props) {
-  const { t, query, refreshKey, offline, focusTab, focusNonce, onUnreadChange, onDataChanged } = props
+  const { t, query, refreshKey, offline, focusTab, focusNonce, onUnreadChange, onDataChanged, onOpenAccounts } = props
   const [tab, setTab] = React.useState('domains')
   const [unreadTotal, setUnreadTotal] = React.useState(0)
   const [searchNonce, setSearchNonce] = React.useState(0)
@@ -5178,9 +5465,9 @@ function DiscoverPage(props) {
         className: 'tb-btn', 'data-active': String(tab === id), 'data-discover-tab': id,
         onClick: () => setTab(id),
       }, label))),
-    tab === 'domains' ? tbEl(DomainsPanel, { t, refreshKey, offline, onUnreadChange, onDataChanged }) : null,
+    tab === 'domains' ? tbEl(DomainsPanel, { t, refreshKey, offline, onUnreadChange, onDataChanged, onOpenAccounts }) : null,
     tab === 'hot' ? tbEl(DiscoverHotPanel, { t, query, refreshKey, offline }) : null,
-    tab === 'search' ? tbEl(SearchPage, { t, query, searchNonce, setQuery: () => {}, offline }) : null,
+    tab === 'search' ? tbEl(SearchPage, { t, query, searchNonce, setQuery: () => {}, offline, onOpenAccounts }) : null,
     tab === 'signals' ? tbEl(SignalsPanel, { t, refreshKey }) : null,
   )
 }
@@ -5500,6 +5787,10 @@ function MethodsPanel(props) {
   return tbEl('div', { 'data-topicbar-panel': 'methods' },
     tbEl('div', { className: 'tb-section-title' }, t('topics.methods.title')),
     tbEl('div', { className: 'tb-muted' }, t('topics.methods.subtitle')),
+    tbEl('div', { className: 'tb-card', 'data-methods-extend-guide': 'true', style: { marginBottom: '12px' } },
+      tbEl('strong', null, t('methods.extendTitle')),
+      tbEl('div', { className: 'tb-muted', style: { marginTop: '4px' } }, t('methods.extendBody')),
+    ),
     notice ? tbEl('div', { className: notice === t('topics.methods.copied') ? 'tb-ok' : 'tb-error', role: 'status' }, notice) : null,
     selected ? tbEl('div', { className: 'tb-card' },
       tbEl('div', { className: 'tb-toolbar' },
@@ -5906,7 +6197,15 @@ function BaselineCard(props) {
   const cadence = b.cadence && typeof b.cadence === 'object' ? b.cadence : {}
   const topTerms = Array.isArray(b.topTerms) ? b.topTerms : []
   const accounts = Array.isArray(b.accounts) ? b.accounts : []
-  const sampleSize = Number.isFinite(Number(b.sampleSize)) ? Number(b.sampleSize) : 0
+  const perf = b.performanceProfile && typeof b.performanceProfile === 'object' ? b.performanceProfile : null
+  const legacySampleSize = Number.isFinite(Number(b.sampleSize)) ? Number(b.sampleSize) : 0
+  const perfSampleSize = perf && Number.isFinite(Number(perf.sampleSize)) ? Number(perf.sampleSize) : legacySampleSize
+  const validInteractionCount = perf && Number.isFinite(Number(perf.validInteractionCount)) ? Number(perf.validInteractionCount) : (perfSampleSize > 0 ? perfSampleSize : 0)
+  const validViewsCount = perf && Number.isFinite(Number(perf.validViewsCount)) ? Number(perf.validViewsCount) : null
+  const hasAnyMetrics = perf ? perfSampleSize > 0 : legacySampleSize > 0
+  const hasInteractions = perf ? validInteractionCount > 0 : legacySampleSize > 0
+  const displaySample = perf ? perfSampleSize : legacySampleSize
+  const sampleSize = hasAnyMetrics ? Math.max(displaySample, 1) : 0
 
   return tbEl('div', { className: 'tb-card', 'data-topicbar-baseline': 'true' },
     tbEl('div', { className: 'tb-section-title' }, t('accounts.baseline.title')),
@@ -5916,15 +6215,16 @@ function BaselineCard(props) {
       tbEl('div', { className: 'tb-error' }, tbErrorText(t, error, 'accounts.baseline.error')),
       tbEl('button', { type: 'button', className: 'tb-btn', onClick: () => setNonce((x) => x + 1) }, t('accounts.baseline.retry')),
     ) : null,
-    !loading && !error && sampleSize === 0 ? tbEl('div', { className: 'tb-muted' }, t('accounts.baseline.empty')) : null,
-    !loading && !error && sampleSize > 0 ? tbEl('div', null,
+    !loading && !error && sampleSize === 0 && legacySampleSize === 0 ? tbEl('div', { className: 'tb-muted' }, t('accounts.baseline.empty')) : null,
+    !loading && !error && (sampleSize > 0 || legacySampleSize > 0) ? tbEl('div', null,
       tbEl('div', { className: 'tb-metrics' },
-        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.sample')), tbEl('div', { className: 'tb-metric-value' }, String(sampleSize))),
-        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.avg')), tbEl('div', { className: 'tb-metric-value' }, tbFormatNumber(interactions.mean !== undefined ? interactions.mean : b.avgInteractions))),
-        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.median')), tbEl('div', { className: 'tb-metric-value' }, tbFormatNumber(interactions.median))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.sample')), tbEl('div', { className: 'tb-metric-value' }, String(displaySample))),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.avg')), tbEl('div', { className: 'tb-metric-value' }, hasInteractions ? tbFormatNumber(interactions.mean !== undefined ? interactions.mean : b.avgInteractions) : '—')),
+        tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.median')), tbEl('div', { className: 'tb-metric-value' }, hasInteractions ? tbFormatNumber(interactions.median) : '—')),
         tbEl('div', null, tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.cadence')),
           tbEl('div', { className: 'tb-metric-value' }, cadence.avgIntervalDays !== undefined && cadence.avgIntervalDays !== null ? formatText(t('accounts.baseline.cadenceDays'), { days: tbFormatNumber(cadence.avgIntervalDays) }) : '—')),
       ),
+      perf ? tbEl('div', { className: 'tb-muted tb-sub' }, '总体有效 ' + perfSampleSize + ' 条 · 互动有效 ' + validInteractionCount + ' 条' + (validViewsCount !== null ? ' · 播放有效 ' + validViewsCount + ' 条' : '')) : null,
       topTerms.length ? tbEl('div', { className: 'tb-sub' },
         tbEl('div', { className: 'tb-metric-label' }, t('accounts.baseline.terms')),
         tbEl('div', { className: 'tb-chip-row', style: { display: 'flex', flexWrap: 'wrap', gap: '6px' } }, topTerms.slice(0, 12).map((term, i) => {
@@ -6070,7 +6370,7 @@ function AccountAnalysisPanel(props) {
 }
 
 function DiscoverAccountsPanel(props) {
-  const { t, onAdded } = props
+  const { t, onAdded, onOpenAccounts } = props
   const [platforms, setPlatforms] = React.useState('')
   const [keywords, setKeywords] = React.useState('')
   const [limit, setLimit] = React.useState('10')
@@ -6166,6 +6466,14 @@ function DiscoverAccountsPanel(props) {
           return tbEl('span', { key: 'pstatus-' + si + '-' + p, className: 'tb-chip', title: s.message ? String(s.message) : undefined },
             tbPlatformName(t, p) + ' · ' + statusLabel(s.status) + (s.cached ? ' · ' + t('accounts.discover.status.cached') : ''))
         })),
+        (() => {
+          const notLogged = statusList.filter((st) => st && st.status === 'not_logged_in').map((st) => tbPlatformName(t, String(st.platform || '')))
+          if (!notLogged.length) return null
+          return tbEl('div', { className: 'tb-notice', role: 'status', 'data-login-hint': 'discover', style: { marginTop: '6px' } },
+            tbEl('span', null, formatText(t('login.discoverNotLoggedInHint'), { platforms: notLogged.join('、') })),
+            onOpenAccounts ? tbEl('button', { type: 'button', className: 'tb-btn', style: { marginLeft: '8px' }, onClick: onOpenAccounts }, t('login.goAccounts')) : null,
+          )
+        })(),
       ) : null,
     ),
     result && !loading && candidates.length === 0 ? tbEl('div', { className: 'tb-muted tb-sub' }, t('accounts.discover.empty')) : null,
@@ -6236,7 +6544,7 @@ function AccountsHomePage(props) {
 }
 
 function BenchmarksAccountsPage(props) {
-  const { t, refreshKey } = props
+  const { t, refreshKey, onOpenAccounts } = props
   const [tab, setTab] = React.useState('following')
   const [nonce, setNonce] = React.useState(0)
 
@@ -6256,6 +6564,7 @@ function BenchmarksAccountsPage(props) {
     tab === 'discover' ? tbEl(DiscoverAccountsPanel, {
       t,
       onAdded: () => setNonce((x) => x + 1),
+      onOpenAccounts,
     }) : null,
   )
 }
@@ -6270,22 +6579,32 @@ function TopicBarApp(ctx) {
     const [focusTab, setFocusTab] = React.useState(null)
     const [focusNonce, setFocusNonce] = React.useState(0)
     const [unreadTotal, setUnreadTotal] = React.useState(0)
+    const [quickOpen, setQuickOpen] = React.useState(false)
     const [offline, setOffline] = React.useState(() => typeof navigator !== 'undefined' && navigator.onLine === false)
     React.useEffect(() => {
       const update = () => setOffline(typeof navigator !== 'undefined' && navigator.onLine === false)
+      const onKeyDown = (e) => {
+        if ((e.ctrlKey || e.metaKey) && !e.altKey && String(e.key || '').toLowerCase() === 'k') {
+          e.preventDefault()
+          setQuickOpen((v) => !v)
+        }
+      }
       if (typeof window !== 'undefined') {
         window.addEventListener('online', update)
         window.addEventListener('offline', update)
+        window.addEventListener('keydown', onKeyDown)
         update()
       }
       return () => {
         if (typeof window !== 'undefined') {
           window.removeEventListener('online', update)
           window.removeEventListener('offline', update)
+          window.removeEventListener('keydown', onKeyDown)
         }
       }
     }, [])
     const go = (p) => () => setPage(p)
+    const openAccounts = () => setPage('accounts')
     const pageTitle = page === 'settings' ? t('page.settings') : t('page.' + page)
     let body
     if (page === 'settings') body = React.createElement(SettingsPage, { t, refreshKey })
@@ -6293,10 +6612,11 @@ function TopicBarApp(ctx) {
       t, query, refreshKey, offline, focusTab, focusNonce,
       onUnreadChange: (n) => setUnreadTotal(Number(n) || 0),
       onDataChanged: () => setRefreshKey((x) => x + 1),
+      onOpenAccounts: openAccounts,
     })
     else if (page === 'library') body = React.createElement(LibraryPage, { t, refreshKey, offline })
     else if (page === 'topics') body = React.createElement(TopicsPage, { t, refreshKey })
-    else if (page === 'benchmarks') body = React.createElement(BenchmarksAccountsPage, { t, refreshKey })
+    else if (page === 'benchmarks') body = React.createElement(BenchmarksAccountsPage, { t, refreshKey, onOpenAccounts: openAccounts })
     else if (page === 'accounts') body = React.createElement(AccountsHomePage, { t, refreshKey })
     else if (page === 'positioning') body = React.createElement(PositioningPage, {
       t, refreshKey, onDataChanged: () => setRefreshKey((x) => x + 1),
@@ -6319,6 +6639,11 @@ function TopicBarApp(ctx) {
         ),
         React.createElement('main', { className: 'tb-content' }, body),
       ),
+      React.createElement(QuickCommandPalette, {
+        t, open: quickOpen, onClose: () => setQuickOpen(false),
+        onSubmitSearch: (kw) => { setQuery(kw); setPage('discover'); setFocusTab('search'); setFocusNonce((x) => x + 1) },
+        onOpenLibrary: () => { setPage('library'); setRefreshKey((x) => x + 1) },
+      }),
     )
   }
   return App
@@ -6351,6 +6676,11 @@ exports.__test = {
   tbOwnArticlesCount,
   tbBaselineWorksCount,
   tbAnalysisSummary,
+  tbIsHttpUrl,
+  tbClassifyQuickInput,
+  tbDomainLoginSkippedList,
+  tbPrepareBatchImportFiles,
+  QuickCommandPalette,
 }
 
 exports.apply = function apply(ctx) {

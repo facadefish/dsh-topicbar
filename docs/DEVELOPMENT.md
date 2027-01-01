@@ -13,7 +13,7 @@
 7. 数据目录默认 `{DSH_HOME}/topicbar`；卸载插件不删数据。
 8. 改 schema 必须新增迁移，旧迁移只增不改；伴随钩子 `<name>.backfill.mjs` 与迁移同事务执行且必须幂等，checksum 覆盖 SQL + 钩子源码；同时更新 `docs/ARCHITECTURE.md` 与 `docs/PRD.md` 数据字典。
 9. 提交前至少跑：`npm test`（正确入口；`node --test tests/` 在 Node 24 会报错，这是已知现象，不要改用该写法）、`node scripts/check.mjs`；改客户端还要 `node scripts/build-client.mjs`。
-10. 当前基线：**546/546** 测试通过（**53** 个测试文件），schema **v7**（**26** 张普通表 + 2 张 FTS 虚表），**9** 个 Agent 工具，**3** 个运行时技能，**16** 个 services 键，`check.mjs` 与 `export-verify.mjs` 退出 0。
+10. 当前基线：**568/568** 测试通过（**57** 个测试文件），schema **v7**（**26** 张普通表 + 2 张 FTS 虚表），**9** 个 Agent 工具，**3** 个运行时技能，**16** 个 services 键，**103** 条 `router.add` / **81** 个唯一字面路径，`check.mjs` 与 `export-verify.mjs` 退出 0。
 
 ## 1. 它解决什么问题
 
@@ -55,7 +55,8 @@ lib/domain/                 纯函数：模型、错误、评分、去重、URL�
   candidates.js             候选生成与唯一键查重、剔除 own_article 的素材类
   ideation-context.js       选题思考上下文（热点/历史选题/我的历史文章/重叠/空白/词频）
   scoring.js                评分 v1/v2（权重 0.35/0.25/0.25/0.15）
-  benchmark-analysis.js     爆款分级与拆解统计
+  benchmark-analysis.js     爆款分级、双口径方向基线与交集互动率分组统计
+  markdown-import.js        批量纯文本历史文章导入解析（受限 frontmatter / 时区 / 摘要裁剪）
   domain（规则）/ settings（domainSearch 校验 1–200）/ evidence / preferences / signals / value-objects
 lib/ports/                  实际使用的接口契约：source-port / account-port
 lib/adapters/
@@ -75,12 +76,12 @@ lib/infra/
   files/                    内容寻址文件库、ZIP、文本提取
   scheduler/interval-scheduler.js 单飞周期调度（backup/retention/autoSync/domainSearch 共用）
   logger.js / fs-permissions.js / redact 相关
-lib/api/router.js           /topicbar/api，owner 校验，envelope；含 /domains*、/profile*、/capabilities、/topics/{candidates,context,explain,rescore}、/methods*、/accounts/{discover,analyze,baseline}
+lib/api/router.js           /topicbar/api，owner 校验，envelope，断连 AbortSignal 透传；含 /domains*、/profile*、/capabilities、/library/import-batch、/library?exactUrl=、/settings/storage-stats、/topics/{candidates,context,explain,rescore}、/methods*、/accounts/{discover,analyze,baseline}
 lib/tools/index.js          9 个 Agent 工具（新增 topicbar_profile）
-client/src/index.js         React UI（七个工作区；导航与页签见 NAV_ITEMS / TopicsPage / DiscoverPage）
+client/src/index.js         React UI（七个工作区 + Ctrl+K/⌘+K 快捷本地面板；导航与页签见 NAV_ITEMS / TopicsPage / DiscoverPage）
 client/dist/client.js       构建产物，必须与源码同步
 scripts/                    构建、门禁、冒烟、迁移检查、性能、导出 CLI
-tests/                      node:test（53 个文件，546 项）
+tests/                      node:test（57 个文件，568 项）
 fixtures/                   离线契约样本
 docs/                       PRD、架构、使用指南、开发指南
 ```
@@ -94,7 +95,7 @@ docs/                       PRD、架构、使用指南、开发指南
 - 审计目标：DSH **0.4.0-rc.2**（提交 `29eacede`）。`engines.dsh` 与 `dsh.engines.dsh` 均为 `>=0.3.0-rc.5 <0.5.0-0`，兼容性预检只读取 `engines.dsh`，0.4.0-rc.2 放行、0.5.0-rc.1 拒绝。
 - 使用的 DSH API：`ctx.webServer.register({ kind: 'prefix', path: '/topicbar/api', auth: 'required', handler(req, res, peer) })`、`ctx.tools.register(...)`（9 个工具均含 `parameters` 与 `output.schema/render`）、`ctx.effect()`、`ctx.inject`（含 `ctx.inject(['skills'], …)` 注册运行时技能）、`ctx.slots` / `ctx.locale` 客户端注册、`window.__ModuleLoader__.load`。这些在 0.4.0-rc.2 中均保留。
 - 0.4 破坏性变更（`cordis-associate-colon`、`input-trigger`、`client-commands`、`cordis-std-timer`、`workspace-environment`、`tool-registry-selector`、`agent-request-finish-event`、`subagent-results` 等）本插件均未使用或已有等价写法，详见升级指南逐项核对。
-- 验证：`npm test` 546/546 通过、`node scripts/check.mjs` 退出 0；`lib/index.js` 注册 9 个工具与 3 个运行时技能；DSH 0.4.0-rc.2 隔离 profile 加载无告警、`/topicbar/api` 无凭据 401 / 带会话 Cookie 合法只读端点 200、客户端脚本经 combo URL 下载并通过 `node --check`。
+- 验证（1.0.2 审计时基线）：`npm test` 546/546 通过、`node scripts/check.mjs` 退出 0；`lib/index.js` 注册 9 个工具与 3 个运行时技能；DSH 0.4.0-rc.2 隔离 profile 加载无告警、`/topicbar/api` 无凭据 401 / 带会话 Cookie 合法只读端点 200、客户端脚本经 combo URL 下载并通过 `node --check`。
 
 ### 3.1 安装与刷新
 
@@ -263,7 +264,7 @@ node scripts/build-client.mjs
 node scripts/export-verify.mjs --help
 ```
 
-- 当前 **546 项测试 / 53 个文件**。`npm test`（即 `node --test`）是正确入口；`node --test tests/` 在 Node 24 会报错，这是已知现象，不要写入脚本或文档。
+- 当前 **568 项测试 / 57 个文件**。`npm test`（即 `node --test`）是正确入口；`node --test tests/` 在 Node 24 会报错，这是已知现象，不要写入脚本或文档。
 - 覆盖：领域与模板、领域服务与自动搜索/预算、候选池与查重、选题思考上下文与服务、评分 v2、找对标与爆款拆解、证据三态、技能注册与 `/methods`、迁移 v7 与回填钩子、仓储、适配器、HTTP/SSRF、浏览器、账号、备份、设置、去重/离线、客户端源码与重构回归。与本轮 v7 相关的测试文件包括：`api-v7`、`services-v7`、`tools-v7`、`repositories-v7`、`migration-v7`、`refactor-regressions`、`domain-profile`、`domain-service`、`domain-v2`、`profile-service`、`candidates`、`candidate-service`、`ideation-context`、`ideation-service`、`capability-service`、`accounts-discover`、`accounts-analysis`、`benchmark-analysis`、`skills`、`topic-v2`、`client-v7-ui`、`client-accounts-ui`（完整列表以 `tests/` 为准）。
 - `check-layers` 检查依赖方向；`check-structure` 检查插件清单、零依赖、禁止 Cookie 读取/平台写操作、必需文件；`migrate-check` 验证迁移（期望 `[1..7]` 与 `status v7`）；`smoke` 用临时目录离线启动（期望 `schemaVersion=7`）。
 - 新增源必须有 fixture 与离线契约测试；新 UI 必须有源码/行为测试；新增 API 必须同时有 HTTP 与工具测试；新工具 action 补 `tool-contract` 测试；新迁移补幂等与回填钩子测试；改技能正文补 `skills` 测试。
@@ -318,7 +319,7 @@ node scripts/export-verify.mjs --help
 
 ## 11. 交接检查
 
-- [ ] `npm test` 全绿（546/546），`node scripts/check.mjs` 退出 0。
+- [ ] `npm test` 全绿（568/568），`node scripts/check.mjs` 退出 0。
 - [ ] `client/dist/client.js` 与 `client/src/index.js` 同步（`build-client` 后无 diff 噪音）。
 - [ ] 数据目录可写且权限仅当前用户；备份/恢复在隔离目录演练一次。
 - [ ] 读过 `docs/ARCHITECTURE.md` §1/§5/§10 与 `docs/PRD.md` §4/§5/§12。
